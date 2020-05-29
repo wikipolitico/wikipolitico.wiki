@@ -5,7 +5,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 Categorias:
 
 - [Outros / Não classificados](#outros--não-classificados)
-- [Foro de São Paulo](#foro-de-são-paulo)
 - [Petrobrás](#petrobrás)
   - [Mentiras](#mentiras)
   - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
@@ -48,6 +47,7 @@ Categorias:
   - [Cuba](#cuba)
     - [Yoani Sánchez (Dissidente, blogueira cubana)](#yoani-sánchez-dissidente-blogueira-cubana)
   - [Russia / Putin](#russia--putin)
+  - [Foro de São Paulo](#foro-de-são-paulo)
   - [Geopolítica](#geopolítica)
     - [BRICS](#brics)
   - [Hitler](#hitler)
@@ -257,13 +257,6 @@ Categorias:
 - [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
 
 - [Monopólio da Informação - combata isto. - Linha do Tempo](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
-
-
-## Foro de São Paulo
-
-- [Foro de São Paulo: mitos, verdades e alucinações](http://www.pragmatismopolitico.com.br/2014/11/foro-de-sao-paulo-medo-e-desinformacao.html)
-
-- [Meu Brasil é com S - Linha do Tempo](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/353657024805346/?type=3&theater)
 
 
 ## Petrobrás
@@ -810,6 +803,12 @@ Categorias:
 - [Putin explica como os Estados Unidos criaram o ISIS - YouTube](https://www.youtube.com/watch?v=AzQk-5g3-O8&feature=youtu.be)
 
 - [Putin age contra o ISIS](https://www.facebook.com/maluaires/videos/10206937914982276/)
+
+### Foro de São Paulo
+
+- [Foro de São Paulo: mitos, verdades e alucinações](http://www.pragmatismopolitico.com.br/2014/11/foro-de-sao-paulo-medo-e-desinformacao.html)
+
+- [Meu Brasil é com S - Linha do Tempo](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/353657024805346/?type=3&theater)
 
 
 ### Geopolítica
