@@ -1,6 +1,6 @@
 # Wiki Político <!-- omit in toc -->
 
-O **Wiki Político** tem por objetivo reunir material para nos munir de argumentos em debates para que, de forma sucinta e objetiva, possamos desconstruir a narrativa que predomina na grande mídia corporativa brasileira ou em sites que dissiminam Fake News. Enfatizando que debates somente serão construtivos quando baseados em verdades factuais ao invés de "verdades subjetivas".
+O **Wiki Político** tem por objetivo reunir material para nos munir de argumentos em debates para que, de forma sucinta e objetiva, possamos desconstruir a narrativa que predomina na grande mídia corporativa brasileira ou em sites que disseminam Fake News. Enfatizando que debates somente serão construtivos quando baseados em verdades factuais ao invés de "verdades subjetivas".
 
 Categorias:
 
