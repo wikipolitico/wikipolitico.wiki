@@ -2070,6 +2070,8 @@ Categorias:
 
 - [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
 
+- [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
+
 ## Polícia Militar
 
 - [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
