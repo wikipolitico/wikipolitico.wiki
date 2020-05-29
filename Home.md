@@ -334,7 +334,6 @@ Categorias:
 
 - [&#39;Nenhum país se desenvolveu sem proteção&#39; - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,nenhum-pais-se-desenvolveu-sem-protecao-imp-,981266)
 
-
 - [Pobres comem até rato](https://www.facebook.com/elvis.rocha.925/videos/vb.100001405815847/973310969392421/?type=2&theater)
 
 - [Credit Suisse: 8% têm 85% da riqueza; 71% de miseráveis, só 3% - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/credit-suisse-8-tem-85-da-riqueza-71-de-miseraveis-so-3/)
@@ -356,7 +355,6 @@ Categorias:
 - [O negócio sujo das prisões privadas nos EUA | Internacional | EL PAÍS Brasil](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
 - [Welcome to Jail Inc: how private companies make money off US prisons | US news | The Guardian](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
-
 
 
 ## Comunismo
@@ -487,7 +485,6 @@ Categorias:
 - [Rosa Weber segue o voto de Barbosa e condena Dirceu - YouTube](https://www.youtube.com/watch?v=bYPkbtlBky4&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
 
-
 ### Caso Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
@@ -563,7 +560,7 @@ Categorias:
 - [Documentário: "Destruição a jato" - YouTube](https://www.youtube.com/watch?v=o_c_-9uso4c#t=784)
 
 
-- [(40) Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
+- [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
 
 
 ### Furnas
@@ -579,8 +576,7 @@ Categorias:
 
 ### FHC
 
-- [(9) Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
-
+- [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
 
 
 ## Crises
@@ -608,7 +604,6 @@ Categorias:
 - [Dilma descreve: A ascensão de Cunha e as Pautas Bombas - YouTube](https://www.youtube.com/watch?v=VlO4J7c11-I&feature=push-u-sub&attr_tag=3QQESmvx46Y-6)
 
 - [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
-
 
 
 ## Ditadura Militar
@@ -761,7 +756,7 @@ Categorias:
 
 - [Instituto Científico Europeu conclui após 15 anos de investigações que a queda das torres tratou-se de uma demolição controlada - Sempre Questione](http://www.semprequestione.com/2017/02/instituto-cientifico-europeu-conclui.html?m=1)
 
-- [(199) A Farsa do 11 de Setembro - COMPLETO - Jornal da Matrix - YouTube](https://www.youtube.com/watch?v=h5YiaDU4fgs)
+- [A Farsa do 11 de Setembro - COMPLETO - Jornal da Matrix - YouTube](https://www.youtube.com/watch?v=h5YiaDU4fgs)
 
 - [triblh](http://www.istoedinheiro.com.br/us-7-trilhoes-para-salvar-o-planeta/)
 
@@ -833,7 +828,6 @@ Categorias:
 
 - [Espionagem contra o Brasil](https://www.facebook.com/meubrasil.e.com.s.maiusculo/videos/vb.228386997332350/486879331483114/?type=2&theater)
 
-
 - [Assassino Econômico - John Perkins - YouTube](https://www.youtube.com/watch?v=vO8vPa_H71g)
 
 - [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc&list=FLn99wjCjp69Dbu16ZCjDCsQ&index=1)
@@ -902,7 +896,7 @@ Categorias:
 
 - [Empresas escondem toneladas de alimentos da população para boicotar o governo na Venezuela](http://www.diarioliberdade.org/america-latina/laboral-economia/53683-empresas-escondem-toneladas-de-alimentos-da-popula%C3%A7%C3%A3o-para-boicotar-o-governo-na-venezuela.html)
 
-- [(326) George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
+- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
 
 - [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
 
@@ -930,7 +924,6 @@ Categorias:
 - [BBC Brasil: 47 milhões passam fome nos EUA - YouTube](https://www.youtube.com/watch?v=6KiPHqjfR3k)
 
 
-
 ### Teorias Conspiratórias
 
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo)
@@ -942,7 +935,6 @@ Categorias:
 - [MAÇONARIA - ILLUMINATI e Outras ORDENS SECRETAS - YouTube](https://www.youtube.com/watch?v=2Eq3OZl3tx0&feature=push-u-sub&attr_tag=IrVoiPVwpRQ-6)
 
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
-
 
 
 ## Mídia
@@ -987,7 +979,7 @@ Categorias:
 
 - [José Wilker compara Globo com campanha nazista](https://www.facebook.com/blogdoraonideassis/videos/1878064825759464/?hc_location=ufi)
 
-- [(67) Muito Além do Cidadão Kane (Beyond Citizen Kane) - 1993 (FullHD 1080p - Upscalled) - YouTube](https://www.youtube.com/watch?v=s-8scOe31D0)
+- [Muito Além do Cidadão Kane (Beyond Citizen Kane) - 1993 (FullHD 1080p - Upscalled) - YouTube](https://www.youtube.com/watch?v=s-8scOe31D0)
 
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
@@ -1025,7 +1017,6 @@ Categorias:
 #### Lei do esquecimento
 
 - [PLs em tramitação no Congresso ameaçam conteúdo do Marco Civil da Internet — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/09/pls-em-tramitacao-no-congresso-ameacam-conteudo-do-marco-civil-da-internet-6306.html)
-
 
 
 - [Democracia frágil](https://www.facebook.com/IvanValentePSOL/photos/a.316625541715668.82338.194174003960823/886352584742958/?type=3&theater)
@@ -1106,7 +1097,6 @@ Categorias:
 - [br29.com.br](http://br29.com.br/lider-do-movimento-brasil-livre-usa-varios-nomes-e-tem-27-processos-na-justica/#)
 
 - [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
-
 
 
 ## Nazismo
@@ -1325,7 +1315,6 @@ Categorias:
 ##### Defendendo Chico Mendes
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
-
 
 
 #### Dilma
@@ -1689,7 +1678,6 @@ Categorias:
 
 
 
-
 ## Pérolas dos Coxinhas
 
 - ["Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
@@ -1872,7 +1860,7 @@ Categorias:
 
 ### Eneas Carneiro
 
-- [(85) O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
+- [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
 
 
 ### Ernesto Che Guevara
@@ -2071,16 +2059,16 @@ Categorias:
 
 - [Capitalistas sem Capital - Publicações](https://www.facebook.com/capitalistasemcapital/photos/a.567449850037401.1073741829.566577393457980/1418732808242430/?type=3&theater)
 
-- [(82) A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
+- [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
 
 - [General que quer dar golpe militar é... - Causa Operária TV](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
 
 
 ### Ciro Gomes
 
-- [(47) Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
+- [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
-
+- [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
 
 ## Polícia Militar
 
@@ -2195,7 +2183,6 @@ Categorias:
 - [A armadilha do superávit primário - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FEconomia%2FA-armadilha-do-superavit-primario%2F7%2F34854)
 
 
-
 ## STF
 
 - [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964 | Brasil 24/7](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
@@ -2233,7 +2220,6 @@ Categorias:
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo&feature=push-u-sub&attr_tag=7IDVOsiP1g0-6)
 
 - [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
-
 
 
 ## Violência nas ruas
@@ -2285,6 +2271,6 @@ Categorias:
 
 - [Contribua com a Causa Operária TV - Fevereiro - Vaquinhas online | Vakinha.com.br](https://www.vakinha.com.br/vaquinha/contribua-com-a-causa-operaria-tv-fevereiro)
 
-- [(66) Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
+- [Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
 
 - [🔴Lula presta depoimento à PF – Dilma declara apoio à greve dos petroleiros – Seu Jornal 19.02.20 📰 - YouTube](https://www.youtube.com/watch?v=S7W5heoeCZI&feature=youtu.be&t=848)
