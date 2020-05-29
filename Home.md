@@ -2098,6 +2098,7 @@ Categorias:
 
 - [Compra de supermercado (Dilma/Alckmin)](https://www.facebook.com/Obviedades/photos/a.398654340206415.91675.398598543545328/935162833222227/?type=3&theater)
 
+- [Por que a tributação na América Latina é tão injusta?](https://www.youtube.com/watch?v=zcDPraZLkgo)
 
 ### Financiamento empresarial
 
