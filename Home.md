@@ -1,4 +1,4 @@
-# Wiki Político
+# Wiki Político <!-- omit in toc -->
 
 Nem esquerda nem direita. Somente a verdade.
 
@@ -8,199 +8,195 @@ O foco é catalogar matérias e artigos desde que o mesmo esteja munido de mater
 
 Categorias:
 
-- [Wiki Político](#wiki-político)
-  - [Política](#política)
-    - [Outros / Não classificados](#outros--não-classificados)
-    - [Foro de São Paulo](#foro-de-são-paulo)
-    - [Petrobrás](#petrobrás)
-      - [Mentiras](#mentiras)
-      - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
-        - [Abreu e Lima](#abreu-e-lima)
-      - [Venina Velosa](#venina-velosa)
-    - [Paternidade do Plano Real](#paternidade-do-plano-real)
-    - [Capitalismo](#capitalismo)
-      - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
-      - [Presídios Privatizados](#presídios-privatizados)
-    - [Comunismo](#comunismo)
-    - [Copa do Mundo 2014](#copa-do-mundo-2014)
-    - [Corrupção](#corrupção)
-      - [Corrupção no IBOPE](#corrupção-no-ibope)
-      - [Corrupção na FIFA](#corrupção-na-fifa)
-      - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
-        - [Documentos](#documentos)
-        - [Tribunal](#tribunal)
-      - [Caso Banestado](#caso-banestado)
-      - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
-      - [Odebrecht](#odebrecht)
-      - [Lava Jato](#lava-jato)
-        - [Alberto Youssef](#alberto-youssef)
-        - [Prejuízos para o país](#prejuízos-para-o-país)
-      - [Furnas](#furnas)
-      - [FHC](#fhc)
-    - [Crises](#crises)
-      - [Previdência](#previdência)
-      - [Crise de 2014](#crise-de-2014)
-        - ["Apesar da crise..."](#apesar-da-crise)
-    - [Ditadura Militar](#ditadura-militar)
-      - [Corrupção](#corrupção-1)
-      - [Caso Rio Centro](#caso-rio-centro)
-      - [Ditadura Militar de 64](#ditadura-militar-de-64)
-    - [Gastos na campanha 2014](#gastos-na-campanha-2014)
-    - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
-    - [Internacional](#internacional)
-      - [História dos EUA](#história-dos-eua)
-      - [Golpes dos Estados Unidos](#golpes-dos-estados-unidos)
-      - [11 de setembro](#11-de-setembro)
-      - [Cuba](#cuba)
-        - [Yoani Sánchez (Dissidente, blogueira cubana)](#yoani-sánchez-dissidente-blogueira-cubana)
-      - [Russia / Putin](#russia--putin)
-      - [Geopolítica](#geopolítica)
-        - [BRICS](#brics)
-      - [Hitler](#hitler)
-      - [FARC](#farc)
-      - [Verdades sobre as guerras](#verdades-sobre-as-guerras)
-      - [Venezuela](#venezuela)
-      - [EUA](#eua)
-        - [Donald Trump](#donald-trump)
-        - [Invasões](#invasões)
-        - [Desigualdade Social](#desigualdade-social)
-      - [Teorias Conspiratórias](#teorias-conspiratórias)
-    - [Mídia](#mídia)
-      - [Verba publicitária](#verba-publicitária)
-      - [Rede Globo](#rede-globo)
-        - [Criança Esperança](#criança-esperança)
-      - [Revista Isto É](#revista-isto-é)
-      - [Regulamentação da Mídia](#regulamentação-da-mídia)
-      - [Rádios comunitárias](#rádios-comunitárias)
-      - [Coronéis da mídia](#coronéis-da-mídia)
-      - [Marco Civil](#marco-civil)
-        - [Lei do esquecimento](#lei-do-esquecimento)
-      - [Folha Política](#folha-política)
-      - [Implicante](#implicante)
-      - [Revoltados Online](#revoltados-online)
-      - [Propagação de ódio](#propagação-de-ódio)
-      - [Internacional](#internacional-1)
-    - [Movimentos Populares](#movimentos-populares)
-      - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
-      - [MBL](#mbl)
-    - [Nazismo](#nazismo)
-    - [Partidos Políticos](#partidos-políticos)
-      - [PT](#pt)
-        - [Antônio Palocci](#antônio-palocci)
-        - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
-        - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
-        - [Bolsa Família](#bolsa-família)
-        - [Lula](#lula)
-          - [Verdades](#verdades)
-          - [Secretário Geral da ONU](#secretário-geral-da-onu)
-          - [Honoris Causa](#honoris-causa)
-          - [Libertação de prisioneira política no Irã](#libertação-de-prisioneira-política-no-irã)
-          - [Estátua na casa branca](#estátua-na-casa-branca)
-          - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
-          - [Reaproximação EUA e Cuba](#reaproximação-eua-e-cuba)
-          - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
-          - [Homenagens](#homenagens)
-          - [Testemunhas de acusação inocentam Lula](#testemunhas-de-acusação-inocentam-lula)
-          - [Defendendo Chico Mendes](#defendendo-chico-mendes)
-        - [Dilma](#dilma)
-          - [Verdades](#verdades-1)
-          - [Pedaladas fiscais](#pedaladas-fiscais)
-          - [Estocar vento](#estocar-vento)
-        - [Obras de infra-estrutura](#obras-de-infra-estrutura)
-        - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
-        - [Rodrigo Neves](#rodrigo-neves)
-        - [Celso Daniel](#celso-daniel)
-        - [Mais Médicos](#mais-médicos)
-        - [Motivos da crise](#motivos-da-crise)
-        - [Fernando Haddad](#fernando-haddad)
-        - [José Dirceu](#josé-dirceu)
-        - [José Genoíno](#josé-genoíno)
-        - [Delúbio Soares](#delúbio-soares)
-        - [João Vaccari Neto](#joão-vaccari-neto)
-      - [PSDB](#psdb)
-        - [Aecio Neves](#aecio-neves)
-        - [Aloysio Nunes](#aloysio-nunes)
-        - [Beto Richa](#beto-richa)
-        - [FHC](#fhc-1)
-          - [Petrobrás](#petrobrás-1)
-        - [José Serra](#josé-serra)
-        - [Censura](#censura)
-        - [PCC e PSDB](#pcc-e-psdb)
-        - [Apoio aos manifestantes anti-Dilma](#apoio-aos-manifestantes-anti-dilma)
-        - [Militantes PAGOS](#militantes-pagos)
-        - [Seca em SP - 2014](#seca-em-sp---2014)
-        - [Proteção da justiça](#proteção-da-justiça)
-      - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
-      - [PMDB](#pmdb)
-        - [Michel Temer](#michel-temer)
-        - [Eduardo Cunha](#eduardo-cunha)
-    - [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
-    - [Personalidades](#personalidades)
-      - [Alberto Youssef](#alberto-youssef-1)
-      - [Bolsonaro](#bolsonaro)
-        - [Lista de Furnas](#lista-de-furnas)
-        - [Apologia a crimes](#apologia-a-crimes)
-        - [Faculdade](#faculdade)
-        - [Mentiras](#mentiras-1)
-        - [Corrupção](#corrupção-2)
-        - [Crime Ambiental](#crime-ambiental)
-        - [Bomba no quartel](#bomba-no-quartel)
-      - [Carlos Marighella](#carlos-marighella)
-      - [Che Guevara](#che-guevara)
-      - [Clodovil](#clodovil)
-      - [Delcídio Amaral](#delcídio-amaral)
-      - [Eduardo Campos](#eduardo-campos)
-      - [Eike Batista](#eike-batista)
-      - [Eneas Carneiro](#eneas-carneiro)
-      - [Ernesto Che Guevara](#ernesto-che-guevara)
-      - [Fernando Collor](#fernando-collor)
-      - [Fidel Castro](#fidel-castro)
-      - [Getúlio Vargas](#getúlio-vargas)
-      - [Hildegard Angel](#hildegard-angel)
-      - [Hugo Chávez](#hugo-chávez)
-      - [João Goulart (Jango)](#joão-goulart-jango)
-      - [José Janene](#josé-janene)
-      - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
-      - [Leonel Brizola](#leonel-brizola)
-      - [Lucas Gomes Arcanjo](#lucas-gomes-arcanjo)
-      - [Marina Silva](#marina-silva)
-      - [Marco Aurélio Carone](#marco-aurélio-carone)
-      - [Marco Feliciano](#marco-feliciano)
-      - [Ministra Rosa Weber](#ministra-rosa-weber)
-      - [Nilson Monteiro](#nilson-monteiro)
-      - [Olavo de Carvalho](#olavo-de-carvalho)
-      - [Papa Francisco](#papa-francisco)
-      - [Paulo Henrique Amorim (PHA)](#paulo-henrique-amorim-pha)
-      - [Rachel Sheherazade](#rachel-sheherazade)
-      - [Raul Seixas](#raul-seixas)
-      - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
-      - [Romeu Tuma Junior](#romeu-tuma-junior)
-      - [Sérgio Cabral](#sérgio-cabral)
-      - [Sérgio Moro](#sérgio-moro)
-      - [Sílvio Santos](#sílvio-santos)
-      - [General Mourão](#general-mourão)
-      - [Ciro Gomes](#ciro-gomes)
-    - [Polícia Militar](#polícia-militar)
-    - [Políticas Públicas](#políticas-públicas)
-      - [Terceirização / PL 4330](#terceirização--pl-4330)
-      - [Impostos / Carga tributária](#impostos--carga-tributária)
-      - [Financiamento empresarial](#financiamento-empresarial)
-      - [PEC 37](#pec-37)
-      - [Porte de armas / Desarmamento](#porte-de-armas--desarmamento)
-      - [Reforma política](#reforma-política)
-      - [Redução da maioridade penal](#redução-da-maioridade-penal)
-      - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
-      - [Auditria Cidadã da Dívida](#auditria-cidadã-da-dívida)
-      - [Superávit primário](#superávit-primário)
-    - [STF](#stf)
-      - [Joaquim Barbosa](#joaquim-barbosa)
-      - [Gilmar Mendes](#gilmar-mendes)
-      - [Teori Zavascki](#teori-zavascki)
-    - [Violência nas ruas](#violência-nas-ruas)
+- [Outros / Não classificados](#outros--não-classificados)
+- [Foro de São Paulo](#foro-de-são-paulo)
+- [Petrobrás](#petrobrás)
+  - [Mentiras](#mentiras)
+  - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
+    - [Abreu e Lima](#abreu-e-lima)
+  - [Venina Velosa](#venina-velosa)
+- [Paternidade do Plano Real](#paternidade-do-plano-real)
+- [Capitalismo](#capitalismo)
+  - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
+  - [Presídios Privatizados](#presídios-privatizados)
+- [Comunismo](#comunismo)
+- [Copa do Mundo 2014](#copa-do-mundo-2014)
+- [Corrupção](#corrupção)
+  - [Corrupção no IBOPE](#corrupção-no-ibope)
+  - [Corrupção na FIFA](#corrupção-na-fifa)
+  - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
+    - [Documentos](#documentos)
+    - [Tribunal](#tribunal)
+  - [Caso Banestado](#caso-banestado)
+  - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
+  - [Odebrecht](#odebrecht)
+  - [Lava Jato](#lava-jato)
+    - [Alberto Youssef](#alberto-youssef)
+    - [Prejuízos para o país](#prejuízos-para-o-país)
+  - [Furnas](#furnas)
+  - [FHC](#fhc)
+- [Crises](#crises)
+  - [Previdência](#previdência)
+  - [Crise de 2014](#crise-de-2014)
+    - ["Apesar da crise..."](#apesar-da-crise)
+- [Ditadura Militar](#ditadura-militar)
+  - [Corrupção](#corrupção-1)
+  - [Caso Rio Centro](#caso-rio-centro)
+  - [Ditadura Militar de 64](#ditadura-militar-de-64)
+- [Gastos na campanha 2014](#gastos-na-campanha-2014)
+- [Golpe no Brasil 2014](#golpe-no-brasil-2014)
+- [Internacional](#internacional)
+  - [História dos EUA](#história-dos-eua)
+  - [Golpes dos Estados Unidos](#golpes-dos-estados-unidos)
+  - [11 de setembro](#11-de-setembro)
+  - [Cuba](#cuba)
+    - [Yoani Sánchez (Dissidente, blogueira cubana)](#yoani-sánchez-dissidente-blogueira-cubana)
+  - [Russia / Putin](#russia--putin)
+  - [Geopolítica](#geopolítica)
+    - [BRICS](#brics)
+  - [Hitler](#hitler)
+  - [FARC](#farc)
+  - [Verdades sobre as guerras](#verdades-sobre-as-guerras)
+  - [Venezuela](#venezuela)
+  - [EUA](#eua)
+    - [Donald Trump](#donald-trump)
+    - [Invasões](#invasões)
+    - [Desigualdade Social](#desigualdade-social)
+  - [Teorias Conspiratórias](#teorias-conspiratórias)
+- [Mídia](#mídia)
+  - [Verba publicitária](#verba-publicitária)
+  - [Rede Globo](#rede-globo)
+    - [Criança Esperança](#criança-esperança)
+  - [Revista Isto É](#revista-isto-é)
+  - [Regulamentação da Mídia](#regulamentação-da-mídia)
+  - [Rádios comunitárias](#rádios-comunitárias)
+  - [Coronéis da mídia](#coronéis-da-mídia)
+  - [Marco Civil](#marco-civil)
+    - [Lei do esquecimento](#lei-do-esquecimento)
+  - [Folha Política](#folha-política)
+  - [Implicante](#implicante)
+  - [Revoltados Online](#revoltados-online)
+  - [Propagação de ódio](#propagação-de-ódio)
+  - [Internacional](#internacional-1)
+- [Movimentos Populares](#movimentos-populares)
+  - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
+  - [MBL](#mbl)
+- [Nazismo](#nazismo)
+- [Partidos Políticos](#partidos-políticos)
+  - [PT](#pt)
+    - [Antônio Palocci](#antônio-palocci)
+    - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
+    - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
+    - [Bolsa Família](#bolsa-família)
+    - [Lula](#lula)
+      - [Verdades](#verdades)
+      - [Secretário Geral da ONU](#secretário-geral-da-onu)
+      - [Honoris Causa](#honoris-causa)
+      - [Libertação de prisioneira política no Irã](#libertação-de-prisioneira-política-no-irã)
+      - [Estátua na casa branca](#estátua-na-casa-branca)
+      - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
+      - [Reaproximação EUA e Cuba](#reaproximação-eua-e-cuba)
+      - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
+      - [Homenagens](#homenagens)
+      - [Testemunhas de acusação inocentam Lula](#testemunhas-de-acusação-inocentam-lula)
+      - [Defendendo Chico Mendes](#defendendo-chico-mendes)
+    - [Dilma](#dilma)
+      - [Verdades](#verdades-1)
+      - [Pedaladas fiscais](#pedaladas-fiscais)
+      - [Estocar vento](#estocar-vento)
+    - [Obras de infra-estrutura](#obras-de-infra-estrutura)
+    - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
+    - [Rodrigo Neves](#rodrigo-neves)
+    - [Celso Daniel](#celso-daniel)
+    - [Mais Médicos](#mais-médicos)
+    - [Motivos da crise](#motivos-da-crise)
+    - [Fernando Haddad](#fernando-haddad)
+    - [José Dirceu](#josé-dirceu)
+    - [José Genoíno](#josé-genoíno)
+    - [Delúbio Soares](#delúbio-soares)
+    - [João Vaccari Neto](#joão-vaccari-neto)
+  - [PSDB](#psdb)
+    - [Aecio Neves](#aecio-neves)
+    - [Aloysio Nunes](#aloysio-nunes)
+    - [Beto Richa](#beto-richa)
+    - [FHC](#fhc-1)
+      - [Petrobrás](#petrobrás-1)
+    - [José Serra](#josé-serra)
+    - [Censura](#censura)
+    - [PCC e PSDB](#pcc-e-psdb)
+    - [Apoio aos manifestantes anti-Dilma](#apoio-aos-manifestantes-anti-dilma)
+    - [Militantes PAGOS](#militantes-pagos)
+    - [Seca em SP - 2014](#seca-em-sp---2014)
+    - [Proteção da justiça](#proteção-da-justiça)
+  - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
+  - [PMDB](#pmdb)
+    - [Michel Temer](#michel-temer)
+    - [Eduardo Cunha](#eduardo-cunha)
+- [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
+- [Personalidades](#personalidades)
+  - [Alberto Youssef](#alberto-youssef-1)
+  - [Bolsonaro](#bolsonaro)
+    - [Lista de Furnas](#lista-de-furnas)
+    - [Apologia a crimes](#apologia-a-crimes)
+    - [Faculdade](#faculdade)
+    - [Mentiras](#mentiras-1)
+    - [Corrupção](#corrupção-2)
+    - [Crime Ambiental](#crime-ambiental)
+    - [Bomba no quartel](#bomba-no-quartel)
+  - [Carlos Marighella](#carlos-marighella)
+  - [Che Guevara](#che-guevara)
+  - [Clodovil](#clodovil)
+  - [Delcídio Amaral](#delcídio-amaral)
+  - [Eduardo Campos](#eduardo-campos)
+  - [Eike Batista](#eike-batista)
+  - [Eneas Carneiro](#eneas-carneiro)
+  - [Ernesto Che Guevara](#ernesto-che-guevara)
+  - [Fernando Collor](#fernando-collor)
+  - [Fidel Castro](#fidel-castro)
+  - [Getúlio Vargas](#getúlio-vargas)
+  - [Hildegard Angel](#hildegard-angel)
+  - [Hugo Chávez](#hugo-chávez)
+  - [João Goulart (Jango)](#joão-goulart-jango)
+  - [José Janene](#josé-janene)
+  - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
+  - [Leonel Brizola](#leonel-brizola)
+  - [Lucas Gomes Arcanjo](#lucas-gomes-arcanjo)
+  - [Marina Silva](#marina-silva)
+  - [Marco Aurélio Carone](#marco-aurélio-carone)
+  - [Marco Feliciano](#marco-feliciano)
+  - [Ministra Rosa Weber](#ministra-rosa-weber)
+  - [Nilson Monteiro](#nilson-monteiro)
+  - [Olavo de Carvalho](#olavo-de-carvalho)
+  - [Papa Francisco](#papa-francisco)
+  - [Paulo Henrique Amorim (PHA)](#paulo-henrique-amorim-pha)
+  - [Rachel Sheherazade](#rachel-sheherazade)
+  - [Raul Seixas](#raul-seixas)
+  - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
+  - [Romeu Tuma Junior](#romeu-tuma-junior)
+  - [Sérgio Cabral](#sérgio-cabral)
+  - [Sérgio Moro](#sérgio-moro)
+  - [Sílvio Santos](#sílvio-santos)
+  - [General Mourão](#general-mourão)
+  - [Ciro Gomes](#ciro-gomes)
+- [Polícia Militar](#polícia-militar)
+- [Políticas Públicas](#políticas-públicas)
+  - [Terceirização / PL 4330](#terceirização--pl-4330)
+  - [Impostos / Carga tributária](#impostos--carga-tributária)
+  - [Financiamento empresarial](#financiamento-empresarial)
+  - [PEC 37](#pec-37)
+  - [Porte de armas / Desarmamento](#porte-de-armas--desarmamento)
+  - [Reforma política](#reforma-política)
+  - [Redução da maioridade penal](#redução-da-maioridade-penal)
+  - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
+  - [Auditria Cidadã da Dívida](#auditria-cidadã-da-dívida)
+  - [Superávit primário](#superávit-primário)
+- [STF](#stf)
+  - [Joaquim Barbosa](#joaquim-barbosa)
+  - [Gilmar Mendes](#gilmar-mendes)
+  - [Teori Zavascki](#teori-zavascki)
+- [Violência nas ruas](#violência-nas-ruas)
 
-## Política
-
-### Outros / Não classificados
+## Outros / Não classificados
 
 - [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
 
@@ -267,23 +263,23 @@ Categorias:
 - [Monopólio da Informação - combata isto. - Linha do Tempo](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
 
 
-### Foro de São Paulo
+## Foro de São Paulo
 
 - [Foro de São Paulo: mitos, verdades e alucinações](http://www.pragmatismopolitico.com.br/2014/11/foro-de-sao-paulo-medo-e-desinformacao.html)
 
 - [Meu Brasil é com S - Linha do Tempo](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/353657024805346/?type=3&theater)
 
 
-### Petrobrás
+## Petrobrás
 
-#### Mentiras
+### Mentiras
 
 - [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
 
 
-#### Corrupção na Petrobrás
+### Corrupção na Petrobrás
 
-##### Abreu e Lima
+#### Abreu e Lima
 
 - [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
 
@@ -291,7 +287,7 @@ Categorias:
 
 
 
-#### Venina Velosa
+### Venina Velosa
 
 - [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
 
@@ -309,7 +305,7 @@ Categorias:
 - [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
 
 
-### Paternidade do Plano Real
+## Paternidade do Plano Real
 
 - [Como o PSDB quase quebrou o País por 3 vezes mesmo vendendo tudo ??? - YouTube](https://www.youtube.com/watch?v=o5Iqm8lJcLQ&index=1&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
 
@@ -332,9 +328,9 @@ Categorias:
 - [Quem é o “pai” do Plano Real? | Avesso e Direito](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
 
 
-### Capitalismo
+## Capitalismo
 
-#### Livre mercado / Neoliberalismo / Estado mínimo
+### Livre mercado / Neoliberalismo / Estado mínimo
 
 - [&#39;Nenhum país se desenvolveu sem proteção&#39; - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,nenhum-pais-se-desenvolveu-sem-protecao-imp-,981266)
 
@@ -353,7 +349,7 @@ Categorias:
 
 - [Noam Chomsky explica o que é neoliberalismo](https://www.facebook.com/361291767338033/videos/822083444592194/?hc_ref=NEWSFEED)
 
-#### Presídios Privatizados
+### Presídios Privatizados
 
 - [A 13ª Emenda (13th, 2016) | Documentario Netflix - Trailer Legendado - YouTube](https://www.youtube.com/watch?v=0RPt4vEvhpI&feature=youtu.be)
 
@@ -363,7 +359,7 @@ Categorias:
 
 
 
-### Comunismo
+## Comunismo
 
 - [Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/?hc_ref=NEWSFEED)
 
@@ -380,16 +376,16 @@ Categorias:
 - [Tudo que nós temíamos acerca do comunismo](https://www.facebook.com/desmascarandoglobo/posts/1901222600109812)
 
 
-### Copa do Mundo 2014
+## Copa do Mundo 2014
 
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
 
 - [Copa deu lucro aos governos e deixou legado para a sociedade | Ponto &amp; Contraponto](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
 
 
-### Corrupção
+## Corrupção
 
-#### Corrupção no IBOPE
+### Corrupção no IBOPE
 
 - [Carlos Augusto Montenegro, dono do Ibope, é acusado de corrupção | RedeTV! Em rede com você.](http://www.redetv.uol.com.br/jornalismo/politica/carlos-augusto-montenegro-dono-do-ibope-e-acusado-de-corrupcao)
 
@@ -398,7 +394,7 @@ Categorias:
 - [TUCANOS RECEBERAM R$ 20 MILHÕES DE DONO DO IBOPE](http://www.plantaobrasil.net/news.asp?nID=90092)
 
 
-#### Corrupção na FIFA
+### Corrupção na FIFA
 
 - [EUA desenham caminho da propina que atinge a Globo | Brasil 24/7](http://www.brasil247.com/pt/247/esporte/182955/EUA-desenham-caminho-da-propina-que-atinge-a-Globo.htm)
 
@@ -413,7 +409,7 @@ Categorias:
 - [Manifestantes atacam sede da FIFA em Zurique](https://www.youtube.com/watch?v=aO9WR-OVsI8)
 
 
-#### Farsa do Mensalão do PT
+### Farsa do Mensalão do PT
 
 - [MICO LEÃO DOURADO: VOCE QUE NÃO VOTA NO PT - TEM ÓDIO - POR CAUSA DO MENSALÃO...](https://micoleaodourado.blogspot.com.br/2014/10/para-voce-que-nao-vota-no-pt-por-causa.html)
 
@@ -473,14 +469,14 @@ Categorias:
 
 - [Inquerito 2474 - O video que derruba Barbosa (resumo) - YouTube](https://www.youtube.com/watch?v=1dt9aOvJM0Q&index=1&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
-##### Documentos
+#### Documentos
 
 - [Inédito! Os documentos que derrubam o mensalão! - O Cafezinho](http://www.ocafezinho.com/2014/02/06/inedito-os-documentos-que-derrubam-o-mensalao/)
 
 - [O inquérito 2474 derruba as teses do mensalão - O Cafezinho](http://www.ocafezinho.com/2014/01/24/o-inquerito-2474-derruba-as-teses-do-mensalao/)
 
 
-##### Tribunal
+#### Tribunal
 
 - [Lewandowski não vê prova de compra de votos e absolve Dirceu - YouTube](https://www.youtube.com/watch?v=DkxxJh77wJ4&index=23&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
@@ -492,12 +488,12 @@ Categorias:
 
 
 
-#### Caso Banestado
+### Caso Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
 
 
-#### HSBC Suíço (Suiçalão, SwissLeaks)
+### HSBC Suíço (Suiçalão, SwissLeaks)
 
 - [Entenda o SwissLeaks](https://www.facebook.com/SejaDitaVerdade/photos/a.487235567956529.124499.483954278284658/1025270004153080/?type=3&theater)
 
@@ -524,7 +520,7 @@ Categorias:
 - [22 empresários de mídia e 7 jornalistas estão na lista do HSBC - Política - Política](http://fernandorodrigues.blogosfera.uol.com.br/2015/03/14/22-empresarios-de-midia-e-7-jornalistas-estao-na-lista-do-hsbc/)
 
 
-#### Odebrecht
+### Odebrecht
 
 - [Odebrecht desde a década de 80](https://www.facebook.com/depjorgesolla/videos/1042987852387740/)
 
@@ -543,13 +539,13 @@ Categorias:
 - [Por que a Odebrecht é pedra no sapato dos EUA?](https://www.facebook.com/permalink.php?story_fbid=656849454476339&id=223843157776973)
 
 
-#### Lava Jato
+### Lava Jato
 
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
 - [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0KkytI15JDk)
 
-##### Alberto Youssef
+#### Alberto Youssef
 
 - [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras | Luíz Müller Blog](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
 
@@ -560,7 +556,7 @@ Categorias:
 - [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 
-##### Prejuízos para o país
+#### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
 
@@ -570,7 +566,7 @@ Categorias:
 - [(40) Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
 
 
-#### Furnas
+### Furnas
 
 - [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE&t=13s)
 
@@ -581,22 +577,22 @@ Categorias:
 - [YOUSSEFF REITERA QUE PAGOU PROPINA PARA AÉCIO EM ESQUEMA DE CORRUPÇÃO EM FURNAS](https://www.facebook.com/depjorgesolla/videos/1028940663792459/)
 
 
-#### FHC
+### FHC
 
 - [(9) Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
 
 
 
-### Crises
+## Crises
 
-#### Previdência
+### Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip - Portal Vermelho](http://www.vermelho.org.br/noticia/290926-2)
 
 
-#### Crise de 2014
+### Crise de 2014
 
-##### "Apesar da crise..."
+#### "Apesar da crise..."
 
 - [Não haverá mea culpa da velha mídia brasileira frente à crise atual? - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FNao-havera-mea-culpa-da-velha-midia-brasileira-frente-a-crise-atual-%2F12%2F34803)
 
@@ -615,9 +611,9 @@ Categorias:
 
 
 
-### Ditadura Militar
+## Ditadura Militar
 
-#### Corrupção
+### Corrupção
 
 - [Ditadura Militar e corrupção: os crimes que precisam ser investigados - MariaFrô](http://www.revistaforum.com.br/mariafro/2014/11/24/ditadura-militar-e-corrupcao-os-crimes-que-precisam-ser-investigados/)
 
@@ -628,7 +624,7 @@ Categorias:
 - [Pagamento de propinas por empreiteiras se consolidou durante ditadura](https://m.facebook.com/story.php?story_fbid=1896194440612628&id=1444471542451589)
 
 
-#### Caso Rio Centro
+### Caso Rio Centro
 
 - [Fantástico - Envolvido no atentado no Riocentro diz que intenção dos militares era matar astros da música brasileira](http://g1.globo.com/fantastico/noticia/2014/02/envolvido-no-atentado-no-riocentro-diz-que-intencao-dos-militares-era-matar-astros-da-musica-brasileira.html)
 
@@ -693,7 +689,7 @@ Categorias:
 
 - [Como a ditadura militar agia nas favelas do Rio de Janeiro](http://www.pragmatismopolitico.com.br/2016/02/como-a-ditadura-militar-agia-nas-favelas-do-rio-de-janeiro.html)
 
-#### Ditadura Militar de 64
+### Ditadura Militar de 64
 
 - [21 filmes sobre a ditadura implantada no Brasil em 1964](http://www.metropoles.com/entretenimento/cinema/21-filmes-sobre-a-ditadura-implantada-no-brasil-em-1964)
 
@@ -703,21 +699,21 @@ Categorias:
 - [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
 
 
-### Gastos na campanha 2014
+## Gastos na campanha 2014
 
 - [O custo da eleição de 2014](http://www.pragmatismopolitico.com.br/2014/11/o-custo-da-eleicao-de-2014.html)
 
 - [Câmara aprova projeto que limita gastos de campanhas eleitorais | Agência Brasil](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
 
 
-### Golpe no Brasil 2014
+## Golpe no Brasil 2014
 
 - [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac&feature=youtu.be)
 
 
-### Internacional
+## Internacional
 
-#### História dos EUA
+### História dos EUA
 
 - [adBlog -A economia americana está viciada em guerra- Por:Julio Ribeiro](http://www.adonline.com.br/blog/julio-ribeiro-1/667-a-economia-americana-esta-viciada-em-guerra.html)
 
@@ -726,12 +722,12 @@ Categorias:
 - [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
 
 
-#### Golpes dos Estados Unidos
+### Golpes dos Estados Unidos
 
 - [Denuncian plan de EE.UU. para asesinar a Evo Morales | Noticias | teleSUR](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
 
 
-#### 11 de setembro
+### 11 de setembro
 
 - [Imagens de satélite: Putin vai provar de uma vez por todas que o 11 de setembro foi um trabalho interno contra seus proprios cidadãos ~ Sempre Questione](http://www.semprequestione.com/2016/07/imagens-de-satelite-putin-vai-provar-de.html?m=0#.WEMfOfkrJPa)
 
@@ -774,7 +770,7 @@ Categorias:
 - [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format | SAP Blogs](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
 
 
-#### Cuba
+### Cuba
 
 - [Comparativo: Cuba X EUA - Fórum UOL Jogos](http://forum.jogos.uol.com.br/comparativo-cuba-x-eua_t_3303492)
 
@@ -800,7 +796,7 @@ Categorias:
 
 - [Cubano destruiu uma repórter da Veja](https://www.facebook.com/NossaEpoca/videos/1122615557749531/)
 
-##### Yoani Sánchez (Dissidente, blogueira cubana)
+#### Yoani Sánchez (Dissidente, blogueira cubana)
 
 - [Xeque-mate que a Yoani Sánchez tomou na TV Cultura](https://www.facebook.com/CentroDoSocialismo/videos/646918445428674/)
 
@@ -818,16 +814,16 @@ Categorias:
 - [QUAL A IMAGEM DA REVOLUÇÃO CUBANA?](https://www.facebook.com/NossaEpoca/videos/1432902160054201/?hc_location=ufi)
 
 
-#### Russia / Putin
+### Russia / Putin
 
 - [Putin explica como os Estados Unidos criaram o ISIS - YouTube](https://www.youtube.com/watch?v=AzQk-5g3-O8&feature=youtu.be)
 
 - [Putin age contra o ISIS](https://www.facebook.com/maluaires/videos/10206937914982276/)
 
 
-#### Geopolítica
+### Geopolítica
 
-##### BRICS
+#### BRICS
 
 - [Motivo do terceiro turno](https://www.facebook.com/Falandoverdadesbr2/videos/726382494143740/)
 
@@ -863,12 +859,12 @@ Categorias:
 - [José Serra, traidor PL 4567/16 entrega pré-sal soberania do Brasil as sete irmãs do petróleo - YouTube](https://www.youtube.com/watch?v=GhiB0s5FKMg&t=0s)
 
 
-#### Hitler
+### Hitler
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U)
 
 
-#### FARC
+### FARC
 
 - [Opera Mundi - Wikileaks: Para EUA, Veja fabricou proximidade do PT com as FARC por objetivos políticos](http://operamundi.uol.com.br/conteudo/noticias/14641/wikileaks+para+eua+veja+fabricou+proximidade+do+pt+com+as+farc+por+objetivos+politicos.shtml)
 
@@ -879,14 +875,14 @@ Categorias:
 - [Colômbia e Farc anunciam acordo histórico de justiça e assinatura de paz até março - Jornal O Globo](http://oglobo.globo.com/mundo/colombia-farc-anunciam-acordo-historico-de-justica-assinatura-de-paz-ate-marco-17578593)
 
 
-#### Verdades sobre as guerras
+### Verdades sobre as guerras
 
 - [Guerras Sujas (Documentário)](http://dirtywars.org/the-film)
 
 - [Blair pede desculpas pela invasão do Iraque | Brasil 24/7](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
 
 
-#### Venezuela
+### Venezuela
 
 - [Deputado Ivan Valente fala sobre a Venezuela e discute com opositor - YouTube](https://www.youtube.com/watch?v=M7ENHQiJc1g&feature=youtu.be)
 
@@ -913,29 +909,29 @@ Categorias:
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
 
 
-#### EUA
+### EUA
 
-##### Donald Trump
+#### Donald Trump
 
 - [O DISCURSO QUE PODE MATAR TRUMP - YouTube](https://www.youtube.com/watch?v=PL_WyxM6Ruk&t=87s)
 
 - [Trump pega de jeito a CNN, acusando-a de fabricar fake news - YouTube](https://www.youtube.com/watch?v=VQvaZqeddKE)
 
 
-##### Invasões
+#### Invasões
 
 - [Vamos falar de Política ? - Linha do Tempo](https://www.facebook.com/vamossobrepolitica/videos/1198695483550135/)
 
 - [PORQUE ESSA &#39;GUERRA AO TERROR&#39; PARECE ESTAR CAUSANDO SÓ MAIS GUERRA... E MAIS TERROR](https://www.facebook.com/monopolio.informacao/posts/559142450945931)
 
 
-##### Desigualdade Social
+#### Desigualdade Social
 
 - [BBC Brasil: 47 milhões passam fome nos EUA - YouTube](https://www.youtube.com/watch?v=6KiPHqjfR3k)
 
 
 
-#### Teorias Conspiratórias
+### Teorias Conspiratórias
 
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo)
 
@@ -949,16 +945,16 @@ Categorias:
 
 
 
-### Mídia
+## Mídia
 
-#### Verba publicitária
+### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
 
 
-#### Rede Globo
+### Rede Globo
 
-##### Criança Esperança
+#### Criança Esperança
 
 - [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
 
@@ -996,12 +992,12 @@ Categorias:
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
 
-#### Revista Isto É
+### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia — CartaCapital](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
 
 
-#### Regulamentação da Mídia
+### Regulamentação da Mídia
 
 - [Argentina](https://www.facebook.com/silviohisashi/videos/782973255115054/)
 
@@ -1010,23 +1006,23 @@ Categorias:
 - [Como funciona a regulação de mídia em outros países? - BBC Brasil](http://www.bbc.com/portuguese/noticias/2014/12/141128_midia_paises_lab)
 
 
-#### Rádios comunitárias
+### Rádios comunitárias
 
 - [Documentário mostra que rádio comunitária não derruba avião « Amarc Brasil](http://amarcbrasil.org/documentario-mostra-que-radio-comunitaria-nao-derruba-aviao/)
 
 - [ANATEL E BM ATACAM RADIO COMUNITÁRIA EM VIAMÃO - YouTube](https://www.youtube.com/watch?v=cWKgaOuHR68)
 
 
-#### Coronéis da mídia
+### Coronéis da mídia
 
 - [Políticos donos de canais de rádio e TV](https://www.facebook.com/IvanValentePSOL/videos/899981640046719/)
 
 - [Aécio Neves](https://www.facebook.com/foracoroneisdamidia/photos/a.304684019717728.1073741827.304555946397202/312693485583448/?type=3&theater)
 
 
-#### Marco Civil
+### Marco Civil
 
-##### Lei do esquecimento
+#### Lei do esquecimento
 
 - [PLs em tramitação no Congresso ameaçam conteúdo do Marco Civil da Internet — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/09/pls-em-tramitacao-no-congresso-ameacam-conteudo-do-marco-civil-da-internet-6306.html)
 
@@ -1052,19 +1048,19 @@ Categorias:
 
 - [OS DONOS DA MÍDIA - YouTube](https://www.youtube.com/watch?v=fAEuT5HJ4AI&t=318s)
 
-#### Folha Política
+### Folha Política
 
 - [Diário do Centro do Mundo Quem criou o site de difamação Folha Política, no centro do caso Sakamoto, e por que eles se escondem](http://www.diariodocentrodomundo.com.br/quem-criou-o-site-de-difamacao-folha-politica-no-centro-do-caso-sakamoto-e-por-que-eles-se-escondem/)
 
 
-#### Implicante
+### Implicante
 
 - [O editor do Implicante deve achar que somos todos imbecis. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-editor-do-implicante-deve-achar-que-somos-todos-imbecis/)
 
 - [Blogueiro antipetista recebe pagamentos do governo Alckmin - 18/04/2015 - Poder - Folha de S.Paulo](http://www1.folha.uol.com.br/poder/2015/04/1618288-blogueiro-antipetista-recebe-pagamentos-do-governo-alckmin.shtml)
 
 
-#### Revoltados Online
+### Revoltados Online
 
 - [Os negócios de Marcello Reis](https://www.facebook.com/zegeraldofederal/posts/625615230881743)
 
@@ -1075,12 +1071,12 @@ Categorias:
 - ["Revoltados On Line" - Retrospectiva 2014](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1022328061151511/?type=3&theater)
 
 
-#### Propagação de ódio
+### Propagação de ódio
 
 - [Justificando - Linha do Tempo](https://www.facebook.com/justificando/posts/1270334243058411)
 
 
-#### Internacional
+### Internacional
 
 - [Blog do Mario: Deu na ‘Forbes&#39;: Políticos brasileiros cavam a sepultura do país](http://mariolobato.blogspot.com.br/2015/09/deu-na-forbes-politicos-brasileiros.html?m=1)
 
@@ -1090,9 +1086,9 @@ Categorias:
 - [Donos da Mídia](https://web.archive.org/web/20081218183654/http://donosdamidia.com.br/inicial)
 
 
-### Movimentos Populares
+## Movimentos Populares
 
-#### Movimento "Vem Pra Rua"
+### Movimento "Vem Pra Rua"
 
 - [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012? - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
 
@@ -1103,7 +1099,7 @@ Categorias:
 - [A conexão entre o vemprarua e a Stratfor, a "CIA do B" | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175016/A-conex%C3%A3o-entre-o-vemprarua-e-a-Stratfor-a-CIA-do-B.htm)
 
 
-#### MBL
+### MBL
 
 - [Quem são os jovens do MBL? - YouTube](https://m.youtube.com/watch?v=R8YMXWvzuRY)
 
@@ -1113,25 +1109,25 @@ Categorias:
 
 
 
-### Nazismo
+## Nazismo
 
 - [1933: Repressão ao Partido Comunista da Alemanha | Calendário Histórico | DW.COM | 08.03.2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
 
 
-### Partidos Políticos
+## Partidos Políticos
 
-#### PT
+### PT
 
-##### Antônio Palocci
+#### Antônio Palocci
 
 - [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://m.youtube.com/watch?v=PKyGhCs33Zk)
 
 - [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
 
 
-##### Combate à corrupção do PT
+#### Combate à corrupção do PT
 
 - [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
 
@@ -1156,7 +1152,7 @@ Categorias:
 - [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo - Notícias - R7 Brasil](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
 
 
-##### Depoimentos/Elogios/Homenagens
+#### Depoimentos/Elogios/Homenagens
 
 - [Barack Obama diz que Lula "é o cara" em reunião do G20 - HQ - YouTube](https://www.youtube.com/watch?v=7vmuSZtiG4A)
 
@@ -1169,7 +1165,7 @@ Categorias:
 - [Para Hillary, Dilma criou &#39;padrão global&#39; contra a corrupção](https://www.youtube.com/watch?v=71PMfEM6UTo)
 
 
-##### Bolsa Família
+#### Bolsa Família
 
 - [Cerca de 93% dos titulares do Programa Bolsa Família são mulheres](https://www.facebook.com/permalink.php?story_fbid=477914135703206&id=223843157776973)
 
@@ -1178,9 +1174,9 @@ Categorias:
 - [#293 cqc Documento da Semana explica Bolsa Família e ouve prós e contras do programa 08 12 2014 mirc - YouTube](https://www.youtube.com/watch?v=rylzl2eWNFw)
 
 
-##### Lula
+#### Lula
 
-###### Verdades
+##### Verdades
 
 - [Financial Times: O patrimônio de Lula | ALÔ BRASIL](https://alopresidentabr.wordpress.com/2015/11/03/financial-times-o-patrimonio-de-lula/)
 
@@ -1195,14 +1191,14 @@ Categorias:
 - [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
 
 
-###### Secretário Geral da ONU
+##### Secretário Geral da ONU
 
 - [Os coxinhas vão pirar: Obama pede Lula como Secretário Geral da ONU | Contexto Livre](http://www.contextolivre.com.br/2015/03/os-coxinhas-vao-pirar-obama-pede-lula.html)
 
 - [Lula tem chances reais de ser secretário-geral da ONU | CULTURAPOLITICA.INFO](http://culturapolitica.info/?p=98)
 
 
-###### Honoris Causa
+##### Honoris Causa
 
 - [Relação completa de prêmios recebidos por Lula após deixar a Presidência | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/07/06/osantipira-relacao-completa-de-premios-recebidos-por-lula-apos-deixar-a-presidencia/)
 
@@ -1211,7 +1207,7 @@ Categorias:
 - [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
 
 
-###### Libertação de prisioneira política no Irã
+##### Libertação de prisioneira política no Irã
 
 - [Opera Mundi - Sarkozy agradece Lula pela ajuda na libertação de Clotilde Reiss](http://operamundi.uol.com.br/conteudo/noticias/4108/conteudo+opera.shtml)
 
@@ -1222,7 +1218,7 @@ Categorias:
 - [Lula viaja ao Irã para mediação difícil e importante - Diário do Grande ABC - Notícias e informações do Grande ABC: grande abc,diario do grande abc,noticias,dgabc,2010,lula](http://www.dgabc.com.br/Noticia/973741/lula-viaja-ao-ira-para-mediacao-dificil-e-importante)
 
 
-###### Estátua na casa branca
+##### Estátua na casa branca
 
 - [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil? |](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
 
@@ -1231,7 +1227,7 @@ Categorias:
 - [Lula ganha estátua em Bronze ao lado da Casa Branca](http://www.pragmatismopolitico.com.br/2014/05/lula-ganha-estatua-em-bronze-ao-lado-da-casa-branca.html)
 
 
-###### Candidato à prêmio Nobel da Paz
+##### Candidato à prêmio Nobel da Paz
 
 - [Contra tudo e todos, Luiz Inácio Lula da Silva receberá o Nobel da Paz, por Edison Brito | GGN](http://jornalggn.com.br/blog/edison-brito/contra-tudo-e-todos-luiz-inacio-lula-da-silva-recebera-o-nobel-da-paz-por-edison-brito)
 
@@ -1240,7 +1236,7 @@ Categorias:
 - [Época - NOTÍCIAS - Lula é indicado ao Nobel da Paz](http://revistaepoca.globo.com/Revista/Epoca/0,,EDG60089-6009,00-LULA+E+INDICADO+AO+NOBEL+DA+PAZ.html)
 
 
-###### Reaproximação EUA e Cuba
+##### Reaproximação EUA e Cuba
 
 - [Lula e Raúl Castro criticam embargo dos EUA a Cuba | Mundo | Gazeta do Povo](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
 
@@ -1251,7 +1247,7 @@ Categorias:
 - [Vice dos EUA pede ajuda do Brasil com Cuba | Valor Econômico](http://www.valor.com.br/politica/3842256/vice-dos-eua-pede-ajuda-do-brasil-com-cuba)
 
 
-###### Mentiras sobre Lula e Lulinha
+##### Mentiras sobre Lula e Lulinha
 
 - [Globo mente sobre Lula e protege Bolsonaro - O Cafezinho](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
 
@@ -1294,7 +1290,7 @@ Categorias:
 
 - [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas – Falandoverdades](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
 
-###### Homenagens
+##### Homenagens
 
 - [Video de brasileiros e estrangeiros em defesa do legado de Lula](https://www.facebook.com/erica.caminha/posts/10211638059212025)
 
@@ -1307,7 +1303,7 @@ Categorias:
 
 - [O que a CIA dizia sobre Lula na década de 1980 — CartaCapital](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
 
-###### Testemunhas de acusação inocentam Lula
+##### Testemunhas de acusação inocentam Lula
 
 - [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
 
@@ -1326,17 +1322,17 @@ Categorias:
 
 - [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
 
-###### Defendendo Chico Mendes
+##### Defendendo Chico Mendes
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
 
 
 
-##### Dilma
+#### Dilma
 
 - [Bill Clinton elogia governo Dilma - YouTube](https://www.youtube.com/watch?v=yRRoRyE5h9A&t=1s)
 
-###### Verdades
+##### Verdades
 
 - [Aprovação pessoal de Dilma é de 93%, diz Datafolha |](http://www.esmaelmorais.com.br/2012/04/aprovacao-pessoal-de-dilma-e-de-93-diz-datafolha/)
 
@@ -1345,7 +1341,7 @@ Categorias:
 - [Sobre as "mentiras" na ditadura](https://www.facebook.com/BastidoresDaMidia/videos/825982830807931/)
 
 
-###### Pedaladas fiscais
+##### Pedaladas fiscais
 
 - [“Professor” Bohn Gass desmonta farsa das “pedaladas fiscais”](http://www.ptnacamara.org.br/index.php/component/k2/item/24876-professor-bohn-gass-desmonta-farsa-das-pedaladas-fiscais)
 
@@ -1360,7 +1356,7 @@ Categorias:
 - [Governo FHC também mudou lei para cumprir o superávit — Conversa Afiada](http://www.conversaafiada.com.br/politica/2014/11/27/governo-fhc-tambem-mudou-lei-para-cumprir-o-superavit)
 
 
-###### Estocar vento
+##### Estocar vento
 
 - [Compressed air energy storage - the Iowa story | The Climate and Energy Project](http://climateandenergy.org/news.1049480.compressed-air-ene)
 
@@ -1378,14 +1374,14 @@ Categorias:
 - [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
 
 
-##### Obras de infra-estrutura
+#### Obras de infra-estrutura
 
 - [G.H.: 17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
 
 - [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
 
 
-##### PT apresentando provas e cobrando punição ao PSDB
+#### PT apresentando provas e cobrando punição ao PSDB
 
 - [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
 
@@ -1394,17 +1390,17 @@ Categorias:
 - [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
 
 
-##### Rodrigo Neves
+#### Rodrigo Neves
 
 - [Prefeito de Niterói honra 20 dos 46 compromissos - Jornal O Globo](http://oglobo.globo.com/rio/bairros/prefeito-de-niteroi-honra-20-dos-46-compromissos-17668030)
 
 
-##### Celso Daniel
+#### Celso Daniel
 
 - [Caso Celso Daniel: como se fabrica uma conspiração | GGN](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
 
 
-##### Mais Médicos
+#### Mais Médicos
 
 - [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde | Brasil de Fato](https://www.brasildefato.com.br/node/31933/)
 
@@ -1415,7 +1411,7 @@ Categorias:
 - [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
 
 
-##### Motivos da crise
+#### Motivos da crise
 
 - [Aécio avisa que vai quebrar o país](https://www.facebook.com/VerdadeSemManipulacao/photos/a.240573936067427.1073741828.240568739401280/588347657956718/?type=3&theater)
 
@@ -1426,14 +1422,14 @@ Categorias:
 
 - [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Portal Fórum](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
 
-##### Fernando Haddad
+#### Fernando Haddad
 
 - [Diário do Centro do Mundo A surra de Haddad em Villa e Sheherazade](http://www.diariodocentrodomundo.com.br/a-surra-de-haddad-em-villa-e-sheherazade/)
 
 - [Confira a versão completa da entrevista com prefeito Haddad no Jornal da Manhã - Jornal da Manhã](http://jovempan.uol.com.br/programas/jornal-da-manha/confira-versao-completa-da-entrevista-com-prefeito-haddad-no-jornal-da-manha.html)
 
 
-##### José Dirceu
+#### José Dirceu
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim? | Luíz Müller Blog](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
 
@@ -1452,12 +1448,12 @@ Categorias:
 
 - [De Assis Chicao - NA GUERRA E NA POLÍTICA A PRIMEIRA VÍTIMA É A...](https://www.facebook.com/photo.php?fbid=10201435886216059&set=a.1943974976033.54626.1742273187&type=3)
 
-##### José Genoíno
+#### José Genoíno
 
 - [[PROGRAMA #27 DCM NA TVT] Miruna: "Meu pai foi preso porque era preciso criminalizar a esquerda" - YouTube](https://www.youtube.com/watch?v=2OwJD-LIvzI)
 
 
-##### Delúbio Soares
+#### Delúbio Soares
 
 - [Depoimento de Delúbio Soares a Sérgio Moro na lava jato - Completo - YouTube](https://www.youtube.com/watch?v=oYbMxsgoGP4)
 
@@ -1466,7 +1462,7 @@ Categorias:
 
 - [Taxa de Desemprego era a menor da história Antes do Golpe Parlamentar 2016 - YouTube](https://www.youtube.com/watch?v=N8WbAun-s9U&feature=youtube_gdata_player)
 
-##### João Vaccari Neto
+#### João Vaccari Neto
 
 - [&#39;Relatos de delatores que isentam Vaccari de crime foram desconsiderados&#39;, diz D&#39;Urso — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/09/relatos-de-delatores-que-isentam-vaccari-de-crime-foram-desconsiderados-diz-durso-6001.html)
 
@@ -1490,9 +1486,9 @@ Categorias:
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
 
 
-#### PSDB
+### PSDB
 
-##### Aecio Neves
+#### Aecio Neves
 
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?v=85VHFS7mWqs)
 
@@ -1501,14 +1497,14 @@ Categorias:
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?list=PLwq8HpsziXq6QmpDqPJ2MBNw29k3gpm6B&v=85VHFS7mWqs)
 
 
-##### Aloysio Nunes
+#### Aloysio Nunes
 
 - [Polícia encontra droga em fazenda no interior de SP](https://www.facebook.com/216141731794242/photos/a.217462521662163.52376.216141731794242/747414378666972/?type=3&theater)
 
 - [A liberdade de imprensa pelo PSDB](https://www.facebook.com/lucas.gomesarcanjo/videos/864225663590526/)
 
 
-##### Beto Richa
+#### Beto Richa
 
 - [Juiz que libera primo de Richa da cadeia é ativista anti-PT | GGN](http://jornalggn.com.br/noticia/juiz-que-libera-primo-de-richa-da-cadeia-e-ativista-anti-pt#.VRLIW24YlLY.twitter)
 
@@ -1519,9 +1515,9 @@ Categorias:
 - [Em editorial vergonhoso, Estadão justificou violência da PM | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
 
 
-##### FHC
+#### FHC
 
-###### Petrobrás
+##### Petrobrás
 
 - [Henri Philippe Reichstul, Presidente da Petrobrax também foi presidente na Globo](http://observatoriodaimprensa.com.br/news/showNews/asp060320024.htm)
 
@@ -1569,17 +1565,17 @@ Categorias:
 - [Esquerda Valente: Filho de FHC delatado em esquema de corrupção na Lava Jato, e o Moro que faz?](http://aesquerdavalente.blogspot.com.br/2017/01/filho-de-fhc-delatado-em-esquema-de.html)
 
 
-##### José Serra
+#### José Serra
 
 - [José Serra tem 20 paginas de certidão de crimes eleitorais e 3 processos ativos por corrupção - Anonymous Brasil](http://www.anonymousbrasil.com/dossies/jose-serra-tem-20-paginas-de-certidao-de-crimes-eleitorais-e-3-processos-ativos-por-corrupcao/)
 
 
-##### Censura
+#### Censura
 
 - [Grupo do PSDB de GO destroem TV Gazeta e rádio gospel](https://www.facebook.com/195047353866350/videos/818402048197541/)
 
 
-##### PCC e PSDB
+#### PCC e PSDB
 
 - [Ligação do PSDB de Serra com o PCC: Alckmin com Ney Santos um líderes do PCC! - YouTube](https://www.youtube.com/watch?v=J2jt803I4wg)
 
@@ -1596,19 +1592,19 @@ Categorias:
 - [CORRENTESDAESCRAVIDAO: Documentos dizem que PCC foi criado há 20 anos pelo PSDB](http://correntesdaescravidao.blogspot.com.br/2015/01/documentos-dizem-que-pcc-foi-criado-ha.html?m=1)
 
 
-##### Apoio aos manifestantes anti-Dilma
+#### Apoio aos manifestantes anti-Dilma
 
 - [Manifestantes anti-Dilma são agraciados com "passe livre" no Metrô em SP - SPressoSP](http://spressosp.com.br/2015/03/16/manifestantes-anti-dilma-sao-agraciados-com-passe-livre-metro-em-sp/)
 
 - [Jogo é antecipado por conta de protesto anti-Dilma. Pode isso, Arnaldo? - Portal Fórum](http://www.revistaforum.com.br/2015/03/11/jogo-e-antecipado-para-protesto-anti-dilma-pode-isso-arnaldo/)
 
 
-##### Militantes PAGOS
+#### Militantes PAGOS
 
 - [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
 
 
-##### Seca em SP - 2014
+#### Seca em SP - 2014
 
 - [Campanha eleitoral de Dilma](https://www.youtube.com/watch?v=9VZ7c76ssNY)
 
@@ -1617,7 +1613,7 @@ Categorias:
 - [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca | Brasil 24/7](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
 
 
-##### Proteção da justiça
+#### Proteção da justiça
 
 - [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
 
@@ -1631,7 +1627,7 @@ Categorias:
 - [Assista ao vídeo produzido pela equipe do "Nos Tempos de FHC / PSDB" - YouTube](https://www.youtube.com/watch?v=MgiUvJ8HREY)
 
 
-#### Comparativo PT x PSDB
+### Comparativo PT x PSDB
 
 - [Brasileiro tem memoria curta. Que tal relembrar era FHC e comparar com era Dilma? - YouTube](https://www.youtube.com/watch?v=WRQdCOdhQhU&app=desktop)
 
@@ -1648,9 +1644,9 @@ Categorias:
 - [Evolução do PIB](https://www.google.com.br/publicdata/explore?ds=d5bncppjof8f9_&met_y=ny_gdp_mktp_cd&idim=country:BRA:ARG:IND&hl=pt&dl=pt#)
 
 
-#### PMDB
+### PMDB
 
-##### Michel Temer
+#### Michel Temer
 
 - [Michel Temer recebia 50% da propina no Porto de Santos, indica processo](http://cartacampinas.com.br/2016/07/michel-temer-recebia-50-da-propina-no-porto-de-santos-indica-processo/)
 
@@ -1659,7 +1655,7 @@ Categorias:
 - [Mídia esconde denúncia de jornal inglês contra mulher de Temer | Blog da Cidadania](http://www.blogdacidadania.com.br/2016/07/midia-esconde-denuncia-de-jornal-ingles-contra-mulher-de-temer/)
 
 
-##### Eduardo Cunha
+#### Eduardo Cunha
 
 - [A tropa de choque de Eduardo Cunha](https://www.facebook.com/enioverri/videos/727328550730557/)
 
@@ -1694,19 +1690,19 @@ Categorias:
 
 
 
-### Pérolas dos Coxinhas
+## Pérolas dos Coxinhas
 
 - ["Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
 
 
-### Personalidades
+## Personalidades
 
-#### Alberto Youssef
+### Alberto Youssef
 
 - [Esquerda Valente: Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
 
 
-#### Bolsonaro
+### Bolsonaro
 
 - [A história de Bolsonaro](http://bolsonazi.tumblr.com/?og=1)
 
@@ -1734,7 +1730,7 @@ Categorias:
 
 - [Bolsonaro e o milagre da multiplicação do patrimônio — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2016/03/bolsonaro-e-o-milagre-da-multiplicacao-do-patrimonio-9786.html)
 
-##### Lista de Furnas
+#### Lista de Furnas
 
 - [Lista de Furnas: Laudo da PF autenticando o documento após sua apreensão](https://pt.scribd.com/document/117548171/Lista-de-Furnas-Laudo-da-PF-autenticando-o-documento-apos-sua-apreensao?width=980)
 
@@ -1745,7 +1741,7 @@ Categorias:
 - [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE&t=16s)
 
 
-##### Apologia a crimes
+#### Apologia a crimes
 
 - [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito.](https://www.facebook.com/dilmamaisbolada/videos/802136366588704/)
 
@@ -1762,21 +1758,21 @@ Categorias:
 - [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil | Ancelmo - O Globo](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
 
 
-##### Faculdade
+#### Faculdade
 
 - [Jair Bolsonaro ao sair de Palestra Na UFF - YouTube](https://www.youtube.com/watch?v=-Z8TxLnhz6M)
 
 - [Por que nenhuma faculdade chama Bolsonaro? Bolsofilho responde e passa vergonha - YouTube](https://www.youtube.com/watch?v=Iw8YByvOW38&feature=push-u-sub&attr_tag=DLuL5yomNjc-6)
 
 
-##### Mentiras
+#### Mentiras
 
 - [Eduardo Bolsonaro cospe em Jean e mente em vídeo](https://www.facebook.com/jean.wyllys/videos/1074921862555820/)
 
 - [Análise Política da Semana - 12/05/18 por Rui... - Causa Operária TV](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
 
 
-##### Corrupção
+#### Corrupção
 
 - [Se o irmão é corrupto, ele é o quê?](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/881614875283248/?type=3&theater)
 
@@ -1795,7 +1791,7 @@ Categorias:
 - [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - TV UOL](https://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
 
 
-##### Crime Ambiental
+#### Crime Ambiental
 
 - [Bolsonaro pede autorização para pescar em área de preservação ambiental - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
 
@@ -1810,7 +1806,7 @@ Categorias:
 
 - [Bolsonaro grava vídeo com desculpa esfarrapada para justificar ida do filho para Papuda - Portal Fórum](http://www.revistaforum.com.br/2017/02/10/bolsonaro-grava-video-com-desculpa-esfarrapada-para-justificar-ida-do-filho-para-papuda/)
 
-##### Bomba no quartel
+#### Bomba no quartel
 
 - [Jornalista enquadra Bolsonaro com documento oficial.](https://www.facebook.com/groups/perolasdoscoxinhas/permalink/774342446104998/)
 
@@ -1828,14 +1824,14 @@ Categorias:
 - [Carol Pereira](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
 
 
-#### Carlos Marighella
+### Carlos Marighella
 
 - [Quem foi Carlos Marighella e por que você deveria saber disso? – Medium](https://medium.com/@weslleyreis/quem-foi-carlos-marighella-e-por-que-voc%C3%AA-deveria-saber-disso-38e45d95a19d#.lxodo2riz)
 
 - [Marighella Documentário completo. - YouTube](https://www.youtube.com/watch?v=SF2Rt1-e8G8)
 
 
-#### Che Guevara
+### Che Guevara
 
 - [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
 
@@ -1848,38 +1844,38 @@ Categorias:
 - [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
 
 
-#### Clodovil
+### Clodovil
 
 - [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
 
 - [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
 
 
-#### Delcídio Amaral
+### Delcídio Amaral
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
 
 
-#### Eduardo Campos
+### Eduardo Campos
 
 - [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
 
 - [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
 
 
-#### Eike Batista
+### Eike Batista
 
 - [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
 
 - [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
 
 
-#### Eneas Carneiro
+### Eneas Carneiro
 
 - [(85) O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
 
 
-#### Ernesto Che Guevara
+### Ernesto Che Guevara
 
 - [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
 
@@ -1894,19 +1890,19 @@ Categorias:
 - [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
 
 
-#### Fernando Collor
+### Fernando Collor
 
 - [TV da família Collor também é investigada na Lava Jato - Notícias - R7 Brasil](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
 
 
-#### Fidel Castro
+### Fidel Castro
 
 - [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
 
 - [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
 
 
-#### Getúlio Vargas
+### Getúlio Vargas
 
 - [Porque Vargas se matou?](https://www.facebook.com/pig.golpista/photos/a.1561473434064040.1073741845.1517396201805097/1600780413466675/?type=3&theater)
 
@@ -1915,38 +1911,38 @@ Categorias:
 - [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY&feature=youtu.be)
 
 
-#### Hildegard Angel
+### Hildegard Angel
 
 - [#MegaCidadania: Entrevista com Hildegard Angel no MEGA TV - YouTube](https://www.youtube.com/watch?v=YdHt2F59GQg)
 
 
-#### Hugo Chávez
+### Hugo Chávez
 
 - [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
 
 
-#### João Goulart (Jango)
+### João Goulart (Jango)
 
 - [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=20s)
 
 - [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
 
 
-#### José Janene
+### José Janene
 
 - [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
 
 - [Por que Youssef assinou o atestado de óbito de José Janene? - Opinião e Notícia](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
 
-#### Juscelino Kubitschek (JK)
+### Juscelino Kubitschek (JK)
 
 - [Na nossa luta diária contra o golpe de Estado:... - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
 
 - [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
 
 
-#### Leonel Brizola
+### Leonel Brizola
 
 - [Brizola ensina como peitar a Globo ! — Conversa Afiada](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
 
@@ -1955,65 +1951,65 @@ Categorias:
 - [Brizola e as praias... uma verdade antiga](https://www.facebook.com/sigajandira2/videos/1039812929386702/)
 
 
-#### Lucas Gomes Arcanjo
+### Lucas Gomes Arcanjo
 
 - [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
 
 - [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
 
 
-#### Marina Silva
+### Marina Silva
 
 - [Imprensa francesa desmascara Marina: ela é a direita - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
 
 
-#### Marco Aurélio Carone
+### Marco Aurélio Carone
 
 - [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo&t=4s)
 
 
-#### Marco Feliciano
+### Marco Feliciano
 
 - [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
 
 
-#### Ministra Rosa Weber
+### Ministra Rosa Weber
 
 - [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
 
 
-#### Nilson Monteiro
+### Nilson Monteiro
 
 - [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4)
 
 - [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=15s)
 
 
-#### Olavo de Carvalho
+### Olavo de Carvalho
 
 - [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
 
 
-#### Papa Francisco
+### Papa Francisco
 
 - [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
 
 
-#### Paulo Henrique Amorim (PHA)
+### Paulo Henrique Amorim (PHA)
 
 - [FHC teria prometido ao FMI a venda de boa parte das riquezas do país](https://www.facebook.com/sigajandira2/videos/1074506075917387/)
 
 - [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
 
 
-#### Rachel Sheherazade
+### Rachel Sheherazade
 
 - [Rachel Sheherazade defende Cunha](https://www.facebook.com/PedalaDireita/videos/794825237295546/)
 
 - [Adote um marginalzinho, que eu adoto o Cunha!](https://www.facebook.com/Clavatown/videos/10205210819893133/)
 
 
-#### Raul Seixas
+### Raul Seixas
 
 - [Raul Seixas Os EUA mataram John Lennon - YouTube](https://www.youtube.com/watch?v=wuB9UOnC05M)
 
@@ -2024,12 +2020,12 @@ Categorias:
 - [Raul Seixas Fala sobre a tortura que sofreu na ditadura (Entrevista FM Record 1988) - YouTube](https://www.youtube.com/watch?v=bt3OP1iB81Q)
 
 
-#### Rodrigo Janot (PGR)
+### Rodrigo Janot (PGR)
 
 - [Senador Fernando Collor mostra quem é Rodrigo...](https://www.facebook.com/100004059703763/videos/861642983981017/)
 
 
-#### Romeu Tuma Junior
+### Romeu Tuma Junior
 
 - [Romeu Tuma Jr. comete crime ao espalhar mentiras nas redes sociais](http://www.pragmatismopolitico.com.br/2014/10/romeu-tuma-jr-comete-crime-ao-espalhar-mentiras-nas-redes-sociais.html)
 
@@ -2038,12 +2034,12 @@ Categorias:
 - [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
 
 
-#### Sérgio Cabral
+### Sérgio Cabral
 
 - [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
 
 
-#### Sérgio Moro
+### Sérgio Moro
 
 - [Esposa do juiz Sérgio Moro, através da ‘Máfia das falências’ dá prejuízo de bilhões ao Paraná](http://emanuelcancella.blogspot.com.br/2016/06/esposa-do-juiz-sergio-moro-atraves-da.html)
 
@@ -2066,12 +2062,12 @@ Categorias:
 - [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
 
 
-#### Sílvio Santos
+### Sílvio Santos
 
 - [Eduardo Cunha foi responsável por anular candidatura de Sílvio Santos para presidente - Notícias - No Diário Gaúcho você encontra notícias do RS, informações de utilidade pública, muito entretenimento, além de conteúdos esportivos e jornalismo](http://diariogaucho.clicrbs.com.br/rs/dia-a-dia/noticia/2016/04/eduardo-cunha-foi-responsavel-por-anular-candidatura-de-silvio-santos-para-presidente-5789035.html)
 
 
-#### General Mourão
+### General Mourão
 
 - [Capitalistas sem Capital - Publicações](https://www.facebook.com/capitalistasemcapital/photos/a.567449850037401.1073741829.566577393457980/1418732808242430/?type=3&theater)
 
@@ -2080,13 +2076,13 @@ Categorias:
 - [General que quer dar golpe militar é... - Causa Operária TV](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
 
 
-#### Ciro Gomes
+### Ciro Gomes
 
 - [(47) Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
 
 
-### Polícia Militar
+## Polícia Militar
 
 - [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
 
@@ -2097,9 +2093,9 @@ Categorias:
 - [Desmilitarização da PM - Completo (Melhor e Mais Justo 28/11/2013) - YouTube](https://www.youtube.com/watch?v=cGmYTRlUBL8)
 
 
-### Políticas Públicas
+## Políticas Públicas
 
-#### Terceirização / PL 4330
+### Terceirização / PL 4330
 
 - [Rogério Correia convoca trabalhadores à luta contra o PL 4330 - YouTube](https://www.youtube.com/watch?v=dZHPTSEBsXE)
 
@@ -2112,24 +2108,24 @@ Categorias:
 - [Protestos contra a terceirização](https://www.facebook.com/UOLNoticias/videos/1085686491446166/)
 
 
-#### Impostos / Carga tributária
+### Impostos / Carga tributária
 
 - [Compra de supermercado (Dilma/Alckmin)](https://www.facebook.com/Obviedades/photos/a.398654340206415.91675.398598543545328/935162833222227/?type=3&theater)
 
 
-#### Financiamento empresarial
+### Financiamento empresarial
 
 - [A lista dos deputados que aprovaram a doação empresarial de campanha — CartaCapital](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
 
 
-#### PEC 37
+### PEC 37
 
 - [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
 
 - [A polícia política do PSDB, este é o ensaio de ditadura que temos - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
 
 
-#### Porte de armas / Desarmamento
+### Porte de armas / Desarmamento
 
 - [Armar ou desarmar?](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/375850259252689/?type=3)
 
@@ -2156,12 +2152,12 @@ Categorias:
 - [Thiago Augusto - Thiago Augusto adicionou uma nova foto.](https://www.facebook.com/photo.php?fbid=1411377908970488&set=p.1411377908970488&type=3&theater)
 
 
-#### Reforma política
+### Reforma política
 
 - [Contra reforma política, Globo fomenta corrupção | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm)
 
 
-#### Redução da maioridade penal
+### Redução da maioridade penal
 
 - [Vídeo-poema - Fabio Brazza](https://www.facebook.com/video.php?v=860486167323766)
 
@@ -2174,19 +2170,19 @@ Categorias:
 - [Até criança sabe](https://www.facebook.com/video.php?v=916165465106508)
 
 
-#### Aumentos na conta de luz
+### Aumentos na conta de luz
 
 - [Saiba quais são as empresas que não querem tarifa de energia mais barata — Pragmatismo Político](http://www.pragmatismopolitico.com.br/2012/12/quais-sao-empresas-tarifa-energia-barata.html)
 
 - [O PSDB e a recusa de SP e MG ao pacote energético | GGN](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
 
 
-#### Auditria Cidadã da Dívida
+### Auditria Cidadã da Dívida
 
 - [CPI da Previdência: Rombo Falso e Fim da Aposentadoria - YouTube](https://www.youtube.com/watch?v=q9PawB4QYFQ)
 
 
-#### Superávit primário
+### Superávit primário
 
 - [O DESCOMPROMISSO DA OPOSIÇÃO](https://www.facebook.com/sigajandira2/photos/a.213345118700158.60527.208153919219278/880307458670584/?type=3&theater)
 
@@ -2200,16 +2196,16 @@ Categorias:
 
 
 
-### STF
+## STF
 
 - [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964 | Brasil 24/7](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
 
-#### Joaquim Barbosa
+### Joaquim Barbosa
 
 - [Joaquim Barbosa escondeu laudo que envolvia seu filho](http://tudo-em-cima.blogspot.com.br/2013/11/joaquim-barbosa-escondeu-laudo-que.html)
 
 
-#### Gilmar Mendes
+### Gilmar Mendes
 
 - [Gilmar Mendes confessa que lei para Lula é diferente](https://www.facebook.com/DebatesPolitico/videos/249316882112858/)
 
@@ -2228,7 +2224,7 @@ Categorias:
 
 - [Desembargador dando aula de ética e moral para juízes e Ministros do STF - YouTube](https://www.youtube.com/watch?v=n8meZKrlE-U&feature=push-u-sub&attr_tag=_IpEmGHdE1U-6)
 
-#### Teori Zavascki
+### Teori Zavascki
 
 - [Protesto do grupo de direita MBL na frente da casa do Teori Zavascki em 22/03/2016 - YouTube](https://www.youtube.com/watch?v=uTxhY4DouXA&feature=push-u-sub&attr_tag=LYpsjbd7mrQ-6)
 
@@ -2240,7 +2236,7 @@ Categorias:
 
 
 
-### Violência nas ruas
+## Violência nas ruas
 
 - [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio - O Dia](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
 
