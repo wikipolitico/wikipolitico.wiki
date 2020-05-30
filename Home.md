@@ -1921,7 +1921,7 @@ Categorias:
 
 ### Juscelino Kubitschek (JK)
 
-- [Na nossa luta diária contra o golpe de Estado:... - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
+- [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
 
 - [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
 
