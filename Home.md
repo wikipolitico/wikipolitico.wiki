@@ -174,6 +174,7 @@ Categorias:
   - [Sílvio Santos](#sílvio-santos)
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
+  - [Gabriel Monteiro](#gabriel-monteiro)
 - [Polícia Militar](#polícia-militar)
 - [Políticas Públicas](#políticas-públicas)
   - [Terceirização / PL 4330](#terceirização--pl-4330)
@@ -2066,6 +2067,14 @@ Categorias:
 - [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
 
 - [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
+
+- [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/?fbclid=IwAR10YE377W5R87ziRpTh-W5tfQdL0oX5mLZEtUfq16EP3SrzuYTF-eJbBXI)
+
+### Gabriel Monteiro
+
+- [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
+
+- [YOUTUBER E POLICIAL FAKE DA FAMILÍCIA, GABRIEL MONTEIRO X LEONEL RADDE - YouTube](https://www.youtube.com/watch?v=jhEwotN8sRY)
 
 ## Polícia Militar
 
