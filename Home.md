@@ -22,6 +22,7 @@ Categorias:
   - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
     - [Documentos](#documentos)
     - [Tribunal](#tribunal)
+  - [Farsa Triplex](#farsa-triplex)
   - [Caso Banestado](#caso-banestado)
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
@@ -175,6 +176,8 @@ Categorias:
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
   - [Gabriel Monteiro](#gabriel-monteiro)
+  - [Zumbi dos Palmares](#zumbi-dos-palmares)
+  - [William Waack](#william-waack)
 - [Polícia Militar](#polícia-militar)
 - [Políticas Públicas](#políticas-públicas)
   - [Terceirização / PL 4330](#terceirização--pl-4330)
@@ -474,6 +477,20 @@ Categorias:
 
 - [Rosa Weber segue o voto de Barbosa e condena Dirceu - YouTube](https://www.youtube.com/watch?v=bYPkbtlBky4&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
+
+### Farsa Triplex
+
+- [TV 247 ENTREVISTA: EUCLIDES MANCE - Autor do livro " Falácias de Moro" - YouTube](https://www.youtube.com/watch?v=dLp3YrwAb4E)
+
+- [O famoso triplex do Guarujá visto por dentro - YouTube](https://www.youtube.com/watch?v=djN0shGUo-4&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=4)
+
+- [R7 apaga reportagem que mostrava um triplex luxuoso - Brasil 247](https://www.brasil247.com/geral/r7-apaga-reportagem-que-mostrava-um-triplex-luxuoso)
+
+- [AS PROVAS DO TRIPLEX ERAM FALSAS? - YouTube](https://www.youtube.com/watch?v=O1DlmnXDKQo&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=5&t=0s)
+
+- [ACAB0U!!! ADVOGADOS Conseguiram A PROVA FINAL da lnocencia de LULA - YouTube](https://www.youtube.com/watch?v=tBmZ7xJZceo)
+
+- [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
 
 ### Caso Banestado
 
@@ -2076,6 +2093,19 @@ Categorias:
 
 - [YOUTUBER E POLICIAL FAKE DA FAMILÍCIA, GABRIEL MONTEIRO X LEONEL RADDE - YouTube](https://www.youtube.com/watch?v=jhEwotN8sRY)
 
+### Zumbi dos Palmares
+
+- [QUEM DISSE QUE ZUMBI TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
+
+### William Waack
+
+- [Jovens que vazaram o vídeo de William Waack falam sobre o caso: "O mundo tem que ver isso" - YouTube](https://www.youtube.com/watch?v=Dd1qpLUB_to) (Racismo)
+
+- [Waack e o Wikileaks](https://www.diariodocentrodomundo.com.br/waack-e-o-wikileaks/)
+(Waack NÃO é informante dos EUA)
+
+- [GugaNoblat no Twitter: "Saia justa na CNN. Ex-consulesa da França no Brasil, Alexandra Loras, critica protagonismo de William Waack na cobertura dos protestos antirracistas. Valeu pelo vídeo meu parça @gentedemal https://t.co/1GjcShtTdD" / Twitter](https://twitter.com/GugaNoblat/status/1267934947706372104) (Racismo)
+
 ## Polícia Militar
 
 - [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
@@ -2100,7 +2130,6 @@ Categorias:
 - [Simpsons](https://www.facebook.com/krisnaribeiro/videos/1062605060419594/)
 
 - [Protestos contra a terceirização](https://www.facebook.com/UOLNoticias/videos/1085686491446166/)
-
 
 ### Impostos / Carga tributária
 
