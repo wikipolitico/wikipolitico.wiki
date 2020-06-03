@@ -6,4 +6,8 @@
 
 - "Maldito é o soldado que aponta sua arma contra seu povo" - **Simon Bolivar**
 
+- "Um militar sem formação política, ideológica, é um criminoso em potencial", **Thomas Sankara**
+
 - "Se você não defende nada, você falha por tudo" - **Naomi Osaka**, 2020
+
+- "Se a natureza fosse um banco, já teria sido salva", **Eduardo Galeano**
