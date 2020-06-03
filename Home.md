@@ -1517,6 +1517,10 @@ Categorias:
 - [Em editorial vergonhoso, Estadão justificou violência da PM | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
 
 
+- [Richa não quer PMs com estudo porque eles "se insubordinariam"](http://www.zecadirceu.com.br/noticias_view.php?id=8774)
+
+- [PM com curso superior não aceita cumprir ordens', diz Beto Richa - 27/04/2012](https://m.folha.uol.com.br/poder/2012/04/1082377-pm-com-curso-superior-nao-aceita-cumprir-ordens-diz-beto-richa.shtml)
+
 #### FHC
 
 ##### Petrobrás
