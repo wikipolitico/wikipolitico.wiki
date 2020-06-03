@@ -262,13 +262,11 @@ Categorias:
 
 - [Monopólio da Informação - combata isto. - Linha do Tempo](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
 
-
 ## Petrobrás
 
 ### Mentiras
 
 - [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
-
 
 ### Corrupção na Petrobrás
 
@@ -278,14 +276,11 @@ Categorias:
 
 - [Quando descobriu que o maior desvio da Lava... - Míriam M. Morais](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
 
-
-
 ### Venina Velosa
 
 - [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
 
 - [“A heroína do Fantástico e a Venina do Linkedin” | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
-
 
 - [“Nenhum país se desenvolveu exportando petróleo por multinacionais.”](http://www.aepet.org.br/noticias/pagina/13634/Felipe-Coutinho-Nenhum-pas-se-desenvolveu-exportando-petrleo-por-multinacionais)
 
@@ -296,7 +291,6 @@ Categorias:
 - [Nelson Felippe - PRÉ-SAL À VENDA ! .... Com a palavra: O...](https://www.facebook.com/dino.felipe.5/videos/813914842077475/)
 
 - [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
-
 
 ## Paternidade do Plano Real
 
@@ -319,7 +313,6 @@ Categorias:
 - [ITAMAR FRANCO revela a farsa de FHC sobre o plano Real - YouTube](https://www.youtube.com/watch?v=uZjIoaWfU1I&index=9&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
 
 - [Quem é o “pai” do Plano Real? | Avesso e Direito](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
-
 
 ## Capitalismo
 
@@ -349,7 +342,6 @@ Categorias:
 
 - [Welcome to Jail Inc: how private companies make money off US prisons | US news | The Guardian](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
 
-
 ## Comunismo
 
 - [Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/?hc_ref=NEWSFEED)
@@ -366,13 +358,11 @@ Categorias:
 
 - [Tudo que nós temíamos acerca do comunismo](https://www.facebook.com/desmascarandoglobo/posts/1901222600109812)
 
-
 ## Copa do Mundo 2014
 
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
 
 - [Copa deu lucro aos governos e deixou legado para a sociedade | Ponto &amp; Contraponto](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
-
 
 ## Corrupção
 
@@ -383,7 +373,6 @@ Categorias:
 - [Montenegro, do Ibope, pode cair na teia da Lava Jato | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/172446/Montenegro-do-Ibope-pode-cair-na-teia-da-Lava-Jato.htm)
 
 - [TUCANOS RECEBERAM R$ 20 MILHÕES DE DONO DO IBOPE](http://www.plantaobrasil.net/news.asp?nID=90092)
-
 
 ### Corrupção na FIFA
 
@@ -398,7 +387,6 @@ Categorias:
 - [A Rede Globo ameaça demitir executivo, mas ele ameaça contar tudo que sabe sobre a corrupção na emissora | Blog de Francisco Castro](http://www.blogdefranciscocastro.com.br/2015/05/a-rede-globo-ameaca-demitir-executivo.html?m=1)
 
 - [Manifestantes atacam sede da FIFA em Zurique](https://www.youtube.com/watch?v=aO9WR-OVsI8)
-
 
 ### Farsa do Mensalão do PT
 
@@ -466,7 +454,6 @@ Categorias:
 
 - [O inquérito 2474 derruba as teses do mensalão - O Cafezinho](http://www.ocafezinho.com/2014/01/24/o-inquerito-2474-derruba-as-teses-do-mensalao/)
 
-
 #### Tribunal
 
 - [Lewandowski não vê prova de compra de votos e absolve Dirceu - YouTube](https://www.youtube.com/watch?v=DkxxJh77wJ4&index=23&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
@@ -476,7 +463,6 @@ Categorias:
 - [Joaquim Barbosa defende sigilo do Inquérito 2474 - YouTube](https://www.youtube.com/watch?v=B1olh0VKbSw&index=13&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
 - [Rosa Weber segue o voto de Barbosa e condena Dirceu - YouTube](https://www.youtube.com/watch?v=bYPkbtlBky4&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
-
 
 ### Farsa Triplex
 
@@ -495,7 +481,6 @@ Categorias:
 ### Caso Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
-
 
 ### HSBC Suíço (Suiçalão, SwissLeaks)
 
@@ -523,7 +508,6 @@ Categorias:
 
 - [22 empresários de mídia e 7 jornalistas estão na lista do HSBC - Política - Política](http://fernandorodrigues.blogosfera.uol.com.br/2015/03/14/22-empresarios-de-midia-e-7-jornalistas-estao-na-lista-do-hsbc/)
 
-
 ### Odebrecht
 
 - [Odebrecht desde a década de 80](https://www.facebook.com/depjorgesolla/videos/1042987852387740/)
@@ -542,7 +526,6 @@ Categorias:
 
 - [Por que a Odebrecht é pedra no sapato dos EUA?](https://www.facebook.com/permalink.php?story_fbid=656849454476339&id=223843157776973)
 
-
 ### Lava Jato
 
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
@@ -559,7 +542,6 @@ Categorias:
 
 - [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
-
 #### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
@@ -568,7 +550,6 @@ Categorias:
 
 
 - [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
-
 
 ### Furnas
 
@@ -580,18 +561,15 @@ Categorias:
 
 - [YOUSSEFF REITERA QUE PAGOU PROPINA PARA AÉCIO EM ESQUEMA DE CORRUPÇÃO EM FURNAS](https://www.facebook.com/depjorgesolla/videos/1028940663792459/)
 
-
 ### FHC
 
 - [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
-
 
 ## Crises
 
 ### Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip - Portal Vermelho](http://www.vermelho.org.br/noticia/290926-2)
-
 
 ### Crise de 2014
 
@@ -612,7 +590,6 @@ Categorias:
 
 - [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
 
-
 ## Ditadura Militar
 
 ### Corrupção
@@ -625,13 +602,11 @@ Categorias:
 
 - [Pagamento de propinas por empreiteiras se consolidou durante ditadura](https://m.facebook.com/story.php?story_fbid=1896194440612628&id=1444471542451589)
 
-
 ### Caso Rio Centro
 
 - [Fantástico - Envolvido no atentado no Riocentro diz que intenção dos militares era matar astros da música brasileira](http://g1.globo.com/fantastico/noticia/2014/02/envolvido-no-atentado-no-riocentro-diz-que-intencao-dos-militares-era-matar-astros-da-musica-brasileira.html)
 
 - [Caso Rio Centro parte 2/2 Linha direta justiça - YouTube](https://www.youtube.com/watch?v=Pi-VexudDcs&index=29&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
-
 
 - [Opening the Archives](http://library.brown.edu/openingthearchives/?lang=pt)
 
@@ -695,11 +670,9 @@ Categorias:
 
 - [21 filmes sobre a ditadura implantada no Brasil em 1964](http://www.metropoles.com/entretenimento/cinema/21-filmes-sobre-a-ditadura-implantada-no-brasil-em-1964)
 
-
 - [UM POUCO DE JOÃO GOULART PARA QUEM AINDA... - João Goulart Neto](https://www.facebook.com/joao.goulart/posts/10155133353339938)
 
 - [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
-
 
 ## Gastos na campanha 2014
 
@@ -707,11 +680,9 @@ Categorias:
 
 - [Câmara aprova projeto que limita gastos de campanhas eleitorais | Agência Brasil](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
 
-
 ## Golpe no Brasil 2014
 
 - [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac&feature=youtu.be)
-
 
 ## Internacional
 
@@ -723,11 +694,9 @@ Categorias:
 
 - [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
 
-
 ### Golpes dos Estados Unidos
 
 - [Denuncian plan de EE.UU. para asesinar a Evo Morales | Noticias | teleSUR](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
-
 
 ### 11 de setembro
 
@@ -770,7 +739,6 @@ Categorias:
 - [9/11 Facts: the World Trade Center and the 9/11 Attacks | 911Truth.Org](http://911truth.org/)
 
 - [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format | SAP Blogs](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
-
 
 ### Cuba
 
@@ -815,7 +783,6 @@ Categorias:
 
 - [QUAL A IMAGEM DA REVOLUÇÃO CUBANA?](https://www.facebook.com/NossaEpoca/videos/1432902160054201/?hc_location=ufi)
 
-
 ### Russia / Putin
 
 - [Putin explica como os Estados Unidos criaram o ISIS - YouTube](https://www.youtube.com/watch?v=AzQk-5g3-O8&feature=youtu.be)
@@ -827,7 +794,6 @@ Categorias:
 - [Foro de São Paulo: mitos, verdades e alucinações](http://www.pragmatismopolitico.com.br/2014/11/foro-de-sao-paulo-medo-e-desinformacao.html)
 
 - [Meu Brasil é com S - Linha do Tempo](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/353657024805346/?type=3&theater)
-
 
 ### Geopolítica
 
@@ -865,11 +831,9 @@ Categorias:
 
 - [José Serra, traidor PL 4567/16 entrega pré-sal soberania do Brasil as sete irmãs do petróleo - YouTube](https://www.youtube.com/watch?v=GhiB0s5FKMg&t=0s)
 
-
 ### Hitler
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U)
-
 
 ### FARC
 
@@ -881,13 +845,11 @@ Categorias:
 
 - [Colômbia e Farc anunciam acordo histórico de justiça e assinatura de paz até março - Jornal O Globo](http://oglobo.globo.com/mundo/colombia-farc-anunciam-acordo-historico-de-justica-assinatura-de-paz-ate-marco-17578593)
 
-
 ### Verdades sobre as guerras
 
 - [Guerras Sujas (Documentário)](http://dirtywars.org/the-film)
 
 - [Blair pede desculpas pela invasão do Iraque | Brasil 24/7](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
-
 
 ### Venezuela
 
@@ -915,7 +877,6 @@ Categorias:
 
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
 
-
 ### EUA
 
 #### Donald Trump
@@ -924,18 +885,15 @@ Categorias:
 
 - [Trump pega de jeito a CNN, acusando-a de fabricar fake news - YouTube](https://www.youtube.com/watch?v=VQvaZqeddKE)
 
-
 #### Invasões
 
 - [Vamos falar de Política ? - Linha do Tempo](https://www.facebook.com/vamossobrepolitica/videos/1198695483550135/)
 
 - [PORQUE ESSA &#39;GUERRA AO TERROR&#39; PARECE ESTAR CAUSANDO SÓ MAIS GUERRA... E MAIS TERROR](https://www.facebook.com/monopolio.informacao/posts/559142450945931)
 
-
 #### Desigualdade Social
 
 - [BBC Brasil: 47 milhões passam fome nos EUA - YouTube](https://www.youtube.com/watch?v=6KiPHqjfR3k)
-
 
 ### Teorias Conspiratórias
 
@@ -949,13 +907,11 @@ Categorias:
 
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
 
-
 ## Mídia
 
 ### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
-
 
 ### Rede Globo
 
@@ -964,7 +920,6 @@ Categorias:
 - [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
 
 - [WikiLeaks divulga documento e prova que a Globo fica com 90% do dinheiro do Criança Esperança ~ Sempre Questione](http://www.semprequestione.com/2016/01/wikileaks-divulga-documento-e-prova-que.html#.WF6I0vkrJPY)
-
 
 - [TRIBUNA DA INTERNET | Justiça pode devolver TV Globo/SP a seus verdadeiros donos](http://www.tribunadainternet.com.br/justica-pode-devolver-tv-globosp-a-seus-verdadeiros-donos/)
 
@@ -996,11 +951,9 @@ Categorias:
 
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
-
 ### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia — CartaCapital](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
-
 
 ### Regulamentação da Mídia
 
@@ -1010,20 +963,17 @@ Categorias:
 
 - [Como funciona a regulação de mídia em outros países? - BBC Brasil](http://www.bbc.com/portuguese/noticias/2014/12/141128_midia_paises_lab)
 
-
 ### Rádios comunitárias
 
 - [Documentário mostra que rádio comunitária não derruba avião « Amarc Brasil](http://amarcbrasil.org/documentario-mostra-que-radio-comunitaria-nao-derruba-aviao/)
 
 - [ANATEL E BM ATACAM RADIO COMUNITÁRIA EM VIAMÃO - YouTube](https://www.youtube.com/watch?v=cWKgaOuHR68)
 
-
 ### Coronéis da mídia
 
 - [Políticos donos de canais de rádio e TV](https://www.facebook.com/IvanValentePSOL/videos/899981640046719/)
 
 - [Aécio Neves](https://www.facebook.com/foracoroneisdamidia/photos/a.304684019717728.1073741827.304555946397202/312693485583448/?type=3&theater)
-
 
 ### Marco Civil
 
@@ -1056,13 +1006,11 @@ Categorias:
 
 - [Diário do Centro do Mundo Quem criou o site de difamação Folha Política, no centro do caso Sakamoto, e por que eles se escondem](http://www.diariodocentrodomundo.com.br/quem-criou-o-site-de-difamacao-folha-politica-no-centro-do-caso-sakamoto-e-por-que-eles-se-escondem/)
 
-
 ### Implicante
 
 - [O editor do Implicante deve achar que somos todos imbecis. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-editor-do-implicante-deve-achar-que-somos-todos-imbecis/)
 
 - [Blogueiro antipetista recebe pagamentos do governo Alckmin - 18/04/2015 - Poder - Folha de S.Paulo](http://www1.folha.uol.com.br/poder/2015/04/1618288-blogueiro-antipetista-recebe-pagamentos-do-governo-alckmin.shtml)
-
 
 ### Revoltados Online
 
@@ -1074,11 +1022,9 @@ Categorias:
 
 - ["Revoltados On Line" - Retrospectiva 2014](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1022328061151511/?type=3&theater)
 
-
 ### Propagação de ódio
 
 - [Justificando - Linha do Tempo](https://www.facebook.com/justificando/posts/1270334243058411)
-
 
 ### Internacional
 
@@ -1088,7 +1034,6 @@ Categorias:
 - [Donos da Mídia](https://web.archive.org/web/20081218183703/http://donosdamidia.com.br/redes)
 
 - [Donos da Mídia](https://web.archive.org/web/20081218183654/http://donosdamidia.com.br/inicial)
-
 
 ## Movimentos Populares
 
@@ -1102,7 +1047,6 @@ Categorias:
 
 - [A conexão entre o vemprarua e a Stratfor, a "CIA do B" | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175016/A-conex%C3%A3o-entre-o-vemprarua-e-a-Stratfor-a-CIA-do-B.htm)
 
-
 ### MBL
 
 - [Quem são os jovens do MBL? - YouTube](https://m.youtube.com/watch?v=R8YMXWvzuRY)
@@ -1111,13 +1055,11 @@ Categorias:
 
 - [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
 
-
 ## Nazismo
 
 - [1933: Repressão ao Partido Comunista da Alemanha | Calendário Histórico | DW.COM | 08.03.2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
-
 
 ## Partidos Políticos
 
@@ -1128,7 +1070,6 @@ Categorias:
 - [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://m.youtube.com/watch?v=PKyGhCs33Zk)
 
 - [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
-
 
 #### Combate à corrupção do PT
 
@@ -1154,7 +1095,6 @@ Categorias:
 
 - [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo - Notícias - R7 Brasil](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
 
-
 #### Depoimentos/Elogios/Homenagens
 
 - [Barack Obama diz que Lula "é o cara" em reunião do G20 - HQ - YouTube](https://www.youtube.com/watch?v=7vmuSZtiG4A)
@@ -1167,7 +1107,6 @@ Categorias:
 
 - [Para Hillary, Dilma criou &#39;padrão global&#39; contra a corrupção](https://www.youtube.com/watch?v=71PMfEM6UTo)
 
-
 #### Bolsa Família
 
 - [Cerca de 93% dos titulares do Programa Bolsa Família são mulheres](https://www.facebook.com/permalink.php?story_fbid=477914135703206&id=223843157776973)
@@ -1175,7 +1114,6 @@ Categorias:
 - [Ciro Gomes detona críticos do Bolsa Família](https://www.facebook.com/osmortadelas/videos/999746813396506/)
 
 - [#293 cqc Documento da Semana explica Bolsa Família e ouve prós e contras do programa 08 12 2014 mirc - YouTube](https://www.youtube.com/watch?v=rylzl2eWNFw)
-
 
 #### Lula
 
@@ -1193,13 +1131,11 @@ Categorias:
 
 - [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
 
-
 ##### Secretário Geral da ONU
 
 - [Os coxinhas vão pirar: Obama pede Lula como Secretário Geral da ONU | Contexto Livre](http://www.contextolivre.com.br/2015/03/os-coxinhas-vao-pirar-obama-pede-lula.html)
 
 - [Lula tem chances reais de ser secretário-geral da ONU | CULTURAPOLITICA.INFO](http://culturapolitica.info/?p=98)
-
 
 ##### Honoris Causa
 
@@ -1208,7 +1144,6 @@ Categorias:
 - [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
 - [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
-
 
 ##### Libertação de prisioneira política no Irã
 
@@ -1220,7 +1155,6 @@ Categorias:
 
 - [Lula viaja ao Irã para mediação difícil e importante - Diário do Grande ABC - Notícias e informações do Grande ABC: grande abc,diario do grande abc,noticias,dgabc,2010,lula](http://www.dgabc.com.br/Noticia/973741/lula-viaja-ao-ira-para-mediacao-dificil-e-importante)
 
-
 ##### Estátua na casa branca
 
 - [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil? |](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
@@ -1229,7 +1163,6 @@ Categorias:
 
 - [Lula ganha estátua em Bronze ao lado da Casa Branca](http://www.pragmatismopolitico.com.br/2014/05/lula-ganha-estatua-em-bronze-ao-lado-da-casa-branca.html)
 
-
 ##### Candidato à prêmio Nobel da Paz
 
 - [Contra tudo e todos, Luiz Inácio Lula da Silva receberá o Nobel da Paz, por Edison Brito | GGN](http://jornalggn.com.br/blog/edison-brito/contra-tudo-e-todos-luiz-inacio-lula-da-silva-recebera-o-nobel-da-paz-por-edison-brito)
@@ -1237,7 +1170,6 @@ Categorias:
 - [Nobel da Paz convida Lula para integrar conselho de líderes mundiais | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/241051/Nobel-da-Paz-convida-Lula-para-integrar-conselho-de-l%C3%ADderes-mundiais.htm)
 
 - [Época - NOTÍCIAS - Lula é indicado ao Nobel da Paz](http://revistaepoca.globo.com/Revista/Epoca/0,,EDG60089-6009,00-LULA+E+INDICADO+AO+NOBEL+DA+PAZ.html)
-
 
 ##### Reaproximação EUA e Cuba
 
@@ -1248,7 +1180,6 @@ Categorias:
 - [EUA pedem ajuda de Dilma Rousseff na reaproximação com Cuba - Portal Vermelho](http://www.vermelho.org.br/noticia/256474-7)
 
 - [Vice dos EUA pede ajuda do Brasil com Cuba | Valor Econômico](http://www.valor.com.br/politica/3842256/vice-dos-eua-pede-ajuda-do-brasil-com-cuba)
-
 
 ##### Mentiras sobre Lula e Lulinha
 
@@ -1286,7 +1217,6 @@ Categorias:
 
 - [Index of All Web Scripts](http://localhost:8080/alfresco/s/index/all)
 
-
 - [Globo passa 16 dias falando de Lula quase que o dia todo e se intala com LULA.](https://www.facebook.com/walter.rabelo.505/videos/1050180841715124/)
 
 - [O GRAMPO QUE A GLOBO NÃO MOSTROU](https://www.facebook.com/cmcarlosmedeiros/videos/10153989362107769/)
@@ -1322,13 +1252,11 @@ Categorias:
 
 - [Diretores da Petrobrás inocentando Lula](https://www.youtube.com/watch?v=dC1ziPrRI8w&feature=push-u-sub&attr_tag=E5a2zSA0QGI-6)
 
-
 - [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
 
 ##### Defendendo Chico Mendes
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
-
 
 #### Dilma
 
@@ -1341,7 +1269,6 @@ Categorias:
 - [Popularidade de Dilma bate novo recorde e atinge 79%, diz Ibope - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-19/popularidade-de-dilma-bate-novo-recorde-e-sobe-para-79-diz-ibope.html)
 
 - [Sobre as "mentiras" na ditadura](https://www.facebook.com/BastidoresDaMidia/videos/825982830807931/)
-
 
 ##### Pedaladas fiscais
 
@@ -1357,7 +1284,6 @@ Categorias:
 
 - [Governo FHC também mudou lei para cumprir o superávit — Conversa Afiada](http://www.conversaafiada.com.br/politica/2014/11/27/governo-fhc-tambem-mudou-lei-para-cumprir-o-superavit)
 
-
 ##### Estocar vento
 
 - [Compressed air energy storage - the Iowa story | The Climate and Energy Project](http://climateandenergy.org/news.1049480.compressed-air-ene)
@@ -1372,16 +1298,13 @@ Categorias:
 
 - [Dilma estava certa, é possível armazenar o vento!](https://www.facebook.com/VerdadeSemManipulacao/videos/426731314118354/)
 
-
 - [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
-
 
 #### Obras de infra-estrutura
 
 - [G.H.: 17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
 
 - [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
-
 
 #### PT apresentando provas e cobrando punição ao PSDB
 
@@ -1391,16 +1314,13 @@ Categorias:
 
 - [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
 
-
 #### Rodrigo Neves
 
 - [Prefeito de Niterói honra 20 dos 46 compromissos - Jornal O Globo](http://oglobo.globo.com/rio/bairros/prefeito-de-niteroi-honra-20-dos-46-compromissos-17668030)
 
-
 #### Celso Daniel
 
 - [Caso Celso Daniel: como se fabrica uma conspiração | GGN](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
-
 
 #### Mais Médicos
 
@@ -1411,7 +1331,6 @@ Categorias:
 - [Venezuela e Cuba em 1º lugar no Revalida - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
 
 - [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
-
 
 #### Motivos da crise
 
@@ -1430,7 +1349,6 @@ Categorias:
 
 - [Confira a versão completa da entrevista com prefeito Haddad no Jornal da Manhã - Jornal da Manhã](http://jovempan.uol.com.br/programas/jornal-da-manha/confira-versao-completa-da-entrevista-com-prefeito-haddad-no-jornal-da-manha.html)
 
-
 #### José Dirceu
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim? | Luíz Müller Blog](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
@@ -1445,7 +1363,6 @@ Categorias:
 
 - [O futuro - YouTube](https://www.youtube.com/watch?v=j0mrWZu0-LU&list=FLHiQIvWYPvwrUJBuBxV0SKQ)
 
-
 - [PROMOTOR DO MP-SP PEDE PARA MATAREM PETISTAS](http://www.plantaobrasil.net/news.asp?nID=93201)
 
 - [De Assis Chicao - NA GUERRA E NA POLÍTICA A PRIMEIRA VÍTIMA É A...](https://www.facebook.com/photo.php?fbid=10201435886216059&set=a.1943974976033.54626.1742273187&type=3)
@@ -1453,7 +1370,6 @@ Categorias:
 #### José Genoíno
 
 - [[PROGRAMA #27 DCM NA TVT] Miruna: "Meu pai foi preso porque era preciso criminalizar a esquerda" - YouTube](https://www.youtube.com/watch?v=2OwJD-LIvzI)
-
 
 #### Delúbio Soares
 
@@ -1487,7 +1403,6 @@ Categorias:
 
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
 
-
 ### PSDB
 
 #### Aecio Neves
@@ -1498,13 +1413,11 @@ Categorias:
 
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?list=PLwq8HpsziXq6QmpDqPJ2MBNw29k3gpm6B&v=85VHFS7mWqs)
 
-
 #### Aloysio Nunes
 
 - [Polícia encontra droga em fazenda no interior de SP](https://www.facebook.com/216141731794242/photos/a.217462521662163.52376.216141731794242/747414378666972/?type=3&theater)
 
 - [A liberdade de imprensa pelo PSDB](https://www.facebook.com/lucas.gomesarcanjo/videos/864225663590526/)
-
 
 #### Beto Richa
 
@@ -1515,7 +1428,6 @@ Categorias:
 - [“Mãe de Richa tem aposentadoria vitalícia até no Senado Federal”, denuncia Requião |](http://www.esmaelmorais.com.br/2014/09/mae-de-richa-tem-aposentadoria-vitalicia-ate-no-senado-federal-denuncia-requiao/)
 
 - [Em editorial vergonhoso, Estadão justificou violência da PM | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
-
 
 - [Richa não quer PMs com estudo porque eles "se insubordinariam"](http://www.zecadirceu.com.br/noticias_view.php?id=8774)
 
@@ -1534,7 +1446,6 @@ Categorias:
 - [Petroleiros: “O mercado não destruirá a Petrobras” | Luíz Müller Blog](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
 
 - [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
-
 
 - [FHC e os mais de 60 roubos históricos, exorbitantes, de bilhões....abafados....](http://newsgroups.derkeiler.com/Archive/Soc/soc.culture.brazil/2007-08/msg00560.html)
 
@@ -1570,16 +1481,13 @@ Categorias:
 
 - [Esquerda Valente: Filho de FHC delatado em esquema de corrupção na Lava Jato, e o Moro que faz?](http://aesquerdavalente.blogspot.com.br/2017/01/filho-de-fhc-delatado-em-esquema-de.html)
 
-
 #### José Serra
 
 - [José Serra tem 20 paginas de certidão de crimes eleitorais e 3 processos ativos por corrupção - Anonymous Brasil](http://www.anonymousbrasil.com/dossies/jose-serra-tem-20-paginas-de-certidao-de-crimes-eleitorais-e-3-processos-ativos-por-corrupcao/)
 
-
 #### Censura
 
 - [Grupo do PSDB de GO destroem TV Gazeta e rádio gospel](https://www.facebook.com/195047353866350/videos/818402048197541/)
-
 
 #### PCC e PSDB
 
@@ -1597,18 +1505,15 @@ Categorias:
 
 - [CORRENTESDAESCRAVIDAO: Documentos dizem que PCC foi criado há 20 anos pelo PSDB](http://correntesdaescravidao.blogspot.com.br/2015/01/documentos-dizem-que-pcc-foi-criado-ha.html?m=1)
 
-
 #### Apoio aos manifestantes anti-Dilma
 
 - [Manifestantes anti-Dilma são agraciados com "passe livre" no Metrô em SP - SPressoSP](http://spressosp.com.br/2015/03/16/manifestantes-anti-dilma-sao-agraciados-com-passe-livre-metro-em-sp/)
 
 - [Jogo é antecipado por conta de protesto anti-Dilma. Pode isso, Arnaldo? - Portal Fórum](http://www.revistaforum.com.br/2015/03/11/jogo-e-antecipado-para-protesto-anti-dilma-pode-isso-arnaldo/)
 
-
 #### Militantes PAGOS
 
 - [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
-
 
 #### Seca em SP - 2014
 
@@ -1618,7 +1523,6 @@ Categorias:
 
 - [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca | Brasil 24/7](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
 
-
 #### Proteção da justiça
 
 - [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
@@ -1627,11 +1531,9 @@ Categorias:
 
 - [Anulação da Satiagraha e condenação de Protógenes Queiroz transitam em julgado | GGN](http://jornalggn.com.br/noticia/anulacao-da-satiagraha-e-condenacao-de-protogenes-queiroz-transitam-em-julgado)
 
-
 - [PSDB vai impedir votação de projeto de repatriação de recursos, diz Aécio - Agência Estado - UOL Notícias](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/14/psdb-vai-impedir-votacao-de-projeto-de-repatriacao-de-recursos-diz-aecio.htm)
 
 - [Assista ao vídeo produzido pela equipe do "Nos Tempos de FHC / PSDB" - YouTube](https://www.youtube.com/watch?v=MgiUvJ8HREY)
-
 
 ### Comparativo PT x PSDB
 
@@ -1649,7 +1551,6 @@ Categorias:
 
 - [Evolução do PIB](https://www.google.com.br/publicdata/explore?ds=d5bncppjof8f9_&met_y=ny_gdp_mktp_cd&idim=country:BRA:ARG:IND&hl=pt&dl=pt#)
 
-
 ### PMDB
 
 #### Michel Temer
@@ -1659,7 +1560,6 @@ Categorias:
 - [Temer é encontrado pela PF 21 vezes em planilha de delator da Lava Jato](http://www.plantaobrasil.net/news.asp?nID=94190)
 
 - [Mídia esconde denúncia de jornal inglês contra mulher de Temer | Blog da Cidadania](http://www.blogdacidadania.com.br/2016/07/midia-esconde-denuncia-de-jornal-ingles-contra-mulher-de-temer/)
-
 
 #### Eduardo Cunha
 
@@ -1693,19 +1593,15 @@ Categorias:
 
 - [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
 
-
-
 ## Pérolas dos Coxinhas
 
 - ["Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
-
 
 ## Personalidades
 
 ### Alberto Youssef
 
 - [Esquerda Valente: Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
-
 
 ### Bolsonaro
 
@@ -1745,7 +1641,6 @@ Categorias:
 
 - [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE&t=16s)
 
-
 #### Apologia a crimes
 
 - [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito.](https://www.facebook.com/dilmamaisbolada/videos/802136366588704/)
@@ -1762,20 +1657,17 @@ Categorias:
 
 - [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil | Ancelmo - O Globo](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
 
-
 #### Faculdade
 
 - [Jair Bolsonaro ao sair de Palestra Na UFF - YouTube](https://www.youtube.com/watch?v=-Z8TxLnhz6M)
 
 - [Por que nenhuma faculdade chama Bolsonaro? Bolsofilho responde e passa vergonha - YouTube](https://www.youtube.com/watch?v=Iw8YByvOW38&feature=push-u-sub&attr_tag=DLuL5yomNjc-6)
 
-
 #### Mentiras
 
 - [Eduardo Bolsonaro cospe em Jean e mente em vídeo](https://www.facebook.com/jean.wyllys/videos/1074921862555820/)
 
 - [Análise Política da Semana - 12/05/18 por Rui... - Causa Operária TV](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
-
 
 #### Corrupção
 
@@ -1795,7 +1687,6 @@ Categorias:
 
 - [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - TV UOL](https://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
 
-
 #### Crime Ambiental
 
 - [Bolsonaro pede autorização para pescar em área de preservação ambiental - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
@@ -1803,7 +1694,6 @@ Categorias:
 - [ConJur - STF julga inquérito que Bolsonaro responde por crime ambiental](http://www.conjur.com.br/2015-jul-06/stf-julga-inquerito-bolsonaro-responde-crime-ambiental)
 
 - [Bolsonaro quer tirar porte de arma dos fiscais de caça | LEIS EM PROJETO](https://leisemprojeto.wordpress.com/2013/06/12/bolsonaro-quer-tirar-porte-de-arma-dos-fiscais-de-caca/)
-
 
 - [Neonazistas ajudam a convocar "ato cívico" pró-Bolsonaro em São Paulo - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2011/04/06/neonazistas-ajudam-a-convocar-ato-civico-pro-bolsonaro-em-sao-paulo.htm)
 
@@ -1821,20 +1711,17 @@ Categorias:
 
 - [Suely Santos](https://www.facebook.com/permalink.php?story_fbid=1998347190446569&id=100008139227844)
 
-
 - [Bandeira Negra - Bolsonaro considera Hitler um "grande...](https://www.facebook.com/bandeiranegraanarquismo/videos/514730325585667/?hc_ref=ARSOJmKPIOYxtxcNCVXMhFbjckSpaBjGZLOIqK92tDkJRC1Wehcx9_wRI2rKl0SE264)
 
 - [Anarcomiguxos V - Publicações](https://www.facebook.com/anarcomiguxos5/photos/a.853931521389273.1073741828.853928541389571/1437762796339473/?type=3&theater)
 
 - [Carol Pereira](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
 
-
 ### Carlos Marighella
 
 - [Quem foi Carlos Marighella e por que você deveria saber disso? – Medium](https://medium.com/@weslleyreis/quem-foi-carlos-marighella-e-por-que-voc%C3%AA-deveria-saber-disso-38e45d95a19d#.lxodo2riz)
 
 - [Marighella Documentário completo. - YouTube](https://www.youtube.com/watch?v=SF2Rt1-e8G8)
-
 
 ### Che Guevara
 
@@ -1848,18 +1735,15 @@ Categorias:
 
 - [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
 
-
 ### Clodovil
 
 - [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
 
 - [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
 
-
 ### Delcídio Amaral
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
-
 
 ### Eduardo Campos
 
@@ -1867,18 +1751,15 @@ Categorias:
 
 - [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
 
-
 ### Eike Batista
 
 - [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
 
 - [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
 
-
 ### Eneas Carneiro
 
 - [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
-
 
 ### Ernesto Che Guevara
 
@@ -1894,18 +1775,15 @@ Categorias:
 
 - [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
 
-
 ### Fernando Collor
 
 - [TV da família Collor também é investigada na Lava Jato - Notícias - R7 Brasil](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
-
 
 ### Fidel Castro
 
 - [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
 
 - [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
-
 
 ### Getúlio Vargas
 
@@ -1915,16 +1793,13 @@ Categorias:
 
 - [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY&feature=youtu.be)
 
-
 ### Hildegard Angel
 
 - [#MegaCidadania: Entrevista com Hildegard Angel no MEGA TV - YouTube](https://www.youtube.com/watch?v=YdHt2F59GQg)
 
-
 ### Hugo Chávez
 
 - [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
-
 
 ### João Goulart (Jango)
 
@@ -1932,20 +1807,17 @@ Categorias:
 
 - [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
 
-
 ### José Janene
 
 - [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
 
 - [Por que Youssef assinou o atestado de óbito de José Janene? - Opinião e Notícia](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
-
 ### Juscelino Kubitschek (JK)
 
 - [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
 
 - [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
-
 
 ### Leonel Brizola
 
@@ -1955,33 +1827,27 @@ Categorias:
 
 - [Brizola e as praias... uma verdade antiga](https://www.facebook.com/sigajandira2/videos/1039812929386702/)
 
-
 ### Lucas Gomes Arcanjo
 
 - [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
 
 - [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
 
-
 ### Marina Silva
 
 - [Imprensa francesa desmascara Marina: ela é a direita - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
-
 
 ### Marco Aurélio Carone
 
 - [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo&t=4s)
 
-
 ### Marco Feliciano
 
 - [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
 
-
 ### Ministra Rosa Weber
 
 - [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
-
 
 ### Nilson Monteiro
 
@@ -1989,16 +1855,13 @@ Categorias:
 
 - [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=15s)
 
-
 ### Olavo de Carvalho
 
 - [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
 
-
 ### Papa Francisco
 
 - [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
-
 
 ### Paulo Henrique Amorim (PHA)
 
@@ -2006,13 +1869,11 @@ Categorias:
 
 - [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
 
-
 ### Rachel Sheherazade
 
 - [Rachel Sheherazade defende Cunha](https://www.facebook.com/PedalaDireita/videos/794825237295546/)
 
 - [Adote um marginalzinho, que eu adoto o Cunha!](https://www.facebook.com/Clavatown/videos/10205210819893133/)
-
 
 ### Raul Seixas
 
@@ -2024,11 +1885,9 @@ Categorias:
 
 - [Raul Seixas Fala sobre a tortura que sofreu na ditadura (Entrevista FM Record 1988) - YouTube](https://www.youtube.com/watch?v=bt3OP1iB81Q)
 
-
 ### Rodrigo Janot (PGR)
 
 - [Senador Fernando Collor mostra quem é Rodrigo...](https://www.facebook.com/100004059703763/videos/861642983981017/)
-
 
 ### Romeu Tuma Junior
 
@@ -2038,11 +1897,9 @@ Categorias:
 
 - [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
 
-
 ### Sérgio Cabral
 
 - [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
-
 
 ### Sérgio Moro
 
@@ -2066,11 +1923,9 @@ Categorias:
 
 - [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
 
-
 ### Sílvio Santos
 
 - [Eduardo Cunha foi responsável por anular candidatura de Sílvio Santos para presidente - Notícias - No Diário Gaúcho você encontra notícias do RS, informações de utilidade pública, muito entretenimento, além de conteúdos esportivos e jornalismo](http://diariogaucho.clicrbs.com.br/rs/dia-a-dia/noticia/2016/04/eduardo-cunha-foi-responsavel-por-anular-candidatura-de-silvio-santos-para-presidente-5789035.html)
-
 
 ### General Mourão
 
@@ -2079,7 +1934,6 @@ Categorias:
 - [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
 
 - [General que quer dar golpe militar é... - Causa Operária TV](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
-
 
 ### Ciro Gomes
 
@@ -2120,7 +1974,6 @@ Categorias:
 
 - [Desmilitarização da PM - Completo (Melhor e Mais Justo 28/11/2013) - YouTube](https://www.youtube.com/watch?v=cGmYTRlUBL8)
 
-
 ## Políticas Públicas
 
 ### Terceirização / PL 4330
@@ -2145,13 +1998,11 @@ Categorias:
 
 - [A lista dos deputados que aprovaram a doação empresarial de campanha — CartaCapital](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
 
-
 ### PEC 37
 
 - [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
 
 - [A polícia política do PSDB, este é o ensaio de ditadura que temos - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
-
 
 ### Porte de armas / Desarmamento
 
@@ -2179,11 +2030,9 @@ Categorias:
 
 - [Thiago Augusto - Thiago Augusto adicionou uma nova foto.](https://www.facebook.com/photo.php?fbid=1411377908970488&set=p.1411377908970488&type=3&theater)
 
-
 ### Reforma política
 
 - [Contra reforma política, Globo fomenta corrupção | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm)
-
 
 ### Redução da maioridade penal
 
@@ -2197,18 +2046,15 @@ Categorias:
 
 - [Até criança sabe](https://www.facebook.com/video.php?v=916165465106508)
 
-
 ### Aumentos na conta de luz
 
 - [Saiba quais são as empresas que não querem tarifa de energia mais barata — Pragmatismo Político](http://www.pragmatismopolitico.com.br/2012/12/quais-sao-empresas-tarifa-energia-barata.html)
 
 - [O PSDB e a recusa de SP e MG ao pacote energético | GGN](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
 
-
 ### Auditria Cidadã da Dívida
 
 - [CPI da Previdência: Rombo Falso e Fim da Aposentadoria - YouTube](https://www.youtube.com/watch?v=q9PawB4QYFQ)
-
 
 ### Superávit primário
 
@@ -2222,7 +2068,6 @@ Categorias:
 
 - [A armadilha do superávit primário - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FEconomia%2FA-armadilha-do-superavit-primario%2F7%2F34854)
 
-
 ## STF
 
 - [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964 | Brasil 24/7](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
@@ -2230,7 +2075,6 @@ Categorias:
 ### Joaquim Barbosa
 
 - [Joaquim Barbosa escondeu laudo que envolvia seu filho](http://tudo-em-cima.blogspot.com.br/2013/11/joaquim-barbosa-escondeu-laudo-que.html)
-
 
 ### Gilmar Mendes
 
@@ -2246,7 +2090,6 @@ Categorias:
 
 - [Gilmar Mendes recebeu propina do mensalão tucano – Rubem Gama](https://rubemgama.wordpress.com/2016/08/11/gilmar-mendes-recebeu-propina-do-mensalao-tucano/)
 
-
 - [Diário do Centro do Mundo O PSTF -- Partido do Supremo Tribunal Federal](http://www.diariodocentrodomundo.com.br/o-pstf-partido-do-supremo-tribunal-federal/)
 
 - [Desembargador dando aula de ética e moral para juízes e Ministros do STF - YouTube](https://www.youtube.com/watch?v=n8meZKrlE-U&feature=push-u-sub&attr_tag=_IpEmGHdE1U-6)
@@ -2260,7 +2103,6 @@ Categorias:
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo&feature=push-u-sub&attr_tag=7IDVOsiP1g0-6)
 
 - [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
-
 
 ## Violência nas ruas
 
@@ -2303,7 +2145,6 @@ Categorias:
 - [Covardia: jornalista do Portal Vermelho é agredida - O Cafezinho](http://www.ocafezinho.com/2017/01/11/covardia-jornalista-do-portal-vermelho-e-agredida/)
 
 - [Grupo de extrema-direita ataca alunos em campus da UnB](https://www.pragmatismopolitico.com.br/2016/06/grupo-de-extrema-direita-ataca-alunos-em-campus-da-unb.html)
-
 
 - [Governo contrata youtubers para elogiar reforma do Ensino Médio | GGN](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
 
