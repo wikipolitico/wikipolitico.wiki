@@ -37,6 +37,7 @@ Categorias:
     - ["Apesar da crise..."](#apesar-da-crise)
 - [Ditadura Militar](#ditadura-militar)
   - [Corrupção](#corrupção-1)
+  - [Operação Jacarta](#operação-jacarta)
   - [Caso Rio Centro](#caso-rio-centro)
   - [Ditadura Militar de 64](#ditadura-militar-de-64)
 - [Gastos na campanha 2014](#gastos-na-campanha-2014)
@@ -601,6 +602,10 @@ Categorias:
 - [Conheça dez histórias de corrupção durante a ditadura militar - Notícias - Política](http://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm)
 
 - [Pagamento de propinas por empreiteiras se consolidou durante ditadura](https://m.facebook.com/story.php?story_fbid=1896194440612628&id=1444471542451589)
+
+### Operação Jacarta
+
+- [Dossiê sobre Vladimir Herzog da Comissão Especial de Mortos e Desaparecidos Políticos.](http://comissaodaverdade.al.sp.gov.br/arquivos/tag/Opera%C3%A7%C3%A3o%20Jacarta)
 
 ### Caso Rio Centro
 
