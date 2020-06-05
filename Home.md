@@ -113,6 +113,7 @@ Categorias:
     - [José Genoíno](#josé-genoíno)
     - [Delúbio Soares](#delúbio-soares)
     - [João Vaccari Neto](#joão-vaccari-neto)
+  - [PSOL](#psol)
   - [PSDB](#psdb)
     - [Aecio Neves](#aecio-neves)
     - [Aloysio Nunes](#aloysio-nunes)
@@ -478,6 +479,8 @@ Categorias:
 - [ACAB0U!!! ADVOGADOS Conseguiram A PROVA FINAL da lnocencia de LULA - YouTube](https://www.youtube.com/watch?v=tBmZ7xJZceo)
 
 - [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
+
+- [LULA INOCENTE - Entenda a decisão da ONU - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA)
 
 ### Caso Banestado
 
@@ -1407,6 +1410,10 @@ Categorias:
 
 
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
+
+### PSOL
+
+- [Memorial da Democracia - Dissidentes são expulsos do PT](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
 
 ### PSDB
 
