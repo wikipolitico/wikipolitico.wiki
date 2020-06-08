@@ -197,6 +197,7 @@ Categorias:
   - [Gilmar Mendes](#gilmar-mendes)
   - [Teori Zavascki](#teori-zavascki)
 - [Violência nas ruas](#violência-nas-ruas)
+- [CPMI das Fake News](#cpmi-das-fake-news)
 
 ## Outros / Não classificados
 
@@ -1957,6 +1958,12 @@ Categorias:
 
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/?fbclid=IwAR10YE377W5R87ziRpTh-W5tfQdL0oX5mLZEtUfq16EP3SrzuYTF-eJbBXI)
 
+- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329&fbclid=IwAR0ygOeaLQ70erMUBZlre3O2Fw8qGFkQAIVb9__fnBftCfKIOxiYK24o5LU)
+
+- [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/?fbclid=IwAR3O2431aRaAElG-mno0IGS5VQ-i_EaC3uz5FfNGKYucbArnNYGRg0zMq7w)
+
+- [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
+
 ### Gabriel Monteiro
 
 - [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
@@ -2167,3 +2174,11 @@ Categorias:
 - [Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
 
 - [🔴Lula presta depoimento à PF – Dilma declara apoio à greve dos petroleiros – Seu Jornal 19.02.20 📰 - YouTube](https://www.youtube.com/watch?v=S7W5heoeCZI&feature=youtu.be&t=848)
+
+## CPMI das Fake News
+
+- [Hans River, ex-funcionário da Yacows, mentiu em vários momentos na CPMI das Fake News e afirmou, inclusive, que trabalhou em uma campanha de uma pessoa que, simplesmente, não se candidatou! A postura durante o depoimento foi totalmente contraditória.](https://twitter.com/natbonavides/status/1227363953833054210)
+
+- [Natália Bonavides desmascara empresa contratada por Bolsonaro - YouTube](https://www.youtube.com/watch?v=TF3k38NPHiw)
+
+- [Gustavo Bebianno: "Um belo dia o Carlos me aparece com nome de um DELEGADO FEDERAL e três agentes que seria uma Abin paralela porque ele não confiava na Abin".](https://www.facebook.com/dagoiabeira/posts/585893445399300)
