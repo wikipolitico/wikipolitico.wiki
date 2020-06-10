@@ -143,6 +143,7 @@ Categorias:
     - [Corrupção](#corrupção-2)
     - [Crime Ambiental](#crime-ambiental)
     - [Bomba no quartel](#bomba-no-quartel)
+    - [Facada (Fakeada, eleições 2018)](#facada-fakeada-eleições-2018)
   - [Carlos Marighella](#carlos-marighella)
   - [Che Guevara](#che-guevara)
   - [Clodovil](#clodovil)
@@ -1739,6 +1740,19 @@ Categorias:
 - [Anarcomiguxos V - Publicações](https://www.facebook.com/anarcomiguxos5/photos/a.853931521389273.1073741828.853928541389571/1437762796339473/?type=3&theater)
 
 - [Carol Pereira](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
+
+
+#### Facada (Fakeada, eleições 2018)
+
+- [A facada no mito - Documentário / *Assista o novo vídeo: "Inconsistências" - YouTube](https://www.youtube.com/watch?v=8hv1D6EgWfc)
+
+- [A facada no mito - Inconsistências - A cicatriz - YouTube](https://www.youtube.com/watch?v=vUKfhNhfeZk)
+
+- [A facada no mito - Inconsistências - YouTube](https://www.youtube.com/watch?v=5UbTqt5XR-c)
+
+- [A facada no mito - Um novo vídeo... - YouTube](https://www.youtube.com/watch?v=Mcel27CKdmg)
+
+- [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado | Exame](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
 
 ### Carlos Marighella
 
