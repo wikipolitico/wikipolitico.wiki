@@ -1410,10 +1410,11 @@ Categorias:
 
 - [Bancoop: Vaccari é inocentado pela justiça | Luíz Müller Blog](https://luizmuller.com/2016/11/21/bancoop-vaccari-e-inocentado-pela-justica/)
 
-
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
 
 #### Eleições 2018
+
+- [PT elege novamente a maior bancada na Câmara dos Deputados | Partido dos Trabalhadores](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
 
 - [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
 
