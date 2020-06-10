@@ -113,6 +113,7 @@ Categorias:
     - [José Genoíno](#josé-genoíno)
     - [Delúbio Soares](#delúbio-soares)
     - [João Vaccari Neto](#joão-vaccari-neto)
+    - [Eleições 2018](#eleições-2018)
   - [PSOL](#psol)
   - [PSDB](#psdb)
     - [Aecio Neves](#aecio-neves)
@@ -1411,6 +1412,14 @@ Categorias:
 
 
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
+
+#### Eleições 2018
+
+- [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
+
+- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB | Brasil | EL PAÍS Brasil](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
+
+- [Cresce 4 vezes número de filiações ao PT após condenação de Lula - GGN](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
 
 ### PSOL
 
