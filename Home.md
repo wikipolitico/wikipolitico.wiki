@@ -484,7 +484,7 @@ Categorias:
 
 - [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
 
-- [LULA INOCENTE - Entenda a decisão da ONU - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA)
+- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA)
 
 ### Caso Banestado
 
