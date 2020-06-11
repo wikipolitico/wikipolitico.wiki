@@ -2003,6 +2003,8 @@ Categorias:
 
 - [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
 
+- [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
+
 ### Gabriel Monteiro
 
 - [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
