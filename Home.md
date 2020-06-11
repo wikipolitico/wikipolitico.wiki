@@ -98,7 +98,7 @@ Categorias:
       - [Homenagens](#homenagens)
       - [Testemunhas de acusação inocentam Lula](#testemunhas-de-acusação-inocentam-lula)
       - [Defendendo Chico Mendes](#defendendo-chico-mendes)
-    - [Dilma](#dilma)
+    - [Dilma Rousseff](#dilma-rousseff)
       - [Verdades](#verdades-1)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
@@ -114,6 +114,7 @@ Categorias:
     - [Delúbio Soares](#delúbio-soares)
     - [João Vaccari Neto](#joão-vaccari-neto)
     - [Eleições 2018](#eleições-2018)
+    - [CF/88](#cf88)
   - [PSOL](#psol)
   - [PSDB](#psdb)
     - [Aecio Neves](#aecio-neves)
@@ -1269,7 +1270,13 @@ Categorias:
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
 
-#### Dilma
+#### Dilma Rousseff
+
+- [Banco de dados foi montado por recomendação do TCU, diz ministra | Agência Brasil](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
+
+- [Dilma desqualifica matéria da Folha e suspeita de invasão - Vermelho](https://vermelho.org.br/2008/04/04/dilma-desqualifica-materia-da-folha-e-suspeita-de-invasao/)
+
+- [Hillary: Dilma Rousseff "criou padrão" no combate à corrupção — PT no Senado](https://ptnosenado.org.br/hillary-dilma-rousseff-criou-padrao-no-combate-a-corrupcao/)
 
 - [Bill Clinton elogia governo Dilma - YouTube](https://www.youtube.com/watch?v=yRRoRyE5h9A&t=1s)
 
@@ -1422,6 +1429,12 @@ Categorias:
 - [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB | Brasil | EL PAÍS Brasil](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
 
 - [Cresce 4 vezes número de filiações ao PT após condenação de Lula - GGN](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
+
+#### CF/88
+
+- [PT assinou ou não a Constituição de 1988? - YouTube](https://www.youtube.com/watch?v=iWa-IuIFBY4)
+
+- [PT assina com ressalvas no "Porque Não". Dirceu diz: "Assinamos a Constituição mas fizemos uma declaração de voto que alias, quase tudo na nossa declaração de voto 'Porque não' hoje são os problemas do país: a estrutura política e eleitoral, a estrutura agrária, a estrutura tributaria, o papel das forças armadas...".](https://www.youtube.com/watch?v=eHo0jEAxsdA&t=22m47s)
 
 ### PSOL
 
@@ -1987,6 +2000,8 @@ Categorias:
 - [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/?fbclid=IwAR3O2431aRaAElG-mno0IGS5VQ-i_EaC3uz5FfNGKYucbArnNYGRg0zMq7w)
 
 - [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
+
+- [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
 
 ### Gabriel Monteiro
 
