@@ -538,7 +538,7 @@ Categorias:
 
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
-- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0KkytI15JDk)
+- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
 
 #### Alberto Youssef
 
