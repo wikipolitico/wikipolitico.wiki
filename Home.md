@@ -1079,7 +1079,7 @@ Categorias:
 
 #### Antônio Palocci
 
-- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://m.youtube.com/watch?v=PKyGhCs33Zk)
+- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE)
 
 - [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
 
