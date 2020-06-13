@@ -1995,15 +1995,35 @@ Categorias:
 
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/?fbclid=IwAR10YE377W5R87ziRpTh-W5tfQdL0oX5mLZEtUfq16EP3SrzuYTF-eJbBXI)
 
-- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329&fbclid=IwAR0ygOeaLQ70erMUBZlre3O2Fw8qGFkQAIVb9__fnBftCfKIOxiYK24o5LU)
+- [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
 
 - [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/?fbclid=IwAR3O2431aRaAElG-mno0IGS5VQ-i_EaC3uz5FfNGKYucbArnNYGRg0zMq7w)
 
+- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329&fbclid=IwAR0ygOeaLQ70erMUBZlre3O2Fw8qGFkQAIVb9__fnBftCfKIOxiYK24o5LU)
+
 - [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
 
-- [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
+- [Ciro manda petistas para a PQP](https://twitter.com/lucasrohan/status/1267922750980718593)
 
-- [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
+- [Ciro Gomes já elogiou ‘retidão e decência’ de Temer](https://politica.estadao.com.br/blogs/coluna-do-estadao/ciro-gomes-ja-elogiou-retidao-e-decencia-de-temer/)
+
+- [Ciro dá aval definitivo para o PDT coordenar a campanha de Renan, em Alagoas - Diário do Poder](https://diariodopoder.com.br/brasil-e-regioes/alagoas/ciro-da-aval-definitivo-para-o-pdt-coordenar-a-campanha-de-renan-em-alagoas)
+
+- [Folha de S.Paulo - Nova aliança: Ciro e Roseana costuram "apoio recíproco" - 04/04/2002](https://www1.folha.uol.com.br/fsp/brasil/fc0404200211.htm)
+
+- [Kallil Oliveira no Twitter: "Esse é Ciro Gomes beijando a mão do coronel mais perverso que o Brasil já teve, que implementou um governo altamente autoritário na Bahia e que nós baianos não sentimos saudades. O nome dele? ACM. https://t.co/VovS0VVtzD" / Twitter](https://twitter.com/kallilolv/status/1046758306554015744)
+
+- [PDT confirma apoio a Ronaldo Caiado e abre palanque para Ciro Gomes em Goiás](https://www.opopular.com.br/noticias/politica/elei%C3%A7%C3%B5es-2018/pdt-confirma-apoio-a-ronaldo-caiado-e-abre-palanque-para-ciro-gomes-em-goi%C3%A1s-1.1587388)
+
+- [Folha de S.Paulo - Ciro vai a Bornhausen buscar apoio do PFL em 16 Estados - 29/05/2002](https://www1.folha.uol.com.br/fsp/brasil/fc2905200213.htm)
+
+- [Bornhausen e ACM decidem reforçar campanha de Ciro](https://www.folhadelondrina.com.br/opiniao/bornhausen-e-acm-decidem-reforcar-campanha-de-ciro-414348.html)
+
+- [Ciro Gomes pede voto para José Agripino Maia em comício no interior do RN; veja vídeo | Jornalistas Livres](https://jornalistaslivres.org/ciro-gomes-pede-voto-para-jose-agripino-maia-em-comicio-no-interior-do-rn-veja-video/)
+
+- [Folha de S.Paulo - Ciro diz que PFL vai influenciar programa - 11/07/2002](https://www1.folha.uol.com.br/fsp/brasil/fc1107200220.htm)
+
+- [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
 
 ### Gabriel Monteiro
 
