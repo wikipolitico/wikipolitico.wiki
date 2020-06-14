@@ -1079,7 +1079,7 @@ Categorias:
 
 #### Antônio Palocci
 
-- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE)
+- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
 
 - [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
 
@@ -1993,13 +1993,13 @@ Categorias:
 
 - [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
 
-- [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/?fbclid=IwAR10YE377W5R87ziRpTh-W5tfQdL0oX5mLZEtUfq16EP3SrzuYTF-eJbBXI)
+- [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/)
 
 - [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
 
-- [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/?fbclid=IwAR3O2431aRaAElG-mno0IGS5VQ-i_EaC3uz5FfNGKYucbArnNYGRg0zMq7w)
+- [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/)
 
-- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329&fbclid=IwAR0ygOeaLQ70erMUBZlre3O2Fw8qGFkQAIVb9__fnBftCfKIOxiYK24o5LU)
+- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
 
 - [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
 
