@@ -29,6 +29,7 @@ Categorias:
   - [Lava Jato](#lava-jato)
     - [Alberto Youssef](#alberto-youssef)
     - [Prejuízos para o país](#prejuízos-para-o-país)
+  - [Zelotes](#zelotes)
   - [Furnas](#furnas)
   - [FHC](#fhc)
 - [Crises](#crises)
@@ -99,7 +100,6 @@ Categorias:
       - [Testemunhas de acusação inocentam Lula](#testemunhas-de-acusação-inocentam-lula)
       - [Defendendo Chico Mendes](#defendendo-chico-mendes)
     - [Dilma Rousseff](#dilma-rousseff)
-      - [Verdades](#verdades-1)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
     - [Obras de infra-estrutura](#obras-de-infra-estrutura)
@@ -556,8 +556,11 @@ Categorias:
 
 - [Documentário: "Destruição a jato" - YouTube](https://www.youtube.com/watch?v=o_c_-9uso4c#t=784)
 
-
 - [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
+
+### Zelotes
+
+- [Primeiro-ministro sueco desmente procurador da Zelotes na Lava Jato e reforça a defesa de Lula - YouTube](https://www.youtube.com/watch?v=6K7dt0mAs_I)
 
 ### Furnas
 
@@ -1280,7 +1283,7 @@ Categorias:
 
 - [Bill Clinton elogia governo Dilma - YouTube](https://www.youtube.com/watch?v=yRRoRyE5h9A&t=1s)
 
-##### Verdades
+- [Carla Zambelli dizia que as lojas Havan pertenciam à filha da Dilma - YouTube](https://www.youtube.com/watch?v=mpGk-xbfj9U)
 
 - [Aprovação pessoal de Dilma é de 93%, diz Datafolha |](http://www.esmaelmorais.com.br/2012/04/aprovacao-pessoal-de-dilma-e-de-93-diz-datafolha/)
 
