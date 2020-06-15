@@ -1439,6 +1439,12 @@ Categorias:
 
 - [PT assina com ressalvas no "Porque Não". Dirceu diz: "Assinamos a Constituição mas fizemos uma declaração de voto que alias, quase tudo na nossa declaração de voto 'Porque não' hoje são os problemas do país: a estrutura política e eleitoral, a estrutura agrária, a estrutura tributaria, o papel das forças armadas...".](https://www.youtube.com/watch?v=eHo0jEAxsdA&t=22m47s)
 
+- [Memória e Contexto: Constituinte de 88 - 1/3 - YouTube](https://www.youtube.com/watch?v=JN0rKs7xPFU&t=4m)
+
+- [Memória e Contexto: Constituinte de 88 - 2/3 - YouTube](https://www.youtube.com/watch?v=FZIt-zapCFg)
+
+- [Memória e Contexto: Constituinte de 88 - 3/3 - YouTube](https://www.youtube.com/watch?v=O0QELKtgZMg)
+
 ### PSOL
 
 - [Memorial da Democracia - Dissidentes são expulsos do PT](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
