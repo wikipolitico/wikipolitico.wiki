@@ -484,7 +484,9 @@ Categorias:
 
 - [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
 
-- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA)
+- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
+
+- [Liminar da ONU suspende Ficha Limpa | Jornalistas Livres](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
 
 ### Caso Banestado
 
