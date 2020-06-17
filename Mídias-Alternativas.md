@@ -76,7 +76,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Esquerda Diário](https://www.youtube.com/channel/UC3j1GW4EVUoq1g1n0wE2VGw)
 - [falandoverdades](https://www.youtube.com/channel/UCRfUfNEJVaY8AbAcb46qX0g)
 - [Galãs Feios](https://www.youtube.com/channel/UC2bZgihqibFD_vhaYEXQZFg)
-- [HBO Brasil](https://www.youtube.com/user/HBOnoBrasil)
+- [Greg News (HBO Brasil)](https://www.youtube.com/user/HBOnoBrasil)
 - [Intervozes](https://www.youtube.com/channel/UCqIUx1pQhTiaaJ4R6Hi5ORw)
 - [Jornalistas Livres](https://www.youtube.com/channel/UCjwyfg7vfsScSPfzPyWkEUg/featured)
 - [Justificando](https://www.youtube.com/channel/UClGI_T5ZXjHNBbpKrERbFHQ)
