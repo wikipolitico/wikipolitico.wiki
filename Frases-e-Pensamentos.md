@@ -6,5 +6,6 @@
 - "Se você não defende nada, você falha por tudo." - **Naomi Osaka**, 2020
 - "Se a natureza fosse um banco, já teria sido salva." - **Eduardo Galeano**
 - "Primeiro, os nazistas vieram buscar os comunistas, mas, como eu não era comunista, eu me calei. Depois, vieram buscar os judeus, mas, como eu não era judeu, eu não protestei. Então, vieram buscar os sindicalistas, mas, como eu não era sindicalista, eu me calei. Então, eles vieram buscar os católicos e, como eu era protestante, eu me calei. Então, quando vieram me buscar... Já não restava ninguém para protestar." - **Martin Niemoller**
-- "A função do historiador é lembrar a sociedade daquilo que ela quer esquecer". - **Peter Burke**
-- Jornalismo é publicar aquilo que alguém não quer que se publique. Todo o resto é publicidade. - **George Orwell**
+- "A função do historiador é lembrar a sociedade daquilo que ela quer esquecer." - **Peter Burke**
+- "Jornalismo é publicar aquilo que alguém não quer que se publique. Todo o resto é publicidade." - **George Orwell**
+- "Se você fica neutro em situações de injustiça, você escolhe o lado do opressor." - **Desmond Tutu**
