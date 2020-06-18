@@ -1,5 +1,16 @@
 Mídias e fontes de notícias do campo progressista.
 
+- [Facebook](#facebook)
+  - [Mídias internacionais](#mídias-internacionais)
+  - [Jornais e Revistas](#jornais-e-revistas)
+  - [Páginas](#páginas)
+  - [Jornalistas](#jornalistas)
+  - [Personalidades](#personalidades)
+  - [Grupos e Ativistas](#grupos-e-ativistas)
+  - [Órgãos e Instituições](#órgãos-e-instituições)
+  - [Mídias Internacionais (em inglês)](#mídias-internacionais-em-inglês)
+- [YouTube](#youtube)
+
 ## Facebook
 
 ### Mídias internacionais
@@ -9,11 +20,12 @@ Mídias e fontes de notícias do campo progressista.
 - [Sputnik Brasil](https://www.facebook.com/OfficialSputnikBrasil/) (Rússia)
 - [The Intercept Brasil](https://www.facebook.com/TheInterceptBr/) (EUA)
 
-## Jornais
+### Jornais e Revistas
 
 - [Brasil 247](https://www.facebook.com/Brasil247/)
 - [Carta Maior](https://www.facebook.com/facecartamaior/)
 - [CartaCapital](https://www.facebook.com/CartaCapital)
+- [Conexão Jornalismo](https://www.facebook.com/conexaojornalismo/)
 - [Diário do Centro do Mundo](https://www.facebook.com/diariodocentrodomundo/)
 - [Jornal A Pátria](https://www.facebook.com/JornalAPatria/)
 - [Jornal GGN](https://www.facebook.com/JornalGGN/)
@@ -21,9 +33,12 @@ Mídias e fontes de notícias do campo progressista.
 - [Nexo](https://www.facebook.com/nexojornal/)
 - [Nocaute - Blog do Fernando Morais](https://www.facebook.com/nocautefernandomorais/)
 - [Opera Mundi](https://www.facebook.com/operamundi.br/)
+- [Outras Palavras](https://www.facebook.com/outraspalavras/)
 - [Pragmatismo Político](https://www.facebook.com/PragmatismoPolitico/)
 - [Rede TVT](https://www.facebook.com/redetvt)
 - [Revista Fórum](https://www.facebook.com/forumrevista)
+- [Revista Galileu](https://www.facebook.com/revistagalileu/)
+- [Tijolaço](https://www.facebook.com/tijolacooficial/)
 
 ### Páginas
 
@@ -42,6 +57,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Burguesia fede](https://www.facebook.com/aburguesiafede/)
 - [Canal Púrpura](https://www.facebook.com/canalpurpura/)
 - [Canaldostoppa](https://www.facebook.com/canaldostoppa/)
+- [Capitalistas sem Capital](https://www.facebook.com/capitalistasemcapital/)
 - [Cômicas Políticas](https://www.facebook.com/comicaspoliticas/)
 - [Contexto Livre](https://www.facebook.com/contextolivre/)
 - [Conversa Afiada](https://www.facebook.com/Conversa.Afiada.Oficial)
@@ -55,6 +71,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Esquerda Diário](https://www.facebook.com/esquerdadiario/)
 - [Esquerda Online](https://www.facebook.com/esquerdaonline/)
 - [Exército Vermelho](https://www.facebook.com/exercitovermelho/)
+- [Falando Verdades](https://www.facebook.com/Falandoverdades.com.br/)
 - [Farol Operário](https://www.facebook.com/faroloperario/)
 - [Fatos Nacionais](https://www.facebook.com/Fatos-Nacionais-863361347092150/)
 - [FNDC Democratização da Comunicação](https://www.facebook.com/fndc.br/)
@@ -65,10 +82,12 @@ Mídias e fontes de notícias do campo progressista.
 - [Greg News HBO](https://www.facebook.com/GregNews/)
 - [ImprenÇa](https://www.facebook.com/imprenca/)
 - [Instituto Lula](https://www.facebook.com/institutolula/)
+- [Jesus da Goiabeira](https://www.facebook.com/dagoiabeira/)
 - [Jovens de Esquerda](https://www.facebook.com/jovensdeesquerda/)
 - [JUSTIÇA SOCIAL](https://www.facebook.com/justicasocial.br/)
 - [Justificando](https://www.facebook.com/justificando/)
 - [Marx Comenta](https://www.facebook.com/marxcomentaoficial/)
+- [Megacidadania](https://www.facebook.com/cursosprogressistas/)
 - [Meteoro Brasil](https://www.facebook.com/meteorobr/)
 - [Não Te Contaram](https://www.facebook.com/naotecontaram/)
 - [Nos tempos do FHC / PSDB](https://www.facebook.com/Nos-tempos-do-FHC-PSDB-590003471081591/)
@@ -76,7 +95,9 @@ Mídias e fontes de notícias do campo progressista.
 - [Noticias Comentadas](https://www.facebook.com/noticiascomentadasII/)
 - [Observe](https://www.facebook.com/Observesempre/)
 - [Pense, é grátis](https://www.facebook.com/penseegratis/)
+- [Pig Golpista](https://www.facebook.com/pig.golpista/)
 - [Poder ao Povo](https://www.facebook.com/opoderaopovo/)
+- [Política no Face II](https://www.facebook.com/politicanoface2/)
 - [Portal Vermelho](https://www.facebook.com/vermelhobrasil/)
 - [Seja Subversivo](https://www.facebook.com/sejasubversivo/)
 - [Socialista Morena](https://www.facebook.com/SocialistaMorena/)
@@ -96,7 +117,11 @@ Mídias e fontes de notícias do campo progressista.
 ### Personalidades
 
 - [Ana Júlia Ribeiro](https://www.facebook.com/najuliaribeiro/)
+- [Blog do Rovai](https://www.facebook.com/BlogdoRovai/)
+- [Blog do Zé Dirceu](https://www.facebook.com/blogdozedirceu/)
 - [Cristiano Zanin](https://www.facebook.com/cristianozaninoficial/)
+- [Delegado Protógenes](https://www.facebook.com/protogenesq/)
+- [Eduardo Moreira](https://www.facebook.com/eduardomoreirabrasil/)
 - [Jeferson Monteiro](https://www.facebook.com/monteirojeferson/)
 - [Juca Kfouri](https://www.facebook.com/BlogdoJucaKfouri/)
 - [Julia Martin](https://www.facebook.com/eujuliamartin/)
@@ -125,11 +150,15 @@ Mídias e fontes de notícias do campo progressista.
 - [Sindicato dos Metalúrgicos do ABC](https://www.facebook.com/smabc/)
 - [U.S. Military Officers for 9/11 Truth](https://www.facebook.com/US-Military-Officers-for-911-Truth-159267480754006/)
 - [UNE - União Nacional dos Estudantes](https://www.facebook.com/uneoficial/)
+- [Wikileaks](https://www.facebook.com/wikileaks/)
 - [World for 9/11 Truth](https://www.facebook.com/world911truth/)
 
 ### Órgãos e Instituições
 
+- [Anistia Internacional Brasil](https://www.facebook.com/anistiainternacionalbrasil/)
+- [Comissão Nacional da Verdade](https://www.facebook.com/comissaonacionaldaverdade/)
 - [ConJur](https://www.facebook.com/ConsultorJuridico/)
+- [e-Democracia](https://www.facebook.com/edemocraciaCD/)
 - [ONU Brasil](https://www.facebook.com/ONUBrasil/)
 
 ### Mídias Internacionais (em inglês)
