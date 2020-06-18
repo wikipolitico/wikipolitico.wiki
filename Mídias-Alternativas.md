@@ -4,18 +4,21 @@ Mídias e fontes de notícias do campo progressista.
 
 ### Mídias internacionais
 
+- [China Daily](https://www.facebook.com/chinadaily/) (China)
 - [CNNBrasil](https://www.facebook.com/cnnbrasil/) (EUA)
 - [Sputnik Brasil](https://www.facebook.com/OfficialSputnikBrasil/) (Rússia)
 - [The Intercept Brasil](https://www.facebook.com/TheInterceptBr/) (EUA)
 
-
-## Jornais e TV
+## Jornais
 
 - [Brasil 247](https://www.facebook.com/Brasil247/)
 - [Carta Maior](https://www.facebook.com/facecartamaior/)
 - [CartaCapital](https://www.facebook.com/CartaCapital)
 - [Diário do Centro do Mundo](https://www.facebook.com/diariodocentrodomundo/)
+- [Jornal A Pátria](https://www.facebook.com/JornalAPatria/)
 - [Jornal GGN](https://www.facebook.com/JornalGGN/)
+- [Nexo](https://www.facebook.com/nexojornal/)
+- [Nocaute - Blog do Fernando Morais](https://www.facebook.com/nocautefernandomorais/)
 - [Opera Mundi](https://www.facebook.com/operamundi.br/)
 - [Pragmatismo Político](https://www.facebook.com/PragmatismoPolitico/)
 - [Rede TVT](https://www.facebook.com/redetvt)
@@ -24,25 +27,65 @@ Mídias e fontes de notícias do campo progressista.
 ### Páginas
 
 - [A Luta](https://www.facebook.com/alutaonline/)
-- [Ana Júlia Ribeiro](https://www.facebook.com/najuliaribeiro/)
+- [A verdade de Lula](https://www.facebook.com/Lulastruth/)
+- [Alerta Social](https://www.facebook.com/alertasocialbr/)
+- [Analfabeto Político](https://www.facebook.com/analfapolitico/)
 - [Anarcomiguxos IX](https://www.facebook.com/anarcomiguxos9/)
+- [Anarcomiguxos VIII](https://www.facebook.com/anarcomiguxos8/)
+- [Antes do PT](https://www.facebook.com/Antes-do-PT-1104761626302161/)
+- [Bar do Omar](https://www.facebook.com/BarDoOmar/)
+- [Blog Limpinho & Cheiroso](https://www.facebook.com/limpinhoecheiroso/)
+- [Burguesia fede](https://www.facebook.com/aburguesiafede/)
+- [Canal Púrpura](https://www.facebook.com/canalpurpura/)
+- [Canaldostoppa](https://www.facebook.com/canaldostoppa/)
+- [Conversa Afiada](https://www.facebook.com/Conversa.Afiada.Oficial)
+- [Dead Consense](https://www.facebook.com/deadconsense/)
+- [Democracy for Brasil - UK](https://www.facebook.com/DemocracyforBrasilUK/)
+- [Dilma Resistente](https://www.facebook.com/DilmaResistente/)
+- [e-farsas](https://www.facebook.com/efarsas/)
 - [Esquerda Online](https://www.facebook.com/esquerdaonline/)
 - [Farol Operário](https://www.facebook.com/faroloperario/)
 - [Fatos Nacionais](https://www.facebook.com/Fatos-Nacionais-863361347092150/)
-- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
-- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo)
+- [Frente Resistência Democrática](https://www.facebook.com/frenteresistenciademocratica/)
+- [Galãs Feios](https://www.facebook.com/galasfeios/)
+- [Greg News HBO](https://www.facebook.com/GregNews/)
+- [Jovens de Esquerda](https://www.facebook.com/jovensdeesquerda/)
+- [Justificando](https://www.facebook.com/justificando/)
+- [Marx Comenta](https://www.facebook.com/marxcomentaoficial/)
+- [Meteoro Brasil](https://www.facebook.com/meteorobr/)
+- [Noticias Comentadas](https://www.facebook.com/noticiascomentadasII/)
 - [Observe](https://www.facebook.com/Observesempre/)
+- [Seja Subversivo](https://www.facebook.com/sejasubversivo/)
 - [Thiago dos Reis](https://www.facebook.com/ThiagoReisOficial/)
-- [Zé de Abreu](https://www.facebook.com/zedeabreu5.1/)
+- [Vitórias da Revolução Cubana](https://www.facebook.com/vitoriasdarevolucaocubana/)
 
 ### Jornalistas
 
 - [Bob Fernandes](https://www.facebook.com/bob.fernandes.imagine/)
 - [Florestan Fernandes Junior](https://www.facebook.com/FlorestanF)
-- [Pepe Escobar](https://www.facebook.com/Pepebrizilan/)
 - [Pepe Escobar](https://www.facebook.com/Pepe-Escobar-282737868777206/)
+- [Pepe Escobar](https://www.facebook.com/Pepebrizilan/)
 
-### Mídias internacionais (em inglês)
+### Personalidades
+
+- [Ana Júlia Ribeiro](https://www.facebook.com/najuliaribeiro/)
+- [Cristiano Zanin](https://www.facebook.com/cristianozaninoficial/)
+- [Julia Martin](https://www.facebook.com/eujuliamartin/)
+- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo)
+- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo/)
+- [Leonel Radde](https://www.facebook.com/leonelraddeoficial/)
+- [Patrícia Lélis](https://www.facebook.com/patricialelisoficial/)
+- [Zé de Abreu](https://www.facebook.com/zedeabreu5.1/)
+
+### Grupos e Ativistas
+
+- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
+- [FIBRA-Frente Internacional de Brasileiros contra o Golpe](https://www.facebook.com/fibrafrenteinternacional/)
+- [MTST - Movimento dos Trabalhadores Sem-Teto](https://www.facebook.com/mtstbrasil/)
+- [POVO SEM MEDO](https://www.facebook.com/povosemmedonacional/)
+- [U.S. Military Officers for 9/11 Truth](https://www.facebook.com/US-Military-Officers-for-911-Truth-159267480754006/)
+
+### Mídias Internacionais (em inglês)
 
 - [Al Jazeera English](https://www.facebook.com/aljazeera/) (Catar)
 - [Al Jazeera World](https://www.facebook.com/AlJazeeraWorld/) (Catar)
@@ -77,13 +120,17 @@ Mídias e fontes de notícias do campo progressista.
 - [falandoverdades](https://www.youtube.com/channel/UCRfUfNEJVaY8AbAcb46qX0g)
 - [Galãs Feios](https://www.youtube.com/channel/UC2bZgihqibFD_vhaYEXQZFg)
 - [Greg News (HBO Brasil)](https://www.youtube.com/user/HBOnoBrasil)
+- [Henry Bugalho](https://www.youtube.com/user/henrybugalho)
 - [Intervozes](https://www.youtube.com/channel/UCqIUx1pQhTiaaJ4R6Hi5ORw)
+- [Jones Manoel](https://www.youtube.com/channel/UC02coXfDPjEmU8uDT2G8Z2A)
 - [Jornalistas Livres](https://www.youtube.com/channel/UCjwyfg7vfsScSPfzPyWkEUg/featured)
 - [Justificando](https://www.youtube.com/channel/UClGI_T5ZXjHNBbpKrERbFHQ)
+- [Lado B do Rio](https://www.youtube.com/channel/UCWK53Hig5sbMZssEJPDxDEw)
 - [Laura Sabino](https://www.youtube.com/channel/UCCmh3nJayT-7jEM6hg2vP9Q)
 - [Leonardo Stoppa](https://www.youtube.com/user/leonardostoppa)
 - [Leonel Radde](https://www.youtube.com/channel/UCEttBYmNrvFl9m9f7Uz4XJg)
 - [Levante Popular da Juventude](https://www.youtube.com/channel/UCmo_qwwtofscJjjND_Pm-UA)
+- [Marx Comenta Canal](https://www.youtube.com/channel/UC1W_tzhnzojWwo68qXtC8dg)
 - [Meteoro Brasil](https://www.youtube.com/channel/UCk5BcU1rOy6hepflk7_q_Pw)
 - [Movimento Sem Terra](https://www.youtube.com/user/videosmst)
 - [Natália Bonavides](https://www.youtube.com/channel/UC4SZ1UNy6t9Mz99In-Rt1tw)
@@ -103,4 +150,5 @@ Mídias e fontes de notícias do campo progressista.
 - [TV 247](https://www.youtube.com/channel/UCRuy5PigeeBuecKnwqhM4yg)
 - [TV Afiada](https://www.youtube.com/channel/UCcL3WQrvv4gZ3VR5qFhE-zQ)
 - [TV GGN](https://www.youtube.com/channel/UCPYIYR0J8ppEJVtR1weLnBw)
+- [ViraCasacas](https://www.youtube.com/channel/UCQNBgwos85SygrgcL3pVhHQ)
 - [Vitórias da Revolução Cubana](https://www.youtube.com/channel/UCOECwiRv1zvkyoKP04KRlRQ)
