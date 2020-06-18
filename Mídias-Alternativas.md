@@ -3,10 +3,11 @@ Mídias e fontes de notícias do campo progressista.
 - [Facebook](#facebook)
   - [Mídias internacionais](#mídias-internacionais)
   - [Jornais e Revistas](#jornais-e-revistas)
-  - [Páginas](#páginas)
   - [Jornalistas](#jornalistas)
+  - [Cientistas Políticos](#cientistas-políticos)
   - [Personalidades](#personalidades)
   - [Grupos e Ativistas](#grupos-e-ativistas)
+  - [Páginas](#páginas)
   - [Órgãos e Instituições](#órgãos-e-instituições)
   - [Mídias Internacionais (em inglês)](#mídias-internacionais-em-inglês)
 - [YouTube](#youtube)
@@ -39,6 +40,62 @@ Mídias e fontes de notícias do campo progressista.
 - [Revista Fórum](https://www.facebook.com/forumrevista)
 - [Revista Galileu](https://www.facebook.com/revistagalileu/)
 - [Tijolaço](https://www.facebook.com/tijolacooficial/)
+
+### Jornalistas
+
+- [Bob Fernandes](https://www.facebook.com/bob.fernandes.imagine/)
+- [Florestan Fernandes Junior](https://www.facebook.com/FlorestanF)
+- [Leonardo Sakamoto](https://www.facebook.com/leonardo.sakamoto/)
+- [Luis Nassif](https://www.facebook.com/luis.nassif2/)
+- [Pepe Escobar](https://www.facebook.com/Pepe-Escobar-282737868777206/)
+- [Pepe Escobar](https://www.facebook.com/Pepebrizilan/)
+
+### Cientistas Políticos
+
+- [Malu Aires](https://www.facebook.com/maluaires)
+- [Silvio Hisashi](https://www.facebook.com/silviohisashi)
+- [Socialista Morena](https://www.facebook.com/SocialistaMorena/)
+- [Stanley Burburinho](https://www.facebook.com/Stanley-Burburinho-223843157776973/)
+- [Thiago dos Reis](https://www.facebook.com/ThiagoReisOficial/)
+
+### Personalidades
+
+- [Ana Júlia Ribeiro](https://www.facebook.com/najuliaribeiro/)
+- [Blog do Rovai](https://www.facebook.com/BlogdoRovai/)
+- [Blog do Zé Dirceu](https://www.facebook.com/blogdozedirceu/)
+- [Cristiano Zanin](https://www.facebook.com/cristianozaninoficial/)
+- [Delegado Protógenes](https://www.facebook.com/protogenesq/)
+- [Eduardo Moreira](https://www.facebook.com/eduardomoreirabrasil/)
+- [Jeferson Monteiro](https://www.facebook.com/monteirojeferson/)
+- [Juca Kfouri](https://www.facebook.com/BlogdoJucaKfouri/)
+- [Julia Martin](https://www.facebook.com/eujuliamartin/)
+- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo)
+- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo/)
+- [Leonel Radde](https://www.facebook.com/leonelraddeoficial/)
+- [Lucas Gomes Arcanjo](https://www.facebook.com/lucas.gomesarcanjo01/)
+- [Michael Moore](https://www.facebook.com/mmflint/)
+- [Pablo Villaça](https://www.facebook.com/pablovillaca01/)
+- [Patrícia Lélis](https://www.facebook.com/patricialelisoficial/)
+- [Zé de Abreu](https://www.facebook.com/zedeabreu5.1/)
+
+### Grupos e Ativistas
+
+- [9/11 An Inside Job.](https://www.facebook.com/911-An-Inside-Job-464079246963192/)
+- [ANF - Agência de Notícias das Favelas](https://www.facebook.com/agenciadenoticiasdasfavelas/)
+- [Architects & Engineers for 9/11 Truth](https://www.facebook.com/ae911truth/)
+- [CTB - Central dos Trabalhadores e Trabalhadoras do Brasil](https://www.facebook.com/portalctb/)
+- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
+- [FIBRA-Frente Internacional de Brasileiros contra o Golpe](https://www.facebook.com/fibrafrenteinternacional/)
+- [Frente Brasil Popular](https://www.facebook.com/FrenteBrasilPopular)
+- [Levante Popular da Juventude](https://www.facebook.com/levantepopulardajuventude/)
+- [MST - Movimento dos Trabalhadores Sem Terra](https://www.facebook.com/MovimentoSemTerra/)
+- [MTST - Movimento dos Trabalhadores Sem-Teto](https://www.facebook.com/mtstbrasil/)
+- [POVO SEM MEDO](https://www.facebook.com/povosemmedonacional/)
+- [Sindicato dos Metalúrgicos do ABC](https://www.facebook.com/smabc/)
+- [U.S. Military Officers for 9/11 Truth](https://www.facebook.com/US-Military-Officers-for-911-Truth-159267480754006/)
+- [UNE - União Nacional dos Estudantes](https://www.facebook.com/uneoficial/)
+- [Wikileaks](https://www.facebook.com/wikileaks/)
+- [World for 9/11 Truth](https://www.facebook.com/world911truth/)
 
 ### Páginas
 
@@ -100,58 +157,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Política no Face II](https://www.facebook.com/politicanoface2/)
 - [Portal Vermelho](https://www.facebook.com/vermelhobrasil/)
 - [Seja Subversivo](https://www.facebook.com/sejasubversivo/)
-- [Socialista Morena](https://www.facebook.com/SocialistaMorena/)
-- [Stanley Burburinho](https://www.facebook.com/Stanley-Burburinho-223843157776973/)
-- [Thiago dos Reis](https://www.facebook.com/ThiagoReisOficial/)
 - [Vitórias da Revolução Cubana](https://www.facebook.com/vitoriasdarevolucaocubana/)
-
-### Jornalistas
-
-- [Bob Fernandes](https://www.facebook.com/bob.fernandes.imagine/)
-- [Florestan Fernandes Junior](https://www.facebook.com/FlorestanF)
-- [Leonardo Sakamoto](https://www.facebook.com/leonardo.sakamoto/)
-- [Luis Nassif](https://www.facebook.com/luis.nassif2/)
-- [Pepe Escobar](https://www.facebook.com/Pepe-Escobar-282737868777206/)
-- [Pepe Escobar](https://www.facebook.com/Pepebrizilan/)
-
-### Personalidades
-
-- [Ana Júlia Ribeiro](https://www.facebook.com/najuliaribeiro/)
-- [Blog do Rovai](https://www.facebook.com/BlogdoRovai/)
-- [Blog do Zé Dirceu](https://www.facebook.com/blogdozedirceu/)
-- [Cristiano Zanin](https://www.facebook.com/cristianozaninoficial/)
-- [Delegado Protógenes](https://www.facebook.com/protogenesq/)
-- [Eduardo Moreira](https://www.facebook.com/eduardomoreirabrasil/)
-- [Jeferson Monteiro](https://www.facebook.com/monteirojeferson/)
-- [Juca Kfouri](https://www.facebook.com/BlogdoJucaKfouri/)
-- [Julia Martin](https://www.facebook.com/eujuliamartin/)
-- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo)
-- [Leonardo Stoppa](https://www.facebook.com/stoppaleonardo/)
-- [Leonel Radde](https://www.facebook.com/leonelraddeoficial/)
-- [Lucas Gomes Arcanjo](https://www.facebook.com/lucas.gomesarcanjo01/)
-- [Michael Moore](https://www.facebook.com/mmflint/)
-- [Pablo Villaça](https://www.facebook.com/pablovillaca01/)
-- [Patrícia Lélis](https://www.facebook.com/patricialelisoficial/)
-- [Zé de Abreu](https://www.facebook.com/zedeabreu5.1/)
-
-### Grupos e Ativistas
-
-- [9/11 An Inside Job.](https://www.facebook.com/911-An-Inside-Job-464079246963192/)
-- [ANF - Agência de Notícias das Favelas](https://www.facebook.com/agenciadenoticiasdasfavelas/)
-- [Architects & Engineers for 9/11 Truth](https://www.facebook.com/ae911truth/)
-- [CTB - Central dos Trabalhadores e Trabalhadoras do Brasil](https://www.facebook.com/portalctb/)
-- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
-- [FIBRA-Frente Internacional de Brasileiros contra o Golpe](https://www.facebook.com/fibrafrenteinternacional/)
-- [Frente Brasil Popular](https://www.facebook.com/FrenteBrasilPopular)
-- [Levante Popular da Juventude](https://www.facebook.com/levantepopulardajuventude/)
-- [MST - Movimento dos Trabalhadores Sem Terra](https://www.facebook.com/MovimentoSemTerra/)
-- [MTST - Movimento dos Trabalhadores Sem-Teto](https://www.facebook.com/mtstbrasil/)
-- [POVO SEM MEDO](https://www.facebook.com/povosemmedonacional/)
-- [Sindicato dos Metalúrgicos do ABC](https://www.facebook.com/smabc/)
-- [U.S. Military Officers for 9/11 Truth](https://www.facebook.com/US-Military-Officers-for-911-Truth-159267480754006/)
-- [UNE - União Nacional dos Estudantes](https://www.facebook.com/uneoficial/)
-- [Wikileaks](https://www.facebook.com/wikileaks/)
-- [World for 9/11 Truth](https://www.facebook.com/world911truth/)
 
 ### Órgãos e Instituições
 
