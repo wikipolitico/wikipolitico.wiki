@@ -180,6 +180,7 @@ Categorias:
   - [Sílvio Santos](#sílvio-santos)
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
+    - [Agressões e mentiras](#agressões-e-mentiras)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
   - [William Waack](#william-waack)
@@ -2000,21 +2001,13 @@ Categorias:
 
 - [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
-- [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
-
-- [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
-
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/)
 
 - [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
 
 - [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/)
 
-- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
-
 - [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
-
-- [Ciro manda petistas para a PQP](https://twitter.com/lucasrohan/status/1267922750980718593)
 
 - [Ciro Gomes já elogiou ‘retidão e decência’ de Temer](https://politica.estadao.com.br/blogs/coluna-do-estadao/ciro-gomes-ja-elogiou-retidao-e-decencia-de-temer/)
 
@@ -2035,6 +2028,24 @@ Categorias:
 - [Folha de S.Paulo - Ciro diz que PFL vai influenciar programa - 11/07/2002](https://www1.folha.uol.com.br/fsp/brasil/fc1107200220.htm)
 
 - [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
+
+#### Agressões e mentiras
+
+- [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
+
+- [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
+
+- [Ciro manda petistas para a PQP](https://twitter.com/lucasrohan/status/1267922750980718593)
+
+- [Ciro bate boca com Maria do Rosário e diz: "Unidade é o cacete"](https://blogs.ne10.uol.com.br/jamildo/2019/05/28/ciro-bate-boca-com-maria-do-rosario-eu-nao-falei-mal-do-lula-porra/)
+
+- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
+
+- [Ciro Gomes age como um canalha ao atacar 247, DCM e o os jornalistas Paulo Moreira Leite e Kiko Nogueira | Revista Fórum](https://revistaforum.com.br/blogs/blogdorovai/ciro-gomes-age-como-um-canalha-ao-atacar-247-dcm-e-o-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira/)
+
+- [Ciro erra ao atacar o PT | O Cafezinho](https://www.ocafezinho.com/2020/05/11/ciro-erra-ao-atacar-o-pt/)
+
+- [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
 ### Gabriel Monteiro
 
