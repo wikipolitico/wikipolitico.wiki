@@ -6,6 +6,7 @@ Mídias e fontes de notícias do campo progressista.
 
 - [China Daily](https://www.facebook.com/chinadaily/) (China)
 - [CNNBrasil](https://www.facebook.com/cnnbrasil/) (EUA)
+- [EL PAÍS Brasil](https://www.facebook.com/elpaisbrasil/) (Espanha)
 - [Sputnik Brasil](https://www.facebook.com/OfficialSputnikBrasil/) (Rússia)
 - [The Intercept Brasil](https://www.facebook.com/TheInterceptBr/) (EUA)
 
@@ -91,8 +92,10 @@ Mídias e fontes de notícias do campo progressista.
 - [Al Jazeera World](https://www.facebook.com/AlJazeeraWorld/) (Catar)
 - [Asia Times](https://www.facebook.com/asiatimesonline/) (Tailândia)
 - [CounterPunch](https://www.facebook.com/CounterPunchOrg/) (EUA)
+- [Global Times](https://www.facebook.com/globaltimesnews) (China)
 - [RT (Russia Today)](https://www.facebook.com/RTnews/) (Rússia)
 - [RT America](https://www.facebook.com/RTAmerica/) (Rússia)
+- [teleSUR](https://www.facebook.com/teleSUR) (Venezuela)
 - [The Real News Network](https://www.facebook.com/therealnews/) (EUA)
 
 ## YouTube
@@ -144,6 +147,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Revista Fórum](https://www.youtube.com/user/forumrevista)
 - [Socialista Morena](https://www.youtube.com/channel/UCHoycA3QmszMDepgdCFId7Q)
 - [Sputnik Brasil](https://www.youtube.com/channel/UCiPQn6u6dwDQ03kTDf1QjXw)
+- [teleSUR tv](https://www.youtube.com/user/telesurtv)
 - [Tese Onze](https://www.youtube.com/channel/UC0fGGprihDIlQ3ykWvcb9hg)
 - [The Intercept Brasil](https://www.youtube.com/channel/UCNqzAD9EiECreuH6LA8IYeA)
 - [TheWikiLeaksChannel](https://www.youtube.com/channel/UCcg9c3gXb_rwyqzeCaLuHDA)
