@@ -272,6 +272,8 @@ Categorias:
 
 ## Petrobrás
 
+- [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
+
 ### Mentiras
 
 - [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
@@ -542,7 +544,7 @@ Categorias:
 
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
-- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
+- [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
 #### Alberto Youssef
 
@@ -1264,6 +1266,8 @@ Categorias:
 
 - [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas – Falandoverdades](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
 
+- [Faqueiro de ouro roubado por Lula foi achado em cofre?](https://www.e-farsas.com/faqueiro-de-ouro-roubado-por-lula-foi-encontrado-em-cofre.html)
+
 ##### Delatores e testemunhas inocentam Lula
 
 - [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
@@ -1283,6 +1287,10 @@ Categorias:
 - [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
 
 - [Youssef e Paulo Roberto Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
+
+- [PAULO ROBERTO INOCENTA LULA - YouTube](https://www.youtube.com/watch?v=mZ9ubwlq7uo)
+
+- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
 
 ##### Defendendo Chico Mendes
 
