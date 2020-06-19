@@ -91,13 +91,14 @@ Categorias:
       - [Verdades](#verdades)
       - [Secretário Geral da ONU](#secretário-geral-da-onu)
       - [Honoris Causa](#honoris-causa)
+      - [Prêmios e presentes](#prêmios-e-presentes)
+      - [Homenagens](#homenagens)
       - [Libertação de prisioneira política no Irã](#libertação-de-prisioneira-política-no-irã)
       - [Estátua na casa branca](#estátua-na-casa-branca)
       - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
       - [Reaproximação EUA e Cuba](#reaproximação-eua-e-cuba)
       - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
-      - [Homenagens](#homenagens)
-      - [Testemunhas de acusação inocentam Lula](#testemunhas-de-acusação-inocentam-lula)
+      - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
       - [Defendendo Chico Mendes](#defendendo-chico-mendes)
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
@@ -597,6 +598,7 @@ Categorias:
 
 - [A crise infindável como instrumento de poder: uma conversa com Giorgio Agamben – Blog da Boitempo](https://blogdaboitempo.com.br/2013/07/17/a-crise-infindavel-como-instrumento-de-poder-uma-conversa-com-giorgio-agamben/)
 
+- [A filósofa Viviane Mosé dá uma aula sobre o método da Grande Mídia em traçar um cenário isolado do Brasil na crise econômica mundial. Análise que merece aplausos pela didática em apontar com clareza a narrativa do "quanto pior, melhor" de nossa imprensa. Imperdível.](https://www.facebook.com/sigajandira2/videos/1025796870788308/)
 
 - [FABRICANDO CRISES](https://www.facebook.com/stoppaleonardo/videos/1328138817213725/)
 
@@ -786,7 +788,7 @@ Categorias:
 
 #### Yoani Sánchez (Dissidente, blogueira cubana)
 
-- [Xeque-mate que a Yoani Sánchez tomou na TV Cultura](https://www.facebook.com/CentroDoSocialismo/videos/646918445428674/)
+- [Veja o Xeque-mate que a Yoani Sánchez tomou na TV Cultura O que faz um cubano quando tem cancer nos EUA? E como é uma repressão que não reprime?](https://www.facebook.com/CentroDoSocialismo/videos/646918445428674/)
 
 - [A turnê mundial de Yoani Sánchez](http://operamundi.uol.com.br/conteudo/opiniao/27232/a+turne+mundial+de+yoani+sanchez.shtml)
 
@@ -1157,11 +1159,32 @@ Categorias:
 
 ##### Honoris Causa
 
-- [Relação completa de prêmios recebidos por Lula após deixar a Presidência | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/07/06/osantipira-relacao-completa-de-premios-recebidos-por-lula-apos-deixar-a-presidencia/)
-
 - [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
 - [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
+
+##### Prêmios e presentes
+
+- [Relação completa de prêmios recebidos por Lula após deixar a Presidência | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/07/06/osantipira-relacao-completa-de-premios-recebidos-por-lula-apos-deixar-a-presidencia/)
+
+- [Acervo de Lula tem mais de 400 mil itens](https://www.institutolula.org/conheca-os-itens-do-acervo-de-lula-requisitados-pelo-tcu)
+
+- [Acervo presidencial do Ex-presidente Luiz Inácio Lula da Silva – Museológico](https://conteudo.imguol.com.br/blogs/52/files/2016/11/inventario-Lula-p1.pdf)
+
+- ["Eu fui o presidente que mais ganhou presentes", diz Lula sobre acervo](https://guiame.com.br/gospel/noticias/eu-fui-o-presidente-que-mais-ganhou-presentes-diz-lula-sobre-acervo.html)
+
+##### Homenagens
+
+- [Video de brasileiros e estrangeiros em defesa do legado de Lula](https://www.facebook.com/erica.caminha/posts/10211638059212025)
+
+- [DAVOS PREMIA LULA COMO ESTADISTA GLOBAL - YouTube](https://www.youtube.com/watch?v=-_98FJGARRY&feature=push-u-sub&attr_tag=iRD-YkFAVIY-6)
+
+
+- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
+
+- [Entenda a absurda perseguição política contra Lula](https://www.facebook.com/Lula/videos/1085440814858251/)
+
+- [O que a CIA dizia sobre Lula na década de 1980 — CartaCapital](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
 
 ##### Libertação de prisioneira política no Irã
 
@@ -1241,20 +1264,7 @@ Categorias:
 
 - [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas – Falandoverdades](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
 
-##### Homenagens
-
-- [Video de brasileiros e estrangeiros em defesa do legado de Lula](https://www.facebook.com/erica.caminha/posts/10211638059212025)
-
-- [DAVOS PREMIA LULA COMO ESTADISTA GLOBAL - YouTube](https://www.youtube.com/watch?v=-_98FJGARRY&feature=push-u-sub&attr_tag=iRD-YkFAVIY-6)
-
-
-- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
-
-- [Entenda a absurda perseguição política contra Lula](https://www.facebook.com/Lula/videos/1085440814858251/)
-
-- [O que a CIA dizia sobre Lula na década de 1980 — CartaCapital](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
-
-##### Testemunhas de acusação inocentam Lula
+##### Delatores e testemunhas inocentam Lula
 
 - [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
 
@@ -1271,6 +1281,8 @@ Categorias:
 - [Diretores da Petrobrás inocentando Lula](https://www.youtube.com/watch?v=dC1ziPrRI8w&feature=push-u-sub&attr_tag=E5a2zSA0QGI-6)
 
 - [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
+
+- [Youssef e Paulo Roberto Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
 
 ##### Defendendo Chico Mendes
 
@@ -1376,6 +1388,8 @@ Categorias:
 #### José Dirceu
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim? | Luíz Müller Blog](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
+
+- [Moro e PF “prendem o preso” mas não acham o dinheiro?](http://www.tijolaco.net/blog/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro/)
 
 - [10 motivos pra Globo odiar JD](https://www.facebook.com/permalink.php?story_fbid=471996619628291&id=223843157776973)
 
@@ -1650,7 +1664,11 @@ Categorias:
 
 ### Alberto Youssef
 
-- [Esquerda Valente: Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
+- [Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
+
+- [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
+
+- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmullerpt.wordpress.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
 
 ### Bolsonaro
 

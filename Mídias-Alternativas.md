@@ -3,8 +3,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Facebook](#facebook)
   - [Mídias internacionais](#mídias-internacionais)
   - [Jornais e Revistas](#jornais-e-revistas)
-  - [Jornalistas](#jornalistas)
-  - [Cientistas Políticos](#cientistas-políticos)
+  - [Jornalistas e Cientistas Políticos](#jornalistas-e-cientistas-políticos)
   - [Personalidades](#personalidades)
   - [Grupos e Ativistas](#grupos-e-ativistas)
   - [Páginas](#páginas)
@@ -41,18 +40,15 @@ Mídias e fontes de notícias do campo progressista.
 - [Revista Galileu](https://www.facebook.com/revistagalileu/)
 - [Tijolaço](https://www.facebook.com/tijolacooficial/)
 
-### Jornalistas
+### Jornalistas e Cientistas Políticos
 
 - [Bob Fernandes](https://www.facebook.com/bob.fernandes.imagine/)
 - [Florestan Fernandes Junior](https://www.facebook.com/FlorestanF)
 - [Leonardo Sakamoto](https://www.facebook.com/leonardo.sakamoto/)
 - [Luis Nassif](https://www.facebook.com/luis.nassif2/)
+- [Malu Aires](https://www.facebook.com/maluaires)
 - [Pepe Escobar](https://www.facebook.com/Pepe-Escobar-282737868777206/)
 - [Pepe Escobar](https://www.facebook.com/Pepebrizilan/)
-
-### Cientistas Políticos
-
-- [Malu Aires](https://www.facebook.com/maluaires)
 - [Silvio Hisashi](https://www.facebook.com/silviohisashi)
 - [Socialista Morena](https://www.facebook.com/SocialistaMorena/)
 - [Stanley Burburinho](https://www.facebook.com/Stanley-Burburinho-223843157776973/)
