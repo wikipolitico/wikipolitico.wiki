@@ -15,30 +15,35 @@ Mídias e fontes de notícias do campo progressista.
 
 ### Mídias internacionais
 
-- [CNN Brasil](https://www.facebook.com/cnnbrasil/) (EUA)
 - [EL PAÍS Brasil](https://www.facebook.com/elpaisbrasil/) (Espanha)
 - [Sputnik Brasil](https://www.facebook.com/OfficialSputnikBrasil/) (Rússia)
 - [The Intercept Brasil](https://www.facebook.com/TheInterceptBr/) (EUA)
 
 ### Jornais e Revistas
 
+- [Barão de Itararé](https://www.facebook.com/baraomidia)
 - [Brasil 247](https://www.facebook.com/Brasil247/)
+- [Brasil de Fato](https://www.facebook.com/brasildefato)
+- [Carta Capital](https://www.facebook.com/CartaCapital)
 - [Carta Maior](https://www.facebook.com/facecartamaior/)
-- [CartaCapital](https://www.facebook.com/CartaCapital)
 - [Conexão Jornalismo](https://www.facebook.com/conexaojornalismo/)
+- [Conversa Afiada](https://www.facebook.com/Conversa.Afiada.Oficial)
 - [Diário do Centro do Mundo](https://www.facebook.com/diariodocentrodomundo/)
 - [Jornal A Pátria](https://www.facebook.com/JornalAPatria/)
 - [Jornal GGN](https://www.facebook.com/JornalGGN/)
 - [Jornalistas Livres](https://www.facebook.com/jornalistaslivres/)
 - [Nexo](https://www.facebook.com/nexojornal/)
 - [Nocaute - Blog do Fernando Morais](https://www.facebook.com/nocautefernandomorais/)
+- [O Cafezinho](https://www.facebook.com/OCafezinho)
 - [Opera Mundi](https://www.facebook.com/operamundi.br/)
 - [Outras Palavras](https://www.facebook.com/outraspalavras/)
 - [Pragmatismo Político](https://www.facebook.com/PragmatismoPolitico/)
 - [Rede TVT](https://www.facebook.com/redetvt)
+- [Revista Caros Amigos](https://www.facebook.com/revistacarosamigos/)
 - [Revista Fórum](https://www.facebook.com/forumrevista)
 - [Revista Galileu](https://www.facebook.com/revistagalileu/)
 - [Tijolaço](https://www.facebook.com/tijolacooficial/)
+- [Viomundo](https://www.facebook.com/urbanoazenha)
 
 ### Jornalistas e Cientistas Políticos
 
@@ -113,7 +118,6 @@ Mídias e fontes de notícias do campo progressista.
 - [Capitalistas sem Capital](https://www.facebook.com/capitalistasemcapital/)
 - [Cômicas Políticas](https://www.facebook.com/comicaspoliticas/)
 - [Contexto Livre](https://www.facebook.com/contextolivre/)
-- [Conversa Afiada](https://www.facebook.com/Conversa.Afiada.Oficial)
 - [Dead Consense](https://www.facebook.com/deadconsense/)
 - [Debate](https://www.facebook.com/ESQUERDA.ESQUERDA.COM.BR/)
 - [Democracy for Brasil - UK](https://www.facebook.com/DemocracyforBrasilUK/)
