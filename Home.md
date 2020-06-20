@@ -184,6 +184,7 @@ Categorias:
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
+    - [Disputa eleitoral com Eunício Oliveira](#disputa-eleitoral-com-eunício-oliveira)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
   - [William Waack](#william-waack)
@@ -2107,6 +2108,8 @@ Categorias:
 
 - [Ciro bate boca com Maria do Rosário e diz: "Unidade é o cacete"](https://blogs.ne10.uol.com.br/jamildo/2019/05/28/ciro-bate-boca-com-maria-do-rosario-eu-nao-falei-mal-do-lula-porra/)
 
+- [Categoria de servidores da Uece promete processar Ciro Gomes por agressão a professor. Ciro agride professor de Biologia da Uece com soco no estômago.](https://tribunadoceara.com.br/noticias/politica/categoria-de-servidores-da-uece-promete-processar-ciro-gomes-por-agressao-a-professor/)
+
 - [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
 
 - [Ciro Gomes age como um canalha ao atacar 247, DCM e o os jornalistas Paulo Moreira Leite e Kiko Nogueira | Revista Fórum](https://revistaforum.com.br/blogs/blogdorovai/ciro-gomes-age-como-um-canalha-ao-atacar-247-dcm-e-o-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira/)
@@ -2114,6 +2117,10 @@ Categorias:
 - [Ciro erra ao atacar o PT | O Cafezinho](https://www.ocafezinho.com/2020/05/11/ciro-erra-ao-atacar-o-pt/)
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
+
+#### Disputa eleitoral com Eunício Oliveira
+
+- [Ricardo Noblat: Eunício Oliveira derrota Ciro no Ceará - Fundação Astrojildo Pereira](http://www.fundacaoastrojildo.com.br/2015/2018/08/09/ricardo-noblat-eunicio-oliveira-derrota-ciro-no-ceara/)
 
 ### Gabriel Monteiro
 
