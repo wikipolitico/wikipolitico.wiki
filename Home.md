@@ -117,6 +117,9 @@ Categorias:
     - [Delúbio Soares](#delúbio-soares)
     - [João Vaccari Neto](#joão-vaccari-neto)
     - [Eleições 2018](#eleições-2018)
+      - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
+      - [Interferência da PF](#interferência-da-pf)
+      - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
     - [CF/88](#cf88)
   - [PSOL](#psol)
   - [PSDB](#psdb)
@@ -185,6 +188,7 @@ Categorias:
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
     - [Disputa eleitoral com Eunício Oliveira](#disputa-eleitoral-com-eunício-oliveira)
+    - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
   - [William Waack](#william-waack)
@@ -1499,6 +1503,22 @@ Categorias:
 
 - [Cresce 4 vezes número de filiações ao PT após condenação de Lula - GGN](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
 
+##### Quem apoiou Bolsonaro
+
+- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
+
+- [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
+
+##### Interferência da PF
+
+- [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
+
+##### Sérgio Moro / Lava Jato
+
+- [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
+
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
 #### CF/88
 
 - [PT assinou ou não a Constituição de 1988? - YouTube](https://www.youtube.com/watch?v=iWa-IuIFBY4)
@@ -2121,6 +2141,18 @@ Categorias:
 #### Disputa eleitoral com Eunício Oliveira
 
 - [Ricardo Noblat: Eunício Oliveira derrota Ciro no Ceará - Fundação Astrojildo Pereira](http://www.fundacaoastrojildo.com.br/2015/2018/08/09/ricardo-noblat-eunicio-oliveira-derrota-ciro-no-ceara/)
+
+#### Acusações contra Haddad
+
+1. Ciro diz que "Haddad mentiu sobre o PDT ser contra o impeachment":
+
+- [Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
+
+- [Bolsonaro é despreparado, mas sou contra impeachment, diz Cid Gomes - 15/06/2020](https://noticias.uol.com.br/videos/2020/06/15/bolsonaro-e-despreparado-mas-sou-contra-impeachment-diz-cid-gomes.htm)
+
+- [Fernando Haddad no Twitter: "Tomar a palavra de Cid Gomes - contra o impeachment de Bolsonaro - pela do PDT talvez tenha sido um erro, justificável pelo lugar proeminente que ele ocupa na vida política nacional, mas cabia ao PDT esclarecer antes de ofender aqueles que estão na trincheira democrática."](https://twitter.com/Haddad_Fernando/status/1273323161443078145)
+
+- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
 
 ### Gabriel Monteiro
 
