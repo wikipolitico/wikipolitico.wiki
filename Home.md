@@ -1093,6 +1093,12 @@ Categorias:
 
 - [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
 
+- [Após acusar Lula, sem provas, Palocci vai para casa com R$ 45 milhões](https://pt.org.br/apos-acusar-lula-sem-provas-palocci-vai-para-casa-com-r-45-milhoes/)
+
+- [Palocci esquece a Globo e acusa Lula sem provas - YouTube](https://www.youtube.com/watch?v=n2BQGJ3V-68)
+
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
 #### Combate à corrupção do PT
 
 - [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
