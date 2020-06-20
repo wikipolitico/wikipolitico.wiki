@@ -70,6 +70,7 @@ Mídias e fontes de notícias do campo progressista.
 
 - [Acervos históricos](https://www.facebook.com/acervoshistoricos/)
 - [Arquivo Nacional](https://www.facebook.com/arquivonacionalbrasil/)
+- [Buenas Ideias](https://www.facebook.com/buenasideias)
 - [História da Ditadura](https://www.facebook.com/historiadaditadurabr/)
 - [Memórias Reveladas](https://www.facebook.com/memoriasreveladasarquivonacional)
 
@@ -224,6 +225,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Blog da Cidadania](https://www.youtube.com/channel/UCJU__wIT-5N-2fcSvZytRRg)
 - [Bob Fernandes](https://www.youtube.com/channel/UCfpLDZ2PrbFnNrIzRHiU8ZQ)
 - [Botando Pilha](https://www.youtube.com/channel/UCJM5iC1trLO_mKsqMHP83Mw)
+- [Buenas Ideias](https://www.youtube.com/channel/UCQRPDZMSwXFEDS67uc7kIdg)
 - [Canal da Resistência](https://www.youtube.com/channel/UC9dBF5Mxf5pMAc7fXdEi8AQ)
 - [Canal Púrpura](https://www.youtube.com/channel/UCNqfUt1KeEiNd2ULYBQHCow)
 - [Canal Questionamentos](https://www.youtube.com/channel/UCPpI8Gywtuv2RDj61tTDWvg)
