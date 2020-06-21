@@ -64,6 +64,14 @@ Categorias:
     - [Invasões](#invasões)
     - [Desigualdade Social](#desigualdade-social)
   - [Teorias Conspiratórias](#teorias-conspiratórias)
+    - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
+      - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
+      - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio---26032016)
+      - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
+      - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
+      - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
+      - [Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020](#adriano-magalhães-da-nóbrega-miliciano-ligado-a-família-bolsonaro---09022020)
+      - [Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020](#gustavo-bebianno-advogado-do-bolsonaro-fialiado-ao-psl---14032020)
 - [Mídia](#mídia)
   - [Verba publicitária](#verba-publicitária)
   - [Rede Globo](#rede-globo)
@@ -967,6 +975,44 @@ Categorias:
 - [MAÇONARIA - ILLUMINATI e Outras ORDENS SECRETAS - YouTube](https://www.youtube.com/watch?v=2Eq3OZl3tx0&feature=push-u-sub&attr_tag=IrVoiPVwpRQ-6)
 
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
+
+#### Mortes suspeitas no Brasil
+
+##### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
+
+Outras mortes relacionadas:
+
+- Paulo Cesar de Barros Morato (dono do avião que caiu)
+  - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
+
+##### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio) - 26/03/2016
+
+##### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
+
+- [Internet aposta em teoria da conspiração na morte de Teori Zavascki](https://canaltech.com.br/internet/internet-aposta-em-teoria-da-conspiracao-na-morte-de-teori-zavascki-87638/)
+
+Outras mortes relacionadas:
+
+- Elias Escobar (delegado da PF que investigava a morte de Teori Zavaski) e Federal Adriano Antônio Soares (outro delegado da PF) - 02/06/2017
+  - [Delegado que investigava acidente com Teori Zavaski é morto em casa noturna - YouTube](https://www.youtube.com/watch?v=AJ3CkJ9eIfA)
+  - [Aqui vai morrer tudo mundo", teria dito o delegado da Polícia Federal Adriano Antônio Soares, morto com o colega de profissão Escobar, no confronto armado com o dono do cachorro-quente"](https://ndmais.com.br/noticias/testemunha-diz-que-um-dos-delegados-federais-fez-ameaca-vai-morrer-todo-mundo/)
+  - [Justiça arquiva ação sobre morte de delegados da PF - Ghizzo Neto considerou que o caso se trata de legítima defesa, sob a alegação de que Nilton repeliu as agressões contra ele e usou de "moderação" para tanto, já que de sua arma foram efetuados "apenas" dois disparos](https://www.nsctotal.com.br/noticias/justica-arquiva-acao-sobre-morte-de-delegados-da-pf-em-florianopolis)
+
+##### Ricardo Boechat (jornalista) - 11/02/2019
+
+##### Paulo Henrique Amorim (jornalista) - 10/07/2019
+
+- [A morte de Paulo Henrique Amorim não é obra do acaso - Paulo Henrique Amorim era o jornalista mais processado deste período digital. A ampla maioria das ações era movida por criminosos que não aceitavam ouvir o que ele falava. PHA estava sendo perseguido de maneira violenta](https://www.pragmatismopolitico.com.br/2019/07/a-morte-de-paulo-henrique-amorim-nao-e-obra-do-acaso.html)
+
+- [Antes de morrer, Paulo Henrique Amorim denunciou compra de deputados](https://www.esmaelmorais.com.br/2019/07/antes-de-morrer-paulo-henrique-amorim-denunciou-compra-de-deputados-na-reforma-da-previdencia/)
+
+##### Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020
+
+- [Sniper, caçador e silencioso: o ex-Bope que comandava o Escritório do Crime](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2019/04/29/capitao-adriano-milicia-ex-bope-escritorio-do-crime-rio-de-janeiro-rj.htm)
+
+- [O que se sabe — e o que falta saber — sobre o caso de Adriano da Nóbrega, miliciano do Rio morto na Bahia](https://www.bbc.com/portuguese/brasil-51438768)
+
+##### Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020
 
 ## Mídia
 
