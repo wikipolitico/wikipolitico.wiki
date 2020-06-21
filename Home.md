@@ -2145,25 +2145,39 @@ Categorias:
 
 #### Disputa eleitoral com Eunício Oliveira (2018)
 
-- [Ricardo Noblat: Eunício Oliveira derrota Ciro no Ceará - Fundação Astrojildo Pereira](http://www.fundacaoastrojildo.com.br/2015/2018/08/09/ricardo-noblat-eunicio-oliveira-derrota-ciro-no-ceara/)
-
 - [Ciro Gomes: "Haddad e o PT estavam contra mim com Eunício no Ceará e com Renan em Alagoas" - YouTube](https://www.youtube.com/watch?v=ycNqD5X7naU&t=1m10s)
+
+- [Haddad responde a pergunta do Ciro sobre Eunício no debate presidencial](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h53m23s)
 
 - [Camilo, Ciro, Cid e Eunício lideram intenções de voto no Ceará na primeira pesquisa Ibope](https://tribunadoceara.com.br/noticias/eleicoes-2018/camilo-ciro-cid-e-eunicio-lideram-intencoes-de-voto-no-ceara-na-primeira-pesquisa-ibope/)
 
-- [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará | G1](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
+- [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
 
 #### Acusações contra Haddad
 
-1. Ciro diz que "Haddad mentiu sobre o PDT ser contra o impeachment":
+1. "Equipe do Ciro" acusa Haddad de mentir sobre apoio do PDT ao Camilo Santana (PT) no Ceará
 
-- [Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
+- [ACUSAÇÃO: "Haddad MENTE sobre a suposta união do Ciro com o Eunicio e nosso candidato é contundente na resposta!"](https://www.facebook.com/watch/?v=307016983430307)
 
-- [Bolsonaro é despreparado, mas sou contra impeachment, diz Cid Gomes - 15/06/2020](https://noticias.uol.com.br/videos/2020/06/15/bolsonaro-e-despreparado-mas-sou-contra-impeachment-diz-cid-gomes.htm)
+- [FATO: PDT apoia Camilo Santana do PT no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/09/28/veja-quem-os-candidatos-ao-governo-do-ceara-apoiam-para-a-presidencia.ghtml)
+
+- [Haddad fala sobre apoio do PT ao Camilo Santana (PT) para governador no Ceará.](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h46m47s)
+
+- [Apesar do Haddad se referir a govenadores, Ciro acusa Haddad de fazer "acerto" com Eunício (candidato à senador).](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h50m51s)
+
+- [Haddad explica que visitou o presidente do congresso (Eunício) e nega qualquer apoio na sua candidatura ao senado.](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h53m23s)
+
+2. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment":
+
+- [ACUSAÇÃO: Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
+
+- [FATO: Bolsonaro é despreparado, mas sou contra impeachment, diz Cid Gomes - 15/06/2020](https://noticias.uol.com.br/videos/2020/06/15/bolsonaro-e-despreparado-mas-sou-contra-impeachment-diz-cid-gomes.htm)
 
 - [Fernando Haddad no Twitter: "Tomar a palavra de Cid Gomes - contra o impeachment de Bolsonaro - pela do PDT talvez tenha sido um erro, justificável pelo lugar proeminente que ele ocupa na vida política nacional, mas cabia ao PDT esclarecer antes de ofender aqueles que estão na trincheira democrática."](https://twitter.com/Haddad_Fernando/status/1273323161443078145)
 
 - [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
+
+- [7 candidatos a governador não seguem decisão dos partidos sobre apoio na disputa presidencial no 2º turno | Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/12/7-candidatos-a-governador-nao-seguem-decisao-dos-partidos-sobre-apoio-na-disputa-presidencial-no-2o-turno.ghtml)
 
 ### Gabriel Monteiro
 
