@@ -189,6 +189,7 @@ Categorias:
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
     - [Disputa eleitoral com Eunício Oliveira (2018)](#disputa-eleitoral-com-eunício-oliveira-2018)
+    - [Lava Jato tenta prender Renan Calheiros](#lava-jato-tenta-prender-renan-calheiros)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
@@ -2152,6 +2153,16 @@ Categorias:
 - [Camilo, Ciro, Cid e Eunício lideram intenções de voto no Ceará na primeira pesquisa Ibope](https://tribunadoceara.com.br/noticias/eleicoes-2018/camilo-ciro-cid-e-eunicio-lideram-intencoes-de-voto-no-ceara-na-primeira-pesquisa-ibope/)
 
 - [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
+
+#### Lava Jato tenta prender Renan Calheiros
+
+- [Machado fala em "botar o Michel" e Jucá responde: "Só o Renan que está contra essa porra".](https://vesteesquerda.com.br/produto/um-grande-acordo-nacional-com-supremo-com-tudo)
+
+- [Teori Zavascki nega a prisão de Renan, Jucá e Sarney](https://noticias.band.uol.com.br/brasilurgente/videos/15896264/teori-zavascki-nega-a-prisao-de-renan-juca-e-sarney)
+
+- [Lava Jato perdeu 'limite do ridículo' com pedidos de prisões, diz Renan - notícias em Operação lava jato](http://g1.globo.com/politica/operacao-lava-jato/noticia/2016/06/lava-jato-perdeu-limite-do-ridiculo-com-pedidos-de-prisoes-diz-renan.html)
+
+- [Renan reage à ação da PF contra Polícia Legislativa e recorre ao STF](http://g1.globo.com/bom-dia-brasil/noticia/2016/10/renan-reage-acao-da-pf-contra-policia-legislativa-e-recorre-ao-stf.html)
 
 #### Acusações contra Haddad
 
