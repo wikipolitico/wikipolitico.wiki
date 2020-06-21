@@ -188,8 +188,8 @@ Categorias:
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
-    - [Disputa eleitoral com Eunício Oliveira (2018)](#disputa-eleitoral-com-eunício-oliveira-2018)
-    - [Lava Jato tenta prender Renan Calheiros](#lava-jato-tenta-prender-renan-calheiros)
+    - [Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018](#motivo-da-acusação-sobre-eunício-oliveira-seria-sua-disputa-eleitoral-no-ceará-em-2018)
+    - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
@@ -2144,7 +2144,7 @@ Categorias:
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
-#### Disputa eleitoral com Eunício Oliveira (2018)
+#### Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018
 
 - [Ciro Gomes: "Haddad e o PT estavam contra mim com Eunício no Ceará e com Renan em Alagoas" - YouTube](https://www.youtube.com/watch?v=ycNqD5X7naU&t=1m10s)
 
@@ -2154,7 +2154,7 @@ Categorias:
 
 - [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
 
-#### Lava Jato tenta prender Renan Calheiros
+#### Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender
 
 - [Machado fala em "botar o Michel" e Jucá responde: "Só o Renan que está contra essa porra".](https://vesteesquerda.com.br/produto/um-grande-acordo-nacional-com-supremo-com-tudo)
 
@@ -2163,6 +2163,8 @@ Categorias:
 - [Lava Jato perdeu 'limite do ridículo' com pedidos de prisões, diz Renan - notícias em Operação lava jato](http://g1.globo.com/politica/operacao-lava-jato/noticia/2016/06/lava-jato-perdeu-limite-do-ridiculo-com-pedidos-de-prisoes-diz-renan.html)
 
 - [Renan reage à ação da PF contra Polícia Legislativa e recorre ao STF](http://g1.globo.com/bom-dia-brasil/noticia/2016/10/renan-reage-acao-da-pf-contra-policia-legislativa-e-recorre-ao-stf.html)
+
+- ["Os americanos não querem que divulguemos as coisas”, disse Dallagnol sobre conluio com os EUA](https://revistaforum.com.br/politica/os-americanos-nao-querem-que-divulguemos-as-coisas-disse-dallagnol-sobre-conluio-com-os-eua/) (Vaza Jato)
 
 #### Acusações contra Haddad
 
