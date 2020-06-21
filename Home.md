@@ -2174,6 +2174,8 @@ Categorias:
 
 - [FATO: PDT apoia Camilo Santana do PT no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/09/28/veja-quem-os-candidatos-ao-governo-do-ceara-apoiam-para-a-presidencia.ghtml)
 
+- [Sem citar fontes, Revista Isto É faz acusação absurda contra Lula](https://tribunadoceara.com.br/noticias/eleicoes-2018/ciro-e-haddad-protagonizam-embate-sobre-alianca-com-eunicio-oliveira-no-ceara/)
+
 - [Haddad fala sobre apoio do PT ao Camilo Santana (PT) para governador no Ceará.](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h46m47s)
 
 - [Apesar do Haddad se referir a govenadores, Ciro acusa Haddad de fazer "acerto" com Eunício (candidato à senador).](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h50m51s)
