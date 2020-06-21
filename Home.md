@@ -122,6 +122,7 @@ Categorias:
       - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
     - [CF/88](#cf88)
   - [PSOL](#psol)
+    - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
     - [Aecio Neves](#aecio-neves)
     - [Aloysio Nunes](#aloysio-nunes)
@@ -187,7 +188,7 @@ Categorias:
   - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
-    - [Disputa eleitoral com Eunício Oliveira](#disputa-eleitoral-com-eunício-oliveira)
+    - [Disputa eleitoral com Eunício Oliveira (2018)](#disputa-eleitoral-com-eunício-oliveira-2018)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Gabriel Monteiro](#gabriel-monteiro)
   - [Zumbi dos Palmares](#zumbi-dos-palmares)
@@ -1535,6 +1536,10 @@ Categorias:
 
 - [Memorial da Democracia - Dissidentes são expulsos do PT](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
 
+#### Marcelo Freixo
+
+- [Fernando Haddad entrevista Marcelo Freixo - YouTube](https://www.youtube.com/watch?v=Rcpvnyx2t0Q)
+
 ### PSDB
 
 #### Aecio Neves
@@ -2138,9 +2143,15 @@ Categorias:
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
-#### Disputa eleitoral com Eunício Oliveira
+#### Disputa eleitoral com Eunício Oliveira (2018)
 
 - [Ricardo Noblat: Eunício Oliveira derrota Ciro no Ceará - Fundação Astrojildo Pereira](http://www.fundacaoastrojildo.com.br/2015/2018/08/09/ricardo-noblat-eunicio-oliveira-derrota-ciro-no-ceara/)
+
+- [Ciro Gomes: "Haddad e o PT estavam contra mim com Eunício no Ceará e com Renan em Alagoas" - YouTube](https://www.youtube.com/watch?v=ycNqD5X7naU&t=1m10s)
+
+- [Camilo, Ciro, Cid e Eunício lideram intenções de voto no Ceará na primeira pesquisa Ibope](https://tribunadoceara.com.br/noticias/eleicoes-2018/camilo-ciro-cid-e-eunicio-lideram-intencoes-de-voto-no-ceara-na-primeira-pesquisa-ibope/)
+
+- [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará | G1](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
 
 #### Acusações contra Haddad
 
