@@ -2213,6 +2213,8 @@ Outras mortes relacionadas:
 
 - [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
 
+- [Pesquisa Datafolha: Lula, 39%; Bolsonaro, 19%; Marina, 8%; Alckmin, 6%; Ciro, 5% | Eleição em Números Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/eleicao-em-numeros/noticia/2018/08/22/pesquisa-datafolha-lula-39-bolsonaro-19-marina-8-alckmin-6-ciro-5.ghtml)
+
 #### Agressões e mentiras
 
 - [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
@@ -2275,7 +2277,7 @@ Outras mortes relacionadas:
 
 - [Haddad diz que Eunício (presidente do senado) fará o que for possível para a candidatura do Lula (que ainda era o candidato naquele momento))](https://www.youtube.com/watch?time_continue=7&v=jrWLEh0JRg0&t=7m7s)
 
-1. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment do Bolsonaro":
+2. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment do Bolsonaro":
 
 - [ACUSAÇÃO: Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
 
