@@ -146,6 +146,8 @@ Categorias:
     - [Seca em SP - 2014](#seca-em-sp---2014)
     - [Proteção da justiça](#proteção-da-justiça)
   - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
+  - [PSL](#psl)
+    - [Carla Zambelli](#carla-zambelli)
   - [PMDB](#pmdb)
     - [Michel Temer](#michel-temer)
     - [Eduardo Cunha](#eduardo-cunha)
@@ -1758,6 +1760,14 @@ Outras mortes relacionadas:
 
 - [Evolução do PIB](https://www.google.com.br/publicdata/explore?ds=d5bncppjof8f9_&met_y=ny_gdp_mktp_cd&idim=country:BRA:ARG:IND&hl=pt&dl=pt#)
 
+### PSL
+
+#### Carla Zambelli
+
+- [Zambelli inacreditável: "Filha de Dilma é dona da Havan" - YouTube](https://www.youtube.com/watch?v=wF658f-iuJ8)
+
+- [Deputada Carla Zambelli antecipou operações da PF contra governadores](https://www.metropoles.com/brasil/politica-brasil/deputada-carla-zambelli-antecipou-operacoes-da-pf-contra-governadores)
+
 ### PMDB
 
 #### Michel Temer
@@ -2223,6 +2233,8 @@ Outras mortes relacionadas:
 
 - [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
 
+- [Haddad afirma compreender decisão de Camilo em participar dos atos de campanha de Ciro](https://diariodonordeste.verdesmares.com.br/politica/haddad-afirma-compreender-decisao-de-camilo-em-participar-dos-atos-de-campanha-de-ciro-1.1993541?page=9)
+
 #### Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender
 
 - [Machado fala em "botar o Michel" e Jucá responde: "Só o Renan que está contra essa porra".](https://vesteesquerda.com.br/produto/um-grande-acordo-nacional-com-supremo-com-tudo)
@@ -2251,7 +2263,9 @@ Outras mortes relacionadas:
 
 - [Haddad explica que visitou o presidente do congresso (Eunício) e nega qualquer apoio na sua candidatura ao senado.](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h53m23s)
 
-2. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment":
+- [Haddad diz que Eunício (presidente do senado) fará o que for possível para a candidatura do Lula (que ainda era o candidato naquele momento))](https://www.youtube.com/watch?time_continue=7&v=jrWLEh0JRg0)
+
+1. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment do Bolsonaro":
 
 - [ACUSAÇÃO: Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
 
