@@ -66,7 +66,7 @@ Categorias:
   - [Teorias Conspiratórias](#teorias-conspiratórias)
     - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
       - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
-      - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio---26032016)
+      - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio-em-2014---26032016)
       - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
       - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
       - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
@@ -109,7 +109,8 @@ Categorias:
       - [Reaproximação EUA e Cuba](#reaproximação-eua-e-cuba)
       - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
       - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
-      - [Defendendo Chico Mendes](#defendendo-chico-mendes)
+      - [Discurso sobre Chico Mendes](#discurso-sobre-chico-mendes)
+      - [Prisão na Lava Jato](#prisão-na-lava-jato)
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
@@ -508,6 +509,10 @@ Categorias:
 - [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
 
 - [Liminar da ONU suspende Ficha Limpa | Jornalistas Livres](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
+
+- [Sentença contra Lula será estudada como exemplo de má justiça - Rede Brasil Atual](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/?fbclid=IwAR3UwtBMaW_dMnncVPqUBwdwiDtBLMZUHFsZbBkoe2hguMz9g-2eNUTJQDE)
+
+- [Paulo Pimenta denuncia esquema montado para julgar Lula](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
 
 ### Caso Banestado
 
@@ -985,7 +990,7 @@ Outras mortes relacionadas:
 - Paulo Cesar de Barros Morato (dono do avião que caiu)
   - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
 
-##### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio) - 26/03/2016
+##### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016
 
 ##### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
 
@@ -1385,9 +1390,25 @@ Outras mortes relacionadas:
 
 - [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
 
-##### Defendendo Chico Mendes
+##### Discurso sobre Chico Mendes
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
+
+##### Prisão na Lava Jato
+
+- [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal - Politica - Estado de Minas](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
+
+- [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão - Lula](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
+
+- [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão | Jornalistas Livres](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
+
+- [https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
+
+- [Uma vigília como nunca antes se viu na história deste país](https://www.redebrasilatual.com.br/politica/2019/04/uma-vigilia-como-nunca-antes-se-viu-na-historia-desse-pais/)
+
+- [LULA - LULA LIVRE COMITÊ INTERNACIONAL](https://comitelulalivre.org/lula/)
+
+- [Lula completa 500 dias preso negando-se a solicitar semiaberto](https://www.poder360.com.br/lava-jato/lula-completa-500-dias-preso-negando-se-a-solicitar-semiaberto/)
 
 #### Dilma Rousseff
 
