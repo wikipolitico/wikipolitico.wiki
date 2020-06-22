@@ -516,6 +516,12 @@ Categorias:
 
 - [Paulo Pimenta denuncia esquema montado para julgar Lula](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
 
+- [Processo ‘é muito constrangedor para o Brasil’, diz Geoffrey Robertson, advogado de Lula na ONU – Justificando](http://www.justificando.com/2018/01/30/processo-e-muito-constrangedor-para-o-brasil-diz-advogado-de-lula-na-onu/)
+
+- [Baltasar Garzón: “O Direito está sendo usado para fins de perseguição política no Brasil e no mundo”](https://brasil.elpais.com/brasil/2019/10/14/internacional/1571072613_615438.html)
+
+- [Chomsky: Lula é o preso político mais importante do mundo](https://www.cartamaior.com.br/?/Editoria/Antifascismo/Chomsky-Lula-e-o-preso-politico-mais-importante-do-mundo/47/43949)
+
 ### Caso Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
@@ -2263,7 +2269,7 @@ Outras mortes relacionadas:
 
 - [Haddad explica que visitou o presidente do congresso (Eunício) e nega qualquer apoio na sua candidatura ao senado.](https://www.youtube.com/watch?v=rWAwTpd7IEc&t=1h53m23s)
 
-- [Haddad diz que Eunício (presidente do senado) fará o que for possível para a candidatura do Lula (que ainda era o candidato naquele momento))](https://www.youtube.com/watch?time_continue=7&v=jrWLEh0JRg0)
+- [Haddad diz que Eunício (presidente do senado) fará o que for possível para a candidatura do Lula (que ainda era o candidato naquele momento))](https://www.youtube.com/watch?time_continue=7&v=jrWLEh0JRg0&t=7m7s)
 
 1. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment do Bolsonaro":
 
