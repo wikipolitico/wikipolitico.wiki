@@ -1223,6 +1223,8 @@ Outras mortes relacionadas:
 
 - [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo - Notícias - R7 Brasil](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
 
+- [Governos do PT deixaram legado histórico no combate à corrupção](https://pt.org.br/governos-do-pt-deixaram-legado-historico-no-combate-a-corrupcao/)
+
 #### Depoimentos/Elogios/Homenagens
 
 - [Barack Obama diz que Lula "é o cara" em reunião do G20 - HQ - YouTube](https://www.youtube.com/watch?v=7vmuSZtiG4A)
