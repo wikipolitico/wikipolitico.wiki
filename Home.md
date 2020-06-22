@@ -1410,6 +1410,8 @@ Outras mortes relacionadas:
 
 - [Lula completa 500 dias preso negando-se a solicitar semiaberto](https://www.poder360.com.br/lava-jato/lula-completa-500-dias-preso-negando-se-a-solicitar-semiaberto/)
 
+- [Lula recebe carta solidária do Papa Francisco: 'A verdade vencerá a mentira'](https://www.redebrasilatual.com.br/politica/2019/05/lula-recebe-carta-solidaria-do-papa-francisco-a-verdade-vencera-a-mentira/)
+
 #### Dilma Rousseff
 
 - [Banco de dados foi montado por recomendação do TCU, diz ministra | Agência Brasil](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
