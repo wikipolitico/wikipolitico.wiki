@@ -522,6 +522,8 @@ Categorias:
 
 - [Chomsky: Lula é o preso político mais importante do mundo](https://www.cartamaior.com.br/?/Editoria/Antifascismo/Chomsky-Lula-e-o-preso-politico-mais-importante-do-mundo/47/43949)
 
+- [Luigi Ferrajoli, jurista de reputação mundial, condena abusos da Lava Jato - YouTube](https://www.youtube.com/watch?v=vbVM1f14kVU)
+
 ### Caso Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
