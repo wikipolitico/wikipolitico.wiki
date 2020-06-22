@@ -1227,6 +1227,8 @@ Outras mortes relacionadas:
 
 - [Governos do PT deixaram legado histórico no combate à corrupção](https://pt.org.br/governos-do-pt-deixaram-legado-historico-no-combate-a-corrupcao/)
 
+- [Vídeo: “Dilma estabeleceu padrão internacional contra a corrupção”, afirma Hillary Clinton](https://limpinhoecheiroso.com/2014/10/24/video-dilma-estabeleceu-padrao-internacional-contra-a-corrupcao-afirma-hillary-clinton/)
+
 #### Depoimentos/Elogios/Homenagens
 
 - [Barack Obama diz que Lula "é o cara" em reunião do G20 - HQ - YouTube](https://www.youtube.com/watch?v=7vmuSZtiG4A)
