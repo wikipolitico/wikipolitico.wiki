@@ -193,6 +193,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Política no Face II](https://www.facebook.com/politicanoface2/)
 - [Portal Vermelho](https://www.facebook.com/vermelhobrasil/)
 - [Seja Subversivo](https://www.facebook.com/sejasubversivo/)
+- [Sleeping Giants Brasil | Facebook](https://www.facebook.com/sleepinggiantsbr/)
 - [Vitórias da Revolução Cubana](https://www.facebook.com/vitoriasdarevolucaocubana/)
 
 ### Órgãos e Instituições
