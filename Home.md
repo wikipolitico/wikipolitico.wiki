@@ -1426,6 +1426,8 @@ Outras mortes relacionadas:
 
 - [Lula recebe carta solidária do Papa Francisco: 'A verdade vencerá a mentira'](https://www.redebrasilatual.com.br/politica/2019/05/lula-recebe-carta-solidaria-do-papa-francisco-a-verdade-vencera-a-mentira/)
 
+- [Pepe Mujica se manifesta contra prisão de Lula - YouTube](https://www.youtube.com/watch?v=1Q_EwaWMY3k)
+
 #### Dilma Rousseff
 
 - [Banco de dados foi montado por recomendação do TCU, diz ministra | Agência Brasil](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
