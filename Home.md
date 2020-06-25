@@ -210,6 +210,8 @@ Categorias:
   - [Terceirização / PL 4330](#terceirização--pl-4330)
   - [Impostos / Carga tributária](#impostos--carga-tributária)
   - [Financiamento empresarial](#financiamento-empresarial)
+  - [Saneamento Básico](#saneamento-básico)
+    - [Privatização da Água](#privatização-da-água)
   - [PEC 37](#pec-37)
   - [Porte de armas / Desarmamento](#porte-de-armas--desarmamento)
   - [Reforma política](#reforma-política)
@@ -2345,6 +2347,17 @@ Outras mortes relacionadas:
 ### Financiamento empresarial
 
 - [A lista dos deputados que aprovaram a doação empresarial de campanha — CartaCapital](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
+
+### Saneamento Básico
+
+#### Privatização da Água
+- [Rastreador de Reestatização](http://www.remunicipalisation.org/)
+- [Senado aprova PL da Privatização das Águas; PT foi único partido contrário](https://revistaforum.com.br/politica/urgente-senado-aprova-pl-da-privatizacao-das-aguas-pt-foi-unico-partido-contrario/)
+- [Privatização do saneamento já se mostrou inadequada em muitos países, diz relator da ONU – ONU Brasil](https://nacoesunidas.org/privatizacao-do-saneamento-ja-se-mostrou-inadequada-em-muitos-paises-diz-relator-da-onu/amp/)
+- [Enquanto Rio privatiza, por que Paris, Berlim e outras 265 cidades reestatizaram saneamento?](https://www.bbc.com/portuguese/brasil-40379053)
+- [BNDES investe R$ 1,9 bi em saneamento básico](https://pt.org.br/bndes-investe-r-19-bi-em-saneamento-basico/)
+- [Saneamento básico chega a 16 milhões de casas | Partido dos Trabalhadores](https://pt.org.br/saneamento-basico-chega-a-16-milhoes-de-casas/)
+- [Saneamento | Partido dos Trabalhadores](https://pt.org.br/tag/saneamento/)
 
 ### PEC 37
 
