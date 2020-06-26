@@ -2253,6 +2253,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
+- [Resposta a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
+
 #### Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018
 
 - [Ciro Gomes: "Haddad e o PT estavam contra mim com Eunício no Ceará e com Renan em Alagoas" - YouTube](https://www.youtube.com/watch?v=ycNqD5X7naU&t=1m10s)
