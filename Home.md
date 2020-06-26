@@ -138,6 +138,7 @@ Categorias:
     - [Aloysio Nunes](#aloysio-nunes)
     - [Beto Richa](#beto-richa)
     - [FHC](#fhc-1)
+    - [Tarso Jereissati](#tarso-jereissati)
       - [Petrobrás](#petrobrás-1)
     - [José Serra](#josé-serra)
     - [Censura](#censura)
@@ -1212,6 +1213,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Folha de S.Paulo - Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
 
+- [Entenda a diferença entre concessão e privatização - YouTube](https://www.youtube.com/watch?v=pulFf_5FMwE)
 
 #### Combate à corrupção do PT
 
@@ -1669,6 +1671,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [PM com curso superior não aceita cumprir ordens', diz Beto Richa - 27/04/2012](https://m.folha.uol.com.br/poder/2012/04/1082377-pm-com-curso-superior-nao-aceita-cumprir-ordens-diz-beto-richa.shtml)
 
 #### FHC
+
+#### Tarso Jereissati
+
+- [Presidente do PSDB usou o cargo para tratar de atividade como investidor da Coca](https://outraspalavras.net/ojoioeotrigo/2017/10/presidente-do-psdb-usou-o-cargo-para-tratar-de-atividade-como-investidor-da-coca/)
+
+- [Tarso Jereissati adquiriu duas unidades da Coca-Cola em Alagoas](https://www.cadaminuto.com.br/noticia/205637/2013/02/05/tarso-jereissati-adquiriu-duas-unidades-da-cocacola-em-alagoas)
+
+- [Quem é o empresário milionário que fez a reforma](https://www.brasildefato.com.br/2017/06/08/quem-e-o-empresario-milionario-que-fez-a-reforma-trabalhista-passar-irretocada)
 
 ##### Petrobrás
 
@@ -2253,7 +2263,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
-- [Resposta a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
+- [Resposta de Glauber Braga a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
 
 #### Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018
 
