@@ -891,7 +891,7 @@ Categorias:
 
 ### Hitler
 
-- [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U)
+- [Hitler contra o socialismo, o comunismo e o marxismo - YouTube](https://www.youtube.com/watch?v=6XCLbw8M7vM)
 
 ### FARC
 
