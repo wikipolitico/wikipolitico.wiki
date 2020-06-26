@@ -94,6 +94,7 @@ Categorias:
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Antônio Palocci](#antônio-palocci)
+    - [Concessão x Privatização (no governo PT)](#concessão-x-privatização-no-governo-pt)
     - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
     - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
     - [Bolsa Família](#bolsa-família)
@@ -1203,6 +1204,15 @@ Outras mortes relacionadas:
 
 - [Antonio Palocci já tem ‘Italiano’ no nome em página da Wikipédia em inglês](https://www.poder360.com.br/lava-jato/antonio-palocci-ja-tem-italiano-no-nome-em-pagina-da-wikipedia-em-ingles/)
 
+#### Concessão x Privatização (no governo PT)
+
+MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
+
+"Assim como as privatizações de outros bancos estaduais, a venda do BEC estava prevista desde o governo Fernando Henrique Cardoso (1995-2002), como parte do acordo de renegociação das dívidas do Ceará."
+
+- [Folha de S.Paulo - Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
+
+
 #### Combate à corrupção do PT
 
 - [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
@@ -1783,6 +1793,8 @@ Outras mortes relacionadas:
 - [Zambelli inacreditável: "Filha de Dilma é dona da Havan" - YouTube](https://www.youtube.com/watch?v=wF658f-iuJ8)
 
 - [Deputada Carla Zambelli antecipou operações da PF contra governadores](https://www.metropoles.com/brasil/politica-brasil/deputada-carla-zambelli-antecipou-operacoes-da-pf-contra-governadores)
+
+- [OUÇA: ZAMBELLI OFERECE CARGO PARA ASSESSORA DE JOICE, EM TROCA DE DELAÇÃO](https://www.folhaf1.com.br/2020/06/ouca-zambelli-oferece-cargo-para.html)
 
 ### PMDB
 
