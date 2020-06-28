@@ -68,6 +68,7 @@ Mídias e fontes de notícias do campo progressista.
 
 ### História
 
+- [Acervo do Conhecimento Histórico](https://www.facebook.com/acervoconhecimentohistorico)
 - [Acervos históricos](https://www.facebook.com/acervoshistoricos/)
 - [Arquivo Nacional](https://www.facebook.com/arquivonacionalbrasil/)
 - [Buenas Ideias](https://www.facebook.com/buenasideias)

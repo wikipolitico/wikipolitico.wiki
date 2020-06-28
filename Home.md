@@ -893,6 +893,8 @@ Categorias:
 
 - [Hitler contra o socialismo, o comunismo e o marxismo - YouTube](https://www.youtube.com/watch?v=6XCLbw8M7vM)
 
+- [HITLER na perseguição contra comunistas, socialistas e marxistas](https://www.facebook.com/watch/?v=1366335906720170)
+
 ### FARC
 
 - [Opera Mundi - Wikileaks: Para EUA, Veja fabricou proximidade do PT com as FARC por objetivos políticos](http://operamundi.uol.com.br/conteudo/noticias/14641/wikileaks+para+eua+veja+fabricou+proximidade+do+pt+com+as+farc+por+objetivos+politicos.shtml)
@@ -1273,8 +1275,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PEC "anti-Lula"](http://www.netcina.com.br/2015/09/pec-diz-ser-desleal-lula-concorrer-em-2018-por-causa-de-seu-legado.html)
 
-- [Recebendo Honoris Causa](https://www.youtube.com/watch?v=95FhIZAYu0Y)
-
 - [Lula foi contra novas eleições quando FHC amargava crise econômica | GGN](http://jornalggn.com.br/noticia/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-economica)
 
 - [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
@@ -1290,6 +1290,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
 - [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
+
+- [CQC - Felipe Andreoli vai a Europa e entrevista Lula - 28/04/2014](https://www.youtube.com/watch?v=95FhIZAYu0Y)
 
 ##### Prêmios e presentes
 
