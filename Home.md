@@ -269,11 +269,7 @@ Categorias:
 
 - [10 DOCUMENTÁRIOS QUE VÃO EXPLODIR SEU CÉREBRO - YouTube](https://www.youtube.com/watch?v=Fod_WQuoWOM)
 
-- [Facebook](https://www.facebook.com/anarcomiguxosIV/videos/180061705664171/)
-
 - [VOCÊ ACHA QUE VIVE NUMA DEMOCRACIA?](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/)
-
-- [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
 
 ## Petrobrás
 
@@ -1144,6 +1140,8 @@ Outras mortes relacionadas:
 ### Propagação de ódio
 
 - [Justificando - Linha do Tempo](https://www.facebook.com/justificando/posts/1270334243058411)
+
+- [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
 
 ### Internacional
 
