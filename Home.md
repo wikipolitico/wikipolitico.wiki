@@ -35,11 +35,10 @@ Categorias:
   - [Previdência](#previdência)
   - [Crise de 2014](#crise-de-2014)
     - ["Apesar da crise..."](#apesar-da-crise)
-- [Ditadura Militar](#ditadura-militar)
+- [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-1)
   - [Operação Jacarta](#operação-jacarta)
   - [Caso Rio Centro](#caso-rio-centro)
-  - [Ditadura Militar de 64](#ditadura-militar-de-64)
 - [Gastos na campanha 2014](#gastos-na-campanha-2014)
 - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
 - [Internacional](#internacional)
@@ -97,6 +96,7 @@ Categorias:
     - [Concessão x Privatização (no governo PT)](#concessão-x-privatização-no-governo-pt)
     - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
     - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
+    - [Desempenho econômico](#desempenho-econômico)
     - [Bolsa Família](#bolsa-família)
     - [Lula](#lula)
       - [Verdades](#verdades)
@@ -116,6 +116,7 @@ Categorias:
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
     - [Obras de infra-estrutura](#obras-de-infra-estrutura)
+      - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
     - [Rodrigo Neves](#rodrigo-neves)
     - [Celso Daniel](#celso-daniel)
@@ -137,7 +138,7 @@ Categorias:
     - [Aecio Neves](#aecio-neves)
     - [Aloysio Nunes](#aloysio-nunes)
     - [Beto Richa](#beto-richa)
-    - [FHC](#fhc-1)
+    - [Fernando Henrique Cardoso (FHC)](#fernando-henrique-cardoso-fhc)
     - [Tarso Jereissati](#tarso-jereissati)
       - [Petrobrás](#petrobrás-1)
     - [José Serra](#josé-serra)
@@ -146,7 +147,7 @@ Categorias:
     - [Apoio aos manifestantes anti-Dilma](#apoio-aos-manifestantes-anti-dilma)
     - [Militantes PAGOS](#militantes-pagos)
     - [Seca em SP - 2014](#seca-em-sp---2014)
-    - [Proteção da justiça](#proteção-da-justiça)
+    - [Corrupção e Proteção da justiça](#corrupção-e-proteção-da-justiça)
   - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
   - [PSL](#psl)
     - [Carla Zambelli](#carla-zambelli)
@@ -230,14 +231,6 @@ Categorias:
 
 ## Outros / Não classificados
 
-- [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
-
-- [Três mini documentários para entender a ditadura - PsoL Ouvidor](http://psolouvidor.blogspot.com.br/2015/10/tres-mini-documentarios-para-entender.html)
-
-- [Sem mídia democrática não há democracia - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
-
-- [Blog EstadãoDados – Apenas 32 cidades têm IDH municipal muito baixo; em 2000 eram 2328](http://blog.estadaodados.com/apenas-32-cidades-tem-idh-municipal-muito-baixo-em-2000-eram-2328/)
-
 - [Motivo dos EUA serem contra Pasadena](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/473792866115333/?type=3&theater)
 
 - [Esquecem que não existe esquecimento depois da Internet, E nem mentira que dura mais que 24 horas](https://www.facebook.com/permalink.php?story_fbid=471975752963711&id=223843157776973)
@@ -258,25 +251,15 @@ Categorias:
 
 - ["Aliados do PT"](https://www.facebook.com/permalink.php?story_fbid=472731252888161&id=223843157776973)
 
-- [Atribuições das eferas de governo](https://www.facebook.com/permalink.php?story_fbid=473770412784245&id=223843157776973)
-
-- [Ninguém além do Brasil repetiu milagre de tirar 22 milhões da pobreza, diz Bauman - Portal Fórum](http://www.revistaforum.com.br/2015/10/18/ninguem-alem-do-brasil-repetiu-milagre-de-tirar-22-milhoes-da-pobreza-diz-bauman/)
-
 - [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
-- [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
-
 - [Como interesses estrangeiros atuam no Brasil para derrubar um governo eleito! - YouTube](https://www.youtube.com/watch?v=GrSgxsxRYjs)
-
-- [Por que parei de assistir televisão](https://blog.gustavotanaka.com.br/por-que-parei-de-assistir-televis%C3%A3o-3067f5a862f8#.ydqtf3fdf)
 
 - [Questão polêmica do ENEM sobre sexo biológico vs identidade de gênero](https://www.facebook.com/cafecomsociologia/photos/a.261398587294740.44347.257089894392276/708407632593831/?type=3&theater)
 
 - [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss | PIRATAS](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
 
 - [Aécio colunista da Folha](http://www1.folha.uol.com.br/colunas/aecioneves/)
-
-- [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 - [Pior congresso da história](https://www.facebook.com/DigaNaoAoAnonimato/posts/452422494943553)
 
@@ -291,8 +274,6 @@ Categorias:
 - [VOCÊ ACHA QUE VIVE NUMA DEMOCRACIA?](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/)
 
 - [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
-
-- [Monopólio da Informação - combata isto. - Linha do Tempo](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
 
 ## Petrobrás
 
@@ -397,6 +378,8 @@ Categorias:
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
 
 - [Copa deu lucro aos governos e deixou legado para a sociedade | Ponto &amp; Contraponto](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
+
+- [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
 
 ## Corrupção
 
@@ -644,7 +627,15 @@ Categorias:
 
 - [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
 
-## Ditadura Militar
+## Ditadura Militar de 64
+
+- [21 filmes sobre a ditadura implantada no Brasil em 1964](http://www.metropoles.com/entretenimento/cinema/21-filmes-sobre-a-ditadura-implantada-no-brasil-em-1964)
+
+- [UM POUCO DE JOÃO GOULART PARA QUEM AINDA... - João Goulart Neto](https://www.facebook.com/joao.goulart/posts/10155133353339938)
+
+- [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
+
+- [Três mini documentários para entender a ditadura - PsoL Ouvidor](http://psolouvidor.blogspot.com.br/2015/10/tres-mini-documentarios-para-entender.html)
 
 ### Corrupção
 
@@ -723,14 +714,6 @@ Categorias:
 - [OUÇA: Presidente dos EUA fala em intervir militarmente no Brasil para derrubar Jango - YouTube](https://www.youtube.com/watch?v=ccUmflzd7kc&feature=push-u-sub&attr_tag=83efsls3-6g-6)
 
 - [Como a ditadura militar agia nas favelas do Rio de Janeiro](http://www.pragmatismopolitico.com.br/2016/02/como-a-ditadura-militar-agia-nas-favelas-do-rio-de-janeiro.html)
-
-### Ditadura Militar de 64
-
-- [21 filmes sobre a ditadura implantada no Brasil em 1964](http://www.metropoles.com/entretenimento/cinema/21-filmes-sobre-a-ditadura-implantada-no-brasil-em-1964)
-
-- [UM POUCO DE JOÃO GOULART PARA QUEM AINDA... - João Goulart Neto](https://www.facebook.com/joao.goulart/posts/10155133353339938)
-
-- [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
 
 ## Gastos na campanha 2014
 
@@ -911,6 +894,8 @@ Categorias:
 
 - [Blair pede desculpas pela invasão do Iraque | Brasil 24/7](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
 
+- [Fogos de artifício marcam 75ª grandiosa celebração do Dia da Vitória na Rússia.](https://br.sputniknews.com/fotos/2020062515755312-fogos-de-artificio-marcam-75-grandiosa-celebracao-do-dia-da-vitoria-na-russia-fotos/)
+
 ### Venezuela
 
 - [Deputado Ivan Valente fala sobre a Venezuela e discute com opositor - YouTube](https://www.youtube.com/watch?v=M7ENHQiJc1g&feature=youtu.be)
@@ -997,6 +982,8 @@ Categorias:
 
 - [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
 
+- [CABERÁ A TEMER NOMEAR NOVO MINISTRO QUE O "JULGARÁ", O QUE AINDA DARÁ A GILMAR MENDES MAIORIA NA CORTE!](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
+
 #### Mortes suspeitas no Brasil
 
 ##### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
@@ -1036,6 +1023,8 @@ Outras mortes relacionadas:
 ##### Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020
 
 ## Mídia
+
+- [Por que parei de assistir televisão](https://blog.gustavotanaka.com.br/por-que-parei-de-assistir-televis%C3%A3o-3067f5a862f8#.ydqtf3fdf)
 
 ### Verba publicitária
 
@@ -1090,6 +1079,8 @@ Outras mortes relacionadas:
 - [Reino Unido](https://www.facebook.com/Falandoverdadesbr2/videos/569225673192757/)
 
 - [Como funciona a regulação de mídia em outros países? - BBC Brasil](http://www.bbc.com/portuguese/noticias/2014/12/141128_midia_paises_lab)
+
+- [Sem mídia democrática não há democracia - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
 
 ### Rádios comunitárias
 
@@ -1257,6 +1248,16 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Para Hillary, Dilma criou &#39;padrão global&#39; contra a corrupção](https://www.youtube.com/watch?v=71PMfEM6UTo)
 
+#### Desempenho econômico
+
+- [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
+
+- [Blog EstadãoDados – Apenas 32 cidades têm IDH municipal muito baixo; em 2000 eram 2328](http://blog.estadaodados.com/apenas-32-cidades-tem-idh-municipal-muito-baixo-em-2000-eram-2328/)
+
+- [Atribuições das eferas de governo](https://www.facebook.com/permalink.php?story_fbid=473770412784245&id=223843157776973)
+
+- [Ninguém além do Brasil repetiu milagre de tirar 22 milhões da pobreza, diz Bauman - Portal Fórum](http://www.revistaforum.com.br/2015/10/18/ninguem-alem-do-brasil-repetiu-milagre-de-tirar-22-milhoes-da-pobreza-diz-bauman/)
+
 #### Bolsa Família
 
 - [Cerca de 93% dos titulares do Programa Bolsa Família são mulheres](https://www.facebook.com/permalink.php?story_fbid=477914135703206&id=223843157776973)
@@ -1264,6 +1265,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Ciro Gomes detona críticos do Bolsa Família](https://www.facebook.com/osmortadelas/videos/999746813396506/)
 
 - [#293 cqc Documento da Semana explica Bolsa Família e ouve prós e contras do programa 08 12 2014 mirc - YouTube](https://www.youtube.com/watch?v=rylzl2eWNFw)
+
+- [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
 
 #### Lula
 
@@ -1498,6 +1501,12 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
 
+##### Transposição do Rio São Francisco
+
+- [Parabéns Lula pelas água da transposição que levou água para o nordeste desse país . Lembrando que Lula foi o primeiro a pisar nas águas. Todos querem ser pai desse filho! Parabéns PT](https://www.facebook.com/abraao.viana.56/posts/1573790019459660)
+
+- [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
+
 #### PT apresentando provas e cobrando punição ao PSDB
 
 - [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
@@ -1672,7 +1681,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PM com curso superior não aceita cumprir ordens', diz Beto Richa - 27/04/2012](https://m.folha.uol.com.br/poder/2012/04/1082377-pm-com-curso-superior-nao-aceita-cumprir-ordens-diz-beto-richa.shtml)
 
-#### FHC
+#### Fernando Henrique Cardoso (FHC)
+- [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 #### Tarso Jereissati
 
@@ -1770,7 +1780,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca | Brasil 24/7](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
 
-#### Proteção da justiça
+#### Corrupção e Proteção da justiça
 
 - [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
 
@@ -1781,6 +1791,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [PSDB vai impedir votação de projeto de repatriação de recursos, diz Aécio - Agência Estado - UOL Notícias](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/14/psdb-vai-impedir-votacao-de-projeto-de-repatriacao-de-recursos-diz-aecio.htm)
 
 - [Assista ao vídeo produzido pela equipe do "Nos Tempos de FHC / PSDB" - YouTube](https://www.youtube.com/watch?v=MgiUvJ8HREY)
+
+- [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 ### Comparativo PT x PSDB
 
