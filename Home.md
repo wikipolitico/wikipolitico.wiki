@@ -263,7 +263,7 @@ Categorias:
 
 - [Pior congresso da história](https://www.facebook.com/DigaNaoAoAnonimato/posts/452422494943553)
 
-- [Lava Jato: tudo começou em junho de 2013 | GGN](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
+- [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
 
 - [10 operações de Falsa Bandeira que moldaram o nosso Mundo | Paradigma da Matrix](http://paradigmatrix.net/sociedade/politica/falsa-bandeira/10-operacoes-de-falsa-bandeira-que-moldaram-o-nosso-mundo/)
 
@@ -349,7 +349,7 @@ Categorias:
 
 - [A 13ª Emenda (13th, 2016) | Documentario Netflix - Trailer Legendado - YouTube](https://www.youtube.com/watch?v=0RPt4vEvhpI&feature=youtu.be)
 
-- [O negócio sujo das prisões privadas nos EUA | Internacional | EL PAÍS Brasil](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
+- [O negócio sujo das prisões privadas nos EUA](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
 - [Welcome to Jail Inc: how private companies make money off US prisons | US news | The Guardian](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
 
@@ -409,7 +409,7 @@ Categorias:
 
 - [Stanley Burburinho: A Ação Penal 470 e as perguntas ainda sem respostas | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/09/15/stanley-burburinho-a-acao-penal-470-e-as-perguntas-ainda-sem-respostas/)
 
-- [OEA pode obrigar Brasil a anular a farsa do mensalão | Blog da Cidadania](http://www.blogdacidadania.com.br/2013/04/oea-pode-obrigar-brasil-a-anular-a-farsa-do-mensalao/)
+- [OEA pode obrigar Brasil a anular a farsa do mensalão](http://www.blogdacidadania.com.br/2013/04/oea-pode-obrigar-brasil-a-anular-a-farsa-do-mensalao/)
 
 - [Globo dá sinais de que, se farsa ruir, Barbosa é quem vai pagar a conta — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2013/11/globo-da-sinais-de-que-se-farsa-ruir-barbosa-e-que-vai-pagar-a-conta-4280.html)
 
@@ -463,9 +463,9 @@ Categorias:
 
 #### Documentos
 
-- [Inédito! Os documentos que derrubam o mensalão! - O Cafezinho](http://www.ocafezinho.com/2014/02/06/inedito-os-documentos-que-derrubam-o-mensalao/)
+- [Inédito! Os documentos que derrubam o mensalão!](http://www.ocafezinho.com/2014/02/06/inedito-os-documentos-que-derrubam-o-mensalao/)
 
-- [O inquérito 2474 derruba as teses do mensalão - O Cafezinho](http://www.ocafezinho.com/2014/01/24/o-inquerito-2474-derruba-as-teses-do-mensalao/)
+- [O inquérito 2474 derruba as teses do mensalão](http://www.ocafezinho.com/2014/01/24/o-inquerito-2474-derruba-as-teses-do-mensalao/)
 
 #### Tribunal
 
@@ -517,7 +517,7 @@ Categorias:
 
 - [A TV Globo não vai mostrar, mas Câmara vai investigar contas secretas de brasileiros no HSBC da Suíça |](http://www.esmaelmorais.com.br/2015/03/a-tv-globo-nao-vai-mostrar-mas-camara-vai-investigar-contas-secretas-de-brasileiros-no-hsbc-da-suica/)
 
-- [Aécio Neves lidera doações de proprietários de contas secretas da Suíça | GGN](http://jornalggn.com.br/noticia/aecio-neves-lidera-doacoes-de-propietarios-de-contas-secretas-da-suica)
+- [Aécio Neves lidera doações de proprietários de contas secretas da Suíça](http://jornalggn.com.br/noticia/aecio-neves-lidera-doacoes-de-propietarios-de-contas-secretas-da-suica)
 
 - [Lily Marinho (Globo)](https://fichacorrida.wordpress.com/category/lily-marinho/)
 
@@ -541,9 +541,7 @@ Categorias:
 
 - [Odebrecht desde a década de 80](https://www.facebook.com/depjorgesolla/videos/1042987852387740/)
 
-- [Lista da Odebrecht revela tucanos corruptos - O Cafezinho](http://www.ocafezinho.com/2015/09/17/odebrecht-divulga-lista-de-tucanos-corruptos/)
-
-- [Jandira Feghali - Linha do Tempo](https://www.facebook.com/sigajandira2/photos/a.213345118700158.60527.208153919219278/1065986726769322/?type=3)
+- [Lista da Odebrecht revela tucanos corruptos](http://www.ocafezinho.com/2015/09/17/odebrecht-divulga-lista-de-tucanos-corruptos/)
 
 - [FHC elogia Odebrecht e diz que não se governa sem PMDB](https://www.facebook.com/sigajandira2/photos/a.213345118700158.60527.208153919219278/1065986726769322/?type=3&theater)
 
@@ -632,6 +630,8 @@ Categorias:
 - [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
 
 - [Três mini documentários para entender a ditadura - PsoL Ouvidor](http://psolouvidor.blogspot.com.br/2015/10/tres-mini-documentarios-para-entender.html)
+
+- [Sérgio Miranda "Macaco", O militar que disse não para ordem de matar 100 mil pessoas ao explodir a represa de Ribeirão das Lajes, o Gasômetro da Av.Brasil, e lançamento de líderes políticos ao mar em 1968. | Ousar lutar, ousar vencer | Militares da democracia - YouTube](https://www.youtube.com/watch?v=HpnjUgjZBMg&index=14&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg&t=18m09s)
 
 ### Corrupção
 
@@ -1038,13 +1038,13 @@ Outras mortes relacionadas:
 
 - [A História Secreta da Rede Globo - YouTube](https://www.youtube.com/watch?v=cX6BHoKPHZ4)
 
-- [Economist: Globo é certamente a empresa mais poderosa do Brasil | GGN](http://jornalggn.com.br/noticia/economist-globo-e-certamente-a-empresa-mais-poderosa-do-brasil)
+- [Economist: Globo é certamente a empresa mais poderosa do Brasil](http://jornalggn.com.br/noticia/economist-globo-e-certamente-a-empresa-mais-poderosa-do-brasil)
 
 - [TRIBUNA DA INTERNET | Documento do Ministério das Comunicações possibilita confirmação da fraude de Roberto Marinho para se apossar da TV Globo de SP, o que já fora reconhecido pela Justiça em 1993](http://tribunadainternet.com.br/ministerio-das-comunicacoes-confirma-fraude-de-roberto-marinho-na-usurpacao-da-tv-globo-de-sao-paulo/)
 
 - [Brizola - Eleições - 1989.mp4 - YouTube](https://www.youtube.com/watch?v=k41KDXRlka4)
 
-- [Jornalista conta como funciona a manipulação da informação na Globo - O Cafezinho](http://www.ocafezinho.com/2015/08/07/jornalista-conta-como-funciona-a-manipulacao-da-informacao-na-globo/)
+- [Jornalista conta como funciona a manipulação da informação na Globo](http://www.ocafezinho.com/2015/08/07/jornalista-conta-como-funciona-a-manipulacao-da-informacao-na-globo/)
 
 - [Pagina do E | THE ECONOMIST: Poder da Globo não tem paralelo no mundo](http://paginadoenock.com.br/a-dominacao-da-rede-globo-revista-inglesa-the-economist-ressalta-o-poderoso-imperio-que-a-rede-globo-possui-no-brasil-em-pleno-seculo-21-e-afirma-que-nivel-de-concentracao-da-tv-globo-e-algo-se/)
 
@@ -1276,7 +1276,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PEC "anti-Lula"](http://www.netcina.com.br/2015/09/pec-diz-ser-desleal-lula-concorrer-em-2018-por-causa-de-seu-legado.html)
 
-- [Lula foi contra novas eleições quando FHC amargava crise econômica | GGN](http://jornalggn.com.br/noticia/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-economica)
+- [Lula foi contra novas eleições quando FHC amargava crise econômica](http://jornalggn.com.br/noticia/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-economica)
 
 - [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
 
@@ -1337,7 +1337,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Candidato à prêmio Nobel da Paz
 
-- [Contra tudo e todos, Luiz Inácio Lula da Silva receberá o Nobel da Paz, por Edison Brito | GGN](http://jornalggn.com.br/blog/edison-brito/contra-tudo-e-todos-luiz-inacio-lula-da-silva-recebera-o-nobel-da-paz-por-edison-brito)
+- [Contra tudo e todos, Luiz Inácio Lula da Silva receberá o Nobel da Paz, por Edison Brito](http://jornalggn.com.br/blog/edison-brito/contra-tudo-e-todos-luiz-inacio-lula-da-silva-recebera-o-nobel-da-paz-por-edison-brito)
 
 - [Nobel da Paz convida Lula para integrar conselho de líderes mundiais | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/241051/Nobel-da-Paz-convida-Lula-para-integrar-conselho-de-l%C3%ADderes-mundiais.htm)
 
@@ -1355,17 +1355,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Mentiras sobre Lula e Lulinha
 
-- [Globo mente sobre Lula e protege Bolsonaro - O Cafezinho](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
+- [Globo mente sobre Lula e protege Bolsonaro](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
 
 - [Polícia apura mentiras na rede contra filho de Lula | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/117566/Pol%C3%ADcia-apura-mentiras-na-rede-contra-filho-de-Lula.htm)
 
-- [Indústria de mentiras sobre Lula funciona sem parar há 25 anos | Blog da Cidadania](http://www.blogdacidadania.com.br/2015/02/industria-de-mentiras-sobre-lula-funciona-sem-parar-ha-25-anos/)
+- [Indústria de mentiras sobre Lula funciona sem parar há 25 anos](http://www.blogdacidadania.com.br/2015/02/industria-de-mentiras-sobre-lula-funciona-sem-parar-ha-25-anos/)
 
 - [Indústria de mentiras sobre Lula funciona sem parar há 25 anos | Brasil 24/7](http://www.brasil247.com/pt/247/artigos/170747/Ind%C3%BAstria-de-mentiras-sobre-Lula-funciona-sem-parar-h%C3%A1-25-anos.htm)
 
 - [Inquérito contra Lula foi aberto por procurador antipetista militante |](http://www.esmaelmorais.com.br/2015/07/inquerito-contra-lula-foi-aberto-por-procurador-antipetista-militante/)
 
-- [Inacreditável! Promotor que persegue Lula é acusado de engavetar 245 processos! - O Cafezinho](http://www.ocafezinho.com/2015/07/16/inacreditavel-promotor-que-persegue-lula-e-acusado-de-engavetar-245-processos/)
+- [Inacreditável! Promotor que persegue Lula é acusado de engavetar 245 processos!](http://www.ocafezinho.com/2015/07/16/inacreditavel-promotor-que-persegue-lula-e-acusado-de-engavetar-245-processos/)
 
 - [Primeiro-ministro de Portugal desmente matéria de &#39;O Globo&#39; contra Lula — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/07/primeiro-ministro-de-portugal-desmente-materia-de-o-globo-contra-lula-6633.html)
 
@@ -1373,13 +1373,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Globo acusa Lula do que FHC fez e faz — Conversa Afiada](http://www.conversaafiada.com.br/pig/2015/07/19/globo-acusa-lula-do-que-fhc-fez-e-faz/)
 
-- [O Globo mente de novo para atacar Lula; veja troca de e-mails entre assessor de imprensa do Instituto Lula e repórter do jornal - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/o-globo-omite-informacoes-e-mente-novamente-para-atacar-lula-veja-a-troca-de-e-mails-entre-assessor-de-imprensa-do-instituto-lula-e-reporter-do-jornal.html)
+- [O Globo mente de novo para atacar Lula; veja troca de e-mails entre assessor de imprensa do Instituto Lula e repórter do jornal](http://www.viomundo.com.br/denuncias/o-globo-omite-informacoes-e-mente-novamente-para-atacar-lula-veja-a-troca-de-e-mails-entre-assessor-de-imprensa-do-instituto-lula-e-reporter-do-jornal.html)
 
-- [A ação de Lulinha contra os que o atacam na rede - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html)
+- [A ação de Lulinha contra os que o atacam na rede](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html)
 
 - [A farsa midiática contra o filho de Lula | Nossa Política](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
 
-- [Documentos provam que Globo manipulou e mentiu sobre Lula - O Cafezinho](http://www.ocafezinho.com/2015/05/07/documentos-provam-que-globo-manipulou-e-mentiu-sobre-lula/)
+- [Documentos provam que Globo manipulou e mentiu sobre Lula](http://www.ocafezinho.com/2015/05/07/documentos-provam-que-globo-manipulou-e-mentiu-sobre-lula/)
 
 - [Em 1989, sequestro de Abílio Diniz foi relacionado ao PT e desmentido logo após eleições, mostra pesquisa — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/blog-na-rede/2010/09/em-1989-sequestro-de-abilio-diniz-foi-relacionado-ao-pt-e-desmentido-logo-apos-eleicoes-mostra-pesquisa)
 
@@ -1519,7 +1519,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Celso Daniel
 
-- [Caso Celso Daniel: como se fabrica uma conspiração | GGN](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
+- [Caso Celso Daniel: como se fabrica uma conspiração](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
 
 #### Mais Médicos
 
@@ -1593,7 +1593,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Em nota, PT afirma que condenação de Vaccari é um ‘equívoco’ | Partido dos Trabalhadores](http://www.pt.org.br/em-nota-pt-afirma-que-condenacao-de-vaccari-e-um-equivoco/)
 
-- [Dallari, presidente da CUT e D&#39;Urso: Sérgio Moro condenou Vaccari sem provas; juiz desmoraliza a Justiça - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/dallari-presidente-da-cut-e-durso-sergio-moro-condenou-vaccari-sem-provas-juiz-desmoraliza-a-justica.html)
+- [Dallari, presidente da CUT e D&#39;Urso: Sérgio Moro condenou Vaccari sem provas; juiz desmoraliza a Justiça](http://www.viomundo.com.br/denuncias/dallari-presidente-da-cut-e-durso-sergio-moro-condenou-vaccari-sem-provas-juiz-desmoraliza-a-justica.html)
 
 - [Diário do Centro do Mundo Vaccari preso e Perrela solto. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/vaccari-preso-e-perrela-solto-por-paulo-nogueira/)
 
@@ -1609,7 +1609,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
 
-- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB | Brasil | EL PAÍS Brasil](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
+- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
 
 - [Cresce 4 vezes número de filiações ao PT após condenação de Lula - GGN](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
 
@@ -1667,7 +1667,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Beto Richa
 
-- [Juiz que libera primo de Richa da cadeia é ativista anti-PT | GGN](http://jornalggn.com.br/noticia/juiz-que-libera-primo-de-richa-da-cadeia-e-ativista-anti-pt#.VRLIW24YlLY.twitter)
+- [Juiz que libera primo de Richa da cadeia é ativista anti-PT](http://jornalggn.com.br/noticia/juiz-que-libera-primo-de-richa-da-cadeia-e-ativista-anti-pt#.VRLIW24YlLY.twitter)
 
 - [Família Richa tem ligações perigosas com “chefe de quadrilha” preso no Paraná, diz Jornal de Londrina |](http://www.esmaelmorais.com.br/2015/04/familia-richa-tem-ligacoes-perigosas-com-chefe-de-quadrilha-preso-no-parana-diz-jornal-de-londrina/)
 
@@ -1694,13 +1694,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Henri Philippe Reichstul, Presidente da Petrobrax também foi presidente na Globo](http://observatoriodaimprensa.com.br/news/showNews/asp060320024.htm)
 
-- [JN diz que lei de FHC para Petrobrás é boa, contanto que PT não use | Blog da Cidadania](http://www.blogdacidadania.com.br/2014/11/jn-diz-que-lei-de-fhc-para-petrobras-e-boa-contanto-que-pt-nao-use/?utm_source=twitterfeed&utm_medium=facebook)
+- [JN diz que lei de FHC para Petrobrás é boa, contanto que PT não use](http://www.blogdacidadania.com.br/2014/11/jn-diz-que-lei-de-fhc-para-petrobras-e-boa-contanto-que-pt-nao-use/?utm_source=twitterfeed&utm_medium=facebook)
 
 - [Petrobras: sob a lei dos Estados Unidos? | Brasil 24/7](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
 
 - [Petroleiros: “O mercado não destruirá a Petrobras” | Luíz Müller Blog](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
 
-- [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
+- [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
 
 - [FHC e os mais de 60 roubos históricos, exorbitantes, de bilhões....abafados....](http://newsgroups.derkeiler.com/Archive/Soc/soc.culture.brazil/2007-08/msg00560.html)
 
@@ -1722,7 +1722,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ex-Presidente FHC não combateu a corrupção no seu governo. - YouTube](https://www.youtube.com/watch?v=YLkC4ocuMPI)
 
-- [FHC “combateu corrupção” tentando pôr “engavetador” no STF | Blog da Cidadania](http://www.blogdacidadania.com.br/2014/10/fhc-combateu-corrupcao-tentando-por-engavetador-no-stf/)
+- [FHC “combateu corrupção” tentando pôr “engavetador” no STF](http://www.blogdacidadania.com.br/2014/10/fhc-combateu-corrupcao-tentando-por-engavetador-no-stf/)
 
 - [Compra da reeleição: FHC desafiou, então aqui está o vídeo | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/05/08/compra-da-reeleicao-fhc-desafiou-entao-aqui-esta-o-video/)
 
@@ -1784,7 +1784,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [G1 - Nem FBI consegue decifrar arquivos de Daniel Dantas, diz jornal - notícias em Política](http://g1.globo.com/politica/noticia/2010/06/nem-fbi-consegue-decifrar-arquivos-de-daniel-dantas-diz-jornal.html)
 
-- [Anulação da Satiagraha e condenação de Protógenes Queiroz transitam em julgado | GGN](http://jornalggn.com.br/noticia/anulacao-da-satiagraha-e-condenacao-de-protogenes-queiroz-transitam-em-julgado)
+- [Anulação da Satiagraha e condenação de Protógenes Queiroz transitam em julgado](http://jornalggn.com.br/noticia/anulacao-da-satiagraha-e-condenacao-de-protogenes-queiroz-transitam-em-julgado)
 
 - [PSDB vai impedir votação de projeto de repatriação de recursos, diz Aécio - Agência Estado - UOL Notícias](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/14/psdb-vai-impedir-votacao-de-projeto-de-repatriacao-de-recursos-diz-aecio.htm)
 
@@ -1800,7 +1800,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?/Coluna/Nao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula/30955)
 
-- [Apontamentos sobre a inflação no Brasil entre 1994 e 2014, por Diogo Costa | GGN](http://jornalggn.com.br/blog/diogo-costa/apontamentos-sobre-a-inflacao-no-brasil-entre-1994-e-2014-por-diogo-costa)
+- [Apontamentos sobre a inflação no Brasil entre 1994 e 2014, por Diogo Costa](http://jornalggn.com.br/blog/diogo-costa/apontamentos-sobre-a-inflacao-no-brasil-entre-1994-e-2014-por-diogo-costa)
 
 - [Gráfico da inflação da GloboNews é o que se pode chamar de vandalismo jornalístico](http://www.revistaforum.com.br/blogdorovai/2014/01/11/grafico-da-inflacao-da-globonews-e-o-que-se-pode-chamar-de-vandalismo-jornalistico/)
 
@@ -1826,7 +1826,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Temer é encontrado pela PF 21 vezes em planilha de delator da Lava Jato](http://www.plantaobrasil.net/news.asp?nID=94190)
 
-- [Mídia esconde denúncia de jornal inglês contra mulher de Temer | Blog da Cidadania](http://www.blogdacidadania.com.br/2016/07/midia-esconde-denuncia-de-jornal-ingles-contra-mulher-de-temer/)
+- [Mídia esconde denúncia de jornal inglês contra mulher de Temer](http://www.blogdacidadania.com.br/2016/07/midia-esconde-denuncia-de-jornal-ingles-contra-mulher-de-temer/)
 
 #### Eduardo Cunha
 
@@ -2137,9 +2137,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Nilson Monteiro
 
-- [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4)
-
-- [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=15s)
+- [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=7m05s)
 
 ### Olavo de Carvalho
 
@@ -2398,7 +2396,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Biólogos acusam Coca-Cola de secar nascentes em Minas Gerais](https://g1.globo.com/natureza/noticia/biologos-acusam-coca-cola-de-secar-nascentes-em-minas-gerais.ghtml)
 - [Acionista da Coca-Cola, Jereissati pressiona para aprovar privatização da água](https://revistaforum.com.br/noticias/acionista-da-coca-cola-jereissati-pressiona-para-aprovar-privatizacao-da-agua/)
 - [Coca-Cola é acusada de poluição ambiental na Índia](https://www.terra.com.br/noticias/ciencia/coca-cola-e-acusada-de-poluicao-ambiental-na-india,e50832bf2de1b310VgnCLD200000bbcceb0aRCRD.html)
-
+- [Escolher entre lavar roupa e cozinhar: chilenos contam os efeitos da água privatizada - 21/03/2018](https://noticias.uol.com.br/internacional/ultimas-noticias/2018/03/21/miseria-pura-ex-agricultores-chilenos-sofrem-em-regiao-de-agua-privatizada.htm)
 ### PEC 37
 
 - [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
@@ -2421,7 +2419,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Agora deputados e senadores poderão portar armas](https://www.facebook.com/vamossobrepolitica/photos/a.644850655601290.1073741829.601549369931419/891703740915979/?type=3&theater)
 
-- [Estatuto do Desarmamento salvou 160.000 vidas, calcula estudo | Brasil | EL PAÍS Brasil](http://brasil.elpais.com/brasil/2015/05/13/politica/1431545595_563619.html)
+- [Estatuto do Desarmamento salvou 160.000 vidas, calcula estudo](http://brasil.elpais.com/brasil/2015/05/13/politica/1431545595_563619.html)
 
 - [EUA tem mais mortes em massacres do que em ataques terroristas](https://www.facebook.com/quebrandootabu/photos/a.177940715595657.45589.165205036869225/1001016459954741/?type=3&theater)
 
@@ -2451,7 +2449,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Saiba quais são as empresas que não querem tarifa de energia mais barata — Pragmatismo Político](http://www.pragmatismopolitico.com.br/2012/12/quais-sao-empresas-tarifa-energia-barata.html)
 
-- [O PSDB e a recusa de SP e MG ao pacote energético | GGN](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
+- [O PSDB e a recusa de SP e MG ao pacote energético](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
 
 ### Auditria Cidadã da Dívida
 
@@ -2481,7 +2479,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Gilmar Mendes confessa que lei para Lula é diferente](https://www.facebook.com/DebatesPolitico/videos/249316882112858/)
 
-- [Gilmar Mendes ganha contrato de R$ 280 mil sem licitação de prefeito de Paulínia - O Cafezinho](http://www.ocafezinho.com/2016/04/30/gilmar-mendes-ganha-contrato-de-r-280-mil-sem-licitacao-de-prefeito-de-paulinia/#sthash.WORZkPXR.dpbs)
+- [Gilmar Mendes ganha contrato de R$ 280 mil sem licitação de prefeito de Paulínia](http://www.ocafezinho.com/2016/04/30/gilmar-mendes-ganha-contrato-de-r-280-mil-sem-licitacao-de-prefeito-de-paulinia/#sthash.WORZkPXR.dpbs)
 
 - [Carta Capital traz uma assustadora história da família de Gilmar Mendes; terra do ministro não tem Justiça](http://cartacampinas.com.br/2014/02/carta-capital-traz-uma-assustadora-historia-da-familia-de-gilmar-mendes-terra-do-ministro-nao-tem-justica/)
 
@@ -2517,37 +2515,41 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Diário do Centro do Mundo Por que ninguém deu foto em que petista aparece apanhando nos confrontos de ontem?](http://www.diariodocentrodomundo.com.br/por-que-ninguem-deu-foto-em-que-petista-aparece-apanhando-nos-confrontos-de-ontem/)
 
-- [Polícia infringiu a lei ao permitir provocadores em ato em defesa da Petrobrás | Blog da Cidadania](http://www.blogdacidadania.com.br/2015/02/policia-infringiu-a-lei-ao-permitir-provocadores-em-ato-em-defesa-da-petrobras/)
+- [Polícia infringiu a lei ao permitir provocadores em ato em defesa da Petrobrás](http://www.blogdacidadania.com.br/2015/02/policia-infringiu-a-lei-ao-permitir-provocadores-em-ato-em-defesa-da-petrobras/)
 
 - [G1 - PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
 
 - [Vereadora do PT é agredida em Salvador e ironizada por delegada | Brasil 24/7](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
 
-- [Pedala Direita - Linha do Tempo](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/691504824294255/?type=1&theater)
+- [Esses coxinhas estão assistindo muito Chaves...](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/691504824294255/)
 
-- [Haitianos baleados e fascistas soltos! - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FHaitianos-baleados-e-fascistas-soltos-%2F4%2F34199)
+- [Haitiano é assassinado em Navegantes (SC)](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
 
-- [Militante do PT é assassinado em praça pública | Brasil 24/7](https://www.brasil247.com/pt/247/parana247/154172/Militante-do-PT-%C3%A9-assassinado-em-pra%C3%A7a-p%C3%BAblica.htm)
+- [Haitianos baleados e fascistas soltos!](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FHaitianos-baleados-e-fascistas-soltos-%2F4%2F34199)
 
-- [Blog do Tarso: Ódio ao PT provoca morte de militante - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/blog-tarso-discurso-de-odio-ao-pt-mata-militante-partido-em-curitiba.html)
+- [Militante do PT é assassinado em praça pública](https://www.brasil247.com/pt/247/parana247/154172/Militante-do-PT-%C3%A9-assassinado-em-pra%C3%A7a-p%C3%BAblica.htm)
+
+- [Militante do PT é assassinado enquanto fazia campanha](https://revistaforum.com.br/noticias/militante-pt-e-assassinado-enquanto-fazia-campanha/)
+
+- [Blog do Tarso: Ódio ao PT provoca morte de militante](http://www.viomundo.com.br/denuncias/blog-tarso-discurso-de-odio-ao-pt-mata-militante-partido-em-curitiba.html)
 
 - [Diário do Centro do Mundo Um grupo de criminosos, chefiado por um advogado, pede a morte de Lula no Facebook](http://www.diariodocentrodomundo.com.br/um-grupo-de-criminosos-chefiado-por-um-advogado-pede-a-morte-de-lula-no-facebook/)
 
-- [Câmeras do Instituto Lula registraram ataque a bomba | Blog da Cidadania](http://www.blogdacidadania.com.br/2015/07/cameras-do-instituto-lula-podem-ter-registrado-ataque-a-bomba/)
+- [Câmeras do Instituto Lula registraram ataque a bomba](http://www.blogdacidadania.com.br/2015/07/cameras-do-instituto-lula-podem-ter-registrado-ataque-a-bomba/)
 
-- [Professor foi ver ato pró-impeachment, acabou xingado e espancado por fascistas: "Um me aplicou choque, como os torturadores do DOI-CODI. A PM nada fez" - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/professor-petista-foi-ver-ato-pro-impeachment-acabou-xingado-e-espancado-por-fascistas-um-me-aplicou-choque-eletrico-como-os-torturadores-do-doi-codi-a-pm-assistiu-a-tudo-e-nada-f.html)
+- [Professor foi ver ato pró-impeachment, acabou xingado e espancado por fascistas: "Um me aplicou choque, como os torturadores do DOI-CODI. A PM nada fez"](http://www.viomundo.com.br/denuncias/professor-petista-foi-ver-ato-pro-impeachment-acabou-xingado-e-espancado-por-fascistas-um-me-aplicou-choque-eletrico-como-os-torturadores-do-doi-codi-a-pm-assistiu-a-tudo-e-nada-f.html)
 
 - [Eleitor do Aécio tenta queimar bandeira de Petista - YouTube](https://www.youtube.com/watch?v=o-5SEg7-4d0)
 
-- [Violência nos protestos: Protestos anti-PT registram agressões a quem veste camiseta vermelha | Brasil | EL PAÍS Brasil](http://brasil.elpais.com/brasil/2015/08/17/politica/1439769515_800304.html)
+- [Violência nos protestos: Protestos anti-PT registram agressões a quem veste camiseta vermelha](http://brasil.elpais.com/brasil/2015/08/17/politica/1439769515_800304.html)
 
-- [Pimentel: Agressores de Stedile sairam das catacumbas da ditadura - Viomundo - O que você não vê na mídia](http://www.viomundo.com.br/denuncias/pimentel-agressores-de-stedile-sairam-das-catacumbas-da-ditadura-paulo-angelim-liderou.html)
+- [Pimentel: Agressores de Stedile sairam das catacumbas da ditadura](http://www.viomundo.com.br/denuncias/pimentel-agressores-de-stedile-sairam-das-catacumbas-da-ditadura-paulo-angelim-liderou.html)
 
-- [Covardia: jornalista do Portal Vermelho é agredida - O Cafezinho](http://www.ocafezinho.com/2017/01/11/covardia-jornalista-do-portal-vermelho-e-agredida/)
+- [Covardia: jornalista do Portal Vermelho é agredida](http://www.ocafezinho.com/2017/01/11/covardia-jornalista-do-portal-vermelho-e-agredida/)
 
 - [Grupo de extrema-direita ataca alunos em campus da UnB](https://www.pragmatismopolitico.com.br/2016/06/grupo-de-extrema-direita-ataca-alunos-em-campus-da-unb.html)
 
-- [Governo contrata youtubers para elogiar reforma do Ensino Médio | GGN](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
+- [Governo contrata youtubers para elogiar reforma do Ensino Médio](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
 
 - [Odebrecht delata Diogo Mainardi, um dos donos do Antagonista - YouTube](https://www.youtube.com/watch?v=O_yrSlFeMPA&feature=push-u-sub&attr_tag=FQ22R_dbcidZ_42A-6)
 
