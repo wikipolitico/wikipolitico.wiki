@@ -105,12 +105,12 @@ Categorias:
       - [Prêmios e presentes](#prêmios-e-presentes)
       - [Homenagens](#homenagens)
       - [Libertação de prisioneira política no Irã](#libertação-de-prisioneira-política-no-irã)
-      - [Estátua na casa branca](#estátua-na-casa-branca)
+      - [Estátua na Casa Branca](#estátua-na-casa-branca)
       - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
-      - [Reaproximação EUA e Cuba](#reaproximação-eua-e-cuba)
+      - [Reaproximação entre EUA e Cuba](#reaproximação-entre-eua-e-cuba)
       - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
       - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
-      - [Discurso sobre Chico Mendes](#discurso-sobre-chico-mendes)
+      - [Outras entrevistas e discursos](#outras-entrevistas-e-discursos)
       - [Prisão na Lava Jato](#prisão-na-lava-jato)
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
@@ -167,13 +167,12 @@ Categorias:
     - [Bomba no quartel](#bomba-no-quartel)
     - [Facada (Fakeada, eleições 2018)](#facada-fakeada-eleições-2018)
   - [Carlos Marighella](#carlos-marighella)
-  - [Che Guevara](#che-guevara)
+  - [Ernesto Che Guevara](#ernesto-che-guevara)
   - [Clodovil](#clodovil)
   - [Delcídio Amaral](#delcídio-amaral)
   - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
   - [Eneas Carneiro](#eneas-carneiro)
-  - [Ernesto Che Guevara](#ernesto-che-guevara)
   - [Fernando Collor](#fernando-collor)
   - [Fidel Castro](#fidel-castro)
   - [Getúlio Vargas](#getúlio-vargas)
@@ -291,7 +290,7 @@ Categorias:
 
 - [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
 
-- [“A heroína do Fantástico e a Venina do Linkedin” | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
+- [“A heroína do Fantástico e a Venina do Linkedin”](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
 
 - [“Nenhum país se desenvolveu exportando petróleo por multinacionais.”](http://www.aepet.org.br/noticias/pagina/13634/Felipe-Coutinho-Nenhum-pas-se-desenvolveu-exportando-petrleo-por-multinacionais)
 
@@ -357,7 +356,7 @@ Categorias:
 
 - [Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/?hc_ref=NEWSFEED)
 
-- [Frei Betto: todo cristão verdadeiro é comunista | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/260610/Frei-Betto-todo-crist%C3%A3o-verdadeiro-%C3%A9-comunista.htm)
+- [Frei Betto: todo cristão verdadeiro é comunista](http://www.brasil247.com/pt/247/midiatech/260610/Frei-Betto-todo-crist%C3%A3o-verdadeiro-%C3%A9-comunista.htm)
 
 - [Você é comunista?](https://www.facebook.com/VerdadeSemManipulacao/videos/512367918888026/)
 
@@ -383,13 +382,13 @@ Categorias:
 
 - [Carlos Augusto Montenegro, dono do Ibope, é acusado de corrupção | RedeTV! Em rede com você.](http://www.redetv.uol.com.br/jornalismo/politica/carlos-augusto-montenegro-dono-do-ibope-e-acusado-de-corrupcao)
 
-- [Montenegro, do Ibope, pode cair na teia da Lava Jato | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/172446/Montenegro-do-Ibope-pode-cair-na-teia-da-Lava-Jato.htm)
+- [Montenegro, do Ibope, pode cair na teia da Lava Jato](http://www.brasil247.com/pt/247/brasil/172446/Montenegro-do-Ibope-pode-cair-na-teia-da-Lava-Jato.htm)
 
 - [TUCANOS RECEBERAM R$ 20 MILHÕES DE DONO DO IBOPE](http://www.plantaobrasil.net/news.asp?nID=90092)
 
 ### Corrupção na FIFA
 
-- [EUA desenham caminho da propina que atinge a Globo | Brasil 24/7](http://www.brasil247.com/pt/247/esporte/182955/EUA-desenham-caminho-da-propina-que-atinge-a-Globo.htm)
+- [EUA desenham caminho da propina que atinge a Globo](http://www.brasil247.com/pt/247/esporte/182955/EUA-desenham-caminho-da-propina-que-atinge-a-Globo.htm)
 
 - [Marcelo Campos Pinto, o homem que compra em nome da TV Globo os "direitos de transmissão" do futebol](https://www.facebook.com/politicanoface2/videos/448291092005899/)
 
@@ -483,7 +482,7 @@ Categorias:
 
 - [O famoso triplex do Guarujá visto por dentro - YouTube](https://www.youtube.com/watch?v=djN0shGUo-4&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=4)
 
-- [R7 apaga reportagem que mostrava um triplex luxuoso - Brasil 247](https://www.brasil247.com/geral/r7-apaga-reportagem-que-mostrava-um-triplex-luxuoso)
+- [R7 apaga reportagem que mostrava um triplex luxuoso](https://www.brasil247.com/geral/r7-apaga-reportagem-que-mostrava-um-triplex-luxuoso)
 
 - [AS PROVAS DO TRIPLEX ERAM FALSAS? - YouTube](https://www.youtube.com/watch?v=O1DlmnXDKQo&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=5&t=0s)
 
@@ -856,13 +855,13 @@ Categorias:
 
 - [1/4 O SEGREDO DAS SETE IRMÃS - Tempestades e fortunas no Deserto-(2011) (Leg. Pt-Pt) - YouTube](https://www.youtube.com/watch?v=jQYK3ttfVaw&t=0s)
 
-- [Koch Brothers EXPOSED: 2014 (ft. Bernie Sanders) • FULL DOCUMENTARY FILM • BRAVE NEW FILMS - YouTube](https://www.youtube.com/watch?v=2N8y2SVerW8&t=1755s)
-
 - [Documentário: A Derrubada do Governo brasileiro - Parte 1/2 - YouTube](https://www.youtube.com/watch?v=TbC35zDRo_k&t=115s)
 
 - [Assassino Econômico - John Perkins - YouTube](https://www.youtube.com/watch?v=vO8vPa_H71g&t=21s)
 
 - [Koch Brothers EXPOSED: 2014 (ft. Bernie Sanders) • FULL DOCUMENTARY FILM • BRAVE NEW FILMS - YouTube](https://www.youtube.com/watch?v=2N8y2SVerW8&t=0s)
+
+- [Irmãos Koch, magnatas do petróleo e financiadores da extrema-direita nos EUA, inspiram os "meninos do golpe" no Brasil](https://www.viomundo.com.br/denuncias/irmaos-koch-magnatas-do-petroleo-e-financiadores-da-extrema-direita-nos-eua-ajudam-a-bancar-os-meninos-do-golpe-no-brasil.html)
 
 - [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc&t=54s)
 
@@ -882,13 +881,13 @@ Categorias:
 
 - [EUA afirmam que acordo entre Colômbia e Farc é "avanço histórico" rumo à paz](http://noticias.terra.com.br/mundo/america-latina/eua-afirmam-que-acordo-entre-colombia-e-farc-e-avanco-historico-rumo-a-paz,6e6500aa1e3c4ffb3f800efbdb94c328wr6bzgvi.html)
 
-- [Colômbia e Farc anunciam acordo histórico de justiça e assinatura de paz até março - Jornal O Globo](http://oglobo.globo.com/mundo/colombia-farc-anunciam-acordo-historico-de-justica-assinatura-de-paz-ate-marco-17578593)
+- [Colômbia e Farc anunciam acordo histórico de justiça e assinatura de paz até março](http://oglobo.globo.com/mundo/colombia-farc-anunciam-acordo-historico-de-justica-assinatura-de-paz-ate-marco-17578593)
 
 ### Verdades sobre as guerras
 
 - [Guerras Sujas (Documentário)](http://dirtywars.org/the-film)
 
-- [Blair pede desculpas pela invasão do Iraque | Brasil 24/7](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
+- [Blair pede desculpas pela invasão do Iraque](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
 
 - [Fogos de artifício marcam 75ª grandiosa celebração do Dia da Vitória na Rússia.](https://br.sputniknews.com/fotos/2020062515755312-fogos-de-artificio-marcam-75-grandiosa-celebracao-do-dia-da-vitoria-na-russia-fotos/)
 
@@ -924,7 +923,7 @@ Categorias:
 
 #### Tentativa de invasão da Embaixada da Venezuela no Brasil
 
-- [Representante do Itamaraty está entre os invasores da embaixada da Venezuela e tenta legitimar agressão - Brasil 247](https://www.brasil247.com/brasil/representante-do-itamaraty-esta-entre-os-invasores-da-embaixada-da-venezuela-e-tenta-legitimar-agressao#.XcwNmCrpatE.twitter)
+- [Representante do Itamaraty está entre os invasores da embaixada da Venezuela e tenta legitimar agressão](https://www.brasil247.com/brasil/representante-do-itamaraty-esta-entre-os-invasores-da-embaixada-da-venezuela-e-tenta-legitimar-agressao#.XcwNmCrpatE.twitter)
 
 - [Eduardo Bolsonaro apoia invasão da embaixada da Venezuela em Brasília](https://www.facebook.com/guilhermeboulos/posts/1506017729548773)
 
@@ -1105,7 +1104,7 @@ Outras mortes relacionadas:
 
 - [Adolescentes mostram como é fácil manipular a notícia - YouTube](https://www.youtube.com/watch?v=B-ICfvvC1kU&index=24&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Eu Quero Falar - Linha do Tempo](https://www.facebook.com/euquerofalarnoface/videos/vb.496311943869344/505242352976303/?type=2&theater)
+- [Eu Quero Falar](https://www.facebook.com/euquerofalarnoface/videos/vb.496311943869344/505242352976303/?type=2&theater)
 
 - [65 brasileiros estão entre os bilionários da Forbes](http://www.pragmatismopolitico.com.br/2014/03/65-brasileiros-estao-entre-os-bilionarios-da-forbes.html)
 
@@ -1139,7 +1138,7 @@ Outras mortes relacionadas:
 
 ### Propagação de ódio
 
-- [Justificando - Linha do Tempo](https://www.facebook.com/justificando/posts/1270334243058411)
+- [Justificando](https://www.facebook.com/justificando/posts/1270334243058411)
 
 - [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
 
@@ -1162,7 +1161,7 @@ Outras mortes relacionadas:
 
 - [Os laços do Governo Alckmin com as manifestações pelo impeachment | Luíz Müller Blog](https://luizmuller.com/2015/03/16/os-lacos-do-governo-alckmin-com-as-manifestacoes-pelo-impeachment/)
 
-- [A conexão entre o vemprarua e a Stratfor, a "CIA do B" | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175016/A-conex%C3%A3o-entre-o-vemprarua-e-a-Stratfor-a-CIA-do-B.htm)
+- [A conexão entre o vemprarua e a Stratfor, a "CIA do B"](http://www.brasil247.com/pt/247/midiatech/175016/A-conex%C3%A3o-entre-o-vemprarua-e-a-Stratfor-a-CIA-do-B.htm)
 
 ### MBL
 
@@ -1312,9 +1311,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [DAVOS PREMIA LULA COMO ESTADISTA GLOBAL - YouTube](https://www.youtube.com/watch?v=-_98FJGARRY&feature=push-u-sub&attr_tag=iRD-YkFAVIY-6)
 
-
-- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
-
 - [Entenda a absurda perseguição política contra Lula](https://www.facebook.com/Lula/videos/1085440814858251/)
 
 - [O que a CIA dizia sobre Lula na década de 1980 — CartaCapital](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
@@ -1329,7 +1325,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula viaja ao Irã para mediação difícil e importante - Diário do Grande ABC - Notícias e informações do Grande ABC: grande abc,diario do grande abc,noticias,dgabc,2010,lula](http://www.dgabc.com.br/Noticia/973741/lula-viaja-ao-ira-para-mediacao-dificil-e-importante)
 
-##### Estátua na casa branca
+##### Estátua na Casa Branca
 
 - [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil? |](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
 
@@ -1341,11 +1337,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Contra tudo e todos, Luiz Inácio Lula da Silva receberá o Nobel da Paz, por Edison Brito](http://jornalggn.com.br/blog/edison-brito/contra-tudo-e-todos-luiz-inacio-lula-da-silva-recebera-o-nobel-da-paz-por-edison-brito)
 
-- [Nobel da Paz convida Lula para integrar conselho de líderes mundiais | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/241051/Nobel-da-Paz-convida-Lula-para-integrar-conselho-de-l%C3%ADderes-mundiais.htm)
+- [Nobel da Paz convida Lula para integrar conselho de líderes mundiais](http://www.brasil247.com/pt/247/brasil/241051/Nobel-da-Paz-convida-Lula-para-integrar-conselho-de-l%C3%ADderes-mundiais.htm)
 
 - [Época - NOTÍCIAS - Lula é indicado ao Nobel da Paz](http://revistaepoca.globo.com/Revista/Epoca/0,,EDG60089-6009,00-LULA+E+INDICADO+AO+NOBEL+DA+PAZ.html)
 
-##### Reaproximação EUA e Cuba
+##### Reaproximação entre EUA e Cuba
 
 - [Lula e Raúl Castro criticam embargo dos EUA a Cuba | Mundo | Gazeta do Povo](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
 
@@ -1359,11 +1355,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Globo mente sobre Lula e protege Bolsonaro](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
 
-- [Polícia apura mentiras na rede contra filho de Lula | Brasil 24/7](http://www.brasil247.com/pt/247/brasil/117566/Pol%C3%ADcia-apura-mentiras-na-rede-contra-filho-de-Lula.htm)
+- [Polícia apura mentiras na rede contra filho de Lula](http://www.brasil247.com/pt/247/brasil/117566/Pol%C3%ADcia-apura-mentiras-na-rede-contra-filho-de-Lula.htm)
 
 - [Indústria de mentiras sobre Lula funciona sem parar há 25 anos](http://www.blogdacidadania.com.br/2015/02/industria-de-mentiras-sobre-lula-funciona-sem-parar-ha-25-anos/)
 
-- [Indústria de mentiras sobre Lula funciona sem parar há 25 anos | Brasil 24/7](http://www.brasil247.com/pt/247/artigos/170747/Ind%C3%BAstria-de-mentiras-sobre-Lula-funciona-sem-parar-h%C3%A1-25-anos.htm)
+- [Indústria de mentiras sobre Lula funciona sem parar há 25 anos](http://www.brasil247.com/pt/247/artigos/170747/Ind%C3%BAstria-de-mentiras-sobre-Lula-funciona-sem-parar-h%C3%A1-25-anos.htm)
 
 - [Inquérito contra Lula foi aberto por procurador antipetista militante |](http://www.esmaelmorais.com.br/2015/07/inquerito-contra-lula-foi-aberto-por-procurador-antipetista-militante/)
 
@@ -1371,7 +1367,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Primeiro-ministro de Portugal desmente matéria de &#39;O Globo&#39; contra Lula — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/07/primeiro-ministro-de-portugal-desmente-materia-de-o-globo-contra-lula-6633.html)
 
-- [Malandragem do Globo é comparar Lula a Cunha | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/189416/Malandragem-do-Globo-%C3%A9-comparar-Lula-a-Cunha.htm)
+- [Malandragem do Globo é comparar Lula a Cunha](http://www.brasil247.com/pt/247/midiatech/189416/Malandragem-do-Globo-%C3%A9-comparar-Lula-a-Cunha.htm)
 
 - [Globo acusa Lula do que FHC fez e faz — Conversa Afiada](http://www.conversaafiada.com.br/pig/2015/07/19/globo-acusa-lula-do-que-fhc-fez-e-faz/)
 
@@ -1423,7 +1419,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
 
-##### Discurso sobre Chico Mendes
+##### Outras entrevistas e discursos
+
+- [Entrevista com Silvo Santos no SBT](https://www.facebook.com/dokajuru/videos/1707121172858052/)
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
 
@@ -1517,7 +1515,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Rodrigo Neves
 
-- [Prefeito de Niterói honra 20 dos 46 compromissos - Jornal O Globo](http://oglobo.globo.com/rio/bairros/prefeito-de-niteroi-honra-20-dos-46-compromissos-17668030)
+- [Prefeito de Niterói honra 20 dos 46 compromissos](http://oglobo.globo.com/rio/bairros/prefeito-de-niteroi-honra-20-dos-46-compromissos-17668030)
 
 #### Celso Daniel
 
@@ -1675,7 +1673,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [“Mãe de Richa tem aposentadoria vitalícia até no Senado Federal”, denuncia Requião |](http://www.esmaelmorais.com.br/2014/09/mae-de-richa-tem-aposentadoria-vitalicia-ate-no-senado-federal-denuncia-requiao/)
 
-- [Em editorial vergonhoso, Estadão justificou violência da PM | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
+- [Em editorial vergonhoso, Estadão justificou violência da PM](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
 
 - [Richa não quer PMs com estudo porque eles "se insubordinariam"](http://www.zecadirceu.com.br/noticias_view.php?id=8774)
 
@@ -1698,7 +1696,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [JN diz que lei de FHC para Petrobrás é boa, contanto que PT não use](http://www.blogdacidadania.com.br/2014/11/jn-diz-que-lei-de-fhc-para-petrobras-e-boa-contanto-que-pt-nao-use/?utm_source=twitterfeed&utm_medium=facebook)
 
-- [Petrobras: sob a lei dos Estados Unidos? | Brasil 24/7](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
+- [Petrobras: sob a lei dos Estados Unidos?](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
 
 - [Petroleiros: “O mercado não destruirá a Petrobras” | Luíz Müller Blog](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
 
@@ -1778,7 +1776,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Sabesp: Festa em Nova Iorque com acionistas, seca em SP - YouTube](https://www.youtube.com/watch?v=Jdl0VvsR6zk)
 
-- [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca | Brasil 24/7](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
+- [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
 
 #### Corrupção e Proteção da justiça
 
@@ -1840,13 +1838,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Investigação sobre contas suíças de Cunha estava na gaveta desde 2006 — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631.html)
 
-- [A Luta - Linha do Tempo](https://www.facebook.com/alutaonline/photos/a.270991476413270.1073741827.270986239747127/514931168685965/?type=3&theater)
+- [Há 15 anos: Brizola organizou abaixo-assinado pedindo o afastamento de Eduardo Cunha #ForaEduardoCunha](https://www.facebook.com/alutaonline/photos/a.270991476413270.1073741827.270986239747127/514931168685965/?type=3&theater)
 
-- [Cunha manda recado ameaçador a FHC | Brasil 24/7](http://www.brasil247.com/pt/247/poder/200567/Cunha-manda-recado-amea%C3%A7ador-a-FHC.htm)
+- [Cunha manda recado ameaçador a FHC](http://www.brasil247.com/pt/247/poder/200567/Cunha-manda-recado-amea%C3%A7ador-a-FHC.htm)
 
 - [Fora Cunha, 1992, Rio de Janeiro](https://www.facebook.com/psolsp/photos/a.689273951199452.1073741831.498652256928290/765355890257924/?type=3&theater)
 
-- [Filha de Cunha tem contrato com presidente de CPI | Brasil 24/7](https://www.brasil247.com/pt/247/poder/201373/Filha-de-Cunha-tem-contrato-com-presidente-de-CPI.htm)
+- [Filha de Cunha tem contrato com presidente de CPI](https://www.brasil247.com/pt/247/poder/201373/Filha-de-Cunha-tem-contrato-com-presidente-de-CPI.htm)
 
 - [Só resta a Eduardo Cunha sair de cena em grande estilo , por Ricardo Noblat Noblat](http://noblat.oglobo.globo.com/meus-textos/noticia/2015/10/so-resta-eduardo-cunha-sair-de-cena-em-grande-estilo.html)
 
@@ -1888,9 +1886,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - ["Seria uma honra ser vice de Aécio", diz Bolsonaro](http://www.pragmatismopolitico.com.br/2014/05/seria-uma-honra-ser-vice-de-aecio-diz-bolsonaro.html)
 
-- [Ouça entrevista em que Bolsonaro chama refugiados de "escória" e sugere infarto a Dilma - Jornal Opção](http://www.jornalopcao.com.br/ultimas-noticias/ouca-entrevista-em-que-bolsonaro-chama-refugiados-de-escoria-e-sugere-infarto-a-dilma-46313/)
+- [Ouça entrevista em que Bolsonaro chama refugiados de "escória" e sugere infarto a Dilma](http://www.jornalopcao.com.br/ultimas-noticias/ouca-entrevista-em-que-bolsonaro-chama-refugiados-de-escoria-e-sugere-infarto-a-dilma-46313/)
 
-- [12 MOTIVOS PARA NÃO VOTAR EM JAIR BOLSONARO NEM PARA SÍNDICO. | BlogMais 2.0](http://blogmais.org/2015/11/12/10-motivos-para-nao-votar-em-jair-bolsonaro-nem-para-sindico/)
+- [12 MOTIVOS PARA NÃO VOTAR EM JAIR BOLSONARO NEM PARA SÍNDICO.](http://blogmais.org/2015/11/12/10-motivos-para-nao-votar-em-jair-bolsonaro-nem-para-sindico/)
 
 - [&#39;Parlamentar não deve andar de ônibus&#39;, diz deputado Jair Bolsonaro](http://plantaobrasil.net/news.asp?nID=92801&p=2)
 
@@ -1928,7 +1926,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro defende que a PM mate mais no Brasil | EXAME.com - Negócios, economia, tecnologia e carreira](http://exame.abril.com.br/brasil/bolsonaro-defende-que-a-pm-mate-mais-no-brasil/)
 
-- [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil | Ancelmo - O Globo](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
+- [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
 
 #### Faculdade
 
@@ -1940,7 +1938,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Eduardo Bolsonaro cospe em Jean e mente em vídeo](https://www.facebook.com/jean.wyllys/videos/1074921862555820/)
 
-- [Análise Política da Semana - 12/05/18 por Rui... - Causa Operária TV](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
+- [Análise Política da Semana - 12/05/18 por Rui...](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
 
 #### Corrupção
 
@@ -2011,11 +2009,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Marighella Documentário completo. - YouTube](https://www.youtube.com/watch?v=SF2Rt1-e8G8)
 
-### Che Guevara
+### Ernesto Che Guevara
+
+- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
+
+- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
 
 - [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
 
-- [Velório da Direita - Linha do Tempo](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
+- [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
 
 - [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
 
@@ -2048,20 +2050,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Eneas Carneiro
 
 - [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
-
-### Ernesto Che Guevara
-
-- [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
-
-- [Velório da Direita - Linha do Tempo](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
-
-- [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
-
-- [Che Guevara e a falsificação da história pela direita](https://www.facebook.com/uniaosocialista/videos/903468893096123/)
-
-- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
-
-- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
 
 ### Fernando Collor
 
@@ -2223,7 +2211,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
 
-- [General que quer dar golpe militar é... - Causa Operária TV](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
+- [General que quer dar golpe militar é...](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
 
 ### Ciro Gomes
 
@@ -2277,7 +2265,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ciro erra ao atacar o PT | O Cafezinho](https://www.ocafezinho.com/2020/05/11/ciro-erra-ao-atacar-o-pt/)
 
-- [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia - Brasil 247](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
+- [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
 - [Resposta de Glauber Braga a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
 
@@ -2437,7 +2425,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Reforma política
 
-- [Contra reforma política, Globo fomenta corrupção | Brasil 24/7](http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm)
+- [Contra reforma política, Globo fomenta corrupção](http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm)
 
 ### Redução da maioridade penal
 
@@ -2475,7 +2463,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ## STF
 
-- [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964 | Brasil 24/7](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
+- [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
 
 ### Joaquim Barbosa
 
@@ -2525,7 +2513,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [G1 - PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
 
-- [Vereadora do PT é agredida em Salvador e ironizada por delegada | Brasil 24/7](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
+- [Vereadora do PT é agredida em Salvador e ironizada por delegada](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
 
 - [Esses coxinhas estão assistindo muito Chaves...](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/691504824294255/)
 
