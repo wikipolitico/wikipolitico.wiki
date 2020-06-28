@@ -187,7 +187,7 @@ Categorias:
   - [Marco Aurélio Carone](#marco-aurélio-carone)
   - [Marco Feliciano](#marco-feliciano)
   - [Ministra Rosa Weber](#ministra-rosa-weber)
-  - [Nilson Monteiro](#nilson-monteiro)
+  - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
   - [Olavo de Carvalho](#olavo-de-carvalho)
   - [Papa Francisco](#papa-francisco)
   - [Paulo Henrique Amorim (PHA)](#paulo-henrique-amorim-pha)
@@ -1505,6 +1505,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
 
+- [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
+
 #### PT apresentando provas e cobrando punição ao PSDB
 
 - [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
@@ -1611,7 +1613,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
 
-- [Cresce 4 vezes número de filiações ao PT após condenação de Lula - GGN](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
+- [Cresce 4 vezes número de filiações ao PT após condenação de Lula](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
 
 ##### Quem apoiou Bolsonaro
 
@@ -2125,7 +2127,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
 
-### Nilson Monteiro
+### Nilson Monteiro (jornalista preso pelo PSDB)
 
 - [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=7m05s)
 
@@ -2223,7 +2225,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/)
 
-- [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
+- [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
 
 - [Ciro Gomes já elogiou ‘retidão e decência’ de Temer](https://politica.estadao.com.br/blogs/coluna-do-estadao/ciro-gomes-ja-elogiou-retidao-e-decencia-de-temer/)
 
