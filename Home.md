@@ -495,7 +495,7 @@ Categorias:
 
 - [Liminar da ONU suspende Ficha Limpa | Jornalistas Livres](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
 
-- [Sentença contra Lula será estudada como exemplo de má justiça - Rede Brasil Atual](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/?fbclid=IwAR3UwtBMaW_dMnncVPqUBwdwiDtBLMZUHFsZbBkoe2hguMz9g-2eNUTJQDE)
+- [Sentença contra Lula será estudada como exemplo de má justiça - Rede Brasil Atual](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
 
 - [Paulo Pimenta denuncia esquema montado para julgar Lula](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
 
@@ -934,7 +934,7 @@ Categorias:
 
 - [A GUERRA É SÓ UM  NEGÓCIO - Foi confirmada a identidade de pelo menos dois mercenários oriundos dos Estados Unidos, capturados por pescadores no litoral da Venezuela, na tentativa de formação de núcleo armado de oposição: Luke Denman e Airon Barry, ambos veteranos das guerras contra o Iraque e Afeganistão, ex-integrantes das Forças de Operações Especiais. Segundo informações eles são "instrutores" de grupos de oposição nos países onde os EUA não são os "chefes". Ou seja, são "trabalhadores da guerra", operacionais para a formação de grupos armados. Estão por toda a parte e se movem menos por ideologia, mais por dinheiro. A guerra é um negócio.](https://www.facebook.com/elaine.tavares.520/posts/3061680617222918)
 
-- [05.04.20: Operation Gedeon | In Venezuela](https://in-venezuela.com/2020/05/05/05-04-20-operation-gedeon/?fbclid=IwAR35u4EdYDjHDNlSgOPS_xGYP9SvKyCfyAPzUPBFi5VTnlwYxOlmGFruWcE)
+- [05.04.20: Operation Gedeon | In Venezuela](https://in-venezuela.com/2020/05/05/05-04-20-operation-gedeon/)
 
 - [Maduro diz que guardas de Trump estariam entre detidos por invasão à Venezuela.](https://www.facebook.com/OfficialSputnikBrasil/posts/918281825261192)
 
@@ -2285,7 +2285,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Camilo, Ciro, Cid e Eunício lideram intenções de voto no Ceará na primeira pesquisa Ibope](https://tribunadoceara.com.br/noticias/eleicoes-2018/camilo-ciro-cid-e-eunicio-lideram-intencoes-de-voto-no-ceara-na-primeira-pesquisa-ibope/)
 
-- [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml?fbclid=IwAR14TWLv4p5eIEfyt3dHOX5N3tXHIK2_cM8zKjRvwXjYbr1k4gU6IilwMaQ)
+- [Cid Gomes, do PDT, e Eduardo Girão, do PROS, são eleitos senadores pelo CE; Eunício está fora do Senado | Eleições 2018 no Ceará](https://g1.globo.com/ce/ceara/eleicoes/2018/noticia/2018/10/07/cid-gomes-do-pdt-e-eduardo-girao-do-pros-sao-eleitos-senadores-pelo-ce-eunicio-esta-fora-do-senado.ghtml)
 
 - [Haddad afirma compreender decisão de Camilo em participar dos atos de campanha de Ciro](https://diariodonordeste.verdesmares.com.br/politica/haddad-afirma-compreender-decisao-de-camilo-em-participar-dos-atos-de-campanha-de-ciro-1.1993541?page=9)
 
@@ -2394,6 +2394,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [BNDES investe R$ 1,9 bi em saneamento básico](https://pt.org.br/bndes-investe-r-19-bi-em-saneamento-basico/)
 - [Saneamento básico chega a 16 milhões de casas | Partido dos Trabalhadores](https://pt.org.br/saneamento-basico-chega-a-16-milhoes-de-casas/)
 - [Saneamento | Partido dos Trabalhadores](https://pt.org.br/tag/saneamento/)
+- [LEI Nº 9.074, DE 7 DE JULHO DE 1995 - Privatização do saneamento básico](http://www.planalto.gov.br/ccivil_03/leis/l9074compilada.htm)
+- [Biólogos acusam Coca-Cola de secar nascentes em Minas Gerais](https://g1.globo.com/natureza/noticia/biologos-acusam-coca-cola-de-secar-nascentes-em-minas-gerais.ghtml)
+- [Acionista da Coca-Cola, Jereissati pressiona para aprovar privatização da água](https://revistaforum.com.br/noticias/acionista-da-coca-cola-jereissati-pressiona-para-aprovar-privatizacao-da-agua/)
+- [Coca-Cola é acusada de poluição ambiental na Índia](https://www.terra.com.br/noticias/ciencia/coca-cola-e-acusada-de-poluicao-ambiental-na-india,e50832bf2de1b310VgnCLD200000bbcceb0aRCRD.html)
 
 ### PEC 37
 
