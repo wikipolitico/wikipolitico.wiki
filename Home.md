@@ -1248,6 +1248,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Desempenho econômico
 
+- [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
+
 - [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
 
 - [Blog EstadãoDados – Apenas 32 cidades têm IDH municipal muito baixo; em 2000 eram 2328](http://blog.estadaodados.com/apenas-32-cidades-tem-idh-municipal-muito-baixo-em-2000-eram-2328/)
@@ -1491,7 +1493,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma estava certa, é possível armazenar o vento!](https://www.facebook.com/VerdadeSemManipulacao/videos/426731314118354/)
 
-- [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
+- [Dilma está certa: Ciência mostra que já é possível estocar vento](https://www.dm.jor.br/opiniao/2019/09/dilma-esta-certa-ciencia-mostra-que-ja-e-possivel-estocar-vento/)
 
 #### Obras de infra-estrutura
 
@@ -2147,11 +2149,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
 
+- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
+
 ### Paulo Henrique Amorim (PHA)
 
-- [FHC teria prometido ao FMI a venda de boa parte das riquezas do país](https://www.facebook.com/sigajandira2/videos/1074506075917387/)
+- [FHC teria prometido ao FMI a venda de boa parte das riquezas do país](https://www.facebook.com/sigajandira2/videos/1074506075917387/) (Plano Real)
 
 - [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
+
+- [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
 
 ### Rachel Sheherazade
 
