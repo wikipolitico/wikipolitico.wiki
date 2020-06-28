@@ -372,7 +372,7 @@ Categorias:
 
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
 
-- [Copa deu lucro aos governos e deixou legado para a sociedade | Ponto &amp; Contraponto](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
+- [Copa deu lucro aos governos e deixou legado para a sociedade](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
 
 - [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
 
@@ -380,7 +380,7 @@ Categorias:
 
 ### Corrupção no IBOPE
 
-- [Carlos Augusto Montenegro, dono do Ibope, é acusado de corrupção | RedeTV! Em rede com você.](http://www.redetv.uol.com.br/jornalismo/politica/carlos-augusto-montenegro-dono-do-ibope-e-acusado-de-corrupcao)
+- [Carlos Augusto Montenegro, dono do Ibope, é acusado de corrupção](http://www.redetv.uol.com.br/jornalismo/politica/carlos-augusto-montenegro-dono-do-ibope-e-acusado-de-corrupcao)
 
 - [Montenegro, do Ibope, pode cair na teia da Lava Jato](http://www.brasil247.com/pt/247/brasil/172446/Montenegro-do-Ibope-pode-cair-na-teia-da-Lava-Jato.htm)
 
@@ -392,11 +392,11 @@ Categorias:
 
 - [Marcelo Campos Pinto, o homem que compra em nome da TV Globo os "direitos de transmissão" do futebol](https://www.facebook.com/politicanoface2/videos/448291092005899/)
 
-- [Rede Globo mentiu sobre envolvimento da mídia no escândalo da FIFA - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FRede-Globo-mentiu-sobre-envolvimento-da-midia-no-escandalo-da-FIFA%2F12%2F33670)
+- [Rede Globo mentiu sobre envolvimento da mídia no escândalo da FIFA](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FRede-Globo-mentiu-sobre-envolvimento-da-midia-no-escandalo-da-FIFA%2F12%2F33670)
 
-- [FIFA: Globo e corrupção, tudo a ver | Megacidadania](http://www.megacidadania.com.br/fifa-globo-e-corrupcao-tudo-a-ver/)
+- [FIFA: Globo e corrupção, tudo a ver](http://www.megacidadania.com.br/fifa-globo-e-corrupcao-tudo-a-ver/)
 
-- [A Rede Globo ameaça demitir executivo, mas ele ameaça contar tudo que sabe sobre a corrupção na emissora | Blog de Francisco Castro](http://www.blogdefranciscocastro.com.br/2015/05/a-rede-globo-ameaca-demitir-executivo.html?m=1)
+- [A Rede Globo ameaça demitir executivo, mas ele ameaça contar tudo que sabe sobre a corrupção na emissora](http://www.blogdefranciscocastro.com.br/2015/05/a-rede-globo-ameaca-demitir-executivo.html?m=1)
 
 - [Manifestantes atacam sede da FIFA em Zurique](https://www.youtube.com/watch?v=aO9WR-OVsI8)
 
@@ -406,11 +406,11 @@ Categorias:
 
 - [A inocência de Henrique Pizzolato é nossa única arma contra o golpe! - YouTube](https://www.youtube.com/watch?v=9uSudavqCsg&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
-- [Stanley Burburinho: A Ação Penal 470 e as perguntas ainda sem respostas | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/09/15/stanley-burburinho-a-acao-penal-470-e-as-perguntas-ainda-sem-respostas/)
+- [Stanley Burburinho: A Ação Penal 470 e as perguntas ainda sem respostas](https://limpinhoecheiroso.com/2015/09/15/stanley-burburinho-a-acao-penal-470-e-as-perguntas-ainda-sem-respostas/)
 
 - [OEA pode obrigar Brasil a anular a farsa do mensalão](http://www.blogdacidadania.com.br/2013/04/oea-pode-obrigar-brasil-a-anular-a-farsa-do-mensalao/)
 
-- [Globo dá sinais de que, se farsa ruir, Barbosa é quem vai pagar a conta — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2013/11/globo-da-sinais-de-que-se-farsa-ruir-barbosa-e-que-vai-pagar-a-conta-4280.html)
+- [Globo dá sinais de que, se farsa ruir, Barbosa é quem vai pagar a conta](http://www.redebrasilatual.com.br/blogs/helena/2013/11/globo-da-sinais-de-que-se-farsa-ruir-barbosa-e-que-vai-pagar-a-conta-4280.html)
 
 - [Protógenes pede que inquérito 2474 do STF tramite com transparência - YouTube](https://www.youtube.com/watch?v=ZaErPjBn3nA&feature=youtu.be)
 
@@ -420,7 +420,7 @@ Categorias:
 
 - [Perguntas sem respostas sobre o Mensalão do PT](https://www.facebook.com/permalink.php?id=223843157776973&story_fbid=303049443189677)
 
-- [CIDADANIA PLENA](http://ap470stf.blogspot.com.br/?m=1)
+- [AP 470 - RESUMO DA DEFESA DE HENRIQUE PIZZOLATO](http://ap470stf.blogspot.com.br/?m=1)
 
 - [Mensalão AP 470, STF, Julgamento Medieval - YouTube](https://www.youtube.com/watch?v=tq15GeVliVI&index=3&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
@@ -492,13 +492,13 @@ Categorias:
 
 - [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
 
-- [Liminar da ONU suspende Ficha Limpa | Jornalistas Livres](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
+- [Liminar da ONU suspende Ficha Limpa](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
 
-- [Sentença contra Lula será estudada como exemplo de má justiça - Rede Brasil Atual](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
+- [Sentença contra Lula será estudada como exemplo de má justiça](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
 
 - [Paulo Pimenta denuncia esquema montado para julgar Lula](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
 
-- [Processo ‘é muito constrangedor para o Brasil’, diz Geoffrey Robertson, advogado de Lula na ONU – Justificando](http://www.justificando.com/2018/01/30/processo-e-muito-constrangedor-para-o-brasil-diz-advogado-de-lula-na-onu/)
+- [Processo ‘é muito constrangedor para o Brasil’, diz Geoffrey Robertson, advogado de Lula na ONU](http://www.justificando.com/2018/01/30/processo-e-muito-constrangedor-para-o-brasil-diz-advogado-de-lula-na-onu/)
 
 - [Baltasar Garzón: “O Direito está sendo usado para fins de perseguição política no Brasil e no mundo”](https://brasil.elpais.com/brasil/2019/10/14/internacional/1571072613_615438.html)
 
@@ -514,7 +514,7 @@ Categorias:
 
 - [Entenda o SwissLeaks](https://www.facebook.com/SejaDitaVerdade/photos/a.487235567956529.124499.483954278284658/1025270004153080/?type=3&theater)
 
-- [A TV Globo não vai mostrar, mas Câmara vai investigar contas secretas de brasileiros no HSBC da Suíça |](http://www.esmaelmorais.com.br/2015/03/a-tv-globo-nao-vai-mostrar-mas-camara-vai-investigar-contas-secretas-de-brasileiros-no-hsbc-da-suica/)
+- [A TV Globo não vai mostrar, mas Câmara vai investigar contas secretas de brasileiros no HSBC da Suíça](http://www.esmaelmorais.com.br/2015/03/a-tv-globo-nao-vai-mostrar-mas-camara-vai-investigar-contas-secretas-de-brasileiros-no-hsbc-da-suica/)
 
 - [Aécio Neves lidera doações de proprietários de contas secretas da Suíça](http://jornalggn.com.br/noticia/aecio-neves-lidera-doacoes-de-propietarios-de-contas-secretas-da-suica)
 
@@ -532,9 +532,9 @@ Categorias:
 
 - [Cotado para ser o homem forte de Aécio, Armínio Fraga é flagrado no Suiçalão - Jornal i9 - Notícias de Campo Grande, MS e Região](http://www.jornali9.com/noticias/denuncia/cotado-para-ser-o-homem-forte-de-aecio-arminio-fraga-e-flagrado-no-suicalao)
 
-- [Suíçalão: PSDB se negou a assinar CPI | Megacidadania](http://www.megacidadania.com.br/suicalao-psdb-se-negou-a-assinar-cpi/)
+- [Suíçalão: PSDB se negou a assinar CPI](http://www.megacidadania.com.br/suicalao-psdb-se-negou-a-assinar-cpi/)
 
-- [22 empresários de mídia e 7 jornalistas estão na lista do HSBC - Política - Política](http://fernandorodrigues.blogosfera.uol.com.br/2015/03/14/22-empresarios-de-midia-e-7-jornalistas-estao-na-lista-do-hsbc/)
+- [22 empresários de mídia e 7 jornalistas estão na lista do HSBC](http://fernandorodrigues.blogosfera.uol.com.br/2015/03/14/22-empresarios-de-midia-e-7-jornalistas-estao-na-lista-do-hsbc/)
 
 ### Odebrecht
 
@@ -584,7 +584,7 @@ Categorias:
 
 - [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE&t=13s)
 
-- [Denúncia do MPF sobre Furnas volta à fase de inquérito - Política - Estadão](http://politica.estadao.com.br/noticias/geral,denuncia-do-mpf-sobre-furnas-volta-a-fase-de-inquerito,10000016204)
+- [Denúncia do MPF sobre Furnas volta à fase de inquérito](http://politica.estadao.com.br/noticias/geral,denuncia-do-mpf-sobre-furnas-volta-a-fase-de-inquerito,10000016204)
 
 - [Wilson Gazarro - MOMENTO DA DELAÇÃO DO YOUSSEF QUE ENTREGA PROPINA...](https://www.facebook.com/gazarro/videos/982241891786727/)
 
@@ -604,7 +604,7 @@ Categorias:
 
 #### "Apesar da crise..."
 
-- [Não haverá mea culpa da velha mídia brasileira frente à crise atual? - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FNao-havera-mea-culpa-da-velha-midia-brasileira-frente-a-crise-atual-%2F12%2F34803)
+- [Não haverá mea culpa da velha mídia brasileira frente à crise atual?](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FNao-havera-mea-culpa-da-velha-midia-brasileira-frente-a-crise-atual-%2F12%2F34803)
 
 - [Texto de Pablo Villaça](https://www.facebook.com/pablovillaca01/posts/694720377299858)
 
@@ -626,7 +626,7 @@ Categorias:
 
 - [UM POUCO DE JOÃO GOULART PARA QUEM AINDA... - João Goulart Neto](https://www.facebook.com/joao.goulart/posts/10155133353339938)
 
-- [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64 - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
+- [Com arquivos e áudios da Casa Branca, filme revela apoio dos EUA ao golpe de 64](http://ultimosegundo.ig.com.br/politica/2013-03-15/com-arquivos-e-audios-da-casa-branca-filme-revela-apoio-dos-eua-ao-golpe-de-64.html)
 
 - [Três mini documentários para entender a ditadura - PsoL Ouvidor](http://psolouvidor.blogspot.com.br/2015/10/tres-mini-documentarios-para-entender.html)
 
@@ -638,7 +638,7 @@ Categorias:
 
 - [Corrupção - Memórias da ditadura](http://memoriasdaditadura.org.br/corrupcao/)
 
-- [Conheça dez histórias de corrupção durante a ditadura militar - Notícias - Política](http://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm)
+- [Conheça dez histórias de corrupção durante a ditadura militar](http://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm)
 
 - [Pagamento de propinas por empreiteiras se consolidou durante ditadura](https://m.facebook.com/story.php?story_fbid=1896194440612628&id=1444471542451589)
 
@@ -714,7 +714,7 @@ Categorias:
 
 - [O custo da eleição de 2014](http://www.pragmatismopolitico.com.br/2014/11/o-custo-da-eleicao-de-2014.html)
 
-- [Câmara aprova projeto que limita gastos de campanhas eleitorais | Agência Brasil](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
+- [Câmara aprova projeto que limita gastos de campanhas eleitorais](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
 
 ## Golpe no Brasil 2014
 
@@ -726,13 +726,13 @@ Categorias:
 
 - [adBlog -A economia americana está viciada em guerra- Por:Julio Ribeiro](http://www.adonline.com.br/blog/julio-ribeiro-1/667-a-economia-americana-esta-viciada-em-guerra.html)
 
-- [Como os Estados Unidos viraram a maior potência mundial? | Mundo Estranho](http://mundoestranho.abril.com.br/historia/como-os-estados-unidos-viraram-a-maior-potencia-mundial/)
+- [Como os Estados Unidos viraram a maior potência mundial?](http://mundoestranho.abril.com.br/historia/como-os-estados-unidos-viraram-a-maior-potencia-mundial/)
 
 - [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
 
 ### Golpes dos Estados Unidos
 
-- [Denuncian plan de EE.UU. para asesinar a Evo Morales | Noticias | teleSUR](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
+- [Denuncian plan de EE.UU. para asesinar a Evo Morales](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
 
 ### 11 de setembro
 
@@ -1075,7 +1075,7 @@ Outras mortes relacionadas:
 
 - [Como funciona a regulação de mídia em outros países? - BBC Brasil](http://www.bbc.com/portuguese/noticias/2014/12/141128_midia_paises_lab)
 
-- [Sem mídia democrática não há democracia - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
+- [Sem mídia democrática não há democracia](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
 
 ### Rádios comunitárias
 
@@ -1093,7 +1093,7 @@ Outras mortes relacionadas:
 
 #### Lei do esquecimento
 
-- [PLs em tramitação no Congresso ameaçam conteúdo do Marco Civil da Internet — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/09/pls-em-tramitacao-no-congresso-ameacam-conteudo-do-marco-civil-da-internet-6306.html)
+- [PLs em tramitação no Congresso ameaçam conteúdo do Marco Civil da Internet](http://www.redebrasilatual.com.br/politica/2015/09/pls-em-tramitacao-no-congresso-ameacam-conteudo-do-marco-civil-da-internet-6306.html)
 
 
 - [Democracia frágil](https://www.facebook.com/IvanValentePSOL/photos/a.316625541715668.82338.194174003960823/886352584742958/?type=3&theater)
@@ -1124,7 +1124,7 @@ Outras mortes relacionadas:
 
 - [O editor do Implicante deve achar que somos todos imbecis. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-editor-do-implicante-deve-achar-que-somos-todos-imbecis/)
 
-- [Blogueiro antipetista recebe pagamentos do governo Alckmin - 18/04/2015 - Poder - Folha de S.Paulo](http://www1.folha.uol.com.br/poder/2015/04/1618288-blogueiro-antipetista-recebe-pagamentos-do-governo-alckmin.shtml)
+- [Blogueiro antipetista recebe pagamentos do governo Alckmin - 18/04/2015](http://www1.folha.uol.com.br/poder/2015/04/1618288-blogueiro-antipetista-recebe-pagamentos-do-governo-alckmin.shtml)
 
 ### Revoltados Online
 
@@ -1169,7 +1169,7 @@ Outras mortes relacionadas:
 
 - [br29.com.br](http://br29.com.br/lider-do-movimento-brasil-livre-usa-varios-nomes-e-tem-27-processos-na-justica/#)
 
-- [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
+- [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
 
 ## Nazismo
 
@@ -1201,15 +1201,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 "Assim como as privatizações de outros bancos estaduais, a venda do BEC estava prevista desde o governo Fernando Henrique Cardoso (1995-2002), como parte do acordo de renegociação das dívidas do Ceará."
 
-- [Folha de S.Paulo - Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
+- [Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
 
 - [Entenda a diferença entre concessão e privatização - YouTube](https://www.youtube.com/watch?v=pulFf_5FMwE)
 
 #### Combate à corrupção do PT
 
-- [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
+- [Não existia combate à corrupção política antes do governo Lula](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
 
-- [Combate à Corrupção nos Governos Lula e Dilma - Carta Maior](http://cartamaior.com.br/?/Opiniao/Combate-a-Corrupcao-nos-Governos-Lula-e-Dilma/30283)
+- [Combate à Corrupção nos Governos Lula e Dilma](http://cartamaior.com.br/?/Opiniao/Combate-a-Corrupcao-nos-Governos-Lula-e-Dilma/30283)
 
 - [ConJur - Lula sanciona Lei da Ficha Limpa, mas aplicação neste ano é dúvida](http://www.conjur.com.br/2010-jun-04/lula-sanciona-lei-ficha-limpa-aplicacao-neste-ano-duvida)
 
@@ -1217,7 +1217,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Congresso estabelece fim do voto secreto para cassações — Portal Brasil](http://www.brasil.gov.br/governo/2013/11/congresso-estabelece-fim-do-voto-secreto-para-cassacoes)
 
-- [Dilma sanciona lei que pune empresas em casos de corrupção — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2013/08/dilma-sanciona-lei-que-pune-empresas-em-casos-de-corrupcao-1116.html)
+- [Dilma sanciona lei que pune empresas em casos de corrupção](http://www.redebrasilatual.com.br/politica/2013/08/dilma-sanciona-lei-que-pune-empresas-em-casos-de-corrupcao-1116.html)
 
 - [Dilma sanciona sem vetos lei que define organização criminosa | Sindepol](http://sindepol.com.br/site/noticias/dilma-sanciona-sem-vetos-lei-que-define-organizacao-criminosa.html)
 
@@ -1297,7 +1297,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Prêmios e presentes
 
-- [Relação completa de prêmios recebidos por Lula após deixar a Presidência | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/07/06/osantipira-relacao-completa-de-premios-recebidos-por-lula-apos-deixar-a-presidencia/)
+- [Relação completa de prêmios recebidos por Lula após deixar a Presidência](https://limpinhoecheiroso.com/2015/07/06/osantipira-relacao-completa-de-premios-recebidos-por-lula-apos-deixar-a-presidencia/)
 
 - [Acervo de Lula tem mais de 400 mil itens](https://www.institutolula.org/conheca-os-itens-do-acervo-de-lula-requisitados-pelo-tcu)
 
@@ -1365,7 +1365,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Inacreditável! Promotor que persegue Lula é acusado de engavetar 245 processos!](http://www.ocafezinho.com/2015/07/16/inacreditavel-promotor-que-persegue-lula-e-acusado-de-engavetar-245-processos/)
 
-- [Primeiro-ministro de Portugal desmente matéria de &#39;O Globo&#39; contra Lula — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/07/primeiro-ministro-de-portugal-desmente-materia-de-o-globo-contra-lula-6633.html)
+- [Primeiro-ministro de Portugal desmente matéria de &#39;O Globo&#39; contra Lula](http://www.redebrasilatual.com.br/politica/2015/07/primeiro-ministro-de-portugal-desmente-materia-de-o-globo-contra-lula-6633.html)
 
 - [Malandragem do Globo é comparar Lula a Cunha](http://www.brasil247.com/pt/247/midiatech/189416/Malandragem-do-Globo-%C3%A9-comparar-Lula-a-Cunha.htm)
 
@@ -1379,7 +1379,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Documentos provam que Globo manipulou e mentiu sobre Lula](http://www.ocafezinho.com/2015/05/07/documentos-provam-que-globo-manipulou-e-mentiu-sobre-lula/)
 
-- [Em 1989, sequestro de Abílio Diniz foi relacionado ao PT e desmentido logo após eleições, mostra pesquisa — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/blog-na-rede/2010/09/em-1989-sequestro-de-abilio-diniz-foi-relacionado-ao-pt-e-desmentido-logo-apos-eleicoes-mostra-pesquisa)
+- [Em 1989, sequestro de Abílio Diniz foi relacionado ao PT e desmentido logo após eleições, mostra pesquisa](http://www.redebrasilatual.com.br/blogs/blog-na-rede/2010/09/em-1989-sequestro-de-abilio-diniz-foi-relacionado-ao-pt-e-desmentido-logo-apos-eleicoes-mostra-pesquisa)
 
 - [Calúnias desde os anos 80 (Entrevista com Jô)](https://www.facebook.com/Falandoverdadesbr2/videos/1131661576949161/?hc_ref=PAGES_TIMELINE)
 
@@ -1431,7 +1431,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão - Lula](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
 
-- [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão | Jornalistas Livres](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
+- [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
 
 - [https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
 
@@ -1447,7 +1447,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Dilma Rousseff
 
-- [Banco de dados foi montado por recomendação do TCU, diz ministra | Agência Brasil](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
+- [Banco de dados foi montado por recomendação do TCU, diz ministra](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
 
 - [Dilma desqualifica matéria da Folha e suspeita de invasão - Vermelho](https://vermelho.org.br/2008/04/04/dilma-desqualifica-materia-da-folha-e-suspeita-de-invasao/)
 
@@ -1459,7 +1459,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Aprovação pessoal de Dilma é de 93%, diz Datafolha |](http://www.esmaelmorais.com.br/2012/04/aprovacao-pessoal-de-dilma-e-de-93-diz-datafolha/)
 
-- [Popularidade de Dilma bate novo recorde e atinge 79%, diz Ibope - Política - iG](http://ultimosegundo.ig.com.br/politica/2013-03-19/popularidade-de-dilma-bate-novo-recorde-e-sobe-para-79-diz-ibope.html)
+- [Popularidade de Dilma bate novo recorde e atinge 79%, diz Ibope](http://ultimosegundo.ig.com.br/politica/2013-03-19/popularidade-de-dilma-bate-novo-recorde-e-sobe-para-79-diz-ibope.html)
 
 - [Sobre as "mentiras" na ditadura](https://www.facebook.com/BastidoresDaMidia/videos/825982830807931/)
 
@@ -1583,9 +1583,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### João Vaccari Neto
 
-- [&#39;Relatos de delatores que isentam Vaccari de crime foram desconsiderados&#39;, diz D&#39;Urso — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/09/relatos-de-delatores-que-isentam-vaccari-de-crime-foram-desconsiderados-diz-durso-6001.html)
+- [&#39;Relatos de delatores que isentam Vaccari de crime foram desconsiderados&#39;, diz D&#39;Urso](http://www.redebrasilatual.com.br/politica/2015/09/relatos-de-delatores-que-isentam-vaccari-de-crime-foram-desconsiderados-diz-durso-6001.html)
 
-- [Processo contra Vaccari caminha para a absolvição, defende advogado — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2015/08/processo-contra-vaccari-caminha-para-a-absolvicao-defende-advogado-6063.html)
+- [Processo contra Vaccari caminha para a absolvição, defende advogado](http://www.redebrasilatual.com.br/politica/2015/08/processo-contra-vaccari-caminha-para-a-absolvicao-defende-advogado-6063.html)
 
 - [Alegações finais da defesa comprovam que Vaccari é inocente | A verdade sobre Vaccari](https://verdadesobrevaccari.wordpress.com/2015/08/26/alegacoes-finais-da-defesa-comprovam-que-vaccari-e-inocente/)
 
@@ -1724,7 +1724,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [FHC “combateu corrupção” tentando pôr “engavetador” no STF](http://www.blogdacidadania.com.br/2014/10/fhc-combateu-corrupcao-tentando-por-engavetador-no-stf/)
 
-- [Compra da reeleição: FHC desafiou, então aqui está o vídeo | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2015/05/08/compra-da-reeleicao-fhc-desafiou-entao-aqui-esta-o-video/)
+- [Compra da reeleição: FHC desafiou, então aqui está o vídeo](https://limpinhoecheiroso.com/2015/05/08/compra-da-reeleicao-fhc-desafiou-entao-aqui-esta-o-video/)
 
 - [FHC deu vexame internacional e levou sermão de Bill Clinton - YouTube](https://www.youtube.com/watch?v=JhCQfsH-R9Q)
 
@@ -1768,7 +1768,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Militantes PAGOS
 
-- [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
+- [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
 
 #### Seca em SP - 2014
 
@@ -1798,7 +1798,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Debate entre Lula e Serra](https://www.facebook.com/VerdadeSemManipulacao/videos/307605289364291/?hc_location=ufi)
 
-- [Não existia combate à corrupção política antes do governo Lula - Carta Maior](http://cartamaior.com.br/?/Coluna/Nao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula/30955)
+- [Não existia combate à corrupção política antes do governo Lula](http://cartamaior.com.br/?/Coluna/Nao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula/30955)
 
 - [Apontamentos sobre a inflação no Brasil entre 1994 e 2014, por Diogo Costa](http://jornalggn.com.br/blog/diogo-costa/apontamentos-sobre-a-inflacao-no-brasil-entre-1994-e-2014-por-diogo-costa)
 
@@ -1836,7 +1836,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Congresso em Foco » Deputados votam mais de 85% das vezes de acordo com recomendação do PMDB](http://m.congressoemfoco.uol.com.br/noticias/deputados-votam-mais-de-85-das-vezes-de-acordo-com-recomendacao-do-pmdb/)
 
-- [Investigação sobre contas suíças de Cunha estava na gaveta desde 2006 — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631.html)
+- [Investigação sobre contas suíças de Cunha estava na gaveta desde 2006](http://www.redebrasilatual.com.br/blogs/helena/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631.html)
 
 - [Há 15 anos: Brizola organizou abaixo-assinado pedindo o afastamento de Eduardo Cunha #ForaEduardoCunha](https://www.facebook.com/alutaonline/photos/a.270991476413270.1073741827.270986239747127/514931168685965/?type=3&theater)
 
@@ -1848,9 +1848,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Só resta a Eduardo Cunha sair de cena em grande estilo , por Ricardo Noblat Noblat](http://noblat.oglobo.globo.com/meus-textos/noticia/2015/10/so-resta-eduardo-cunha-sair-de-cena-em-grande-estilo.html)
 
-- [Cunha mantinha patrimônio oculto de R$ 61 milhões, afirma Procuradoria - Política - Estadão](http://politica.estadao.com.br/noticias/geral,cunha-tem-contas-nao-declaradas-no-exterior-desde-a-decada-de-90--diz-pgr,1781016)
+- [Cunha mantinha patrimônio oculto de R$ 61 milhões, afirma Procuradoria](http://politica.estadao.com.br/noticias/geral,cunha-tem-contas-nao-declaradas-no-exterior-desde-a-decada-de-90--diz-pgr,1781016)
 
-- [Eduardo Cunha é eleito presidente da Câmara e impõe derrota ao PT - Política - Estadão](http://politica.estadao.com.br/noticias/geral,eduardo-cunha-e-eleito-presidente-da-camara-e-impoe-derrota-ao-pt,1628050)
+- [Eduardo Cunha é eleito presidente da Câmara e impõe derrota ao PT](http://politica.estadao.com.br/noticias/geral,eduardo-cunha-e-eleito-presidente-da-camara-e-impoe-derrota-ao-pt,1628050)
 
 - [Documentos da Suíça revelam que esquema de Cunha movimentou R$ 411 milhões - Politica - Estado de Minas](http://www.em.com.br/app/noticia/politica/2015/10/18/interna_politica,698934/documentos-da-suica-revelam-que-esquema-de-cunha-movimentou-r-411-mil.shtml)
 
@@ -1900,7 +1900,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro dizendo que mulher tem que ganhar menos que homem.](https://www.facebook.com/1672232259703396/videos/1674689899457632/)
 
-- [Bolsonaro e o milagre da multiplicação do patrimônio — Rede Brasil Atual](http://www.redebrasilatual.com.br/blogs/helena/2016/03/bolsonaro-e-o-milagre-da-multiplicacao-do-patrimonio-9786.html)
+- [Bolsonaro e o milagre da multiplicação do patrimônio](http://www.redebrasilatual.com.br/blogs/helena/2016/03/bolsonaro-e-o-milagre-da-multiplicacao-do-patrimonio-9786.html)
 
 #### Lista de Furnas
 
@@ -1944,7 +1944,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Se o irmão é corrupto, ele é o quê?](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/881614875283248/?type=3&theater)
 
-- [Em quatro anos, patrimônio de Bolsonaro aumentou 90,5% — Rede Brasil Atual](http://www.redebrasilatual.com.br/politica/2011/03/em-quatro-anos-patrimonio-de-bolsonaro-aumentou-90-5)
+- [Em quatro anos, patrimônio de Bolsonaro aumentou 90,5%](http://www.redebrasilatual.com.br/politica/2011/03/em-quatro-anos-patrimonio-de-bolsonaro-aumentou-90-5)
 
 - [Diário do Centro do Mundo Bolsonaro não sabe se recebeu dinheiro de Youssef](http://www.diariodocentrodomundo.com.br/essencial/bolsonaro-nao-sabe-se-recebeu-dinheiro-de-youssef/)
 
@@ -1960,13 +1960,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Crime Ambiental
 
-- [Bolsonaro pede autorização para pescar em área de preservação ambiental - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
+- [Bolsonaro pede autorização para pescar em área de preservação ambiental](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
 
 - [ConJur - STF julga inquérito que Bolsonaro responde por crime ambiental](http://www.conjur.com.br/2015-jul-06/stf-julga-inquerito-bolsonaro-responde-crime-ambiental)
 
-- [Bolsonaro quer tirar porte de arma dos fiscais de caça | LEIS EM PROJETO](https://leisemprojeto.wordpress.com/2013/06/12/bolsonaro-quer-tirar-porte-de-arma-dos-fiscais-de-caca/)
+- [Bolsonaro quer tirar porte de arma dos fiscais de caça](https://leisemprojeto.wordpress.com/2013/06/12/bolsonaro-quer-tirar-porte-de-arma-dos-fiscais-de-caca/)
 
-- [Neonazistas ajudam a convocar "ato cívico" pró-Bolsonaro em São Paulo - Notícias - Política](https://noticias.uol.com.br/politica/ultimas-noticias/2011/04/06/neonazistas-ajudam-a-convocar-ato-civico-pro-bolsonaro-em-sao-paulo.htm)
+- [Neonazistas ajudam a convocar "ato cívico" pró-Bolsonaro em São Paulo](https://noticias.uol.com.br/politica/ultimas-noticias/2011/04/06/neonazistas-ajudam-a-convocar-ato-civico-pro-bolsonaro-em-sao-paulo.htm)
 
 - [CONFIRA A INCRÍVEL EVOLUÇÃO PATRIMONIAL DO MITO BOLSONARO](http://plantaobrasil.net/news.asp?nID=93657)
 
@@ -1980,7 +1980,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [EXCLUSIVO: Os documentos do Exército pedindo a expulsão de Bolsonaro da Escola de Oficiais após plano terrorista](http://www.diariodocentrodomundo.com.br/exclusivo-os-documentos-do-exercito-pedindo-expulsao-de-bolsonaro-da-escola-de-oficiais-apos-plano-terrorista/)
 
-- [Bolsonaro admitiu atos de indisciplina e deslealdade no Exército - 15/05/2017 - Poder - Folha de S.Paulo](http://www1.folha.uol.com.br/poder/2017/05/1884033-bolsonaro-admitiu-atos-de-indisciplina-e-deslealdade-no-exercito.shtml)
+- [Bolsonaro admitiu atos de indisciplina e deslealdade no Exército - 15/05/2017](http://www1.folha.uol.com.br/poder/2017/05/1884033-bolsonaro-admitiu-atos-de-indisciplina-e-deslealdade-no-exercito.shtml)
 
 - [Suely Santos](https://www.facebook.com/permalink.php?story_fbid=1998347190446569&id=100008139227844)
 
@@ -2171,7 +2171,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Romeu Tuma Jr. comete crime ao espalhar mentiras nas redes sociais](http://www.pragmatismopolitico.com.br/2014/10/romeu-tuma-jr-comete-crime-ao-espalhar-mentiras-nas-redes-sociais.html)
 
-- [Recordar é viver: A promiscuidade de Tuma Jr., o assassino de reputação | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2014/03/16/recordar-e-viver-a-promiscuidade-de-tuma-jr-o-assassino-de-reputacao/)
+- [Recordar é viver: A promiscuidade de Tuma Jr., o assassino de reputação](https://limpinhoecheiroso.com/2014/03/16/recordar-e-viver-a-promiscuidade-de-tuma-jr-o-assassino-de-reputacao/)
 
 - [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
 
@@ -2221,7 +2221,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
 
-- [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro | bloglimpinhoecheiroso](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/)
+- [Vídeo: “Acho o professor Olavo absolutamente respeitável. É um cara que sabe ler. Eu admiro e aprendo com gente que sabe ler”, afirma Ciro](https://limpinhoecheiroso.com/2020/06/07/video-acho-o-professor-olavo-absolutamente-respeitavel-e-um-cara-que-sabe-ler-eu-admiro-e-aprendo-com-gente-que-sabe-ler-afirma-ciro/)
 
 - [Uma Contribuição ao “Xadrez da Maçonaria no Brasil (parte 3), por Luiz Cláudio de Assis Pereira - GGN](https://jornalggn.com.br/artigos/uma-contribuicao-ao-xadrez-da-maconaria-no-brasil-parte-3-por-luiz-claudio-de-assis-pereira/)
 
@@ -2229,19 +2229,19 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ciro dá aval definitivo para o PDT coordenar a campanha de Renan, em Alagoas - Diário do Poder](https://diariodopoder.com.br/brasil-e-regioes/alagoas/ciro-da-aval-definitivo-para-o-pdt-coordenar-a-campanha-de-renan-em-alagoas)
 
-- [Folha de S.Paulo - Nova aliança: Ciro e Roseana costuram "apoio recíproco" - 04/04/2002](https://www1.folha.uol.com.br/fsp/brasil/fc0404200211.htm)
+- [Nova aliança: Ciro e Roseana costuram "apoio recíproco" - 04/04/2002](https://www1.folha.uol.com.br/fsp/brasil/fc0404200211.htm)
 
 - [Kallil Oliveira no Twitter: "Esse é Ciro Gomes beijando a mão do coronel mais perverso que o Brasil já teve, que implementou um governo altamente autoritário na Bahia e que nós baianos não sentimos saudades. O nome dele? ACM. https://t.co/VovS0VVtzD" / Twitter](https://twitter.com/kallilolv/status/1046758306554015744)
 
 - [PDT confirma apoio a Ronaldo Caiado e abre palanque para Ciro Gomes em Goiás](https://www.opopular.com.br/noticias/politica/elei%C3%A7%C3%B5es-2018/pdt-confirma-apoio-a-ronaldo-caiado-e-abre-palanque-para-ciro-gomes-em-goi%C3%A1s-1.1587388)
 
-- [Folha de S.Paulo - Ciro vai a Bornhausen buscar apoio do PFL em 16 Estados - 29/05/2002](https://www1.folha.uol.com.br/fsp/brasil/fc2905200213.htm)
+- [Ciro vai a Bornhausen buscar apoio do PFL em 16 Estados - 29/05/2002](https://www1.folha.uol.com.br/fsp/brasil/fc2905200213.htm)
 
 - [Bornhausen e ACM decidem reforçar campanha de Ciro](https://www.folhadelondrina.com.br/opiniao/bornhausen-e-acm-decidem-reforcar-campanha-de-ciro-414348.html)
 
-- [Ciro Gomes pede voto para José Agripino Maia em comício no interior do RN; veja vídeo | Jornalistas Livres](https://jornalistaslivres.org/ciro-gomes-pede-voto-para-jose-agripino-maia-em-comicio-no-interior-do-rn-veja-video/)
+- [Ciro Gomes pede voto para José Agripino Maia em comício no interior do RN; veja vídeo](https://jornalistaslivres.org/ciro-gomes-pede-voto-para-jose-agripino-maia-em-comicio-no-interior-do-rn-veja-video/)
 
-- [Folha de S.Paulo - Ciro diz que PFL vai influenciar programa - 11/07/2002](https://www1.folha.uol.com.br/fsp/brasil/fc1107200220.htm)
+- [Ciro diz que PFL vai influenciar programa - 11/07/2002](https://www1.folha.uol.com.br/fsp/brasil/fc1107200220.htm)
 
 - [Ciro Gomes afirma que um projeto liberal é melhor forma de atender aos interesses do grande capitalismo internacional](https://www.youtube.com/watch?v=c8s_acQu6tY&t=17m11s)
 
@@ -2259,11 +2259,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Categoria de servidores da Uece promete processar Ciro Gomes por agressão a professor. Ciro agride professor de Biologia da Uece com soco no estômago.](https://tribunadoceara.com.br/noticias/politica/categoria-de-servidores-da-uece-promete-processar-ciro-gomes-por-agressao-a-professor/)
 
-- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula – Portal Luis Nassif](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
+- [Impeachment de FHC: Ciro ecoa acusação falsa de Ana Amélia contra Lula](https://blogln.ning.com/m/discussion?id=2189391%3ATopic%3A1217329)
 
-- [Ciro Gomes age como um canalha ao atacar 247, DCM e o os jornalistas Paulo Moreira Leite e Kiko Nogueira | Revista Fórum](https://revistaforum.com.br/blogs/blogdorovai/ciro-gomes-age-como-um-canalha-ao-atacar-247-dcm-e-o-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira/)
+- [Ciro Gomes age como um canalha ao atacar 247, DCM e o os jornalistas Paulo Moreira Leite e Kiko Nogueira](https://revistaforum.com.br/blogs/blogdorovai/ciro-gomes-age-como-um-canalha-ao-atacar-247-dcm-e-o-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira/)
 
-- [Ciro erra ao atacar o PT | O Cafezinho](https://www.ocafezinho.com/2020/05/11/ciro-erra-ao-atacar-o-pt/)
+- [Ciro erra ao atacar o PT](https://www.ocafezinho.com/2020/05/11/ciro-erra-ao-atacar-o-pt/)
 
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
@@ -2313,7 +2313,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 2. PDT diz que "Haddad mentiu sobre o PDT ser contra o impeachment do Bolsonaro":
 
-- [ACUSAÇÃO: Carlos Lupi responde Fernando Haddad: "mentir é feio!" | O Cafezinho](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
+- [ACUSAÇÃO: Carlos Lupi responde Fernando Haddad: "mentir é feio!"](https://www.ocafezinho.com/2020/06/17/carlos-lupi-responde-haddad/)
 
 - [FATO: Bolsonaro é despreparado, mas sou contra impeachment, diz Cid Gomes - 15/06/2020](https://noticias.uol.com.br/videos/2020/06/15/bolsonaro-e-despreparado-mas-sou-contra-impeachment-diz-cid-gomes.htm)
 
@@ -2407,7 +2407,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Nos EUA, média de 1 atentado por dia](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/378965802296931/?type=1&theater)
 
-- [Especialista afirma que onde existem mais armas ocorrem mais assassinatos e suicídios | Blog de Francisco Castro](http://www.blogdefranciscocastro.com.br/2015/10/especialista-afirma-que-onde-existem.html)
+- [Especialista afirma que onde existem mais armas ocorrem mais assassinatos e suicídios](http://www.blogdefranciscocastro.com.br/2015/10/especialista-afirma-que-onde-existem.html)
 
 - ["Cidadão de bem só quer paz, não quer guerra" - Ivan Valente](https://www.facebook.com/IvanValentePSOL/videos/vb.194174003960823/1077254242319457/?type=2&theater)
 
@@ -2459,7 +2459,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [CENA POLÍTICA - SUPERÁVIT PRIMÁRIO de PCdoB na Câmara](https://soundcloud.com/pcdob-na-camara/cena-politica-superavit-primario)
 
-- [A armadilha do superávit primário - Carta Maior](http://cartamaior.com.br/?%2FEditoria%2FEconomia%2FA-armadilha-do-superavit-primario%2F7%2F34854)
+- [A armadilha do superávit primário](http://cartamaior.com.br/?%2FEditoria%2FEconomia%2FA-armadilha-do-superavit-primario%2F7%2F34854)
 
 ## STF
 
