@@ -18,6 +18,7 @@ Categorias:
 - [Corrupção](#corrupção)
   - [Corrupção no IBOPE](#corrupção-no-ibope)
   - [Corrupção na FIFA](#corrupção-na-fifa)
+  - [Privataria Tucana (PSDB)](#privataria-tucana-psdb)
   - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
     - [Documentos](#documentos)
     - [Tribunal](#tribunal)
@@ -398,6 +399,20 @@ Categorias:
 - [A Rede Globo ameaça demitir executivo, mas ele ameaça contar tudo que sabe sobre a corrupção na emissora](http://www.blogdefranciscocastro.com.br/2015/05/a-rede-globo-ameaca-demitir-executivo.html?m=1)
 
 - [Manifestantes atacam sede da FIFA em Zurique](https://www.youtube.com/watch?v=aO9WR-OVsI8)
+
+
+### Privataria Tucana (PSDB)
+
+- [VAMOS FALAR DE CORRUPÇÃO MAIS UM POUCO. NÃO É PRA FALAR DE CORRUPÇÃO???
+A PRIVATARIA TUCANA - VEJA O VÍDEO RESUMO DO QUE FOI A SACANAGEM, A FALTA DE PATRIOTISMO, A ROUBALHEIRA, O SUCATEAMENTO DO BRASIL POR ESSES LADRÕES QUE JOAQUIM BARBOSA PROTEGEU, A GLOBO, A VEJA E A FOLHA PROTEGEM ATÉ HOJE. TODA ESSA SUJEIRA FOI ESCONDIDA EMBAIXO DO TAPETE!!!! POR ISSO MUITOS FALAM QUE NÃO TINHA CORRUPÇÃO.LAVAGEM DE DINHEIRO, EVASÃO DE DIVISAS....VEJA O VÍDEO!](https://www.facebook.com/video.php?v=1508259626082336)
+
+- [Amaury Ribeiro sobre FHC: "quem diz hoje que FHC é um cara sério, tem que ser preso" O Globo é ligado alto tucanato - A imprensa nunca me deixou publicar o que esta nesse livro](https://www.facebook.com/alutaonline/videos/367055180140232/)
+
+- [Autor diz que esquema das privatizações tucanas foi maior roubo da história mundial](http://www.pragmatismopolitico.com.br/2012/01/autor-diz-que-esquema-das-privatizacoes.html)
+
+- [Abertura de contas brasileiras no HSBC suíço teve pico durante privatizações de FHC](http://www.blogdacidadania.com.br/2015/02/abertura-de-contas-no-hsbc-suico-teve-pico-durante-privatizacoes-de-fhc/)
+
+- [José Serra chama livro A Privataria Tucana de "lixo"](https://recordtv.r7.com/jornal-da-record/videos/jose-serra-chama-livro-a-privataria-tucana-de-lixo-06102018)
 
 ### Farsa do Mensalão do PT
 
@@ -1988,7 +2003,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Anarcomiguxos V - Publicações](https://www.facebook.com/anarcomiguxos5/photos/a.853931521389273.1073741828.853928541389571/1437762796339473/?type=3&theater)
 
 - [Carol Pereira](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
-
 
 #### Facada (Fakeada, eleições 2018)
 
