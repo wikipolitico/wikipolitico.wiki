@@ -26,7 +26,6 @@ Categorias:
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
   - [Lava Jato](#lava-jato)
-    - [Alberto Youssef](#alberto-youssef)
     - [Prejuízos para o país](#prejuízos-para-o-país)
   - [Zelotes](#zelotes)
   - [Furnas](#furnas)
@@ -156,7 +155,7 @@ Categorias:
     - [Eduardo Cunha](#eduardo-cunha)
 - [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
 - [Personalidades](#personalidades)
-  - [Alberto Youssef](#alberto-youssef-1)
+  - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
   - [Bolsonaro](#bolsonaro)
     - [Lista de Furnas](#lista-de-furnas)
     - [Apologia a crimes](#apologia-a-crimes)
@@ -167,46 +166,46 @@ Categorias:
     - [Bomba no quartel](#bomba-no-quartel)
     - [Facada (Fakeada, eleições 2018)](#facada-fakeada-eleições-2018)
   - [Carlos Marighella](#carlos-marighella)
-  - [Ernesto Che Guevara](#ernesto-che-guevara)
-  - [Clodovil](#clodovil)
-  - [Delcídio Amaral](#delcídio-amaral)
-  - [Eduardo Campos](#eduardo-campos)
-  - [Eike Batista](#eike-batista)
-  - [Eneas Carneiro](#eneas-carneiro)
-  - [Fernando Collor](#fernando-collor)
-  - [Fidel Castro](#fidel-castro)
-  - [Getúlio Vargas](#getúlio-vargas)
-  - [Hildegard Angel](#hildegard-angel)
-  - [Hugo Chávez](#hugo-chávez)
-  - [João Goulart (Jango)](#joão-goulart-jango)
-  - [José Janene](#josé-janene)
-  - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
-  - [Leonel Brizola](#leonel-brizola)
-  - [Lucas Gomes Arcanjo](#lucas-gomes-arcanjo)
-  - [Marina Silva](#marina-silva)
-  - [Marco Aurélio Carone](#marco-aurélio-carone)
-  - [Marco Feliciano](#marco-feliciano)
-  - [Ministra Rosa Weber](#ministra-rosa-weber)
-  - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
-  - [Olavo de Carvalho](#olavo-de-carvalho)
-  - [Papa Francisco](#papa-francisco)
-  - [Paulo Henrique Amorim (PHA)](#paulo-henrique-amorim-pha)
-  - [Rachel Sheherazade](#rachel-sheherazade)
-  - [Raul Seixas](#raul-seixas)
-  - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
-  - [Romeu Tuma Junior](#romeu-tuma-junior)
-  - [Sérgio Cabral](#sérgio-cabral)
-  - [Sérgio Moro](#sérgio-moro)
-  - [Sílvio Santos](#sílvio-santos)
-  - [General Mourão](#general-mourão)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
     - [Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018](#motivo-da-acusação-sobre-eunício-oliveira-seria-sua-disputa-eleitoral-no-ceará-em-2018)
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
-  - [Gabriel Monteiro](#gabriel-monteiro)
-  - [Zumbi dos Palmares](#zumbi-dos-palmares)
+  - [Clodovil](#clodovil)
+  - [Delcídio Amaral (político do PSDB e PT)](#delcídio-amaral-político-do-psdb-e-pt)
+  - [Eduardo Campos](#eduardo-campos)
+  - [Eike Batista](#eike-batista)
+  - [Eneas Carneiro](#eneas-carneiro)
+  - [Ernesto Che Guevara](#ernesto-che-guevara)
+  - [Fernando Collor de Mello](#fernando-collor-de-mello)
+  - [Fidel Castro (Cuba)](#fidel-castro-cuba)
+  - [Gabriel Monteiro (PM youtuber do MBL)](#gabriel-monteiro-pm-youtuber-do-mbl)
+  - [General Hamilton Mourão (vice do Bolsonaro)](#general-hamilton-mourão-vice-do-bolsonaro)
+  - [Getúlio Vargas](#getúlio-vargas)
+  - [Hildegard Angel (jornalista, filha da Zuzu Angel)](#hildegard-angel-jornalista-filha-da-zuzu-angel)
+  - [Hugo Chávez (Venezuela)](#hugo-chávez-venezuela)
+  - [João Goulart (Jango)](#joão-goulart-jango)
+  - [José Janene (PP, Lista de Furnas)](#josé-janene-pp-lista-de-furnas)
+  - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
+  - [Leonel Brizola (PDT)](#leonel-brizola-pdt)
+  - [Lucas Gomes Arcanjo (policial que denunciava Aécio)](#lucas-gomes-arcanjo-policial-que-denunciava-aécio)
+  - [Marco Aurélio Carone (jornalista preso pelo PSDB)](#marco-aurélio-carone-jornalista-preso-pelo-psdb)
+  - [Marco Feliciano](#marco-feliciano)
+  - [Marina Silva](#marina-silva)
+  - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
+  - [Olavo de Carvalho](#olavo-de-carvalho)
+  - [Papa Francisco](#papa-francisco)
+  - [Paulo Henrique Amorim (PHA, jornalista)](#paulo-henrique-amorim-pha-jornalista)
+  - [Rachel Sheherazade](#rachel-sheherazade)
+  - [Raul Seixas](#raul-seixas)
+  - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
+  - [Romeu Tuma Junior](#romeu-tuma-junior)
+  - [Rosa Weber (ministra do STF)](#rosa-weber-ministra-do-stf)
+  - [Sérgio Cabral](#sérgio-cabral)
+  - [Sérgio Moro](#sérgio-moro)
+  - [Sílvio Santos](#sílvio-santos)
   - [William Waack](#william-waack)
+  - [Zumbi dos Palmares](#zumbi-dos-palmares)
 - [Polícia Militar](#polícia-militar)
 - [Políticas Públicas](#políticas-públicas)
   - [Terceirização / PL 4330](#terceirização--pl-4330)
@@ -557,16 +556,6 @@ Categorias:
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
-
-#### Alberto Youssef
-
-- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras | Luíz Müller Blog](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
-
-- [Doleiro Alberto Youssef pode ganhar até R$ 20 milhões com delação premiada](http://www.brasilpost.com.br/2015/01/24/alberto-youssef-recompens_n_6538678.html)
-
-- [Youssef Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
-
-- [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 #### Prejuízos para o país
 
@@ -1868,7 +1857,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ## Personalidades
 
-### Alberto Youssef
+### Alberto Youssef (doleiro preso no Banestado e na Lava Jato)
+
+- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras | Luíz Müller Blog](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
+
+- [Doleiro Alberto Youssef pode ganhar até R$ 20 milhões com delação premiada](http://www.brasilpost.com.br/2015/01/24/alberto-youssef-recompens_n_6538678.html)
+
+- [Youssef Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
+
+- [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 - [Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
 
@@ -2011,210 +2008,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Marighella Documentário completo. - YouTube](https://www.youtube.com/watch?v=SF2Rt1-e8G8)
 
-### Ernesto Che Guevara
-
-- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
-
-- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
-
-- [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
-
-- [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
-
-- [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
-
-- [Che Guevara e a falsificação da história pela direita](https://www.facebook.com/uniaosocialista/videos/903468893096123/)
-
-- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
-
-### Clodovil
-
-- [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
-
-- [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
-
-### Delcídio Amaral
-
-- [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
-
-### Eduardo Campos
-
-- [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
-
-- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
-
-### Eike Batista
-
-- [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
-
-- [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
-
-### Eneas Carneiro
-
-- [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
-
-### Fernando Collor
-
-- [TV da família Collor também é investigada na Lava Jato - Notícias - R7 Brasil](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
-
-### Fidel Castro
-
-- [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
-
-- [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
-
-### Getúlio Vargas
-
-- [Porque Vargas se matou?](https://www.facebook.com/pig.golpista/photos/a.1561473434064040.1073741845.1517396201805097/1600780413466675/?type=3&theater)
-
-- [Protestos contra jornal O Globo após suicídio em 1954](https://www.facebook.com/pauloamatoinha/posts/701175753317315)
-
-- [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY&feature=youtu.be)
-
-### Hildegard Angel
-
-- [#MegaCidadania: Entrevista com Hildegard Angel no MEGA TV - YouTube](https://www.youtube.com/watch?v=YdHt2F59GQg)
-
-### Hugo Chávez
-
-- [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
-
-### João Goulart (Jango)
-
-- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=20s)
-
-- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
-
-### José Janene
-
-- [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
-
-- [Por que Youssef assinou o atestado de óbito de José Janene? - Opinião e Notícia](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
-
-### Juscelino Kubitschek (JK)
-
-- [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
-
-- [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
-
-### Leonel Brizola
-
-- [Brizola ensina como peitar a Globo ! — Conversa Afiada](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
-
-- [Brizola fala sobre a mídia da direita](https://www.facebook.com/elvis.rocha.925/videos/950985534958298/)
-
-- [Brizola e as praias... uma verdade antiga](https://www.facebook.com/sigajandira2/videos/1039812929386702/)
-
-### Lucas Gomes Arcanjo
-
-- [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
-
-- [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
-
-### Marina Silva
-
-- [Imprensa francesa desmascara Marina: ela é a direita - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
-
-### Marco Aurélio Carone
-
-- [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo&t=4s)
-
-### Marco Feliciano
-
-- [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
-
-### Ministra Rosa Weber
-
-- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
-
-### Nilson Monteiro (jornalista preso pelo PSDB)
-
-- [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=7m05s)
-
-### Olavo de Carvalho
-
-- [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
-
-### Papa Francisco
-
-- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
-
-- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
-
-### Paulo Henrique Amorim (PHA)
-
-- [FHC teria prometido ao FMI a venda de boa parte das riquezas do país](https://www.facebook.com/sigajandira2/videos/1074506075917387/) (Plano Real)
-
-- [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
-
-- [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
-
-### Rachel Sheherazade
-
-- [Rachel Sheherazade defende Cunha](https://www.facebook.com/PedalaDireita/videos/794825237295546/)
-
-- [Adote um marginalzinho, que eu adoto o Cunha!](https://www.facebook.com/Clavatown/videos/10205210819893133/)
-
-### Raul Seixas
-
-- [Raul Seixas Os EUA mataram John Lennon - YouTube](https://www.youtube.com/watch?v=wuB9UOnC05M)
-
-- [Raul Seixas - Illuminatis - ocultismo - Aleister Crowley - YouTube](https://www.youtube.com/watch?v=HhlTOCBpNDI)
-
-- [Raul Seixas - A mentira do sistema (Entrevista TV Gazeta 1988) - YouTube](https://www.youtube.com/watch?v=r5xCsExdA8s)
-
-- [Raul Seixas Fala sobre a tortura que sofreu na ditadura (Entrevista FM Record 1988) - YouTube](https://www.youtube.com/watch?v=bt3OP1iB81Q)
-
-### Rodrigo Janot (PGR)
-
-- [Senador Fernando Collor mostra quem é Rodrigo...](https://www.facebook.com/100004059703763/videos/861642983981017/)
-
-### Romeu Tuma Junior
-
-- [Romeu Tuma Jr. comete crime ao espalhar mentiras nas redes sociais](http://www.pragmatismopolitico.com.br/2014/10/romeu-tuma-jr-comete-crime-ao-espalhar-mentiras-nas-redes-sociais.html)
-
-- [Recordar é viver: A promiscuidade de Tuma Jr., o assassino de reputação](https://limpinhoecheiroso.com/2014/03/16/recordar-e-viver-a-promiscuidade-de-tuma-jr-o-assassino-de-reputacao/)
-
-- [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
-
-### Sérgio Cabral
-
-- [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
-
-### Sérgio Moro
-
-- [Esposa do juiz Sérgio Moro, através da ‘Máfia das falências’ dá prejuízo de bilhões ao Paraná](http://emanuelcancella.blogspot.com.br/2016/06/esposa-do-juiz-sergio-moro-atraves-da.html)
-
-- [Sérgio Moro mentiu ao afirmar que acolheu coercitiva de Lula a pedido do MPF?](http://www.pragmatismopolitico.com.br/2016/03/sergio-moro-mentiu-ao-afirmar-que-acolheu-coercitiva-de-lula-a-pedido-do-mpf.html)
-
-- [Cascione, advogado, explica a dobradinha criminosa entre Moro e Globo](https://www.facebook.com/OCafezinho/videos/1068129819876817/)
-
-- [Moro tem mira certa: Petrobras e programa nuclear! — Conversa Afiada](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
-
-- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
-
-- [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
-
-- [Portal Veritas 2: Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
-
-- [Edson DK - A Folha de São Paulo mentiu hoje: ela afirma que apenas...](https://www.facebook.com/100007344401490/videos/1869210220000440/?pnref=story)
-
-- [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
-
-- [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
-
-### Sílvio Santos
-
-- [Eduardo Cunha foi responsável por anular candidatura de Sílvio Santos para presidente - Notícias - No Diário Gaúcho você encontra notícias do RS, informações de utilidade pública, muito entretenimento, além de conteúdos esportivos e jornalismo](http://diariogaucho.clicrbs.com.br/rs/dia-a-dia/noticia/2016/04/eduardo-cunha-foi-responsavel-por-anular-candidatura-de-silvio-santos-para-presidente-5789035.html)
-
-### General Mourão
-
-- [Capitalistas sem Capital - Publicações](https://www.facebook.com/capitalistasemcapital/photos/a.567449850037401.1073741829.566577393457980/1418732808242430/?type=3&theater)
-
-- [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
-
-- [General que quer dar golpe militar é...](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
-
 ### Ciro Gomes
 
 - [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
@@ -2325,15 +2118,217 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [7 candidatos a governador não seguem decisão dos partidos sobre apoio na disputa presidencial no 2º turno | Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/12/7-candidatos-a-governador-nao-seguem-decisao-dos-partidos-sobre-apoio-na-disputa-presidencial-no-2o-turno.ghtml)
 
-### Gabriel Monteiro
+### Clodovil
+
+- [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
+
+- [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
+
+### Delcídio Amaral (político do PSDB e PT)
+
+- [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
+
+### Eduardo Campos
+
+- [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
+
+- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
+
+### Eike Batista
+
+- [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
+
+- [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
+
+### Eneas Carneiro
+
+- [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
+
+### Ernesto Che Guevara
+
+- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
+
+- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
+
+- [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
+
+- [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
+
+- [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
+
+- [Che Guevara e a falsificação da história pela direita](https://www.facebook.com/uniaosocialista/videos/903468893096123/)
+
+- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
+
+### Fernando Collor de Mello
+
+- [TV da família Collor também é investigada na Lava Jato - Notícias - R7 Brasil](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
+
+### Fidel Castro (Cuba)
+
+- [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
+
+- [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
+
+### Gabriel Monteiro (PM youtuber do MBL)
 
 - [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
 
 - [YOUTUBER E POLICIAL FAKE DA FAMILÍCIA, GABRIEL MONTEIRO X LEONEL RADDE - YouTube](https://www.youtube.com/watch?v=jhEwotN8sRY)
 
-### Zumbi dos Palmares
+### General Hamilton Mourão (vice do Bolsonaro)
 
-- [QUEM DISSE QUE ZUMBI TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
+- [Capitalistas sem Capital - Publicações](https://www.facebook.com/capitalistasemcapital/photos/a.567449850037401.1073741829.566577393457980/1418732808242430/?type=3&theater)
+
+- [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
+
+- [General que quer dar golpe militar é...](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
+
+
+### Getúlio Vargas
+
+- [Porque Vargas se matou?](https://www.facebook.com/pig.golpista/photos/a.1561473434064040.1073741845.1517396201805097/1600780413466675/?type=3&theater)
+
+- [Protestos contra jornal O Globo após suicídio em 1954](https://www.facebook.com/pauloamatoinha/posts/701175753317315)
+
+- [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY&feature=youtu.be)
+
+### Hildegard Angel (jornalista, filha da Zuzu Angel)
+
+- [#MegaCidadania: Entrevista com Hildegard Angel no MEGA TV - YouTube](https://www.youtube.com/watch?v=YdHt2F59GQg)
+
+### Hugo Chávez (Venezuela)
+
+- [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
+
+### João Goulart (Jango)
+
+- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=20s)
+
+- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
+
+### José Janene (PP, Lista de Furnas)
+
+- [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
+
+- [Por que Youssef assinou o atestado de óbito de José Janene? - Morte do ex-parlamentar é cercada de fatos suspeitos que serão investigados após a viúva dizer que não tem certeza se Janene está morto](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
+
+### Juscelino Kubitschek (JK)
+
+- [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
+
+- [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
+
+### Leonel Brizola (PDT)
+
+- [Brizola ensina como peitar a Globo ! — Conversa Afiada](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
+
+- [Brizola fala sobre a mídia da direita](https://www.facebook.com/elvis.rocha.925/videos/950985534958298/)
+
+- [Brizola e as praias... uma verdade antiga](https://www.facebook.com/sigajandira2/videos/1039812929386702/)
+
+### Lucas Gomes Arcanjo (policial que denunciava Aécio)
+
+- [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
+
+- [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
+
+
+### Marco Aurélio Carone (jornalista preso pelo PSDB)
+
+- [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo)
+
+### Marco Feliciano
+
+- [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
+
+### Marina Silva
+
+- [Imprensa francesa desmascara Marina: ela é a direita - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
+
+### Nilson Monteiro (jornalista preso pelo PSDB)
+
+- [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=7m05s)
+
+### Olavo de Carvalho
+
+- [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
+
+### Papa Francisco
+
+- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
+
+- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
+
+### Paulo Henrique Amorim (PHA, jornalista)
+
+- [FHC teria prometido ao FMI a venda de boa parte das riquezas do país](https://www.facebook.com/sigajandira2/videos/1074506075917387/) (Plano Real)
+
+- [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
+
+- [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
+
+### Rachel Sheherazade
+
+- [Rachel Sheherazade defende Cunha](https://www.facebook.com/PedalaDireita/videos/794825237295546/)
+
+- [Adote um marginalzinho, que eu adoto o Cunha!](https://www.facebook.com/Clavatown/videos/10205210819893133/)
+
+### Raul Seixas
+
+- [Raul Seixas Os EUA mataram John Lennon - YouTube](https://www.youtube.com/watch?v=wuB9UOnC05M)
+
+- [Raul Seixas - Illuminatis - ocultismo - Aleister Crowley - YouTube](https://www.youtube.com/watch?v=HhlTOCBpNDI)
+
+- [Raul Seixas - A mentira do sistema (Entrevista TV Gazeta 1988) - YouTube](https://www.youtube.com/watch?v=r5xCsExdA8s)
+
+- [Raul Seixas Fala sobre a tortura que sofreu na ditadura (Entrevista FM Record 1988) - YouTube](https://www.youtube.com/watch?v=bt3OP1iB81Q)
+
+### Rodrigo Janot (PGR)
+
+- [Senador Fernando Collor mostra quem é Rodrigo...](https://www.facebook.com/100004059703763/videos/861642983981017/)
+
+### Romeu Tuma Junior
+
+- [Romeu Tuma Jr. comete crime ao espalhar mentiras nas redes sociais](http://www.pragmatismopolitico.com.br/2014/10/romeu-tuma-jr-comete-crime-ao-espalhar-mentiras-nas-redes-sociais.html)
+
+- [Recordar é viver: A promiscuidade de Tuma Jr., o assassino de reputação](https://limpinhoecheiroso.com/2014/03/16/recordar-e-viver-a-promiscuidade-de-tuma-jr-o-assassino-de-reputacao/)
+
+- [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
+
+### Rosa Weber (ministra do STF)
+
+- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
+
+### Sérgio Cabral
+
+- [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
+
+### Sérgio Moro
+
+- [Esposa do juiz Sérgio Moro, através da ‘Máfia das falências’ dá prejuízo de bilhões ao Paraná](http://emanuelcancella.blogspot.com.br/2016/06/esposa-do-juiz-sergio-moro-atraves-da.html)
+
+- [Sérgio Moro mentiu ao afirmar que acolheu coercitiva de Lula a pedido do MPF?](http://www.pragmatismopolitico.com.br/2016/03/sergio-moro-mentiu-ao-afirmar-que-acolheu-coercitiva-de-lula-a-pedido-do-mpf.html)
+
+- [Cascione, advogado, explica a dobradinha criminosa entre Moro e Globo](https://www.facebook.com/OCafezinho/videos/1068129819876817/)
+
+- [Moro tem mira certa: Petrobras e programa nuclear! — Conversa Afiada](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
+
+- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
+
+- [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
+
+- [Portal Veritas 2: Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
+
+- [Edson DK - A Folha de São Paulo mentiu hoje: ela afirma que apenas...](https://www.facebook.com/100007344401490/videos/1869210220000440/?pnref=story)
+
+- [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
+
+- [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
+
+### Sílvio Santos
+
+- [Eduardo Cunha foi responsável por anular candidatura de Sílvio Santos para presidente - Notícias - No Diário Gaúcho você encontra notícias do RS, informações de utilidade pública, muito entretenimento, além de conteúdos esportivos e jornalismo](http://diariogaucho.clicrbs.com.br/rs/dia-a-dia/noticia/2016/04/eduardo-cunha-foi-responsavel-por-anular-candidatura-de-silvio-santos-para-presidente-5789035.html)
 
 ### William Waack
 
@@ -2343,6 +2338,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 (Waack NÃO é informante dos EUA)
 
 - [GugaNoblat no Twitter: "Saia justa na CNN. Ex-consulesa da França no Brasil, Alexandra Loras, critica protagonismo de William Waack na cobertura dos protestos antirracistas. Valeu pelo vídeo meu parça @gentedemal https://t.co/1GjcShtTdD" / Twitter](https://twitter.com/GugaNoblat/status/1267934947706372104) (Racismo)
+
+### Zumbi dos Palmares
+
+- [QUEM DISSE QUE ZUMBI TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
 
 ## Polícia Militar
 
