@@ -91,7 +91,7 @@ Categorias:
 - [Nazismo](#nazismo)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
-    - [Antônio Palocci](#antônio-palocci)
+    - [Antônio Palocci (ministro)](#antônio-palocci-ministro)
     - [Concessão x Privatização (no governo PT)](#concessão-x-privatização-no-governo-pt)
     - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
     - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
@@ -587,7 +587,7 @@ Categorias:
 
 ### Previdência
 
-- [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip - Portal Vermelho](http://www.vermelho.org.br/noticia/290926-2)
+- [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
 
 ### Crise de 2014
 
@@ -725,7 +725,7 @@ Categorias:
 
 ### 11 de setembro
 
-- [Imagens de satélite: Putin vai provar de uma vez por todas que o 11 de setembro foi um trabalho interno contra seus proprios cidadãos ~ Sempre Questione](http://www.semprequestione.com/2016/07/imagens-de-satelite-putin-vai-provar-de.html?m=0#.WEMfOfkrJPa)
+- [Imagens de satélite: Putin vai provar de uma vez por todas que o 11 de setembro foi um trabalho interno contra seus proprios cidadãos](http://www.semprequestione.com/2016/07/imagens-de-satelite-putin-vai-provar-de.html?m=0#.WEMfOfkrJPa)
 
 - [A Farsa do 11 de setembro - YouTube](https://www.youtube.com/watch?v=ZUGR0jbbi64&index=1&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&t=7s)
 
@@ -773,9 +773,9 @@ Categorias:
 
 - [Previsão do Lula sobre o embargo econômico](http://www.estadao.com.br/noticias/geral,presidente-anuncia-promessas-de-parceria,515837)
 
-- [EUA pedem ajuda de Dilma Rousseff na reaproximação com Cuba - Portal Vermelho](http://www.vermelho.org.br/noticia/256474-7#.VKbI2RvVLA8.facebook)
+- [EUA pedem ajuda de Dilma Rousseff na reaproximação com Cuba](http://www.vermelho.org.br/noticia/256474-7#.VKbI2RvVLA8.facebook)
 
-- [Eleições em Cuba: breve análise de um modelo de democracia - Portal Vermelho](http://www.vermelho.org.br/noticia/188150-7)
+- [Eleições em Cuba: breve análise de um modelo de democracia](http://www.vermelho.org.br/noticia/188150-7)
 
 - [Primeiros dissidentes candidatos perdem eleições em Cuba](http://noticias.terra.com.br/mundo/america-latina/primeiros-dissidentes-candidatos-perdem-eleicoes-em-cuba,49a19431fb6dc410VgnCLD200000b2bf46d0RCRD.html)
 
@@ -800,7 +800,7 @@ Categorias:
 
 - [Jorge Pontual: A Medicina Cubana é Exemplo para o Mundo! [GloboNews em Pauta] - YouTube](https://www.youtube.com/watch?v=8Qjgouol2aA)
 
-- [Cuba antes de Fídel era tratada como Bordel de luxo pelos americanos e lugar para tirar café – Falandoverdades](http://falandoverdades.com.br/2016/11/26/cuba-antes-de-fidel-era-tratada-como-bordel-de-luxo-pelos-americanos-e-lugar-para-tirar-cafe/)
+- [Cuba antes de Fídel era tratada como Bordel de luxo pelos americanos e lugar para tirar café](http://falandoverdades.com.br/2016/11/26/cuba-antes-de-fidel-era-tratada-como-bordel-de-luxo-pelos-americanos-e-lugar-para-tirar-cafe/)
 
 - [Dados do Banco Mundial e OCDE comparando Cuba, EUA e Chile - YouTube](https://www.youtube.com/watch?v=3__OPh3_7Xg)
 
@@ -1020,7 +1020,7 @@ Outras mortes relacionadas:
 
 - [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
 
-- [WikiLeaks divulga documento e prova que a Globo fica com 90% do dinheiro do Criança Esperança ~ Sempre Questione](http://www.semprequestione.com/2016/01/wikileaks-divulga-documento-e-prova-que.html#.WF6I0vkrJPY)
+- [WikiLeaks divulga documento e prova que a Globo fica com 90% do dinheiro do Criança Esperança](http://www.semprequestione.com/2016/01/wikileaks-divulga-documento-e-prova-que.html#.WF6I0vkrJPY)
 
 - [TRIBUNA DA INTERNET | Justiça pode devolver TV Globo/SP a seus verdadeiros donos](http://www.tribunadainternet.com.br/justica-pode-devolver-tv-globosp-a-seus-verdadeiros-donos/)
 
@@ -1054,7 +1054,7 @@ Outras mortes relacionadas:
 
 ### Revista Isto É
 
-- [IstoÉ é condenada a indenizar Pimentel por calúnia — CartaCapital](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
+- [IstoÉ é condenada a indenizar Pimentel por calúnia](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
 
 ### Regulamentação da Mídia
 
@@ -1170,7 +1170,7 @@ Outras mortes relacionadas:
 
 ### PT
 
-#### Antônio Palocci
+#### Antônio Palocci (ministro)
 
 - [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
 
@@ -1208,7 +1208,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma sanciona lei que pune empresas em casos de corrupção](http://www.redebrasilatual.com.br/politica/2013/08/dilma-sanciona-lei-que-pune-empresas-em-casos-de-corrupcao-1116.html)
 
-- [Dilma sanciona sem vetos lei que define organização criminosa | Sindepol](http://sindepol.com.br/site/noticias/dilma-sanciona-sem-vetos-lei-que-define-organizacao-criminosa.html)
+- [Dilma sanciona sem vetos lei que define organização criminosa](http://sindepol.com.br/site/noticias/dilma-sanciona-sem-vetos-lei-que-define-organizacao-criminosa.html)
 
 - [Novo Código de Processo Civil deve acelerar processos — Portal Brasil](http://www.brasil.gov.br/governo/2015/03/novo-codigo-de-processo-civil-deve-acelerar-processos)
 
@@ -1216,7 +1216,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma Rousseff apresenta os principais pontos do pacote anticorrupção — Portal Brasil](http://www.brasil.gov.br/governo/2015/03/confira-os-pontos-abordados-pelo-pacote-anticorrupcao)
 
-- [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo - Notícias - R7 Brasil](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
+- [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
 
 - [Governos do PT deixaram legado histórico no combate à corrupção](https://pt.org.br/governos-do-pt-deixaram-legado-historico-no-combate-a-corrupcao/)
 
@@ -1302,7 +1302,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Entenda a absurda perseguição política contra Lula](https://www.facebook.com/Lula/videos/1085440814858251/)
 
-- [O que a CIA dizia sobre Lula na década de 1980 — CartaCapital](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
+- [O que a CIA dizia sobre Lula na década de 1980](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
 
 ##### Libertação de prisioneira política no Irã
 
@@ -1332,13 +1332,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Reaproximação entre EUA e Cuba
 
-- [Lula e Raúl Castro criticam embargo dos EUA a Cuba | Mundo | Gazeta do Povo](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
+- [Lula e Raúl Castro criticam embargo dos EUA a Cuba](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
 
-- [Lula pede que Obama seja ousado e encerre bloqueio a Cuba - Portal Vermelho](http://www.vermelho.org.br/noticia/124865-7)
+- [Lula pede que Obama seja ousado e encerre bloqueio a Cuba](http://www.vermelho.org.br/noticia/124865-7)
 
-- [EUA pedem ajuda de Dilma Rousseff na reaproximação com Cuba - Portal Vermelho](http://www.vermelho.org.br/noticia/256474-7)
+- [EUA pedem ajuda de Dilma Rousseff na reaproximação com Cuba](http://www.vermelho.org.br/noticia/256474-7)
 
-- [Vice dos EUA pede ajuda do Brasil com Cuba | Valor Econômico](http://www.valor.com.br/politica/3842256/vice-dos-eua-pede-ajuda-do-brasil-com-cuba)
+- [Vice dos EUA pede ajuda do Brasil com Cuba](http://www.valor.com.br/politica/3842256/vice-dos-eua-pede-ajuda-do-brasil-com-cuba)
 
 ##### Mentiras sobre Lula e Lulinha
 
@@ -1350,7 +1350,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Indústria de mentiras sobre Lula funciona sem parar há 25 anos](http://www.brasil247.com/pt/247/artigos/170747/Ind%C3%BAstria-de-mentiras-sobre-Lula-funciona-sem-parar-h%C3%A1-25-anos.htm)
 
-- [Inquérito contra Lula foi aberto por procurador antipetista militante |](http://www.esmaelmorais.com.br/2015/07/inquerito-contra-lula-foi-aberto-por-procurador-antipetista-militante/)
+- [Inquérito contra Lula foi aberto por procurador antipetista militante](http://www.esmaelmorais.com.br/2015/07/inquerito-contra-lula-foi-aberto-por-procurador-antipetista-militante/)
 
 - [Inacreditável! Promotor que persegue Lula é acusado de engavetar 245 processos!](http://www.ocafezinho.com/2015/07/16/inacreditavel-promotor-que-persegue-lula-e-acusado-de-engavetar-245-processos/)
 
@@ -1380,7 +1380,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O GRAMPO QUE A GLOBO NÃO MOSTROU](https://www.facebook.com/cmcarlosmedeiros/videos/10153989362107769/)
 
-- [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas – Falandoverdades](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
+- [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
 
 - [Faqueiro de ouro roubado por Lula foi achado em cofre?](https://www.e-farsas.com/faqueiro-de-ouro-roubado-por-lula-foi-encontrado-em-cofre.html)
 
@@ -1416,9 +1416,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Prisão na Lava Jato
 
-- [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal - Politica - Estado de Minas](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
+- [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
 
-- [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão - Lula](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
+- [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
 
 - [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
 
@@ -1843,7 +1843,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Eduardo Cunha é eleito presidente da Câmara e impõe derrota ao PT](http://politica.estadao.com.br/noticias/geral,eduardo-cunha-e-eleito-presidente-da-camara-e-impoe-derrota-ao-pt,1628050)
 
-- [Documentos da Suíça revelam que esquema de Cunha movimentou R$ 411 milhões - Politica - Estado de Minas](http://www.em.com.br/app/noticia/politica/2015/10/18/interna_politica,698934/documentos-da-suica-revelam-que-esquema-de-cunha-movimentou-r-411-mil.shtml)
+- [Documentos da Suíça revelam que esquema de Cunha movimentou R$ 411 milhões](http://www.em.com.br/app/noticia/politica/2015/10/18/interna_politica,698934/documentos-da-suica-revelam-que-esquema-de-cunha-movimentou-r-411-mil.shtml)
 
 - [Ministério Público da Suíça mostra que Cunha negociou com traficante Abadia | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2015/10/ministerio-publico-da-suica-mostra-que.html?utm_source=twitterfeed&utm_medium=twitter&utm_campaign=Feed:+blogspot/Eemp+(Os+Amigos+do+Presidente+Lula)
 
@@ -2000,7 +2000,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [A facada no mito - Um novo vídeo... - YouTube](https://www.youtube.com/watch?v=Mcel27CKdmg)
 
+- [pastor mostra que bolsonaro,ja tinha problema gastrointestinal,antes da suposta facada](https://www.youtube.com/watch?v=uhayXGKMahI)
+
 - [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado | Exame](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
+
+- [Carlos atrapalhou segurança, diz Bebianno sobre dia da facada em Bolsonaro - 02/03/2020](https://noticias.uol.com.br/politica/ultimas-noticias/2020/03/02/carlos-atrapalhou-seguranca-diz-bebianno-sobre-dia-da-facada-em-bolsonaro.htm)
 
 ### Carlos Marighella
 
@@ -2162,7 +2166,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Fernando Collor de Mello
 
-- [TV da família Collor também é investigada na Lava Jato - Notícias - R7 Brasil](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
+- [TV da família Collor também é investigada na Lava Jato](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
 
 ### Fidel Castro (Cuba)
 
@@ -2361,7 +2365,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Todos contra a terceirização: novo vídeo pela rejeição do PL 4330 - YouTube](https://www.youtube.com/watch?v=1nRpGhapGcA)
 
-- [Novemotivosparavocesepreocuparcomanovaleidaterceirizacao](http://novemotivosparavocesepreocuparcomanoval.webflow.io/)
+- [Nove motivos para você se preocupar com a nova lei da terceirização](http://novemotivosparavocesepreocuparcomanoval.webflow.io/)
 
 - [Simpsons](https://www.facebook.com/krisnaribeiro/videos/1062605060419594/)
 
@@ -2375,7 +2379,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Financiamento empresarial
 
-- [A lista dos deputados que aprovaram a doação empresarial de campanha — CartaCapital](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
+- [A lista dos deputados que aprovaram a doação empresarial de campanha](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
 
 ### Saneamento Básico
 
@@ -2456,7 +2460,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [EBC | Entenda o PL 36/14, que muda a meta do superávit primário](http://www.ebc.com.br/noticias/politica/2014/11/entenda-o-que-e-o-pl-3614-que-muda-a-meta-do-superavit-primario)
 
-- [Superávit primário brasileiro é um dos cinco maiores do mundo — CartaCapital](http://www.cartacapital.com.br/economia/superavit-primario-brasileiro-e-um-dos-cinco-maiores-do-mundo-4324.html)
+- [Superávit primário brasileiro é um dos cinco maiores do mundo](http://www.cartacapital.com.br/economia/superavit-primario-brasileiro-e-um-dos-cinco-maiores-do-mundo-4324.html)
 
 - [CENA POLÍTICA - SUPERÁVIT PRIMÁRIO de PCdoB na Câmara](https://soundcloud.com/pcdob-na-camara/cena-politica-superavit-primario)
 
