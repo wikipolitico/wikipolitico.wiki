@@ -90,6 +90,7 @@ Categorias:
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
 - [Nazismo](#nazismo)
+- [Escravidão](#escravidão)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Antônio Palocci (ministro)](#antônio-palocci-ministro)
@@ -206,7 +207,6 @@ Categorias:
   - [Sérgio Moro](#sérgio-moro)
   - [Sílvio Santos](#sílvio-santos)
   - [William Waack](#william-waack)
-  - [Zumbi dos Palmares](#zumbi-dos-palmares)
 - [Polícia Militar](#polícia-militar)
 - [Políticas Públicas](#políticas-públicas)
   - [Terceirização / PL 4330](#terceirização--pl-4330)
@@ -571,13 +571,17 @@ Categorias:
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
+- [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
+
 #### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
 
 - [Documentário: "Destruição a jato" - YouTube](https://www.youtube.com/watch?v=o_c_-9uso4c#t=784)
 
-- [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
+- [Lava Jato torra a riqueza e os empregos: Odebrecht em recuperação judicial](https://reinaldoazevedo.blogosfera.uol.com.br/2019/06/17/a-lava-jato-torra-a-riqueza-e-os-empregos-odebrecht-em-recuperacao-judicia/)
+
+- [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
 
 ### Zelotes
 
@@ -592,6 +596,8 @@ Categorias:
 - [Wilson Gazarro - MOMENTO DA DELAÇÃO DO YOUSSEF QUE ENTREGA PROPINA...](https://www.facebook.com/gazarro/videos/982241891786727/)
 
 - [YOUSSEFF REITERA QUE PAGOU PROPINA PARA AÉCIO EM ESQUEMA DE CORRUPÇÃO EM FURNAS](https://www.facebook.com/depjorgesolla/videos/1028940663792459/)
+
+- [Alberto Youssef acusa Aécio de receber verba desviada de Furnas (PP/PSDB)](https://youtu.be/T-4KzC4vgAQ)
 
 ### FHC
 
@@ -1179,6 +1185,15 @@ Outras mortes relacionadas:
 - [1933: Repressão ao Partido Comunista da Alemanha | Calendário Histórico | DW.COM | 08.03.2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
+
+
+## Escravidão
+
+- [QUEM DISSE QUE ZUMBI DOS PALMARES TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
+
+- [Caminhos da Reportagem | Ecos da Escravidão - YouTube](https://youtu.be/xR549adx5Go)
+
+- [Caminhos da Reportagem | Herança Negra no Rio de Janeiro](https://youtu.be/OmTBRcrurBk)
 
 ## Partidos Políticos
 
@@ -1923,8 +1938,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Aécio e Bolsonaro Abraçados nos Jardins de Furnas](http://pensadoranonimo.com.br/aecio-e-bolsonaro-abracados-nos-jardins-de-furnas/)
 
-- [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE&t=16s)
-
 #### Apologia a crimes
 
 - [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito.](https://www.facebook.com/dilmamaisbolada/videos/802136366588704/)
@@ -2355,10 +2368,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 (Waack NÃO é informante dos EUA)
 
 - [GugaNoblat no Twitter: "Saia justa na CNN. Ex-consulesa da França no Brasil, Alexandra Loras, critica protagonismo de William Waack na cobertura dos protestos antirracistas. Valeu pelo vídeo meu parça @gentedemal https://t.co/1GjcShtTdD" / Twitter](https://twitter.com/GugaNoblat/status/1267934947706372104) (Racismo)
-
-### Zumbi dos Palmares
-
-- [QUEM DISSE QUE ZUMBI TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
 
 ## Polícia Militar
 
