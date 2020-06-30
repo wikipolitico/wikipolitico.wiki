@@ -90,7 +90,7 @@ Categorias:
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
 - [Nazismo](#nazismo)
-- [Escravidão](#escravidão)
+- [Escravidão e racismo](#escravidão-e-racismo)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Antônio Palocci (ministro)](#antônio-palocci-ministro)
@@ -1187,13 +1187,15 @@ Outras mortes relacionadas:
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
 
 
-## Escravidão
+## Escravidão e racismo
 
-- [QUEM DISSE QUE ZUMBI DOS PALMARES TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk) (escravidão, racismo)
+- [QUEM DISSE QUE ZUMBI DOS PALMARES TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk)
 
 - [Caminhos da Reportagem | Ecos da Escravidão - YouTube](https://youtu.be/xR549adx5Go)
 
 - [Caminhos da Reportagem | Herança Negra no Rio de Janeiro](https://youtu.be/OmTBRcrurBk)
+
+- [A importância dos movimentos negros e a influência do cinema - Como nasceu o Ku Klux Klan (KKK)](https://www.uaaau.com.br/uaaau-show/a-importancia-dos-movimentos-negros-e-a-influencia-do-cinema)
 
 ## Partidos Políticos
 
@@ -2043,6 +2045,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/)
+
+- [Os incômodos do passado - Ciro não gosta de perguntas sobre seu tempo no PDS, a legenda do regime de 64. Por quê?](http://revistaepoca.globo.com/Revista/Epoca/0,,EDR50057-6009,00.html)
 
 - [CIRO FOGE DE RESPONDER SOBRE ABORTO E ADOÇÃO DE CRIANÇAS POR CASAIS HOMOSSEXUAIS. - YouTube](https://www.youtube.com/watch?v=Em3xQwU-GG8)
 
