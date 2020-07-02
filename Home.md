@@ -90,7 +90,7 @@ Categorias:
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
 - [Nazismo](#nazismo)
-- [Escravidão e racismo](#escravidão-e-racismo)
+- [Escravidão e Racismo](#escravidão-e-racismo)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Antônio Palocci (ministro)](#antônio-palocci-ministro)
@@ -1187,13 +1187,15 @@ Outras mortes relacionadas:
 - [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
 
 
-## Escravidão e racismo
+## Escravidão e Racismo
 
 - [QUEM DISSE QUE ZUMBI DOS PALMARES TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk)
 
 - [Caminhos da Reportagem | Ecos da Escravidão - YouTube](https://youtu.be/xR549adx5Go)
 
 - [Caminhos da Reportagem | Herança Negra no Rio de Janeiro](https://youtu.be/OmTBRcrurBk)
+
+- [Caminhos da Reportagem | Palmares vive - YouTube](https://youtu.be/8ED91F5SOTw)
 
 - [A importância dos movimentos negros e a influência do cinema - Como nasceu o Ku Klux Klan (KKK)](https://www.uaaau.com.br/uaaau-show/a-importancia-dos-movimentos-negros-e-a-influencia-do-cinema)
 

@@ -18,6 +18,7 @@ Mídias e fontes de notícias do campo progressista.
 
 ### Mídias internacionais
 
+- [China Xinhua News](https://www.facebook.com/China-Xinhua-News-1629228347341832/) (China)
 - [DW Brasil](https://www.facebook.com/dw.brasil) (Alemanha)
 - [EL PAÍS Brasil](https://www.facebook.com/elpaisbrasil/) (Espanha)
 - [Le monde diplomatique Brasil](https://www.facebook.com/diplobrasil) (França)
