@@ -159,13 +159,13 @@ Categorias:
 - [Personalidades](#personalidades)
   - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
   - [Bolsonaro](#bolsonaro)
-    - [Lista de Furnas](#lista-de-furnas)
-    - [Apologia a crimes](#apologia-a-crimes)
-    - [Faculdade](#faculdade)
-    - [Mentiras](#mentiras)
     - [Corrupção](#corrupção-2)
-    - [Crime Ambiental](#crime-ambiental)
+    - [Bolsonaro na Lista de Furnas](#bolsonaro-na-lista-de-furnas)
     - [Bomba no quartel](#bomba-no-quartel)
+    - [Apologia a crimes](#apologia-a-crimes)
+    - [Mentiras](#mentiras)
+    - [Crime Ambiental](#crime-ambiental)
+    - [Faculdade](#faculdade)
     - [Facada (Fakeada, eleições 2018)](#facada-fakeada-eleições-2018)
   - [Carlos Marighella](#carlos-marighella)
   - [Ciro Gomes](#ciro-gomes)
@@ -1934,41 +1934,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro e o milagre da multiplicação do patrimônio](http://www.redebrasilatual.com.br/blogs/helena/2016/03/bolsonaro-e-o-milagre-da-multiplicacao-do-patrimonio-9786.html)
 
-#### Lista de Furnas
-
-- [Lista de Furnas: Laudo da PF autenticando o documento após sua apreensão](https://pt.scribd.com/document/117548171/Lista-de-Furnas-Laudo-da-PF-autenticando-o-documento-apos-sua-apreensao?width=980)
-
-- [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE)
-
-- [Aécio e Bolsonaro Abraçados nos Jardins de Furnas](http://pensadoranonimo.com.br/aecio-e-bolsonaro-abracados-nos-jardins-de-furnas/)
-
-#### Apologia a crimes
-
-- [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito.](https://www.facebook.com/dilmamaisbolada/videos/802136366588704/)
-
-- [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito](https://www.facebook.com/482773431858334/videos/vb.482773431858334/802136366588704/?type=2&theater)
-
-- [Jair Bolsonaro quer matar 30 mil!! - YouTube](https://www.youtube.com/watch?v=PGTtIGmOY24&list=PL9YKF4vjLXMXtIH6Rkt8UUMznWzcQIHEK&index=51)
-
-- [Bolsonaro pediu o fuzilamento de Fernando Henrique Cardoso - YouTube](https://www.youtube.com/watch?v=tOCuftuLhUc)
-
-- [ABSURDO! Bolsonaro afirma que é necessário matar pessoas - YouTube](https://www.youtube.com/watch?v=aezJHm9mA44)
-
-- [Bolsonaro defende que a PM mate mais no Brasil | EXAME.com - Negócios, economia, tecnologia e carreira](http://exame.abril.com.br/brasil/bolsonaro-defende-que-a-pm-mate-mais-no-brasil/)
-
-- [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
-
-#### Faculdade
-
-- [Jair Bolsonaro ao sair de Palestra Na UFF - YouTube](https://www.youtube.com/watch?v=-Z8TxLnhz6M)
-
-- [Por que nenhuma faculdade chama Bolsonaro? Bolsofilho responde e passa vergonha - YouTube](https://www.youtube.com/watch?v=Iw8YByvOW38&feature=push-u-sub&attr_tag=DLuL5yomNjc-6)
-
-#### Mentiras
-
-- [Eduardo Bolsonaro cospe em Jean e mente em vídeo](https://www.facebook.com/jean.wyllys/videos/1074921862555820/)
-
-- [Análise Política da Semana - 12/05/18 por Rui...](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
+- [É esse lixo que esse bando de alienados querem pra presidente](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
 
 #### Corrupção
 
@@ -1988,6 +1954,54 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - TV UOL](https://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
 
+#### Bolsonaro na Lista de Furnas
+
+- [Lista de Furnas: Laudo da PF autenticando o documento após sua apreensão](https://pt.scribd.com/document/117548171/Lista-de-Furnas-Laudo-da-PF-autenticando-o-documento-apos-sua-apreensao?width=980)
+
+- [A LISTA DE FURNAS - YouTube](https://www.youtube.com/watch?v=13AS0HJDmWE)
+
+- [O vínculo entre a Lista de Furnas, Bolsonaro e as contas secretas da família de Aécio em Liechtenstein, por Joaquim de Carvalho](https://jornalggn.com.br/crise/o-vinculo-entre-a-lista-de-furnas-bolsonaro-e-as-contas-secretas-da-familia-de-aecio-em-liechtenstein-por-joaquim-de-car/)
+
+- [Bolsonaro declarou R$ 50 mil em obras no ano em que foi citado por receber R$ 50 mil na “Lista de Furnas”. Especialistas veem indícios de lavagem - 25/06/2020](https://agenciasportlight.com.br/index.php/2020/06/25/bolsonaro-declarou-r-50-mil-em-obras-no-ano-em-que-foi-citado-por-receber-r-50-mil-na-lista-de-furnas-especialistas-veem-indicios-de-lavagem/)
+
+- [Aécio e Bolsonaro Abraçados nos Jardins de Furnas](http://pensadoranonimo.com.br/aecio-e-bolsonaro-abracados-nos-jardins-de-furnas/)
+
+#### Bomba no quartel
+
+- [Jornalista enquadra Bolsonaro com documento oficial.](https://www.facebook.com/groups/perolasdoscoxinhas/permalink/774342446104998/)
+
+- [Superior Tribunal Militar errou ao inocentar o capitão Bolsonaro - YouTube](https://www.youtube.com/watch?v=HK750CnYho0)
+
+- [EXCLUSIVO: Os documentos do Exército pedindo a expulsão de Bolsonaro da Escola de Oficiais após plano terrorista](http://www.diariodocentrodomundo.com.br/exclusivo-os-documentos-do-exercito-pedindo-expulsao-de-bolsonaro-da-escola-de-oficiais-apos-plano-terrorista/)
+
+- [Bolsonaro admitiu atos de indisciplina e deslealdade no Exército - 15/05/2017](http://www1.folha.uol.com.br/poder/2017/05/1884033-bolsonaro-admitiu-atos-de-indisciplina-e-deslealdade-no-exercito.shtml)
+
+- [Bandeira Negra - Bolsonaro considera Hitler um "grande...](https://www.facebook.com/bandeiranegraanarquismo/videos/514730325585667/?hc_ref=ARSOJmKPIOYxtxcNCVXMhFbjckSpaBjGZLOIqK92tDkJRC1Wehcx9_wRI2rKl0SE264)
+
+- [Criaram a Serpente e deixaram o Ovo se desenvolver. Somente ingênuos, ignorantes ou pessoas com desvio de caráter sao seguidores desse inútil. Vejam esse vídeo e Contestem!](https://www.linkedin.com/posts/imagemplena_criaram-a-serpente-e-deixaram-o-ovo-se-desenvolver-activity-6680412701052690432-vA6p)
+
+#### Apologia a crimes
+
+- [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito.](https://www.facebook.com/dilmamaisbolada/videos/802136366588704/)
+
+- [Bandinaro estimula conflito e promete executar sem-terras caso seja eleito](https://www.facebook.com/482773431858334/videos/vb.482773431858334/802136366588704/?type=2&theater)
+
+- [Jair Bolsonaro quer matar 30 mil!! - YouTube](https://www.youtube.com/watch?v=PGTtIGmOY24&list=PL9YKF4vjLXMXtIH6Rkt8UUMznWzcQIHEK&index=51)
+
+- [Bolsonaro pediu o fuzilamento de Fernando Henrique Cardoso - YouTube](https://www.youtube.com/watch?v=tOCuftuLhUc)
+
+- [ABSURDO! Bolsonaro afirma que é necessário matar pessoas - YouTube](https://www.youtube.com/watch?v=aezJHm9mA44)
+
+- [Bolsonaro defende que a PM mate mais no Brasil | EXAME.com - Negócios, economia, tecnologia e carreira](http://exame.abril.com.br/brasil/bolsonaro-defende-que-a-pm-mate-mais-no-brasil/)
+
+- [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
+
+#### Mentiras
+
+- [Eduardo Bolsonaro cospe em Jean e mente em vídeo](https://www.facebook.com/jean.wyllys/videos/1074921862555820/)
+
+- [Análise Política da Semana - 12/05/18 por Rui...](https://www.facebook.com/aburguesiafede/videos/1374208569398348/)
+
 #### Crime Ambiental
 
 - [Bolsonaro pede autorização para pescar em área de preservação ambiental](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
@@ -2002,23 +2016,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro grava vídeo com desculpa esfarrapada para justificar ida do filho para Papuda - Portal Fórum](http://www.revistaforum.com.br/2017/02/10/bolsonaro-grava-video-com-desculpa-esfarrapada-para-justificar-ida-do-filho-para-papuda/)
 
-#### Bomba no quartel
+#### Faculdade
 
-- [Jornalista enquadra Bolsonaro com documento oficial.](https://www.facebook.com/groups/perolasdoscoxinhas/permalink/774342446104998/)
+- [Jair Bolsonaro ao sair de Palestra Na UFF - YouTube](https://www.youtube.com/watch?v=-Z8TxLnhz6M)
 
-- [Superior Tribunal Militar errou ao inocentar o capitão Bolsonaro - YouTube](https://www.youtube.com/watch?v=HK750CnYho0)
-
-- [EXCLUSIVO: Os documentos do Exército pedindo a expulsão de Bolsonaro da Escola de Oficiais após plano terrorista](http://www.diariodocentrodomundo.com.br/exclusivo-os-documentos-do-exercito-pedindo-expulsao-de-bolsonaro-da-escola-de-oficiais-apos-plano-terrorista/)
-
-- [Bolsonaro admitiu atos de indisciplina e deslealdade no Exército - 15/05/2017](http://www1.folha.uol.com.br/poder/2017/05/1884033-bolsonaro-admitiu-atos-de-indisciplina-e-deslealdade-no-exercito.shtml)
-
-- [Suely Santos](https://www.facebook.com/permalink.php?story_fbid=1998347190446569&id=100008139227844)
-
-- [Bandeira Negra - Bolsonaro considera Hitler um "grande...](https://www.facebook.com/bandeiranegraanarquismo/videos/514730325585667/?hc_ref=ARSOJmKPIOYxtxcNCVXMhFbjckSpaBjGZLOIqK92tDkJRC1Wehcx9_wRI2rKl0SE264)
-
-- [Anarcomiguxos V - Publicações](https://www.facebook.com/anarcomiguxos5/photos/a.853931521389273.1073741828.853928541389571/1437762796339473/?type=3&theater)
-
-- [Carol Pereira](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
+- [Por que nenhuma faculdade chama Bolsonaro? Bolsofilho responde e passa vergonha - YouTube](https://www.youtube.com/watch?v=Iw8YByvOW38&feature=push-u-sub&attr_tag=DLuL5yomNjc-6)
 
 #### Facada (Fakeada, eleições 2018)
 
