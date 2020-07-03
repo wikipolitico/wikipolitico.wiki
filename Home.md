@@ -198,6 +198,7 @@ Categorias:
   - [Olavo de Carvalho](#olavo-de-carvalho)
   - [Papa Francisco](#papa-francisco)
   - [Paulo Henrique Amorim (PHA, jornalista)](#paulo-henrique-amorim-pha-jornalista)
+  - [Protógenes Queiroz (delegado da PF)](#protógenes-queiroz-delegado-da-pf)
   - [Rachel Sheherazade](#rachel-sheherazade)
   - [Raul Seixas](#raul-seixas)
   - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
@@ -1147,6 +1148,8 @@ Outras mortes relacionadas:
 
 - ["Revoltados On Line" - Retrospectiva 2014](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1022328061151511/?type=3&theater)
 
+- [O ostracismo do maior revoltado online - 26/05/2017](https://piaui.folha.uol.com.br/o-ostracismo-do-maior-revoltado-online/)
+
 ### Propagação de ódio
 
 - [Justificando](https://www.facebook.com/justificando/posts/1270334243058411)
@@ -1397,7 +1400,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Honoris Causa
 
-- [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
+- [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
 - [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
 
@@ -1427,7 +1430,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Opera Mundi - Sarkozy agradece Lula pela ajuda na libertação de Clotilde Reiss](http://operamundi.uol.com.br/conteudo/noticias/4108/conteudo+opera.shtml)
 
-- [Lula nas manchetes dos jornais do mundo | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2010/05/lula-nas-manchetes-dos-jornais-do-mundo.html)
+- [Lula nas manchetes dos jornais do mundo](http://osamigosdopresidentelula.blogspot.com.br/2010/05/lula-nas-manchetes-dos-jornais-do-mundo.html)
 
 - [A Mediação Brasileira no Caso da prisioneira francesa no Irã | Observatório de Negociações Internacionais da América Latina](https://onial.wordpress.com/2013/11/11/a-mediacao-brasileira-no-caso-da-prisioneira-francesa-no-ira/)
 
@@ -1761,7 +1764,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Suicídio de 36 funcionários do BB e 22 do BNB](https://www.facebook.com/photo.php?fbid=10203042094948781&set=a.4161005898928.2141896.1097484305&type=3&theater)
 
-- [FHC e Daniel Dantas. Unidos na corrupção | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2008/11/fhc-e-daniel-dantas-unidos-na-corrupo.html)
+- [FHC e Daniel Dantas. Unidos na corrupção](http://osamigosdopresidentelula.blogspot.com.br/2008/11/fhc-e-daniel-dantas-unidos-na-corrupo.html)
 
 - [Entrevista do FHC para o Hardtalk da BBC - YouTube](https://www.youtube.com/watch?v=WqSARRYecf0)
 
@@ -1909,7 +1912,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Documentos da Suíça revelam que esquema de Cunha movimentou R$ 411 milhões](http://www.em.com.br/app/noticia/politica/2015/10/18/interna_politica,698934/documentos-da-suica-revelam-que-esquema-de-cunha-movimentou-r-411-mil.shtml)
 
-- [Ministério Público da Suíça mostra que Cunha negociou com traficante Abadia | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2015/10/ministerio-publico-da-suica-mostra-que.html?utm_source=twitterfeed&utm_medium=twitter&utm_campaign=Feed:+blogspot/Eemp+(Os+Amigos+do+Presidente+Lula)
+- [Ministério Público da Suíça mostra que Cunha negociou com traficante Abadia](https://osamigosdopresidentelula.blogspot.com/2015/10/ministerio-publico-da-suica-mostra-que.html)
 
 - [Conselho de ética](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/476906259137327/?type=3&theater)
 
@@ -2337,6 +2340,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
 
+### Protógenes Queiroz (delegado da PF)
+
+- [Abaixo-Assinado ao STF para Anular Sentença contra o Delegado Protógenes - 30/11/2014](https://www.facebook.com/notes/delegado-prot%C3%B3genes/abaixo-assinado-ao-stf-para-anular-senten%C3%A7a-contra-o-delegado-prot%C3%B3genes-/792377744160914)
+
 ### Rachel Sheherazade
 
 - [Rachel Sheherazade defende Cunha](https://www.facebook.com/PedalaDireita/videos/794825237295546/)
@@ -2383,7 +2390,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Moro tem mira certa: Petrobras e programa nuclear! — Conversa Afiada](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
 
-- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza | Os Amigos do Presidente Lula](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
+- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
 
 - [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
 
@@ -2533,7 +2540,33 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Joaquim Barbosa
 
-- [Joaquim Barbosa escondeu laudo que envolvia seu filho](http://tudo-em-cima.blogspot.com.br/2013/11/joaquim-barbosa-escondeu-laudo-que.html)
+- [Joaquim Barbosa escondeu laudo que envolvia seu filho - 08/07/2013](https://www.ocafezinho.com/2013/07/08/barbosa-escondeu-inquerito-que-envolvia-seu-filho/)
+
+- [O Cafezinho: Barbosa escondeu laudo por filho - 10/07/2013](https://www.brasil247.com/brasil/o-cafezinho-barbosa-escondeu-laudo-por-filho)
+
+- [Joaquim Barbosa cria empresa em Miami para não pagar imposto de renda de imóvel - 21/07/2013](http://osamigosdopresidentelula.blogspot.com.br/2013/07/joaquim-barbosa-cria-empresa-em-miami.html)
+
+- [Barbosa: filho na Globo e viagens pagas pelo STF - 05/07/2013](http://www.brasil247.com/pt/247/brasil/107582/Barbosa-filho-na-Globo-e-viagens-pagas-pelo-STF.htm)
+
+- [Barbosa compra apê de R$ 1 mi em Miami e foge do Leão - 20/07/2013](http://www.brasil247.com/pt/247/poder/109166/Barbosa-compra-ap%C3%AA-de-R$-1-mi-em-Miami-e-foge-do-Le%C3%A3o.htm)
+
+- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
+
+- [o direito, o avesso e alguma poesia: POR QUE MENTIU EXCELÊNCIA? - 26/01/2014](http://odireito-oavesso.blogspot.com.br/2014/01/por-que-mentiu-excelencia.html)
+
+- [O Cafezinho apresenta provas contra Barbosa - 23/07/2013](http://www.brasil247.com/pt/247/brasil/109315/O-Cafezinho-apresenta-provas-contra-Barbosa.htm)
+
+- [Reforma no banheiro de Joaquim Barbosa custará R$ 90 mil aos cofres públicos - 22/04/2013](http://www.pragmatismopolitico.com.br/2013/04/reforma-no-banheiro-de-joaquim-barbosa-custara-r-90-mil-aos-cofres-publicos.html)
+
+- [Unânime, OAB pede ao CNJ que investigue Barbosa - 25/11/2013](http://www.brasil247.com/pt/247/brasil/121901/Un%C3%A2nime-OAB-pede-ao-CNJ-que-investigue-Barbosa.htm)
+
+- [Conheça o modesto apartamento que Joaquim Barbosa comprou por 1 milhão de reais em Miami - 17/12/2013](https://www.plantaobrasil.net/news.asp?nID=74343)
+
+- [Como Lula escolheu Barbosa - 21/12/2012](http://www.conversaafiada.com.br/tv-afiada/2012/12/21/como-lula-escolheu-barbosa)
+
+- [Barbosa protegendo Cunha (PGR e STF deixam na gaveta por 8 anos) - 06/10/2015](https://www.redebrasilatual.com.br/blogs/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631/)
+
+- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
 
 ### Gilmar Mendes
 
