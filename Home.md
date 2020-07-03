@@ -1204,6 +1204,8 @@ Outras mortes relacionadas:
 
 - [A importância dos movimentos negros e a influência do cinema - Como nasceu o Ku Klux Klan (KKK)](https://www.uaaau.com.br/uaaau-show/a-importancia-dos-movimentos-negros-e-a-influencia-do-cinema)
 
+- [Escravidão no Brasil (Parte 1) Altas Histórias - YouTube](https://www.youtube.com/watch?v=5Lmux27Oacg&list=PL1IiVWrji9KDTXw1MJZWu1xAdCpBM36QG&index=1)
+
 ## Partidos Políticos
 
 ### PT
@@ -1261,6 +1263,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Governos do PT deixaram legado histórico no combate à corrupção](https://pt.org.br/governos-do-pt-deixaram-legado-historico-no-combate-a-corrupcao/)
 
 - [Vídeo: “Dilma estabeleceu padrão internacional contra a corrupção”, afirma Hillary Clinton](https://limpinhoecheiroso.com/2014/10/24/video-dilma-estabeleceu-padrao-internacional-contra-a-corrupcao-afirma-hillary-clinton/)
+
+- [Na sabatina do procurador-geral Rodrigo Janot na CCJ, Lindbergh destacou que foi o presidente Lula quem fez a mudança institucional de indicar o mais votado pelo Ministério Público, ao contrário de FHC, que nomeou ao cargo o seu predileto, ignorando que ele era o sétimo colocado na lista. O senador também lembrou que a Polícia Federal promoveu apenas seis operações em cada ano de governo do PSDB, enquanto na gestão petista a média anual é de 220: “O fato é que não tinha investigação”. Ele defendeu ainda que a condução dos processos ocorra sem interferência política e de forma ampliada, “para que não se passe a ideia para o país de que tucano não é nem investigado”. #ASCOM](https://www.facebook.com/lindbergh.farias/videos/1050691098275518/)
 
 #### Depoimentos/Elogios/Homenagens
 
