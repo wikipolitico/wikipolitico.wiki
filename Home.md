@@ -8,6 +8,7 @@ Categorias:
 - [Petrobrás](#petrobrás)
   - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
     - [Abreu e Lima](#abreu-e-lima)
+  - [Graça Foster](#graça-foster)
   - [Venina Velosa](#venina-velosa)
 - [Paternidade do Plano Real](#paternidade-do-plano-real)
 - [Capitalismo](#capitalismo)
@@ -75,6 +76,7 @@ Categorias:
   - [Verba publicitária](#verba-publicitária)
   - [Rede Globo](#rede-globo)
     - [Criança Esperança](#criança-esperança)
+  - [Revista Veja](#revista-veja)
   - [Revista Isto É](#revista-isto-é)
   - [Regulamentação da Mídia](#regulamentação-da-mídia)
   - [Rádios comunitárias](#rádios-comunitárias)
@@ -82,7 +84,7 @@ Categorias:
   - [Marco Civil](#marco-civil)
     - [Lei do esquecimento](#lei-do-esquecimento)
   - [Folha Política](#folha-política)
-  - [Implicante](#implicante)
+  - [Implicante (blog)](#implicante-blog)
   - [Revoltados Online](#revoltados-online)
   - [Propagação de ódio](#propagação-de-ódio)
   - [Internacional](#internacional-1)
@@ -100,7 +102,7 @@ Categorias:
     - [Desempenho econômico](#desempenho-econômico)
     - [Bolsa Família](#bolsa-família)
     - [Mais Médicos](#mais-médicos)
-    - [Obras de infra-estrutura](#obras-de-infra-estrutura)
+    - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
     - [Motivos da crise](#motivos-da-crise)
@@ -286,6 +288,10 @@ Categorias:
 - [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
 
 - [Quando descobriu que o maior desvio da Lava... - Míriam M. Morais](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
+
+### Graça Foster
+
+- [Um depoimento sobre Graça Foster que a imprensa não vai publicar - 14/11/2014](http://www.diariodocentrodomundo.com.br/um-depoimento-sobre-graca-foster-que-a-imprensa-nao-vai-publicar/)
 
 ### Venina Velosa
 
@@ -1075,6 +1081,20 @@ Outras mortes relacionadas:
 
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
+### Revista Veja
+
+- []https://www.facebook.com/elvis.rocha.925/videos/959371550786363/
+
+- [Jornalista da 'Veja' invade condomínio onde mora irmão de Lula](https://www.redebrasilatual.com.br/politica/2015/02/funcionario-da-revista-veja-invade-condominio-onde-mora-irmao-de-lula-6216/)
+
+- [Veja perde de 7 a 0 no TSE e irá reparar dano ao PT](http://www.brasil247.com/pt/247/midiatech/154782/Veja-perde-de-7-a-0-no-TSE-e-ir%C3%A1-reparar-dano-ao-PT.htm)
+
+- [Veja perde na Justiça e terá de pagar R$200 mil a Marcelo Déda](http://limpinhoecheiroso.com/2012/08/01/veja-perde-na-justica-e-tera-de-pagar-r200-mil-a-marcelo-deda/)
+
+- [Cachoeira: Galera compartilhe antes que o mesmo seja bloqueado - Depois do julgamento do mensalão, queremos o jornalista Policarpo Júnior, da Veja, no relatório da CPMI do Cachoeira. Queremos que a justiça seja feita, independente de partido político. - 24/11/2012](https://www.facebook.com/leonardoalcantaracoelho/videos/4829860461434/)
+
+- [Exclusivo: gravação mostra relação entre Carlinhos Cachoeira e diretor da revista Veja](https://recordtv.r7.com/jornal-da-record/videos/exclusivo-gravacao-mostra-relacao-entre-carlinhos-cachoeira-e-diretor-da-revista-veja-05102018)
+
 ### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
@@ -1132,11 +1152,19 @@ Outras mortes relacionadas:
 
 - [Diário do Centro do Mundo Quem criou o site de difamação Folha Política, no centro do caso Sakamoto, e por que eles se escondem](http://www.diariodocentrodomundo.com.br/quem-criou-o-site-de-difamacao-folha-politica-no-centro-do-caso-sakamoto-e-por-que-eles-se-escondem/)
 
-### Implicante
+### Implicante (blog)
 
 - [O editor do Implicante deve achar que somos todos imbecis. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-editor-do-implicante-deve-achar-que-somos-todos-imbecis/)
 
 - [Blogueiro antipetista recebe pagamentos do governo Alckmin - 18/04/2015](http://www1.folha.uol.com.br/poder/2015/04/1618288-blogueiro-antipetista-recebe-pagamentos-do-governo-alckmin.shtml)
+
+- [Além do blogueiro dos R$70 mil, João Dória Jr. recebe mais de R$500 mil por mês do governo Alckmin](http://limpinhoecheiroso.com/2015/04/26/alem-do-blogueiro-dos-r70-mil-joao-doria-jr-recebe-mais-de-r500-mil-por-mes-do-governo-alckmin/)
+
+- [Picareta implicante: o mercenário do blog tucano terá de se explicar aos otários que acreditaram nele - Fernando Gouveia, o homem que recebe 70 mil reais por mês do governo Alckmin para detonar o PT e fazer propaganda tucana num site, é um caso de parasitagem antiga na internet. - 18/04/2015](http://programaradiodebate.blogspot.com/2015/04/picareta-implicante-o-mercenario-do.html)
+
+- [Barbara detona blogueiro tucano, que vai parar no TT](http://www.brasil247.com/pt/247/midiatech/177735/Barbara-detona-blogueiro-tucano-que-vai-parar-no-TT.htm)
+
+- [BLOGUEIRO QUE RECEBIA MENSALÃO DE R$ 70 MIL PARA DIFAMAR DILMA TAMBÉM TRABALHOU PARA BETO RICHA](https://www.plantaobrasil.net/news.asp?nID=89497)
 
 ### Revoltados Online
 
@@ -1311,9 +1339,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
 
-#### Obras de infra-estrutura
+#### Obras de infraestrutura
 
-- [G.H.: 17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
+- [17 MEGA-OBRAS NO BRASIL QUE A MÍDIA ESCONDE - O GOVERNO DILMA GASTA R$ 1,7 BILHÃO POR ANO COM PUBLICIDADE. MAS SOFRE SEVERO BOICOTE DO OLIGOPÓLIO DE TVS, JORNAIS, RÁDIOS E REVISTAS QUE ESCONDEM SUAS REALIZAÇÕES. - 10/11/2014](http://blogdoorro.blogspot.com.br/2014/11/17-mega-obras-no-brasil-que-midia.html)
+
+- [Obras do governo Dilma, isso você não vai ver na "grande mídia"](https://jornalggn.com.br/noticia/obras-de-dilmas-isso-que-voce-nao-vai-ver-na-grande-midia/)
+
+- [17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
 
 - [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
 
@@ -1548,7 +1580,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
 
-- [https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
+- [1 ano de prisão política: líderes mundiais visitam Lula em Curitiba](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
 
 - [Uma vigília como nunca antes se viu na história deste país](https://www.redebrasilatual.com.br/politica/2019/04/uma-vigilia-como-nunca-antes-se-viu-na-historia-desse-pais/)
 
