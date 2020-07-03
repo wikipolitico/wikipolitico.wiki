@@ -29,7 +29,7 @@ Categorias:
   - [Odebrecht](#odebrecht)
   - [Lava Jato](#lava-jato)
     - [Prejuízos para o país](#prejuízos-para-o-país)
-  - [Zelotes](#zelotes)
+  - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Furnas](#furnas)
   - [FHC](#fhc)
 - [Crises](#crises)
@@ -200,6 +200,7 @@ Categorias:
   - [Olavo de Carvalho](#olavo-de-carvalho)
   - [Papa Francisco](#papa-francisco)
   - [Paulo Henrique Amorim (PHA, jornalista)](#paulo-henrique-amorim-pha-jornalista)
+  - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
   - [Protógenes Queiroz (delegado da PF)](#protógenes-queiroz-delegado-da-pf)
   - [Rachel Sheherazade](#rachel-sheherazade)
   - [Raul Seixas](#raul-seixas)
@@ -228,6 +229,7 @@ Categorias:
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
   - [Teori Zavascki](#teori-zavascki)
+  - [Luis Roberto Barroso](#luis-roberto-barroso)
 - [Violência nas ruas](#violência-nas-ruas)
 - [CPMI das Fake News](#cpmi-das-fake-news)
 
@@ -568,7 +570,7 @@ Categorias:
 
 - [Relatório mostra siglas de Marcelo Odebrecht para políticos](http://politica.estadao.com.br/blogs/fausto-macedo/relatorio-mostra-siglas-de-marcelo-odebrecht-para-politicos/)
 
-- [Burburinho sabe quem pôs tarja preta no Cerra — Conversa Afiada](http://www.conversaafiada.com.br/politica/2015/07/22/burburinho-sabe-quem-pos-tarja-preta-no-cerra/)
+- [Burburinho sabe quem pôs tarja preta no Cerra](http://www.conversaafiada.com.br/politica/2015/07/22/burburinho-sabe-quem-pos-tarja-preta-no-cerra/)
 
 - [Material Odebrecht - Google Drive](https://drive.google.com/drive/u/0/folders/0B8omhYoODqbNYngwRnpfbU9PU2c)
 
@@ -592,9 +594,17 @@ Categorias:
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
 
-### Zelotes
+### Zelotes / Sonegação
 
 - [Primeiro-ministro sueco desmente procurador da Zelotes na Lava Jato e reforça a defesa de Lula - YouTube](https://www.youtube.com/watch?v=6K7dt0mAs_I)
+
+- [Bomba! Os documentos secretos da Operação Zelotes!](http://www.ocafezinho.com/2015/10/26/bomba-os-documentos-secretos-da-operacao-zelotes/)
+
+- [E os 15 milhões da RBS na Zelotes?](https://www.conversaafiada.com.br/pig/e-os-15-milhoes-da-rbs-na-zelotes)
+
+- [Operação Zelotes flagra o primo do Aécio Neves - 12/04/2015](http://aecionevesnao.blogspot.com/2015/04/operacao-zelotes-flagra-o-primo-do.html)
+
+- [A farsa midiática contra o filho de Lula](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
 
 ### Furnas
 
@@ -607,6 +617,12 @@ Categorias:
 - [YOUSSEFF REITERA QUE PAGOU PROPINA PARA AÉCIO EM ESQUEMA DE CORRUPÇÃO EM FURNAS](https://www.facebook.com/depjorgesolla/videos/1028940663792459/)
 
 - [Alberto Youssef acusa Aécio de receber verba desviada de Furnas (PP/PSDB)](https://youtu.be/T-4KzC4vgAQ)
+
+- [Deputados do PT em Minas Gerais cobram ação de Janot contra Aécio](https://pt.org.br/deputados-do-pt-em-minas-gerais-cobram-acao-de-janot-contra-aecio/)
+
+- [CAIXA DOIS TUCANO DE FURNAS Relação completa de todos os polítcos que fizeram campanha usando caixa dois de FURNAS. TUCANODUTO? *Quem ...](http://caixadoistucanodefurnas.blogspot.com.br/?m=1)
+
+- [Rogério Correia: Janot só não abre inquérito contra o senador Aécio Neves “se não quiser ou se tiver o rabo preso”](http://www.viomundo.com.br/denuncias/rogerio-correia-rodrigo-janot-so-nao-abre-inquerito-contra-aecio-neves-se-nao-quiser-ou-se-tiver-o-rabo-preso.html)
 
 ### FHC
 
@@ -857,7 +873,7 @@ Categorias:
 
 - [O verdadeiro foco da lava-jato](https://www.facebook.com/juventudedecidida/videos/474561319392894/)
 
-- [Obama está na Lava Jato — Conversa Afiada](http://www.conversaafiada.com.br/politica/obama-esta-na-lava-jato)
+- [Obama está na Lava Jato](http://www.conversaafiada.com.br/politica/obama-esta-na-lava-jato)
 
 - [Espionagem contra o Brasil](https://www.facebook.com/meubrasil.e.com.s.maiusculo/videos/vb.228386997332350/486879331483114/?type=2&theater)
 
@@ -1264,6 +1280,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Entenda a diferença entre concessão e privatização - YouTube](https://www.youtube.com/watch?v=pulFf_5FMwE)
 
+- [Nelson Barbosa explica diferenças entre concessão e privatização - Nelson Barbosa, ministro do Planejamento, Orçamento e Gestão, explica que concessão é semelhante a aluguel - 14/06/2015](https://pt.org.br/nelson-barbosa-explica-diferencas-entre-concessao-e-privatizacao/)
+
 #### Combate à corrupção do PT
 
 - [Não existia combate à corrupção política antes do governo Lula](http://cartamaior.com.br/?%2FColuna%2FNao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula%2F30955)
@@ -1302,7 +1320,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bill Clinton elogia PT](https://www.facebook.com/silviohisashi/videos/739676309444749/)
 
-- [Hillary: "Dilma é um exemplo de luta contra a corrupção" — Conversa Afiada](http://www.conversaafiada.com.br/politica/2012/04/17/dilma-e-um-exemplo-de-combate-a-corrupcao)
+- [Hillary: "Dilma é um exemplo de luta contra a corrupção"](http://www.conversaafiada.com.br/politica/2012/04/17/dilma-e-um-exemplo-de-combate-a-corrupcao)
 
 - [Para Hillary, Dilma criou &#39;padrão global&#39; contra a corrupção](https://www.youtube.com/watch?v=71PMfEM6UTo)
 
@@ -1378,7 +1396,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Eleições 2018
 
-- [PT elege novamente a maior bancada na Câmara dos Deputados | Partido dos Trabalhadores](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
+- [PT elege novamente a maior bancada na Câmara dos Deputados](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
 
 - [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
 
@@ -1476,7 +1494,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil? |](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
 
-- [Lula ganha estátua de bronze em Washington, nos EUA | Partido dos Trabalhadores](http://www.pt.org.br/lula-ganha-estatua-de-bronze-em-washington-nos-eua/)
+- [Lula ganha estátua de bronze em Washington, nos EUA](http://www.pt.org.br/lula-ganha-estatua-de-bronze-em-washington-nos-eua/)
 
 - [Lula ganha estátua em Bronze ao lado da Casa Branca](http://www.pragmatismopolitico.com.br/2014/05/lula-ganha-estatua-em-bronze-ao-lado-da-casa-branca.html)
 
@@ -1498,6 +1516,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Vice dos EUA pede ajuda do Brasil com Cuba](http://www.valor.com.br/politica/3842256/vice-dos-eua-pede-ajuda-do-brasil-com-cuba)
 
+- [Lula pede fim do embargo à Cuba em dia de encontro com Fidel](http://www.institutolula.org/lula-pede-o-fim-do-embargo-a-cuba/)
+
 ##### Mentiras sobre Lula e Lulinha
 
 - [Globo mente sobre Lula e protege Bolsonaro](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
@@ -1516,13 +1536,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Malandragem do Globo é comparar Lula a Cunha](http://www.brasil247.com/pt/247/midiatech/189416/Malandragem-do-Globo-%C3%A9-comparar-Lula-a-Cunha.htm)
 
-- [Globo acusa Lula do que FHC fez e faz — Conversa Afiada](http://www.conversaafiada.com.br/pig/2015/07/19/globo-acusa-lula-do-que-fhc-fez-e-faz/)
+- [Globo acusa Lula do que FHC fez e faz](http://www.conversaafiada.com.br/pig/2015/07/19/globo-acusa-lula-do-que-fhc-fez-e-faz/)
 
 - [O Globo mente de novo para atacar Lula; veja troca de e-mails entre assessor de imprensa do Instituto Lula e repórter do jornal](http://www.viomundo.com.br/denuncias/o-globo-omite-informacoes-e-mente-novamente-para-atacar-lula-veja-a-troca-de-e-mails-entre-assessor-de-imprensa-do-instituto-lula-e-reporter-do-jornal.html)
 
 - [A ação de Lulinha contra os que o atacam na rede](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html)
 
-- [A farsa midiática contra o filho de Lula | Nossa Política](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
+- [A farsa midiática contra o filho de Lula](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
 
 - [Documentos provam que Globo manipulou e mentiu sobre Lula](http://www.ocafezinho.com/2015/05/07/documentos-provam-que-globo-manipulou-e-mentiu-sobre-lula/)
 
@@ -1622,17 +1642,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Líder do PSDB no Senado confirma que FHC fez pedalada](https://www.facebook.com/VanessaGrazziotin/videos/841921109238732/)
 
-- [Governo FHC também mudou lei para cumprir o superávit — Conversa Afiada](http://www.conversaafiada.com.br/politica/2014/11/27/governo-fhc-tambem-mudou-lei-para-cumprir-o-superavit)
+- [Governo FHC também mudou lei para cumprir o superávit](http://www.conversaafiada.com.br/politica/2014/11/27/governo-fhc-tambem-mudou-lei-para-cumprir-o-superavit)
 
 ##### Estocar vento
 
 - [Compressed air energy storage - the Iowa story | The Climate and Energy Project](http://climateandenergy.org/news.1049480.compressed-air-ene)
 
-- [Reino Unido vai usar ar líquido para estocar energia | AGÊNCIA FAPESP](http://agencia.fapesp.br/reino_unido_vai_usar_ar_liquido_para_estocar_energia/19210/)
+- [Reino Unido vai usar ar líquido para estocar energia](http://agencia.fapesp.br/reino_unido_vai_usar_ar_liquido_para_estocar_energia/19210/)
 
-- [Fazenda de energia eólica vai armazenar vento em rochas | Energias Renováveis](https://energiasrenovaveis.wordpress.com/2007/10/08/fazenda-de-energia-eolica-vai-armazenar-vento-em-rochas/)
+- [Fazenda de energia eólica vai armazenar vento em rochas](https://energiasrenovaveis.wordpress.com/2007/10/08/fazenda-de-energia-eolica-vai-armazenar-vento-em-rochas/)
 
-- [Dilma está certa quando diz sobre tecnologia para “estocar vento” – Bhaz](http://bhaz.com.br/2015/10/08/dilma-esta-certa-quando-diz-sobre-tecnologia-para-estocar-vento/)
+- [Dilma está certa quando diz sobre tecnologia para “estocar vento”](http://bhaz.com.br/2015/10/08/dilma-esta-certa-quando-diz-sobre-tecnologia-para-estocar-vento/)
 
 - [Renew_H2_Ustira.pdf](http://www.iphe.net/docs/Renew_H2_Ustira.pdf)
 
@@ -1713,7 +1733,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Estadão inventa renda mensal de 300 mil de mulher de Vaccari](http://www.revistaforum.com.br/blogdorovai/2015/04/18/estadao-inventa-renda-mensal-de-300-mil-de-mulher-de-vaccari/)
 
-- [Em nota, PT afirma que condenação de Vaccari é um ‘equívoco’ | Partido dos Trabalhadores](http://www.pt.org.br/em-nota-pt-afirma-que-condenacao-de-vaccari-e-um-equivoco/)
+- [Em nota, PT afirma que condenação de Vaccari é um ‘equívoco’](http://www.pt.org.br/em-nota-pt-afirma-que-condenacao-de-vaccari-e-um-equivoco/)
 
 - [Dallari, presidente da CUT e D&#39;Urso: Sérgio Moro condenou Vaccari sem provas; juiz desmoraliza a Justiça](http://www.viomundo.com.br/denuncias/dallari-presidente-da-cut-e-durso-sergio-moro-condenou-vaccari-sem-provas-juiz-desmoraliza-a-justica.html)
 
@@ -2329,7 +2349,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Leonel Brizola (PDT)
 
-- [Brizola ensina como peitar a Globo ! — Conversa Afiada](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
+- [Brizola ensina como peitar a Globo !](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
 
 - [Brizola fala sobre a mídia da direita](https://www.facebook.com/elvis.rocha.925/videos/950985534958298/)
 
@@ -2349,6 +2369,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Marco Feliciano
 
 - [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
+
+- [QUEM É MARCO FELICIANO Dep. Fed. pelo (PSC) PARTIDO "SOCIAL" CRISTÃO...??? - COM A PALAVRA O Pst. CAIO FABIO](https://www.facebook.com/watch/?v=1795163054094734)
 
 ### Marina Silva
 
@@ -2375,6 +2397,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Lançamento do livro "O Quarto Poder - Uma outra história", de Paulo Henrique Amorim](https://www.facebook.com/events/951978108182515/permalink/953548661358793/)
 
 - [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
+
+### Pepe Mujica (ex-presidente do Uruguai)
+
+- [Mujica classifica Globo como "tubarão" estrangeiro](http://www.revistaforum.com.br/blog/2014/12/mujica-classifica-globo-como-tubarao-estrangeiro/)
 
 ### Protógenes Queiroz (delegado da PF)
 
@@ -2424,7 +2450,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Cascione, advogado, explica a dobradinha criminosa entre Moro e Globo](https://www.facebook.com/OCafezinho/videos/1068129819876817/)
 
-- [Moro tem mira certa: Petrobras e programa nuclear! — Conversa Afiada](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
+- [Moro tem mira certa: Petrobras e programa nuclear!](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
 
 - [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
 
@@ -2493,7 +2519,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Privatização do saneamento já se mostrou inadequada em muitos países, diz relator da ONU – ONU Brasil](https://nacoesunidas.org/privatizacao-do-saneamento-ja-se-mostrou-inadequada-em-muitos-paises-diz-relator-da-onu/amp/)
 - [Enquanto Rio privatiza, por que Paris, Berlim e outras 265 cidades reestatizaram saneamento?](https://www.bbc.com/portuguese/brasil-40379053)
 - [BNDES investe R$ 1,9 bi em saneamento básico](https://pt.org.br/bndes-investe-r-19-bi-em-saneamento-basico/)
-- [Saneamento básico chega a 16 milhões de casas | Partido dos Trabalhadores](https://pt.org.br/saneamento-basico-chega-a-16-milhoes-de-casas/)
+- [Saneamento básico chega a 16 milhões de casas](https://pt.org.br/saneamento-basico-chega-a-16-milhoes-de-casas/)
 - [Saneamento | Partido dos Trabalhadores](https://pt.org.br/tag/saneamento/)
 - [LEI Nº 9.074, DE 7 DE JULHO DE 1995 - Privatização do saneamento básico](http://www.planalto.gov.br/ccivil_03/leis/l9074compilada.htm)
 - [Biólogos acusam Coca-Cola de secar nascentes em Minas Gerais](https://g1.globo.com/natureza/noticia/biologos-acusam-coca-cola-de-secar-nascentes-em-minas-gerais.ghtml)
@@ -2631,6 +2657,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo&feature=push-u-sub&attr_tag=7IDVOsiP1g0-6)
 
 - [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
+
+### Luis Roberto Barroso
+
+-[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
 
 ## Violência nas ruas
 
