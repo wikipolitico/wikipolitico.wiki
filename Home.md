@@ -93,13 +93,23 @@ Categorias:
 - [Escravidão e Racismo](#escravidão-e-racismo)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
-    - [Antônio Palocci (ministro)](#antônio-palocci-ministro)
+    - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
     - [Concessão x Privatização (no governo PT)](#concessão-x-privatização-no-governo-pt)
     - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
     - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
     - [Desempenho econômico](#desempenho-econômico)
     - [Bolsa Família](#bolsa-família)
-    - [Lula](#lula)
+    - [Mais Médicos](#mais-médicos)
+    - [Obras de infra-estrutura](#obras-de-infra-estrutura)
+      - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
+    - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
+    - [Motivos da crise](#motivos-da-crise)
+    - [Eleições 2018](#eleições-2018)
+      - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
+      - [Interferência da PF](#interferência-da-pf)
+      - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
+    - [CF/88](#cf88)
+    - [Luiz Inácio Lula da Silva (Lula)](#luiz-inácio-lula-da-silva-lula)
       - [Verdades](#verdades)
       - [Secretário Geral da ONU](#secretário-geral-da-onu)
       - [Honoris Causa](#honoris-causa)
@@ -116,23 +126,14 @@ Categorias:
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
-    - [Obras de infra-estrutura](#obras-de-infra-estrutura)
-      - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
-    - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
-    - [Rodrigo Neves](#rodrigo-neves)
-    - [Celso Daniel](#celso-daniel)
-    - [Mais Médicos](#mais-médicos)
-    - [Motivos da crise](#motivos-da-crise)
+    - [Antônio Palocci (ex-ministro)](#antônio-palocci-ex-ministro)
+    - [Rodrigo Neves (prefeito de Niterói)](#rodrigo-neves-prefeito-de-niterói)
+    - [Celso Daniel (ex-prefeito de Santo André)](#celso-daniel-ex-prefeito-de-santo-andré)
     - [Fernando Haddad](#fernando-haddad)
     - [José Dirceu](#josé-dirceu)
     - [José Genoíno](#josé-genoíno)
     - [Delúbio Soares](#delúbio-soares)
     - [João Vaccari Neto](#joão-vaccari-neto)
-    - [Eleições 2018](#eleições-2018)
-      - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
-      - [Interferência da PF](#interferência-da-pf)
-      - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
-    - [CF/88](#cf88)
   - [PSOL](#psol)
     - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
@@ -149,14 +150,13 @@ Categorias:
     - [Militantes PAGOS](#militantes-pagos)
     - [Seca em SP - 2014](#seca-em-sp---2014)
     - [Corrupção e Proteção da justiça](#corrupção-e-proteção-da-justiça)
-  - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
   - [PSL](#psl)
     - [Carla Zambelli](#carla-zambelli)
-  - [PMDB](#pmdb)
+  - [PMDB (MDB)](#pmdb-mdb)
     - [Michel Temer](#michel-temer)
     - [Eduardo Cunha](#eduardo-cunha)
 - [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
-- [Personalidades](#personalidades)
+- [Outras Personalidades](#outras-personalidades)
   - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
   - [Bolsonaro](#bolsonaro)
     - [Corrupção](#corrupção-2)
@@ -472,6 +472,8 @@ Categorias:
 - [Augusto Nunes entrevista LULA sobre Jose Dirceu em 2005 - YouTube](https://www.youtube.com/watch?v=d8gCYJ39itY&index=28&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
 - [Inquerito 2474 - O video que derruba Barbosa (resumo) - YouTube](https://www.youtube.com/watch?v=1dt9aOvJM0Q&index=1&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
+
+- [O "mensalão" cada vez mais MENTIRÃO: "A teoria do domínio do fato tem origem na Alemanha nazista quando havia intenção de condenar pessoas mesmo que não houvesse provas", explica o jurista Dalmo de Abreu Dallari - VÍDEO](http://ajusticeiradeesquerda.blogspot.com/2014/02/o-mensalao-cada-vez-mais-mentirao.html)
 
 #### Documentos
 
@@ -1203,19 +1205,21 @@ Outras mortes relacionadas:
 
 ### PT
 
-#### Antônio Palocci (ministro)
+#### Comparativo PT x PSDB
 
-- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
+- [Brasileiro tem memoria curta. Que tal relembrar era FHC e comparar com era Dilma? - YouTube](https://www.youtube.com/watch?v=WRQdCOdhQhU&app=desktop)
 
-- [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
+- [Debate entre Lula e Serra](https://www.facebook.com/VerdadeSemManipulacao/videos/307605289364291/?hc_location=ufi)
 
-- [Após acusar Lula, sem provas, Palocci vai para casa com R$ 45 milhões](https://pt.org.br/apos-acusar-lula-sem-provas-palocci-vai-para-casa-com-r-45-milhoes/)
+- [Não existia combate à corrupção política antes do governo Lula](http://cartamaior.com.br/?/Coluna/Nao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula/30955)
 
-- [Palocci esquece a Globo e acusa Lula sem provas - YouTube](https://www.youtube.com/watch?v=n2BQGJ3V-68)
+- [Apontamentos sobre a inflação no Brasil entre 1994 e 2014, por Diogo Costa](http://jornalggn.com.br/blog/diogo-costa/apontamentos-sobre-a-inflacao-no-brasil-entre-1994-e-2014-por-diogo-costa)
 
-- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+- [Gráfico da inflação da GloboNews é o que se pode chamar de vandalismo jornalístico](http://www.revistaforum.com.br/blogdorovai/2014/01/11/grafico-da-inflacao-da-globonews-e-o-que-se-pode-chamar-de-vandalismo-jornalistico/)
 
-- [Antonio Palocci já tem ‘Italiano’ no nome em página da Wikipédia em inglês](https://www.poder360.com.br/lava-jato/antonio-palocci-ja-tem-italiano-no-nome-em-pagina-da-wikipedia-em-ingles/)
+- [Evolução do emprego formal](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1018489034868747/?type=3&theater)
+
+- [Evolução do PIB](https://www.google.com.br/publicdata/explore?ds=d5bncppjof8f9_&met_y=ny_gdp_mktp_cd&idim=country:BRA:ARG:IND&hl=pt&dl=pt#)
 
 #### Concessão x Privatização (no governo PT)
 
@@ -1289,7 +1293,89 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
 
-#### Lula
+
+#### Mais Médicos
+
+- [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde | Brasil de Fato](https://www.brasildefato.com.br/node/31933/)
+
+- [Cubanos são minoria entre os que desistem do Mais Médicos, afirma ministro - Câmara Notícias - Portal da Câmara dos Deputados](http://www2.camara.leg.br/camaranoticias/noticias/SAUDE/469690-CUBANOS-SAO-MINORIA-ENTRE-OS-QUE-DESISTEM-DO-MAIS-MEDICOS,-AFIRMA-MINISTRO.html)
+
+- [Venezuela e Cuba em 1º lugar no Revalida - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
+
+- [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
+
+#### Obras de infra-estrutura
+
+- [G.H.: 17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
+
+- [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
+
+##### Transposição do Rio São Francisco
+
+- [Parabéns Lula pelas água da transposição que levou água para o nordeste desse país . Lembrando que Lula foi o primeiro a pisar nas águas. Todos querem ser pai desse filho! Parabéns PT](https://www.facebook.com/abraao.viana.56/posts/1573790019459660)
+
+- [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
+
+- [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
+
+#### PT apresentando provas e cobrando punição ao PSDB
+
+- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
+
+- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
+
+- [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
+
+#### Motivos da crise
+
+- [Aécio avisa que vai quebrar o país](https://www.facebook.com/VerdadeSemManipulacao/photos/a.240573936067427.1073741828.240568739401280/588347657956718/?type=3&theater)
+
+
+- [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandoglobo/videos/1877880935777312/)
+
+- [Verbas para educação](https://www.facebook.com/permalink.php?story_fbid=472960662865220&id=223843157776973)
+
+- [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Portal Fórum](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
+
+#### Eleições 2018
+
+- [PT elege novamente a maior bancada na Câmara dos Deputados | Partido dos Trabalhadores](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
+
+- [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
+
+- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
+
+- [Cresce 4 vezes número de filiações ao PT após condenação de Lula](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
+
+##### Quem apoiou Bolsonaro
+
+- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
+
+- [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
+
+##### Interferência da PF
+
+- [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
+
+##### Sérgio Moro / Lava Jato
+
+- [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
+
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
+#### CF/88
+
+- [PT assinou ou não a Constituição de 1988? - YouTube](https://www.youtube.com/watch?v=iWa-IuIFBY4)
+
+- [PT assina com ressalvas no "Porque Não". Dirceu diz: "Assinamos a Constituição mas fizemos uma declaração de voto que alias, quase tudo na nossa declaração de voto 'Porque não' hoje são os problemas do país: a estrutura política e eleitoral, a estrutura agrária, a estrutura tributaria, o papel das forças armadas...".](https://www.youtube.com/watch?v=eHo0jEAxsdA&t=22m47s)
+
+- [Memória e Contexto: Constituinte de 88 - 1/3 - YouTube](https://www.youtube.com/watch?v=JN0rKs7xPFU&t=4m)
+
+- [Memória e Contexto: Constituinte de 88 - 2/3 - YouTube](https://www.youtube.com/watch?v=FZIt-zapCFg)
+
+- [Memória e Contexto: Constituinte de 88 - 3/3 - YouTube](https://www.youtube.com/watch?v=O0QELKtgZMg)
+
+#### Luiz Inácio Lula da Silva (Lula)
 
 ##### Verdades
 
@@ -1515,56 +1601,29 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma está certa: Ciência mostra que já é possível estocar vento](https://www.dm.jor.br/opiniao/2019/09/dilma-esta-certa-ciencia-mostra-que-ja-e-possivel-estocar-vento/)
 
-#### Obras de infra-estrutura
+#### Antônio Palocci (ex-ministro)
 
-- [G.H.: 17 megaobras do Governo Dilma que você provavelmente nunca ouviu falar](http://gabrielhammer.blogspot.com.br/2015/08/17-megaobras-do-governo-dilma-que-voce.html?m=1)
+- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
 
-- [ABB comissiona a maior linha de transmissão de energia do mundo no Brasil](http://www.abb.com.br/cawp/seitp202/882ccff54badb51f83257d410048b54b.aspx)
+- [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
 
-##### Transposição do Rio São Francisco
+- [Após acusar Lula, sem provas, Palocci vai para casa com R$ 45 milhões](https://pt.org.br/apos-acusar-lula-sem-provas-palocci-vai-para-casa-com-r-45-milhoes/)
 
-- [Parabéns Lula pelas água da transposição que levou água para o nordeste desse país . Lembrando que Lula foi o primeiro a pisar nas águas. Todos querem ser pai desse filho! Parabéns PT](https://www.facebook.com/abraao.viana.56/posts/1573790019459660)
+- [Palocci esquece a Globo e acusa Lula sem provas - YouTube](https://www.youtube.com/watch?v=n2BQGJ3V-68)
 
-- [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
 
-- [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
+- [Antonio Palocci já tem ‘Italiano’ no nome em página da Wikipédia em inglês](https://www.poder360.com.br/lava-jato/antonio-palocci-ja-tem-italiano-no-nome-em-pagina-da-wikipedia-em-ingles/)
 
-#### PT apresentando provas e cobrando punição ao PSDB
-
-- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
-
-- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
-
-- [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
-
-#### Rodrigo Neves
+#### Rodrigo Neves (prefeito de Niterói)
 
 - [Prefeito de Niterói honra 20 dos 46 compromissos](http://oglobo.globo.com/rio/bairros/prefeito-de-niteroi-honra-20-dos-46-compromissos-17668030)
 
-#### Celso Daniel
+#### Celso Daniel (ex-prefeito de Santo André)
 
 - [Caso Celso Daniel: como se fabrica uma conspiração](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
 
-#### Mais Médicos
 
-- [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde | Brasil de Fato](https://www.brasildefato.com.br/node/31933/)
-
-- [Cubanos são minoria entre os que desistem do Mais Médicos, afirma ministro - Câmara Notícias - Portal da Câmara dos Deputados](http://www2.camara.leg.br/camaranoticias/noticias/SAUDE/469690-CUBANOS-SAO-MINORIA-ENTRE-OS-QUE-DESISTEM-DO-MAIS-MEDICOS,-AFIRMA-MINISTRO.html)
-
-- [Venezuela e Cuba em 1º lugar no Revalida - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
-
-- [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
-
-#### Motivos da crise
-
-- [Aécio avisa que vai quebrar o país](https://www.facebook.com/VerdadeSemManipulacao/photos/a.240573936067427.1073741828.240568739401280/588347657956718/?type=3&theater)
-
-
-- [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandoglobo/videos/1877880935777312/)
-
-- [Verbas para educação](https://www.facebook.com/permalink.php?story_fbid=472960662865220&id=223843157776973)
-
-- [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Portal Fórum](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
 
 #### Fernando Haddad
 
@@ -1626,44 +1685,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Bancoop: Vaccari é inocentado pela justiça | Luíz Müller Blog](https://luizmuller.com/2016/11/21/bancoop-vaccari-e-inocentado-pela-justica/)
 
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
-
-#### Eleições 2018
-
-- [PT elege novamente a maior bancada na Câmara dos Deputados | Partido dos Trabalhadores](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
-
-- [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
-
-- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
-
-- [Cresce 4 vezes número de filiações ao PT após condenação de Lula](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
-
-##### Quem apoiou Bolsonaro
-
-- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
-
-- [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
-
-##### Interferência da PF
-
-- [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
-
-##### Sérgio Moro / Lava Jato
-
-- [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
-
-- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
-
-#### CF/88
-
-- [PT assinou ou não a Constituição de 1988? - YouTube](https://www.youtube.com/watch?v=iWa-IuIFBY4)
-
-- [PT assina com ressalvas no "Porque Não". Dirceu diz: "Assinamos a Constituição mas fizemos uma declaração de voto que alias, quase tudo na nossa declaração de voto 'Porque não' hoje são os problemas do país: a estrutura política e eleitoral, a estrutura agrária, a estrutura tributaria, o papel das forças armadas...".](https://www.youtube.com/watch?v=eHo0jEAxsdA&t=22m47s)
-
-- [Memória e Contexto: Constituinte de 88 - 1/3 - YouTube](https://www.youtube.com/watch?v=JN0rKs7xPFU&t=4m)
-
-- [Memória e Contexto: Constituinte de 88 - 2/3 - YouTube](https://www.youtube.com/watch?v=FZIt-zapCFg)
-
-- [Memória e Contexto: Constituinte de 88 - 3/3 - YouTube](https://www.youtube.com/watch?v=O0QELKtgZMg)
 
 ### PSOL
 
@@ -1764,6 +1785,32 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [José Serra tem 20 paginas de certidão de crimes eleitorais e 3 processos ativos por corrupção - Anonymous Brasil](http://www.anonymousbrasil.com/dossies/jose-serra-tem-20-paginas-de-certidao-de-crimes-eleitorais-e-3-processos-ativos-por-corrupcao/)
 
+- [Capital da filha do Cerra cresceu 50 mil vezes em 42 dias](https://www.conversaafiada.com.br/brasil/2011/05/26/capital-da-filha-do-cerra-cresceu-50-mil-vezes-em-42-dias)
+
+- [CAPITAL DA FILHA DE SERRA CRESCEU 50 MIL VEZES EM 42 DIAS](http://cardosinho.blog.br/politica/capital-da-filha-de-serra-cresceu-50-mil-vezes-em-42-dias/)
+
+-[Eleitor pede autógrafo de José Serra em livro Privataria Tucana](https://www.youtube.com/watch?v=IgtCqiXddJo)
+
+-[Com filha de Serra, Lemann compra sorveteria - Fundo Innova, que tem como sócios Jorge Paulo Lemann, o homem mais rico do País, e Verônica Serra, filha de José Serra, fez aporte de R$ 100 milhões na compra de 20% da sorveteria Diletto, avaliada em R$ 500 milhões; ligações entre Lemann e o círculo serrista vêm desde a década de 90, quando o empresário bancou os estudos da filha de um provável presidente em Harvard](http://www.brasil247.com/pt/247/economia/96601/Com-filha-de-Serra-Lemann-compra-sorveteria.htm)
+
+- [Serra revela como boicotou o trem-bala](https://jornalggn.com.br/transporte/serra-revela-como-manobrou-o-atraso-total-do-trem-bala-de-dilma/)
+
+- [Stanley Burburinho sabe quem pôs a tarja preta em Serra](https://limpinhoecheiroso.com/2015/07/23/stanley-burburinho-sabe-quem-pos-a-tarja-preta-em-serra/)
+
+- [Serra arma um golpe fiscal contra a democracia brasileira - 16/10/2015](http://www.viomundo.com.br/denuncias/serra-arma-um-golpe-fiscal-contra-a-democracia-brasileira.html)
+
+- [Filha do Serra aparece em revista de bilionários, a Forbes](https://jornalggn.com.br/noticia/filha-do-serra-aparece-em-revista-de-bilionarios-a-forbes-site-plantao-brasil-postado-no-blog-interacao-geral-do/)
+
+- [Filha de Serra na revista de bilionários e no Mercado Livre](https://osamigosdopresidentelula.blogspot.com/2009/09/filha-de-serra-na-revista-de.html)
+
+- [E se Verônica Serra fosse filha de Lula? Por Paulo Nogueira - 29/10/2015](https://www.diariodocentrodomundo.com.br/e-se-veronica-serra-fosse-filha-de-lula/)
+
+- [Serra foi um dos que mais lutou pela privatização da Vale, admite FHC](https://www.youtube.com/watch?v=35K5Mp4Qzos)
+
+- [Conta tucano - Investigações revelam que o ex-caixa de campanha do PSDB movimentou US$ 56 milhões por intermédio de contas no Banestado dos EUA - 12/02/2003](http://www.istoe.com.br/reportagens/17020_CONTA+TUCANO)
+
+- [A folha corrida de José Serra: 17 processos na Justiça](http://osamigosdopresidentelula.blogspot.com.br/2010/10/folha-corrida-de-jose-serra-17.html)
+
 #### Censura
 
 - [Grupo do PSDB de GO destroem TV Gazeta e rádio gospel](https://www.facebook.com/195047353866350/videos/818402048197541/)
@@ -1816,22 +1863,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
-### Comparativo PT x PSDB
-
-- [Brasileiro tem memoria curta. Que tal relembrar era FHC e comparar com era Dilma? - YouTube](https://www.youtube.com/watch?v=WRQdCOdhQhU&app=desktop)
-
-- [Debate entre Lula e Serra](https://www.facebook.com/VerdadeSemManipulacao/videos/307605289364291/?hc_location=ufi)
-
-- [Não existia combate à corrupção política antes do governo Lula](http://cartamaior.com.br/?/Coluna/Nao-existia-combate-a-corrupcao-politica-antes-do-governo-Lula/30955)
-
-- [Apontamentos sobre a inflação no Brasil entre 1994 e 2014, por Diogo Costa](http://jornalggn.com.br/blog/diogo-costa/apontamentos-sobre-a-inflacao-no-brasil-entre-1994-e-2014-por-diogo-costa)
-
-- [Gráfico da inflação da GloboNews é o que se pode chamar de vandalismo jornalístico](http://www.revistaforum.com.br/blogdorovai/2014/01/11/grafico-da-inflacao-da-globonews-e-o-que-se-pode-chamar-de-vandalismo-jornalistico/)
-
-- [Evolução do emprego formal](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1018489034868747/?type=3&theater)
-
-- [Evolução do PIB](https://www.google.com.br/publicdata/explore?ds=d5bncppjof8f9_&met_y=ny_gdp_mktp_cd&idim=country:BRA:ARG:IND&hl=pt&dl=pt#)
-
 ### PSL
 
 #### Carla Zambelli
@@ -1842,7 +1873,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [OUÇA: ZAMBELLI OFERECE CARGO PARA ASSESSORA DE JOICE, EM TROCA DE DELAÇÃO](https://www.folhaf1.com.br/2020/06/ouca-zambelli-oferece-cargo-para.html)
 
-### PMDB
+### PMDB (MDB)
 
 #### Michel Temer
 
@@ -1888,7 +1919,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - ["Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
 
-## Personalidades
+## Outras Personalidades
 
 ### Alberto Youssef (doleiro preso no Banestado e na Lava Jato)
 
