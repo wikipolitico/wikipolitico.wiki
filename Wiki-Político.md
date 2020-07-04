@@ -12,6 +12,7 @@ Categorias:
   - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
   - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
   - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
+  - [Eduardo Musa (ex-gerente)](#eduardo-musa-ex-gerente)
 - [Capitalismo](#capitalismo)
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
   - [Presídios Privatizados](#presídios-privatizados)
@@ -30,6 +31,7 @@ Categorias:
   - [Lava Jato](#lava-jato)
     - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Prejuízos para o país](#prejuízos-para-o-país)
+    - [Crimes da PF](#crimes-da-pf)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Furnas](#furnas)
 - [BNDES](#bndes)
@@ -293,8 +295,6 @@ Categorias:
 
 ### Corrupção na Petrobrás
 
-- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
-
 #### Abreu e Lima
 
 - [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
@@ -333,6 +333,12 @@ Categorias:
 
 - [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
 
+
+### Eduardo Musa (ex-gerente)
+
+- [Propinas na Petrobras remontam à década de 1970, diz ex-gerente - Eduardo Musa relata ter ouvido que o homônimo Eduardo Cunha dava a “palavra final” na diretoria Internacional da petrolífera, comandada pelo PMDB. Leia a íntegra do depoimento - 24/10/2015](https://congressoemfoco.uol.com.br/especial/noticias/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente/)
+
+- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
 ## Capitalismo
 
@@ -628,6 +634,22 @@ Categorias:
 - [Lava Jato torra a riqueza e os empregos: Odebrecht em recuperação judicial](https://reinaldoazevedo.blogosfera.uol.com.br/2019/06/17/a-lava-jato-torra-a-riqueza-e-os-empregos-odebrecht-em-recuperacao-judicia/)
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
+
+#### Crimes da PF
+
+- ["O que diz o delegado que denunciou os [delegados da PF que investigam a Lava Jato] grampeadores do Youssef" - 28/09/2015](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
+
+- [Delegados da PF vão calar em CPI. É medo do seu colega Fanton? Leia o que ele diz - O Valor, hoje, anuncia que “Os delegados que atuam na Lava-Jato no Paraná já se prepararam para enfrentar os parlamentares que os convocaram para depoimento à comissão instalada na Câmara relacionada às irregularidades na Petrobras desvendadas pela operação”. - 28/09/2015](http://tijolaco.net/blog/delegados-da-pf-vao-calar-em-cpi-e-medo-do-seu-colega-fanton-leia-o-que-ele-diz/)
+
+- [Delegados deixaram digitais: achavam que o golpe ia dar certo - Ontem, quinta-feira 13, a reportagem de Júlia Duailibi, publicada em O Estado de S. Paulo revelou: no período eleitoral, delegados da Polícia Federal (PF) usaram as redes sociais para elogiar Aécio Neves, candidato do PSDB à Presidência, e para atacar o ex-presidente Luiz Inácio Lula da Silva e a presidenta Dilma Rousseff, que disputava a reeleição, bem como a replicar conteúdos críticos aos petistas. - 14/11/2014](http://www.viomundo.com.br/denuncias/os-delegados-da-pf-tinham-tanta-certeza-de-que-o-golpe-daria-certo-que-deixaram-digitais.html)
+
+- [Grampo ilegal na cela](https://luizmullerpt.wordpress.com/2015/09/22/o-depoimento-que-vai-anular-a-lava-jato-por-paulo-henrique-amorim/)
+
+- [O depoimento que vai anular a Lava Jato (Por Paulo Henrique Amorim) - É o depoimento do analista de inteligencia Dalmey Fernando da Policia Federal ao Dr Moro,aquele cuja Vara foi retirada pelo Ministro Teori - 22/09/2015](http://correntesdaescravidao.blogspot.com.br/2015/08/lava-jato-delegado-da-pf-denuncia.html?m=1)
+
+- [Delegado da Polícia Federal fez manipulação grotesca para incriminar Lula - A instrumentalização de investigações policiais para fins partidários ou privados é incompatível com a democracia. - 13/09/2015](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FDelegado-da-Policia-Federal-fez-manipulacao-grotesca-para-incriminar-Lula%2F4%2F34474)
+
+- [Quanto vale a honra de José Carlos Cosenza? | http://brasil247.com/+cj6qz Citado na Operação Lava Jato por erro da Polícia Federal, o atual diretor de abastecimento da Petrobras, José Carlos Cosenza foi massacrado; ganhou as manchetes principais do Estado de S. Paulo e de O Globo e, nesta quarta-feira, foi "demitido" pela Folha de S. Paulo; agora, um delegado assume que o nome dele foi incluído na operação por erro; é o mesmo delegado que, nas redes sociais, havia chamado o ex-presidente Lula de "anta"; qual é a reparação justa para José Carlos Cosenza? - 19/11/2014](https://www.facebook.com/Brasil247/photos/a.249276275125387.79639.167637636622585/865495340170141/?type=3)
 
 ### Zelotes / Sonegação
 
