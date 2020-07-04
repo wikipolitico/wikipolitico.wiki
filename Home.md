@@ -4,7 +4,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 Categorias:
 
-- [Outros / Não classificados](#outros--não-classificados)
 - [Petrobrás](#petrobrás)
   - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
     - [Abreu e Lima](#abreu-e-lima)
@@ -36,10 +35,6 @@ Categorias:
   - [Furnas](#furnas)
   - [FHC](#fhc)
 - [BNDES](#bndes)
-- [Crises](#crises)
-  - [Previdência](#previdência)
-  - [Crise de 2014](#crise-de-2014)
-    - ["Apesar da crise..."](#apesar-da-crise)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-1)
   - [Operação Jacarta](#operação-jacarta)
@@ -95,6 +90,7 @@ Categorias:
   - [MBL](#mbl)
 - [Nazismo](#nazismo)
 - [Escravidão e Racismo](#escravidão-e-racismo)
+- [Homofobia](#homofobia)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
@@ -107,7 +103,9 @@ Categorias:
     - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
-    - [Motivos da crise](#motivos-da-crise)
+    - [Crise da Previdência](#crise-da-previdência)
+    - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
+    - [Crise de 2015](#crise-de-2015)
     - [Eleições 2018](#eleições-2018)
       - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
       - [Interferência da PF](#interferência-da-pf)
@@ -151,7 +149,6 @@ Categorias:
     - [Censura](#censura)
     - [PCC e PSDB](#pcc-e-psdb)
     - [Apoio aos manifestantes anti-Dilma](#apoio-aos-manifestantes-anti-dilma)
-    - [Militantes PAGOS](#militantes-pagos)
     - [Seca em SP - 2014](#seca-em-sp---2014)
     - [Corrupção e Proteção da justiça](#corrupção-e-proteção-da-justiça)
   - [PSL](#psl)
@@ -236,49 +233,12 @@ Categorias:
   - [Teori Zavascki](#teori-zavascki)
   - [Luis Roberto Barroso](#luis-roberto-barroso)
 - [Violência nas ruas](#violência-nas-ruas)
-- [CPMI das Fake News](#cpmi-das-fake-news)
-
-## Outros / Não classificados
-
-- [Motivo dos EUA serem contra Pasadena](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/473792866115333/?type=3&theater)
-
-- [Pior Congresso de todos os tempos](https://www.facebook.com/permalink.php?story_fbid=472974656197154&id=223843157776973)
-
-- [Orçamento geral da União](https://www.facebook.com/permalink.php?story_fbid=472916059536347&id=223843157776973)
-
-- [Fatiamento da lava-jato](https://www.facebook.com/permalink.php?story_fbid=472040982957188&id=223843157776973)
-
-- [Grampeadores do Youssef](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
-
-- [Moro em foto com candidato do PSDB](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/472271502934136/?type=3&theater)
-
-- [Lobby de ex-presidentes](https://www.facebook.com/permalink.php?story_fbid=472505802910706&id=223843157776973)
-
-- [Mário Fanton denuncia delegados da PF que investigam a lava-jato](https://www.facebook.com/permalink.php?story_fbid=472262176268402&id=223843157776973)
-
-- ["Aliados do PT"](https://www.facebook.com/permalink.php?story_fbid=472731252888161&id=223843157776973)
-
-- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
-
-- [Como interesses estrangeiros atuam no Brasil para derrubar um governo eleito! - YouTube](https://www.youtube.com/watch?v=GrSgxsxRYjs)
-
-- [Questão polêmica do ENEM sobre sexo biológico vs identidade de gênero](https://www.facebook.com/cafecomsociologia/photos/a.261398587294740.44347.257089894392276/708407632593831/?type=3&theater)
-
-- [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss | PIRATAS](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
-
-- [Aécio colunista da Folha](http://www1.folha.uol.com.br/colunas/aecioneves/)
-
-- [Pior congresso da história](https://www.facebook.com/DigaNaoAoAnonimato/posts/452422494943553)
-
-- [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
-
-- [10 operações de Falsa Bandeira que moldaram o nosso Mundo | Paradigma da Matrix](http://paradigmatrix.net/sociedade/politica/falsa-bandeira/10-operacoes-de-falsa-bandeira-que-moldaram-o-nosso-mundo/)
-
-- [10 DOCUMENTÁRIOS QUE VÃO EXPLODIR SEU CÉREBRO - YouTube](https://www.youtube.com/watch?v=Fod_WQuoWOM)
-
-- [VOCÊ ACHA QUE VIVE NUMA DEMOCRACIA?](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/)
+- [CPMI das Fake News (2020)](#cpmi-das-fake-news-2020)
+- [Outros / Não classificados](#outros--não-classificados)
 
 ## Petrobrás
+
+- [Motivo dos EUA serem contra Pasadena](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/473792866115333/?type=3&theater)
 
 - [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
 
@@ -297,6 +257,8 @@ Categorias:
 - [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
 
 ### Corrupção na Petrobrás
+
+- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
 #### Abreu e Lima
 
@@ -417,6 +379,10 @@ Categorias:
 - [Montenegro, do Ibope, pode cair na teia da Lava Jato](http://www.brasil247.com/pt/247/brasil/172446/Montenegro-do-Ibope-pode-cair-na-teia-da-Lava-Jato.htm)
 
 - [TUCANOS RECEBERAM R$ 20 MILHÕES DE DONO DO IBOPE](http://www.plantaobrasil.net/news.asp?nID=90092)
+
+- [Doleiro Alberto Youssef denunciou que Montenegro, do IBOPE, pagou R$ 20 milhões em propinas ao PP - 08/03/2015](http://www.blogdogarotinho.com.br/lartigo.aspx?id=18350)
+
+- [Dono de Instituto de Pesquisa que reprova Dilma Roussef está na Lava Jato - 01/04/2016](http://bancariospnr.org.br/dono-de-instituto-de-pesquisa-que-reprova-dilma-roussef-esta-na-lava-jato/)
 
 ### Corrupção na FIFA
 
@@ -605,11 +571,21 @@ Categorias:
 
 ### Lava Jato
 
+- [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
+
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
 - [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
+
+- [O juiz Moro, da Lava Jato, oposição e velha mídia, não gostaram do fatiamento da Lava Jato pelo STF. Pressionam contra o fatiamento mas quem fatiou a ação Banestado? Os mesmos procuradores e... Moro: goo.gl/m1qVAM  Janio de Freitas.](https://www.facebook.com/permalink.php?story_fbid=472040982957188&id=223843157776973)
+
+- ["O que diz o delegado que denunciou os [delegados da PF que investigam a Lava Jato] grampeadores do Youssef"](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
+
+- [Moro em foto com candidato do PSDB](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/472271502934136/?type=3&theater)
+
+- [Mário Fanton denuncia delegados da PF que investigam a lava-jato](https://www.facebook.com/permalink.php?story_fbid=472262176268402&id=223843157776973)
 
 #### Prejuízos para o país
 
@@ -663,32 +639,6 @@ Categorias:
 - [Patrícia Campos Mello: Brasil marcou um golaço ao financiar o Porto de Mariel, em Cuba](https://www.viomundo.com.br/politica/patricia-campos-mello-brasil-marcou-um-golaco-ao-financiar-o-porto-mariel-em-cuba.html)
 
 - [Marco Villa (falastrão) é Humilhado na Jovem Pan por presidente do BNDES, e fica todo sem graça - 14/07/2017](https://www.youtube.com/watch?v=8MrZxnFlIGw)
-
-## Crises
-
-### Previdência
-
-- [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
-
-### Crise de 2014
-
-#### "Apesar da crise..."
-
-- [Não haverá mea culpa da velha mídia brasileira frente à crise atual?](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FNao-havera-mea-culpa-da-velha-midia-brasileira-frente-a-crise-atual-%2F12%2F34803)
-
-- [Texto de Pablo Villaça](https://www.facebook.com/pablovillaca01/posts/694720377299858)
-
-- [Apesar da Crise... Apesar de Você... - YouTube](https://www.youtube.com/watch?v=TL86yVuPlH0)
-
-- [A crise infindável como instrumento de poder: uma conversa com Giorgio Agamben – Blog da Boitempo](https://blogdaboitempo.com.br/2013/07/17/a-crise-infindavel-como-instrumento-de-poder-uma-conversa-com-giorgio-agamben/)
-
-- [A filósofa Viviane Mosé dá uma aula sobre o método da Grande Mídia em traçar um cenário isolado do Brasil na crise econômica mundial. Análise que merece aplausos pela didática em apontar com clareza a narrativa do "quanto pior, melhor" de nossa imprensa. Imperdível.](https://www.facebook.com/sigajandira2/videos/1025796870788308/)
-
-- [FABRICANDO CRISES](https://www.facebook.com/stoppaleonardo/videos/1328138817213725/)
-
-- [Dilma descreve: A ascensão de Cunha e as Pautas Bombas - YouTube](https://www.youtube.com/watch?v=VlO4J7c11-I&feature=push-u-sub&attr_tag=3QQESmvx46Y-6)
-
-- [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
 
 ## Ditadura Militar de 64
 
@@ -799,6 +749,8 @@ Categorias:
 - [Como os Estados Unidos viraram a maior potência mundial?](http://mundoestranho.abril.com.br/historia/como-os-estados-unidos-viraram-a-maior-potencia-mundial/)
 
 - [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
+
+- [10 operações de Falsa Bandeira que moldaram o nosso Mundo](https://pt.paradigmatrix.com/pt/2015/06/28/10-operacoes-de-falsa-bandeira-que-moldaram-o-nosso-mundo/)
 
 ### Golpes dos Estados Unidos
 
@@ -1287,6 +1239,18 @@ Outras mortes relacionadas:
 
 - [Escravidão no Brasil (Parte 1) Altas Histórias - YouTube](https://www.youtube.com/watch?v=5Lmux27Oacg&list=PL1IiVWrji9KDTXw1MJZWu1xAdCpBM36QG&index=1)
 
+- [Os pobres vão a praia - A reportagem mais absurda da TV nos anos 90](https://www.youtube.com/watch?v=5lGzSEVIoM4)
+
+- [Documento Especial - Os Pobres Vão à Praia - Produzido entre os anos 1989 e 1996 para redes de TV aberta, O Documento Especial ia muito além do que normalmente os programas jornalísticos mostravam na TV. A proposta era mostrar a realidade nua e crua, dando prioridade para assuntos polêmicos, guetos, submundos e exibindo cenas fortes. De 1989 a 1996, foi um dos programas mais assistidos na televisão aberta brasileira e acabou por ser uma referência em qualidade de televisão. O Documento Especial ganhou prêmios em todo o mundo, incluindo o Prêmio Príncipe Rainier no Monte-Carlo TV Festival.](https://www.youtube.com/watch?v=kOzGFJZZVe8)
+
+## Homofobia
+
+- [Brasil 1980. Essas entrevistas foram feitas na decada de 80, época em que um maníaco assassinou vários homens gays em São Paulo. Havia então ainda mais ódio contra os homossexuais por se tratar do período em que a Aids estava em seu auge. A epidemia parece que legitimava o ódio expresso aos gays, e a homofobia era destilada aos quatro ventos.](https://www.facebook.com/quebrandootabu/videos/308710306395582)
+
+- [LGBTfobia no Brasil: fatos, números e polêmicas](https://www.politize.com.br/lgbtfobia-brasil-fatos-numeros-polemicas/)
+
+- [Questão polêmica do ENEM sobre sexo biológico vs identidade de gênero](https://www.facebook.com/cafecomsociologia/photos/a.261398587294740.44347.257089894392276/708407632593831/?type=3&theater)
+
 ## Partidos Políticos
 
 ### PT
@@ -1377,7 +1341,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Atribuições das eferas de governo](https://www.facebook.com/permalink.php?story_fbid=473770412784245&id=223843157776973)
 
-- [Ninguém além do Brasil repetiu milagre de tirar 22 milhões da pobreza, diz Bauman - Portal Fórum](http://www.revistaforum.com.br/2015/10/18/ninguem-alem-do-brasil-repetiu-milagre-de-tirar-22-milhoes-da-pobreza-diz-bauman/)
+- [Ninguém além do Brasil repetiu milagre de tirar 22 milhões da pobreza, diz Bauman](http://www.revistaforum.com.br/2015/10/18/ninguem-alem-do-brasil-repetiu-milagre-de-tirar-22-milhoes-da-pobreza-diz-bauman/)
+
+- [André Singer e Carlos Árabe: Balanço de uma experiência histórica - 24/01/2017](https://pt.org.br/andre-singer-e-carlos-arabe-balanco-de-uma-experiencia-historica/)
 
 #### Bolsa Família
 
@@ -1426,16 +1392,57 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
 
-#### Motivos da crise
+#### Crise da Previdência
+
+- [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
+
+#### Crise de 2014 ("Apesar da crise...")
 
 - [Aécio avisa que vai quebrar o país](https://www.facebook.com/VerdadeSemManipulacao/photos/a.240573936067427.1073741828.240568739401280/588347657956718/?type=3&theater)
 
+- [Não haverá mea culpa da velha mídia brasileira frente à crise atual?](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FNao-havera-mea-culpa-da-velha-midia-brasileira-frente-a-crise-atual-%2F12%2F34803)
 
-- [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandoglobo/videos/1877880935777312/)
+- [Texto de Pablo Villaça](https://www.facebook.com/pablovillaca01/posts/694720377299858)
 
-- [Verbas para educação](https://www.facebook.com/permalink.php?story_fbid=472960662865220&id=223843157776973)
+- [Apesar da Crise... Apesar de Você... - YouTube](https://www.youtube.com/watch?v=TL86yVuPlH0)
 
-- [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Portal Fórum](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
+- [A crise infindável como instrumento de poder: uma conversa com Giorgio Agamben – Blog da Boitempo](https://blogdaboitempo.com.br/2013/07/17/a-crise-infindavel-como-instrumento-de-poder-uma-conversa-com-giorgio-agamben/)
+
+- [A filósofa Viviane Mosé dá uma aula sobre o método da Grande Mídia em traçar um cenário isolado do Brasil na crise econômica mundial. Análise que merece aplausos pela didática em apontar com clareza a narrativa do "quanto pior, melhor" de nossa imprensa. Imperdível.](https://www.facebook.com/sigajandira2/videos/1025796870788308/)
+
+- [FABRICANDO CRISES](https://www.facebook.com/stoppaleonardo/videos/1328138817213725/)
+
+- [Dilma descreve: A ascensão de Cunha e as Pautas Bombas - YouTube](https://www.youtube.com/watch?v=VlO4J7c11-I&feature=push-u-sub&attr_tag=3QQESmvx46Y-6)
+
+- [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
+
+#### Crise de 2015
+
+- [Como interesses estrangeiros atuam no Brasil para derrubar um governo eleito! - YouTube - 18/10/2015](https://www.youtube.com/watch?v=GrSgxsxRYjs)
+
+- [Ainda não entendeu a alta do dólar? O rapazinho aí fez o favor de literalmente desenhar pra que não fique nenhuma dúvida e que você não perca mais uma noite de sono com isso. Excelente!](https://www.facebook.com/osmortadelas/videos/883241571713698/)
+
+- http://www.fpabramo.org.br/fpadefato/?p=210
+
+- [Nobel de Economia elogia o Brasil: "Não é vulnerável há muito tempo" - Paul Krugman, Nobel de Economia de 2008 e colunista permanente do jornal The New York Times, passa o trator sobre avaliações pessimistas para a economia brasileira. "O Brasil não é vulnerável há muito tempo", cravou ele, citando reservas internacionais de US$ 360 bilhões e PIB superior a US$ 2 trilhões" - 19/03/2014](http://www.pragmatismopolitico.com.br/2014/03/nobel-de-economia-elogia-o-brasil-nao-e-vulneravel-ha-muito-tempo.html)
+
+- [Desvalorização cambial estimula criação de empregos na indústria - Para economista, com a nova relação cambial no país, produtos importados devem ser substituídos por nacionais, atraindo investimentos para o parque industrial brasileiro - 23/09/2015](https://www.redebrasilatual.com.br/economia/2015/09/desvalorizacao-cambial-estimula-criacao-de-empregos-na-industria-326/)
+
+- [Inesc cria cards com ''as verdadeiras pautas bomba'' do Congresso Nacional - O Inesc (Instituto de Estudos Socioeconômico) divulgou uma série de banners autoexplicativos que mostram o perigo de algumas pautas do Congresso Nacional.  O site da instituição diz: ”o Congresso mais conservador em décadas no Brasil guarda pautas muito mais preocupantes. A bancada BBB – Boi, Bala e Bíblia – está trabalhando por propostas ainda mais perversas para o país. É a pauta ‪#‎BBBomba‬. - 13/10/2015](https://www.sul21.com.br/ta-na-rede/2015/10/inesc-cria-cards-com-as-verdadeiras-pautas-bomba-do-congresso-nacional/)
+
+- [Pior Congresso de todos os tempos - O povo escolhe o pior Congresso de todos os tempos, o mais conservador e o mais rico desde 1964, que impede que Dilma governe e esse mesmo povo culpa Dilma se os projetos atrasam, etc. Até parece que Dilma e o PT que criaram 18 universidades federais, 242 escolas técnicas federais, aperfeiçoou o ENEM, Prouni, Ciência Sem Fronteiras, etc, querem tirar verba do ensino e pesquisa ou do SUS que é o maior programa de atendimento médico gratuito do mundo que atende, gratuitamente, mais de 150 milhões de pessoas. Ou é mal informado, ou está de má-fé ou só olha para o próprio umbigo. - 01/10/2015](https://www.facebook.com/permalink.php?story_fbid=472974656197154&id=223843157776973)
+
+- ["Este é o pior congresso que tivemos na história", afirma Juiz](https://www.facebook.com/DigaNaoAoAnonimato/posts/452422494943553)
+
+- [Orçamento geral da União - Lembro que Dilma está há, apenas, 10 meses no governo e a oposição não deixou ela governar até agora. Lembro que o orçamento geral da União para o ano seguinte[2015] que sempre é aprovado até dezembro do ano anterior[2014], mas que a oposição, para complicar a vida dela, só aprovou há 5 meses. - 01/10/2015](https://www.facebook.com/permalink.php?story_fbid=472916059536347&id=223843157776973)
+
+- ["Aliados do PT" - Tem gente que acha que o PT, só com 70 deputados, do total de 513, pode aprovar na Câmara o que quiser. O PT só pode contar com os deputados do PC do B que somados não chega a 100 deputados. Cansei de explicar. Não entendeu e não gostou, mude o voto em 2018. Vote em Alckmin, Marina, Caiado, etc. - 30/09/2015](https://www.facebook.com/permalink.php?story_fbid=472731252888161&id=223843157776973)
+
+- [Verbas para educação - Um sr. afirmou que Dilma cortou verba de ensino e pesquisa do MEC e eu respondi: "Dilma cortou verbas de ensino e pesquisa? Rapaz, eu não sabia! Pensei que fosse 9 bilhões por ano de gasto de custeio divididos por 18 universidades federais, 12 hospitais federais, 242 escolas técnicas federais, 8 colégios de aplicação, etc. Me engaram! Me disseram que só cortaram gastos de custeio do MEC, por exemplo: o gerente de pessoal da UFRJ, que não dá aulas e nem faz pesquisa, não poderá fazer um mestrado ou doutorado no exterior, com passagens, moradia, alimentação, transporte, custos do curso, material didático, etc, pagos pelo MEC; um reitor de uma universidade federal não poderá viajar a hora que bem entender, se hospedar em hotel 5 estrelas, carro alugado, passagens, etc, tudo pago pelo MEC. Mas um professor pesquisador poderá sim viajar. Me enganaram e disseram que não houve corte de um centavo sequer de ensino e pesquisa. Como é bom a gente conversar com gente como você que é muito bem informada. Você deveria ser conselheiro presidencial. - 01/10/2015](https://www.facebook.com/permalink.php?story_fbid=472960662865220&id=223843157776973)
+
+- [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Aos que chamam os eleitores de Dilma de "burros", blogueiro reuniu uma lista com mais de vinte falácias que grupos como Revoltados Online contam e disseminam nas redes sociais; confira. - 29/06/2015](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
+
+- [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandooficial/videos/1877880935777312/)
 
 #### Eleições 2018
 
@@ -1488,6 +1495,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Lula foi contra novas eleições quando FHC amargava crise econômica](http://jornalggn.com.br/noticia/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-economica)
 
 - [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
+
+- [Lobby de ex-presidentes](https://www.facebook.com/permalink.php?story_fbid=472505802910706&id=223843157776973)
 
 ##### Secretário Geral da ONU
 
@@ -1807,6 +1816,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### PSDB
 
+- [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss | PIRATAS](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
+
+- [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
+
 #### Aecio Neves
 
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?v=85VHFS7mWqs)
@@ -1814,6 +1827,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Aécio Neves e a censura à imprensa - YouTube](https://www.youtube.com/watch?v=Rsc-HypcMz8&feature=push-u-sub&attr_tag=a3hDXElBa2c-6)
 
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?list=PLwq8HpsziXq6QmpDqPJ2MBNw29k3gpm6B&v=85VHFS7mWqs)
+
+- [Aécio colunista da Folha](http://www1.folha.uol.com.br/colunas/aecioneves/)
 
 #### Aloysio Nunes
 
@@ -1934,7 +1949,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Onde o PSDB se elege, o PCC governa | Ficha Corrida](https://fichacorrida.wordpress.com/2015/07/28/onde-o-psdb-se-elege-o-pcc-governa/)
 
-- [Delegado afirma que governo de SP fez acordo com PCC em 2006 - Portal Fórum](http://www.revistaforum.com.br/2015/07/27/delegado-afirma-que-governo-de-sp-fez-acordo-com-pcc-em-2006/)
+- [Delegado afirma que governo de SP fez acordo com PCC em 2006](http://www.revistaforum.com.br/2015/07/27/delegado-afirma-que-governo-de-sp-fez-acordo-com-pcc-em-2006/)
 
 - ["Estado" fez acordo com PCC para cessar ataques de 2006](https://www.facebook.com/406126442870408/photos/a.406254796190906.1073741835.406126442870408/517515108398207/?type=3&theater)
 
@@ -1944,15 +1959,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [CORRENTESDAESCRAVIDAO: Documentos dizem que PCC foi criado há 20 anos pelo PSDB](http://correntesdaescravidao.blogspot.com.br/2015/01/documentos-dizem-que-pcc-foi-criado-ha.html?m=1)
 
+- [Traficante preso com 2 toneladas de cocaína é solto - Um criminoso apontado como um dos maiores traficantes de drogas do país foi solto nesta sexta-feira, depois de passar menos de um mês na cadeia. Ele havia sido preso em um sítio com duas toneladas de cocaína, mas foi solto pela Justiça de São Paulo por falta de provas. Veja todos os vídeos do Jornal da Band. - 07/08/2015](https://noticias.band.uol.com.br/jornaldaband/videos/15566749/traficante-preso-com-2-toneladas-de-cocaina-e-solto)
+
 #### Apoio aos manifestantes anti-Dilma
 
 - [Manifestantes anti-Dilma são agraciados com "passe livre" no Metrô em SP - SPressoSP](http://spressosp.com.br/2015/03/16/manifestantes-anti-dilma-sao-agraciados-com-passe-livre-metro-em-sp/)
 
-- [Jogo é antecipado por conta de protesto anti-Dilma. Pode isso, Arnaldo? - Portal Fórum](http://www.revistaforum.com.br/2015/03/11/jogo-e-antecipado-para-protesto-anti-dilma-pode-isso-arnaldo/)
-
-#### Militantes PAGOS
-
-- [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
+- [Jogo é antecipado por conta de protesto anti-Dilma. Pode isso, Arnaldo?](http://www.revistaforum.com.br/2015/03/11/jogo-e-antecipado-para-protesto-anti-dilma-pode-isso-arnaldo/)
 
 #### Seca em SP - 2014
 
@@ -1964,9 +1977,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Corrupção e Proteção da justiça
 
-- [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado...](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
+- [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - O juiz Sérgio Moro, diz o UOL, começou investigando um “posto de combustível Lava Jato. Depois “evoluiu” e apura fraudes bilionárias. - 16/12/2014](http://www.tijolaco.net/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
 
 - [G1 - Nem FBI consegue decifrar arquivos de Daniel Dantas, diz jornal - notícias em Política](http://g1.globo.com/politica/noticia/2010/06/nem-fbi-consegue-decifrar-arquivos-de-daniel-dantas-diz-jornal.html)
+
+- [QUEREM SABER POR QUE O DANIEL DANTAS É TÃO BLINDADO PELO PSDB, A PONTO DE PERSEGUIREM O DELEGADO PROTÓGENES?](https://br.answers.yahoo.com/question/index?qid=20100423074422AAV06n2)
+
+- [Eis a razão do pedido de ontem da Justiça do Brasil da era Temer para a Interpol prender Protógenes(que prendeu Dantas 2 vezes) que está na Suíça: "Janio cita Daniel Dantas como articulador da abertura do pré-sal" - 15/05/2016](https://www.facebook.com/permalink.php?story_fbid=552291334932152&id=223843157776973)
 
 - [Anulação da Satiagraha e condenação de Protógenes Queiroz transitam em julgado](http://jornalggn.com.br/noticia/anulacao-da-satiagraha-e-condenacao-de-protogenes-queiroz-transitam-em-julgado)
 
@@ -2162,7 +2179,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [CONFIRA A INCRÍVEL EVOLUÇÃO PATRIMONIAL DO MITO BOLSONARO](http://plantaobrasil.net/news.asp?nID=93657)
 
-- [Bolsonaro grava vídeo com desculpa esfarrapada para justificar ida do filho para Papuda - Portal Fórum](http://www.revistaforum.com.br/2017/02/10/bolsonaro-grava-video-com-desculpa-esfarrapada-para-justificar-ida-do-filho-para-papuda/)
+- [Bolsonaro grava vídeo com desculpa esfarrapada para justificar ida do filho para Papuda](http://www.revistaforum.com.br/2017/02/10/bolsonaro-grava-video-com-desculpa-esfarrapada-para-justificar-ida-do-filho-para-papuda/)
 
 #### Faculdade
 
@@ -2336,7 +2353,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
 
-- [Guatemala: o golpe que radicalizou Che Guevara - Portal Fórum](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
+- [Guatemala: o golpe que radicalizou Che Guevara](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
 
 - [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
 
@@ -2597,7 +2614,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Sujeito mata jornalista e cinegrafista diante das câmeras nos Estados Unidos](https://www.facebook.com/pablovillaca01/posts/710937149011514)
 
-- [Indústria de armas financiou 21 parlamentares eleitos em outubro - Portal Fórum](http://www.revistaforum.com.br/2014/11/29/industria-de-armas-bancada-da-bala/)
+- [Indústria de armas financiou 21 parlamentares eleitos em outubro](http://www.revistaforum.com.br/2014/11/29/industria-de-armas-bancada-da-bala/)
 
 - [Nos EUA, média de 1 atentado por dia](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/378965802296931/?type=1&theater)
 
@@ -2767,7 +2784,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Haitiano é assassinado em Navegantes (SC) - Notícias - Cotidiano](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
 
-- [Militante do PT é assassinado enquanto fazia campanha - Portal Fórum](http://www.revistaforum.com.br/2014/09/21/militante-pt-e-assassinado-enquanto-fazia-campanha/)
+- [Militante do PT é assassinado enquanto fazia campanha](http://www.revistaforum.com.br/2014/09/21/militante-pt-e-assassinado-enquanto-fazia-campanha/)
 
 - [Na pancadaria pró e contra impeachment, um brigão usou anel de soco inglês? - Notícias - UOL Notícias](http://blogdomariomagalhaes.blogosfera.uol.com.br/2015/02/26/na-pancadaria-pro-e-contra-impeachment-um-brigao-usou-anel-de-soco-ingles/)
 
@@ -2817,7 +2834,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [🔴Lula presta depoimento à PF – Dilma declara apoio à greve dos petroleiros – Seu Jornal 19.02.20 📰 - YouTube](https://www.youtube.com/watch?v=S7W5heoeCZI&feature=youtu.be&t=848)
 
-## CPMI das Fake News
+## CPMI das Fake News (2020)
 
 - [Hans River, ex-funcionário da Yacows, mentiu em vários momentos na CPMI das Fake News e afirmou, inclusive, que trabalhou em uma campanha de uma pessoa que, simplesmente, não se candidatou! A postura durante o depoimento foi totalmente contraditória.](https://twitter.com/natbonavides/status/1227363953833054210)
 
@@ -2826,3 +2843,9 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Gustavo Bebianno: "Um belo dia o Carlos me aparece com nome de um DELEGADO FEDERAL e três agentes que seria uma Abin paralela porque ele não confiava na Abin".](https://www.facebook.com/dagoiabeira/posts/585893445399300)
 
 - [O artigo que o ex-marqueteiro de Bolsonaro, Marcos Carvalho, publicou esta semana fala abertamente do uso de robôs para manipular o debate púbico e espalhar fake news. Ele esteve na CPMI num dos dias em que ficou explícito o uso de caixa 2 pela campanha de Bolsonaro e Mourão.](https://www.instagram.com/tv/CBTJYcmnTUV/?igshid=1ilsgj9vkesyh)
+
+## Outros / Não classificados
+
+- [10 DOCUMENTÁRIOS QUE VÃO EXPLODIR SEU CÉREBRO - YouTube - 23/02/2017](https://www.youtube.com/watch?v=Fod_WQuoWOM)
+
+- [VOCÊ ACHA QUE VIVE NUMA DEMOCRACIA? Descubra todos os detalhes e problemas do nosso sistema político. - 28/04/2016](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/)
