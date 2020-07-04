@@ -6,6 +6,7 @@ Categorias:
 
 - [Petrobrás](#petrobrás)
   - [Guerras por petróleo](#guerras-por-petróleo)
+  - [Crise mundial de petróleo](#crise-mundial-de-petróleo)
   - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
     - [Abreu e Lima](#abreu-e-lima)
   - [Graça Foster](#graça-foster)
@@ -84,7 +85,6 @@ Categorias:
   - [Implicante (blog)](#implicante-blog)
   - [Revoltados Online](#revoltados-online)
   - [Propagação de ódio](#propagação-de-ódio)
-  - [Internacional](#internacional)
 - [Movimentos Populares](#movimentos-populares)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
@@ -111,6 +111,7 @@ Categorias:
     - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
     - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
     - [Crise de 2015](#crise-de-2015)
+    - [Apoio militar internacional](#apoio-militar-internacional)
     - [Eleições 2018](#eleições-2018)
       - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
       - [Interferência da PF](#interferência-da-pf)
@@ -275,6 +276,22 @@ Categorias:
 - [Documentário: A Derrubada do Governo brasileiro - Parte 1/2](https://www.youtube.com/watch?v=TbC35zDRo_k)
 
 - [PRÉ-SAL À VENDA - O Brasil repete a História dos países do Oriente Médio e cada vez mais se aproximam os trágicos desfechos. Guerra civil, grupos de resistência, miséria e morte, tudo isso pode ser esperado, não porque se prevê o futuro, mas porque foram os mesmos acontecimentos observados em todos os países por onde se encontrou petróleo.](https://www.facebook.com/DilmaResistente/videos/909730552483324/)
+
+### Crise mundial de petróleo
+
+- [Arábia Saudita provoca crise mundial de Petróleo e PIG não divulga](http://pocos10.com.br/?p=17219)
+
+- [Globo amplia pressão para abrir o pré-sal a gringos - Um dia depois de defender, em editorial, que empresas internacionais, como Shell, BP, Exxon e Chevron, assumissem a liderança da exploração das reservas brasileiras de petróleo no pré-sal, o jornal O Globo agora produz reportagem sobre a mudança iminente nas regras, em razão dos problemas vividos pela Petrobras; "essa reflexão vai acontecer", disse, em off, uma suposta fonte governamental ao governo; não se sabe ainda nem quem será o novo ministro de Minas e Energia, mas o Globo já vende a tese de que o segundo governo Dilma adotará o programa de Aécio Neves no petróleo - 15/12/2014](http://www.brasil247.com/pt/247/economia/163681/Globo-amplia-press%C3%A3o-para-abrir-o-pr%C3%A9-sal-a-gringos.htm)
+
+- [Ataque a Petrobras na Bolsa tem nome: entreguem o pré-sal - 15/12/2014](http://www.conversaafiada.com.br/economia/2014/12/15/ataque-a-petrobras-na-bolsa-tem-nome-entreguem-o-pre-sal/)
+
+- [A GUERRA, O URSO E A ÁGUIA. Esse pessoal da direita burra, ou é ou se faz! Pensam que nós vamos acreditar que este ataque na bolsa contra a Petrobras é por causa da "lava-jato". Nós sabemos que os EUA mandaram seus lacaios da Arábia Saudita inundar o mundo com petróleo para fazer cair o preço do barril, ai eles com isso conseguem amenizar a situação na Europa e Japão. E tentam assim fazer com que se desista de investir no pré-sal, alias o ataque também é contra a Rússia e Venezuela que com a queda do valor de $100 para 60 dólares afeta a economia. O problema é que a China começou a fazer estoques para rivalizar com os do gringo que agora exportam o óleo de xisto, no entanto, nem os EUA nem a Arábia Saudita vão suportar meses e meses com o preço atual, e essa onda vai passar quando acabar o inverno no hemisfério norte, isso tudo, porque o europeu esta torando o aço com medo que o russo corte o gás natural. E se por acaso Obama, resolva assinar novas sanções contra a Rússia, Iran e Venezuela, vejo preludio de guerra. E ai quem aposta quem pisca primeiro? O Urso dos urais, ou Águia da cabeça branca. - 16/12/2014](https://www.facebook.com/photo.php?fbid=1000766243274239&set=a.459494697401399.122563.100000226179084&type=3&hc_location=ufi)
+
+- [Colunista vê 'guerra secreta' dos EUA contra Rússia em queda de preço do petróleo - Até a metade de 2014, os países produtores de petróleo tinham bons motivos para se sentirem otimistas. Por quase quatro anos, o preço do produto se manteve estável, na casa dos US$ 110 por barril. Nos últimos meses, porém, o valor despencou e durante a semana parou na marca de US$ 81,40 - um valor 30% menor que em junho e o mais baixo desde 2010. - 17/10/2014](https://www.bbc.com/portuguese/noticias/2014/10/141017_petroleo_guerra_fd)
+
+- [A estratégia dos EUA para a guerra contra a Rússia na Ucrânia - Os neoconservadores americanos querem repetir o processo que levou à exaustão a antiga União Soviética. E nós, que temos a ver com tudo isso? - 26/12/2014](https://www.cartamaior.com.br/?/Editoria/Politica/A-estrategia-dos-EUA-para-a-guerra-contra-a-Russia-na-Ucrania/4/32522)
+
+- [A falácia de que as ações da Petrobras viraram pó - Por que a Dilma não compra em NY ações da PET pelo preço que o FHC vendeu, ou seja, a preço de Vale ? - 16/12/2014](http://www.conversaafiada.com.br/economia/2014/12/16/a-falacia-de-que-as-acoes-da-petrobras-viraram-po/)
 
 ### Corrupção na Petrobrás
 
@@ -999,7 +1016,7 @@ Categorias:
 
 - [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo)
 
-- [Chávez Sabia Que Os Serviços Especiais Dos EUA Estavam Atrás Dele | Brasil de Fato](https://www.brasildefato.com.br/node/12453/)
+- [Chávez Sabia Que Os Serviços Especiais Dos EUA Estavam Atrás Dele](https://www.brasildefato.com.br/node/12453/)
 
 - [LISTA DE FAMOSOS MORTOS PELOS ILLUMINATI - TEORIA DA CONSPIRAÇÃO - YouTube](https://www.youtube.com/watch?v=vkmu5I7ojZs)
 
@@ -1076,6 +1093,12 @@ Outras mortes relacionadas:
 ## Mídia
 
 - [Por que parei de assistir televisão](https://blog.gustavotanaka.com.br/por-que-parei-de-assistir-televis%C3%A3o-3067f5a862f8#.ydqtf3fdf)
+
+- [Donos da Mídia - As redes de TV - No Brasil, o Sistema Central de Mídia é estruturado a partir das redes nacionais de televisão. Mais precisamente, os conglomerados que lideram as cinco maiores redes privadas (Globo, Band, SBT, Record e Rede TV!) controlam, direta e indiretamente, os principais veículos de comunicação no País. Este controle não se dá totalmente de forma explícita ou ilegal. Entretanto, se constituiu e se sustenta contrariando os princípios de qualquer sociedade democrática, que tem no pluralismo das fontes de informação um de seus pilares fundamentais.](https://web.archive.org/web/20081218183703/http://donosdamidia.com.br/redes)
+
+- [Donos da Mídia - O mapa da comunicação social - O Projeto Donos da Mídia reúne dados públicos e informações fornecidas pelos grupos de mídia para montar um panorama completo da mídia no Brasil. Aqui estão detalhadas diversas informações sobre os seguintes tipos de veículos: emissoras e retransmissoras de TV; rádios AM, FM, Comunitárias, OT e OC; operadoras de TV a cabo, MMDS e DTH; canais de TV por assinatura; e as principais revistas e jornais impressos.](https://web.archive.org/web/20081218183654/http://donosdamidia.com.br/inicial)
+
+- [Deu na ‘Forbes': Políticos brasileiros cavam a sepultura do país - Para a revista, o “drama político'' na capital do país está empurrando a economia do Brasil ao fundo do poço, e deve fazer com que o país continue a ver sua nota de crédito rebaixada por agências internacionais. E a culpa não é só do governo. - 22/09/2015](http://mariolobato.blogspot.com.br/2015/09/deu-na-forbes-politicos-brasileiros.html?m=1)
 
 ### Verba publicitária
 
@@ -1167,7 +1190,7 @@ Outras mortes relacionadas:
 
 - [Como desestabilizar uma nação Chicken Little 1943. Dublado em Português. - YouTube](https://www.youtube.com/watch?v=5Xgz0ieFyQk)
 
-- [″Há limites para a liberdade de expressão″, diz papa | Mundo | DW.COM | 15.01.2015](http://www.dw.com/pt-br/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
+- [″Há limites para a liberdade de expressão″, diz papa - 15/01/2015](http://www.dw.com/pt-br/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
 
 - [Adolescentes mostram como é fácil manipular a notícia - YouTube](https://www.youtube.com/watch?v=B-ICfvvC1kU&index=24&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
@@ -1179,7 +1202,7 @@ Outras mortes relacionadas:
 
 - [Fabricação do Consenso - Chomsky e a Mídia (1992)](https://www.youtube.com/watch?v=5bisz1DBUfE)
 
-- [Alamar, FHC concedeu 841 licenças de radio para os EUA espionarem o Brasil e 16 ainda estão ativas](https://www.facebook.com/alamarregis/posts/10203126095814435)
+- [Alamar, FHC concedeu 841 licenças de radio transmissão movel para a CIA/USA em 1997 cuja validade expira em 2019. Caso houvesse um caso sequer de corrupção de um governo Petista, o PSDB que é um aliado contumaz do governo americano hoje do Obama saberia e já teria jogado a merda no ventilador. O modus operandi que utilizaram na Venezuela, Ucrania e Siria é o mesmo que estão começando a querer implantar no pais e coincidêntemente são paises que tem gás e petroleo. O tema foi assunto no final do ano passado da Revista Carta Capital, mas você de ter recordado sobre as denuncias do Snowden. Portanto, afirmar que alguém é corrupto por ter sido lider sindical, que foi até o ABC e viu é denuncia vazia, acho que o maximo que podemos fazer é denunciar para a PF averiguar, mas quanto ao Presidente Lula, Lulinha e Dilma, pode ficar despreocupado que tem tucano que sabe até quanto eles pagam de imposto de renda. - 05/03/2014](https://www.facebook.com/alamarregis/posts/10203126095814435)
 
 - [OS DONOS DA MÍDIA - YouTube](https://www.youtube.com/watch?v=fAEuT5HJ4AI&t=318s)
 
@@ -1223,15 +1246,6 @@ Outras mortes relacionadas:
 
 - [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
 
-### Internacional
-
-- [Blog do Mario: Deu na ‘Forbes&#39;: Políticos brasileiros cavam a sepultura do país](http://mariolobato.blogspot.com.br/2015/09/deu-na-forbes-politicos-brasileiros.html?m=1)
-
-
-- [Donos da Mídia](https://web.archive.org/web/20081218183703/http://donosdamidia.com.br/redes)
-
-- [Donos da Mídia](https://web.archive.org/web/20081218183654/http://donosdamidia.com.br/inicial)
-
 ## Movimentos Populares
 
 ### Movimento "Vem Pra Rua"
@@ -1246,7 +1260,7 @@ Outras mortes relacionadas:
 
 - [Bilionários bancam golpismo de Aécio - 06/12/2014](https://luizmuller.com/2014/12/06/bilionarios-bancam-golpismo-de-aecio/)
 
-- [Blog do Orro: Wikileaks revela ligação entre movimento Vem Pra Rua, FHC e agência da CIA - Há poucos dias, o líder do Movimento Vem Pra Rua, Rogério Chequer, foi desmascarado por jornalistas, blogs e outros sites independentes do Brasil, que descobriram sua ligação com uma agência ligada a CIA acusada de envolvimento em tentativas de golpes de estado em vários países. - 06/04/2015](http://blogdoorro.blogspot.com/2015/04/wikileaks-revela-ligacao-entre.html)
+- [Wikileaks revela ligação entre movimento Vem Pra Rua, FHC e agência da CIA - Há poucos dias, o líder do Movimento Vem Pra Rua, Rogério Chequer, foi desmascarado por jornalistas, blogs e outros sites independentes do Brasil, que descobriram sua ligação com uma agência ligada a CIA acusada de envolvimento em tentativas de golpes de estado em vários países. - 06/04/2015](http://blogdoorro.blogspot.com/2015/04/wikileaks-revela-ligacao-entre.html)
 
 ### MBL
 
@@ -1258,7 +1272,7 @@ Outras mortes relacionadas:
 
 ## Nazismo (Adolf Hitler)
 
-- [1933: Repressão ao Partido Comunista da Alemanha | Calendário Histórico | DW.COM | 08.03.2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
+- [1933: Repressão ao Partido Comunista da Alemanha - 08/03/2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
 - [Algumas pessoas mal informadas ou mal intencionadas afirmam que o nazismo era / é de esquerda. Esse vídeo é mais uma evidência que desmente essa falácia e que confirma o que os fatos históricos já demonstraram: o nazismo e outras vertentes do fascismo, eram / são de extrema-direita.](https://www.youtube.com/watch?v=6XCLbw8M7vM)
 
@@ -1332,17 +1346,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula, discurso histórico nos EUA parte 6: fim dos paraísos fiscais - YouTube](https://www.youtube.com/watch?v=d0cUYFKXjvs&feature=youtu.be)
 
-- [Congresso estabelece fim do voto secreto para cassações — Portal Brasil](http://www.brasil.gov.br/governo/2013/11/congresso-estabelece-fim-do-voto-secreto-para-cassacoes)
+- [Congresso estabelece fim do voto secreto para cassações](http://www.brasil.gov.br/governo/2013/11/congresso-estabelece-fim-do-voto-secreto-para-cassacoes)
 
 - [Dilma sanciona lei que pune empresas em casos de corrupção](http://www.redebrasilatual.com.br/politica/2013/08/dilma-sanciona-lei-que-pune-empresas-em-casos-de-corrupcao-1116.html)
 
 - [Dilma sanciona sem vetos lei que define organização criminosa](http://sindepol.com.br/site/noticias/dilma-sanciona-sem-vetos-lei-que-define-organizacao-criminosa.html)
 
-- [Novo Código de Processo Civil deve acelerar processos — Portal Brasil](http://www.brasil.gov.br/governo/2015/03/novo-codigo-de-processo-civil-deve-acelerar-processos)
+- [Novo Código de Processo Civil deve acelerar processos](http://www.brasil.gov.br/governo/2015/03/novo-codigo-de-processo-civil-deve-acelerar-processos)
 
 - [LAI: A Lei de Acesso à Informação — Acesso à Informação](http://www.acessoainformacao.gov.br/assuntos/conheca-seu-direito/a-lei-de-acesso-a-informacao)
 
-- [Dilma Rousseff apresenta os principais pontos do pacote anticorrupção — Portal Brasil](http://www.brasil.gov.br/governo/2015/03/confira-os-pontos-abordados-pelo-pacote-anticorrupcao)
+- [Dilma Rousseff apresenta os principais pontos do pacote anticorrupção](http://www.brasil.gov.br/governo/2015/03/confira-os-pontos-abordados-pelo-pacote-anticorrupcao)
 
 - [PF busca Natan Donadon, primeiro deputado federal condenado pelo STF no exercício do cargo](http://noticias.r7.com/brasil/pf-busca-natan-donadon-primeiro-deputado-federal-condenado-pelo-stf-no-exercicio-do-cargo-27062013)
 
@@ -1397,7 +1411,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Mais Médicos
 
-- [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde | Brasil de Fato](https://www.brasildefato.com.br/node/31933/)
+- [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde](https://www.brasildefato.com.br/node/31933/)
 
 - [Cubanos são minoria entre os que desistem do Mais Médicos, afirma ministro - Câmara Notícias - Portal da Câmara dos Deputados](http://www2.camara.leg.br/camaranoticias/noticias/SAUDE/469690-CUBANOS-SAO-MINORIA-ENTRE-OS-QUE-DESISTEM-DO-MAIS-MEDICOS,-AFIRMA-MINISTRO.html)
 
@@ -1510,6 +1524,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Você acreditou? 25 mentiras que contam sobre Dilma, Lula e o PT - Aos que chamam os eleitores de Dilma de "burros", blogueiro reuniu uma lista com mais de vinte falácias que grupos como Revoltados Online contam e disseminam nas redes sociais; confira. - 29/06/2015](http://www.revistaforum.com.br/2015/06/29/voce-acreditou-25-mentiras-que-contam-sobre-dilma-lula-e-o-pt/)
 
 - [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandooficial/videos/1877880935777312/)
+
+#### Apoio militar internacional
+
+- [Evo Morales ameaça invadir o Brasil para defender Lula, Dilma e PT - YouTube](https://www.youtube.com/watch?v=Ky71R7ToeJk)
+
+- [Russia convida o Brasil para participar de exercicios militares](http://www.revistaoperacional.com.br/geopolitica/russia-convida-o-brasil-para-participar-de-exercicios-militares/)
+
+- [China convida Brasil a exercícios militares conjuntos em 2011](http://codinomeinformante.blogspot.com.br/2010/09/china-convida-brasil-exercicios.html)
 
 #### Eleições 2018
 
@@ -1992,6 +2014,12 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Petroleiros: “O mercado não destruirá a Petrobras”](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
 
+- [Bomba: FHC vendeu a Petrobras para seu próprio genro em 2002 - 11/20/2014](https://folhadiferenciada.blogspot.com/2014/11/bomba-fhc-vendeu-petrobras-para-seu.html)
+
+- [Os estragos que FHC fez na Petrobrás - 17/08/2015](https://dialogosdosul.operamundi.uol.com.br/memoria/51646/os-estragos-que-fhc-fez-na-petrobras)
+
+- [A PETROBRAS DE FHC: EM 15 MESES:95 ACIDENTES,3 EXPLOSÕES,10 MORTES E PREJUÍZO DE US$ 1,5 BILHÃO - Nos últimos quinze meses, a empresa viu-se envolvida em 95 acidentes, nos quais morreram dezoito pessoas. Como se não bastasse, desde o ano passado seus dutos foram responsáveis por quatro vazamentos gigantes, que despejaram 5,5 milhões de litros de óleo por lagoas, rios e baías.](https://www.plantaobrasil.net/news.asp?nID=90683)
+
 - [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
 
 - [FHC e os mais de 60 roubos históricos, exorbitantes, de bilhões....abafados....](http://newsgroups.derkeiler.com/Archive/Soc/soc.culture.brazil/2007-08/msg00560.html)
@@ -2163,6 +2191,24 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Conselho de ética](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/476906259137327/?type=3&theater)
 
 - [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
+
+- [MP da Suíça: Cunha negociou com traficante mais procurado do mundo - Relatório do Ministério Público da Suíça mostra que o presidente da Câmara, Eduardo Cunha (PMDB), teve que apresentar explicações ao banco Julius Baer sobre a venda de uma casa dele no Rio de Janeiro para Juan Maria Abadia, um dos chefes do tráfico de cocaína na Colômbia. - 26/10/2015](https://brasilpagina1.wordpress.com/2015/10/26/mp-da-suica-cunha-negociou-com-traficante-mais-procurado-do-mundo/)
+
+- [Resumo com vários links](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/972343176150000/?type=3&hc_location=ufi)
+
+- [Investigação sobre contas suíças de Cunha estava na gaveta desde 2006 - Advogado de defesa do presidente da Câmara é o ex-procurador-geral da República Antônio Fernando de Souza que, em sua gestão, “guardou” inquérito contra seu atual cliente. - 08/10/2015](https://limpinhoecheiroso.com/2015/10/10/investigacao-sobre-contas-suicas-de-cunha-estava-na-gaveta-desde-2006/)
+
+- [Dobradinha da filha do Cunha c/ o Nardes do TCU](https://twitter.com/RegisGalo13/status/654440765427437572)
+
+- [Mentindo na CPI](https://www.facebook.com/video.php?v=989759611065819)
+
+- [Cunha: “Regulação da mídia só será votada passando por cima de meu cadáver”](https://plus.google.com/+PortalmetropoleBrasil/posts/HSxK7MjCo1G)
+
+- [Conselho de ética](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/476906259137327/?type=3&hc_location=ufi)
+
+- [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
+
+- [Opera Mundi: Moro orientou Lava Jato a evitar apreensão de celular de Eduardo Cunha - Em mensagens, ex-juiz aparece orientando procurador Deltan Dallagnol a não solicitar a apreensão do aparelho celular do ex-deputado federal um dia antes da prisão de Cunha. - 12/06/2019](https://www.facebook.com/operamundi.br/posts/10157476006519120)
 
 ## Outras Personalidades (Brasil)
 
