@@ -32,7 +32,6 @@ Categorias:
     - [Prejuízos para o país](#prejuízos-para-o-país)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Furnas](#furnas)
-  - [FHC](#fhc)
 - [BNDES](#bndes)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-1)
@@ -100,7 +99,6 @@ Categorias:
     - [Mais Médicos](#mais-médicos)
     - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
-    - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
     - [Crise da Previdência](#crise-da-previdência)
     - [Protestos de junho de 2013](#protestos-de-junho-de-2013)
     - [Copa do Mundo 2014](#copa-do-mundo-2014)
@@ -110,10 +108,6 @@ Categorias:
     - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
     - [Crise de 2015](#crise-de-2015)
     - [Apoio militar internacional](#apoio-militar-internacional)
-    - [Eleições 2018](#eleições-2018)
-      - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
-      - [Interferência da PF](#interferência-da-pf)
-      - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
     - [CF/88](#cf88)
     - [Luiz Inácio Lula da Silva (Lula)](#luiz-inácio-lula-da-silva-lula)
       - [Verdades](#verdades)
@@ -234,6 +228,10 @@ Categorias:
   - [Teori Zavascki](#teori-zavascki)
   - [Luis Roberto Barroso](#luis-roberto-barroso)
 - [Violência nas ruas](#violência-nas-ruas)
+- [Eleições 2018](#eleições-2018)
+  - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
+  - [Interferência da PF](#interferência-da-pf)
+  - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
 - [CPMI das Fake News (2020)](#cpmi-das-fake-news-2020)
 - [Outros / Não classificados](#outros--não-classificados)
 
@@ -660,11 +658,6 @@ Categorias:
 - [CAIXA DOIS TUCANO DE FURNAS Relação completa de todos os polítcos que fizeram campanha usando caixa dois de FURNAS. TUCANODUTO? *Quem ...](http://caixadoistucanodefurnas.blogspot.com.br/?m=1)
 
 - [Rogério Correia: Janot só não abre inquérito contra o senador Aécio Neves “se não quiser ou se tiver o rabo preso”](http://www.viomundo.com.br/denuncias/rogerio-correia-rodrigo-janot-so-nao-abre-inquerito-contra-aecio-neves-se-nao-quiser-ou-se-tiver-o-rabo-preso.html)
-
-### FHC
-
-- [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
-
 
 ## BNDES
 
@@ -1368,6 +1361,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Imprensa internacional destaca combate à corrupção como legado de Dilma - 07/08/2015](https://pt.org.br/imprensa-internacional-destaca-combate-a-corrupcao-como-legado-de-dilma/)
 
+- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
+
+- [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
+
 #### Depoimentos/Elogios/Homenagens
 
 - [Barack Obama diz que Lula "é o cara" em reunião do G20 - HQ - YouTube](https://www.youtube.com/watch?v=7vmuSZtiG4A)
@@ -1434,14 +1431,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
 
 - [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
-
-#### PT apresentando provas e cobrando punição ao PSDB
-
-- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
-
-- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
-
-- [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
 
 #### Crise da Previdência
 
@@ -1531,31 +1520,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [China convida Brasil a exercícios militares conjuntos em 2011](http://codinomeinformante.blogspot.com.br/2010/09/china-convida-brasil-exercicios.html)
 
-#### Eleições 2018
-
-- [PT elege novamente a maior bancada na Câmara dos Deputados](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
-
-- [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
-
-- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
-
-- [Cresce 4 vezes número de filiações ao PT após condenação de Lula](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
-
-##### Quem apoiou Bolsonaro
-
-- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
-
-- [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
-
-##### Interferência da PF
-
-- [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
-
-##### Sérgio Moro / Lava Jato
-
-- [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
-
-- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
 
 #### CF/88
 
@@ -1992,6 +1956,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Deputados não investigam denúncias de corrupção - 25/03/2015](https://www.facebook.com/ParanaTVCuritiba/videos/810151499073989/?hc_location=ufi)
 
 #### Fernando Henrique Cardoso (FHC)
+
+- [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
+
+- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
+
 - [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 #### Tarso Jereissati
@@ -2996,6 +2965,32 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
 
 - [🔴Lula presta depoimento à PF – Dilma declara apoio à greve dos petroleiros – Seu Jornal 19.02.20 📰 - YouTube](https://www.youtube.com/watch?v=S7W5heoeCZI&feature=youtu.be&t=848)
+
+## Eleições 2018
+
+- [PT elege novamente a maior bancada na Câmara dos Deputados](https://pt.org.br/pt-elege-novamente-a-maior-bancada-na-camara-dos-deputados/)
+
+- [PT é o partido que fez mais governadores em 2018](https://www.pragmatismopolitico.com.br/2018/10/pt-partido-mais-governadores-2018.html)
+
+- [PT ainda é a sigla preferida, enquanto PSL e Novo roubam apoio de PSDB e MDB](https://brasil.elpais.com/brasil/2019/04/04/politica/1554331964_534951.html)
+
+- [Cresce 4 vezes número de filiações ao PT após condenação de Lula](https://jornalggn.com.br/partidos/cresce-4-vezes-numero-de-filiacoes-ao-pt-apos-condenacao-de-lula/)
+
+### Quem apoiou Bolsonaro
+
+- [Nessa ótima entrevista, Haddad lembra de um fato histórico. "Os três candidatos a governador que foram para o segundo turno do PSDB apoiaram o Bolsonaro no segundo turno. Os três candidatos a governador que foram ao segundo turno pelo PDT do Ciro apoiaram o Bolsonaro no segundo turno."](https://www.bbc.com/portuguese/brasil-53016183)
+
+- [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
+
+### Interferência da PF
+
+- [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
+
+### Sérgio Moro / Lava Jato
+
+- [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
+
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
 
 ## CPMI das Fake News (2020)
 
