@@ -144,7 +144,9 @@ Categorias:
   - [PSOL](#psol)
     - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
-    - [Aecio Neves](#aecio-neves)
+    - [Aécio Neves](#aécio-neves)
+      - [Aécio Neves - Escândalos](#aécio-neves---escândalos)
+      - [Aécio Neves - Censura](#aécio-neves---censura)
     - [Aloysio Nunes](#aloysio-nunes)
     - [Beto Richa](#beto-richa)
     - [Fernando Henrique Cardoso (FHC)](#fernando-henrique-cardoso-fhc)
@@ -321,7 +323,7 @@ Categorias:
 
 ### Livre mercado / Neoliberalismo / Estado mínimo
 
-- [&#39;Nenhum país se desenvolveu sem proteção&#39; - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,nenhum-pais-se-desenvolveu-sem-protecao-imp-,981266)
+- [Nenhum país se desenvolveu sem proteção](http://economia.estadao.com.br/noticias/geral,nenhum-pais-se-desenvolveu-sem-protecao-imp-,981266)
 
 - [Pobres comem até rato](https://www.facebook.com/elvis.rocha.925/videos/vb.100001405815847/973310969392421/?type=2&theater)
 
@@ -336,6 +338,8 @@ Categorias:
 - [“Trabalho Interno” - “Inside Job” (2010) on Vimeo](https://vimeo.com/39018226)
 
 - [Noam Chomsky explica o que é neoliberalismo](https://www.facebook.com/361291767338033/videos/822083444592194/?hc_ref=NEWSFEED)
+
+- [História do Brasil Colonial I - Pgm 5 - A expansão comercial europeia e o continente america - YouTube](https://www.youtube.com/watch?v=ib7mp_sbXp8)
 
 ### Presídios Privatizados
 
@@ -1366,11 +1370,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Desempenho econômico
 
-- [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
+- [Desemprego em dezembro cai para 4,3%, o menor índice da história](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
 
 - [Taxa de Desemprego era a menor da história Antes do Golpe Parlamentar 2016 - YouTube](https://www.youtube.com/watch?v=-XnbozUMngw)
 
-- [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
+- [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
 
 - [Blog EstadãoDados – Apenas 32 cidades têm IDH municipal muito baixo; em 2000 eram 2328](http://blog.estadaodados.com/apenas-32-cidades-tem-idh-municipal-muito-baixo-em-2000-eram-2328/)
 
@@ -1891,7 +1895,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
 
-#### Aecio Neves
+#### Aécio Neves
 
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?v=85VHFS7mWqs)
 
@@ -1900,6 +1904,50 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Aécio Neves: O vídeo que está chocando a internet. - YouTube](https://www.youtube.com/watch?list=PLwq8HpsziXq6QmpDqPJ2MBNw29k3gpm6B&v=85VHFS7mWqs)
 
 - [Aécio colunista da Folha](http://www1.folha.uol.com.br/colunas/aecioneves/)
+
+##### Aécio Neves - Escândalos
+
+- [Delatores](https://www.facebook.com/augustoferreira65/videos/10153686038193889/)
+
+- [Atriz posta novas denúncias contra Aécio: BO de ossada encontrada em Cláudio/MG](http://www.netcina.com.br/2014/10/atriz-posta-novas-denuncias-contra.html)
+
+- [Depois de Aécio, agora o tesoureiro do PSDB é acusado de envolvimento com tráfico](https://revistaforum.com.br/blogs/mariafro/bmariafro-depois-de-aecio-agora-o-tesoureiro-psdb-e-acusado-de-envolvimento-com-trafico/)
+
+- [Tráfico internacional](https://www.facebook.com/photo.php?fbid=986486271366523&set=a.426853000663189.120277.100000154799528&type=3)
+
+- ["Para tirar Dilma, enfim, votei num playboy..."](https://www.facebook.com/portal.mundi/photos/a.896447347072917.1073741828.896413687076283/1009177519133232/?type=3)
+
+- [Aécio recebeu R$ 35,7 mi de empresas da Lava Jato](http://www.pt.org.br/aecio-recebeu-r-357-mi-de-empresas-da-lava-jato-2/)
+
+- [Máfia (1/3)](https://www.facebook.com/lucas.gomesarcanjo/videos/890233104323115/)
+
+- [Máfia (2/3)](https://www.facebook.com/lucas.gomesarcanjo/videos/890275377652221/)
+
+- [Máfia (3/3)](https://www.facebook.com/lucas.gomesarcanjo/videos/890283694318056/)
+
+- [Mídia esconde, mas delatores da Andrade Gutierrez citam Serra, Aécio e Aloysio - A Andrade Gutierrez foi a maior doadora de recursos na campanha de Aécio Neves (PSDB) à presidência em 2014. Foram 322 doações, que somaram mais de R$ 20 milhões, de acordo com dados do Tribunal Superior Eleitoral - 14/09/2015](https://pt.org.br/midia-esconde-mas-delatores-da-andrade-gutierrez-citam-serra-aecio-e-aloysio/)
+
+- [Aécio Neves Confessa Uso de Drogas ilícitas](https://www.youtube.com/watch?v=FFIOjqwn9ho)
+
+- [Aécio bêbado com carteira vencida](https://www.youtube.com/watch?v=4VZwLHDioS8)
+
+- [Entrevista bêbado para o Estadão](https://www.youtube.com/watch?v=xd3-8Z5fER8)
+
+- [9 delações](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/580346715459947/?type=3&theater)
+
+##### Aécio Neves - Censura
+
+- [Minas Sem Censura: Carone preso, traficante de cocaína em liberdade - 29/05/2014](http://www.viomundo.com.br/denuncias/carone.html)
+
+- [Aécio ficou doidão? Ação judicial secreta para censurar Google e Facebook? Pó pará... - 14/03/2014](http://tijolaco.net/blog/aecio-ficou-doidao-acao-judicial-secreta-para-censurar-google-e-facebook-po-para/)
+
+- [Justiça do RJ apreende eletrônicos de pessoas que teriam difamado Aécio - 11/06/2014](http://www.bbc.com/portuguese/noticias/2014/06/140611_aecio_busca_e_apreensao_mp_rj_rs)
+
+- [Altamiro Borges: "Processo contra 66 tuiteiros prova que Aécio é grande censor" - 07/09/2014](http://www.viomundo.com.br/denuncias/altamiro-borges-processo-contra-66-tuiteiros.html)
+
+- [Polícia faz busca em casa de jornalista: "Nunca falei nada do Aécio" - 11/06/2014](http://www.viomundo.com.br/denuncias/policia-faz-busca-e-apreensao-em-casa-de-jornalista-carioca-que-diz-nunca-falei-nada-do-aecio-nas-redes-sociais.html)
+
+- [Gagged in Brazil - O documentário proibido sobre MG que Aécio não conseguiu censurar](https://br.pinterest.com/pin/327988785334656917/)
 
 #### Aloysio Nunes
 
@@ -2168,6 +2216,12 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [É esse lixo que esse bando de alienados querem pra presidente](https://www.facebook.com/marcos.melo.77/videos/2198706080171163/)
 
+- [Bolsonaro diz que mulher tem que ganhar menos porque engravida - YouTube](https://www.youtube.com/watch?v=ONkCAuh4qPY)
+
+- [65 mil em serviços postais?](http://www.camara.gov.br/cota-parlamentar/cota-sumarizado?nuDeputadoId=731&mesAnoConsulta=12-2014)
+
+- [Bolsovômito assumindo públicamente que sonega impostos](https://www.facebook.com/contragolpefascista/videos/796419143825905/)
+
 #### Corrupção
 
 - [Se o irmão é corrupto, ele é o quê?](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/881614875283248/?type=3&theater)
@@ -2224,7 +2278,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [ABSURDO! Bolsonaro afirma que é necessário matar pessoas - YouTube](https://www.youtube.com/watch?v=aezJHm9mA44)
 
-- [Bolsonaro defende que a PM mate mais no Brasil | EXAME.com - Negócios, economia, tecnologia e carreira](http://exame.abril.com.br/brasil/bolsonaro-defende-que-a-pm-mate-mais-no-brasil/)
+- [Bolsonaro defende que a PM mate mais no Brasil](http://exame.abril.com.br/brasil/bolsonaro-defende-que-a-pm-mate-mais-no-brasil/)
 
 - [Com Bolsonaro como personagem, &#39;Financial Times&#39; faz matéria sobre neonazismo no Brasil](http://blogs.oglobo.globo.com/ancelmo/post/com-bolsonaro-como-personagem-financial-times-faz-materia-sobre-neonazismo-no-brasil.html)
 
