@@ -12,12 +12,10 @@ Categorias:
   - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
   - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
   - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
-- [Paternidade do Plano Real](#paternidade-do-plano-real)
 - [Capitalismo](#capitalismo)
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
   - [Presídios Privatizados](#presídios-privatizados)
 - [Comunismo](#comunismo)
-- [Copa do Mundo 2014](#copa-do-mundo-2014)
 - [Corrupção](#corrupção)
   - [Corrupção no IBOPE](#corrupção-no-ibope)
   - [Corrupção na FIFA](#corrupção-na-fifa)
@@ -39,19 +37,13 @@ Categorias:
   - [Corrupção](#corrupção-1)
   - [Operação Jacarta](#operação-jacarta)
   - [Caso Rio Centro](#caso-rio-centro)
-- [Gastos na campanha 2014](#gastos-na-campanha-2014)
-- [Golpe no Brasil 2014](#golpe-no-brasil-2014)
-- [Internacional](#internacional)
-  - [História dos EUA](#história-dos-eua)
-  - [Golpes dos Estados Unidos](#golpes-dos-estados-unidos)
-  - [11 de setembro](#11-de-setembro)
+- [Internacional / Geopolítica](#internacional--geopolítica)
   - [Cuba](#cuba)
+    - [Fidel Castro](#fidel-castro)
     - [Yoani Sánchez (Dissidente, blogueira cubana)](#yoani-sánchez-dissidente-blogueira-cubana)
   - [Russia / Putin](#russia--putin)
   - [Foro de São Paulo](#foro-de-são-paulo)
-  - [Geopolítica](#geopolítica)
-    - [BRICS](#brics)
-  - [Hitler](#hitler)
+  - [BRICS](#brics)
   - [FARC](#farc)
   - [Verdades sobre as guerras](#verdades-sobre-as-guerras)
   - [Venezuela](#venezuela)
@@ -59,6 +51,9 @@ Categorias:
     - [Tentativa de invasão da Embaixada da Venezuela no Brasil](#tentativa-de-invasão-da-embaixada-da-venezuela-no-brasil)
     - [Operation Gedeon (Tentativa de invasão)](#operation-gedeon-tentativa-de-invasão)
   - [EUA](#eua)
+    - [História dos EUA](#história-dos-eua)
+    - [11 de setembro](#11-de-setembro)
+    - [Golpes dos Estados Unidos](#golpes-dos-estados-unidos)
     - [Donald Trump](#donald-trump)
     - [Invasões](#invasões)
     - [Desigualdade Social](#desigualdade-social)
@@ -71,6 +66,9 @@ Categorias:
       - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
       - [Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020](#adriano-magalhães-da-nóbrega-miliciano-ligado-a-família-bolsonaro---09022020)
       - [Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020](#gustavo-bebianno-advogado-do-bolsonaro-fialiado-ao-psl---14032020)
+  - [Ernesto Che Guevara](#ernesto-che-guevara)
+  - [Papa Francisco](#papa-francisco)
+  - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
 - [Mídia](#mídia)
   - [Verba publicitária](#verba-publicitária)
   - [Rede Globo](#rede-globo)
@@ -84,11 +82,11 @@ Categorias:
   - [Implicante (blog)](#implicante-blog)
   - [Revoltados Online](#revoltados-online)
   - [Propagação de ódio](#propagação-de-ódio)
-  - [Internacional](#internacional-1)
+  - [Internacional](#internacional)
 - [Movimentos Populares](#movimentos-populares)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
-- [Nazismo](#nazismo)
+- [Nazismo (Adolf Hitler)](#nazismo-adolf-hitler)
 - [Escravidão e Racismo](#escravidão-e-racismo)
 - [Homofobia](#homofobia)
 - [Partidos Políticos](#partidos-políticos)
@@ -104,6 +102,10 @@ Categorias:
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
     - [Crise da Previdência](#crise-da-previdência)
+    - [Copa do Mundo 2014](#copa-do-mundo-2014)
+    - [Gastos na campanha 2014](#gastos-na-campanha-2014)
+    - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
+    - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
     - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
     - [Crise de 2015](#crise-de-2015)
     - [Eleições 2018](#eleições-2018)
@@ -156,8 +158,7 @@ Categorias:
   - [PMDB (MDB)](#pmdb-mdb)
     - [Michel Temer](#michel-temer)
     - [Eduardo Cunha](#eduardo-cunha)
-- [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
-- [Outras Personalidades](#outras-personalidades)
+- [Outras Personalidades (Brasil)](#outras-personalidades-brasil)
   - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
   - [Anthony Garotinho](#anthony-garotinho)
   - [Bolsonaro](#bolsonaro)
@@ -180,9 +181,7 @@ Categorias:
   - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
   - [Eneas Carneiro](#eneas-carneiro)
-  - [Ernesto Che Guevara](#ernesto-che-guevara)
   - [Fernando Collor de Mello](#fernando-collor-de-mello)
-  - [Fidel Castro (Cuba)](#fidel-castro-cuba)
   - [Gabriel Monteiro (PM youtuber do MBL)](#gabriel-monteiro-pm-youtuber-do-mbl)
   - [General Hamilton Mourão (vice do Bolsonaro)](#general-hamilton-mourão-vice-do-bolsonaro)
   - [Getúlio Vargas](#getúlio-vargas)
@@ -198,9 +197,7 @@ Categorias:
   - [Marina Silva](#marina-silva)
   - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
   - [Olavo de Carvalho](#olavo-de-carvalho)
-  - [Papa Francisco](#papa-francisco)
   - [Paulo Henrique Amorim (PHA, jornalista)](#paulo-henrique-amorim-pha-jornalista)
-  - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
   - [Protógenes Queiroz (delegado da PF)](#protógenes-queiroz-delegado-da-pf)
   - [Rachel Sheherazade](#rachel-sheherazade)
   - [Raul Seixas](#raul-seixas)
@@ -211,7 +208,6 @@ Categorias:
   - [Sérgio Moro](#sérgio-moro)
   - [Sílvio Santos](#sílvio-santos)
   - [William Waack](#william-waack)
-- [Polícia Militar](#polícia-militar)
 - [Políticas Públicas](#políticas-públicas)
   - [Terceirização / PL 4330](#terceirização--pl-4330)
   - [Impostos / Carga tributária](#impostos--carga-tributária)
@@ -222,9 +218,10 @@ Categorias:
   - [Porte de armas / Desarmamento](#porte-de-armas--desarmamento)
   - [Reforma política](#reforma-política)
   - [Redução da maioridade penal](#redução-da-maioridade-penal)
-  - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
   - [Auditria Cidadã da Dívida](#auditria-cidadã-da-dívida)
   - [Superávit primário](#superávit-primário)
+  - [Paternidade do Plano Real](#paternidade-do-plano-real)
+  - [Polícia Militar / Desmilitarização das polícias](#polícia-militar--desmilitarização-das-polícias)
 - [STF](#stf)
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
@@ -296,27 +293,6 @@ Categorias:
 
 - [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
 
-## Paternidade do Plano Real
-
-- [Como o PSDB quase quebrou o País por 3 vezes mesmo vendendo tudo ??? - YouTube](https://www.youtube.com/watch?v=o5Iqm8lJcLQ&index=1&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [Histórias do Poder - Itamar Franco / Plano Real - YouTube](https://www.youtube.com/watch?v=ix40KizEahc&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=2)
-
-- [Ciro Gomes - bastidores do Plano Real - YouTube](https://www.youtube.com/watch?v=uM0hiMchpdE&index=3&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [Enéas denunciava o que sabemos hj: FHC vendeu a Vale por 0,5% do preço - YouTube](https://www.youtube.com/watch?v=IRUQqMS8e5M&index=4&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [O escandalo da parabolica - Parte 1/2 - YouTube](https://www.youtube.com/watch?v=NEBy8-T8-5k&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=5)
-
-- [O escandalo da parabolica - Parte 2/2 - YouTube](https://www.youtube.com/watch?v=QCNKXRm3Bq4&index=6&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [A Direita Pelo BraZil - A estranha opção dos eleitores anti-pt - YouTube](https://www.youtube.com/watch?v=qq6vQrOz6Qo&index=7&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [Entenda como o FHC quase acabou com o Brasil. Por Ciro Gomes - YouTube](https://www.youtube.com/watch?v=uhcytZUEEeE&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=8)
-
-- [ITAMAR FRANCO revela a farsa de FHC sobre o plano Real - YouTube](https://www.youtube.com/watch?v=uZjIoaWfU1I&index=9&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
-
-- [Quem é o “pai” do Plano Real? | Avesso e Direito](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
 
 ## Capitalismo
 
@@ -362,13 +338,7 @@ Categorias:
 
 - [Tudo que nós temíamos acerca do comunismo](https://www.facebook.com/desmascarandoglobo/posts/1901222600109812)
 
-## Copa do Mundo 2014
-
-- [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
-
-- [Copa deu lucro aos governos e deixou legado para a sociedade](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
-
-- [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
+- [Pérolas dos Coxinhas - "Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
 
 ## Corrupção
 
@@ -730,73 +700,8 @@ Categorias:
 
 - [Como a ditadura militar agia nas favelas do Rio de Janeiro](http://www.pragmatismopolitico.com.br/2016/02/como-a-ditadura-militar-agia-nas-favelas-do-rio-de-janeiro.html)
 
-## Gastos na campanha 2014
 
-- [O custo da eleição de 2014](http://www.pragmatismopolitico.com.br/2014/11/o-custo-da-eleicao-de-2014.html)
-
-- [Câmara aprova projeto que limita gastos de campanhas eleitorais](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
-
-## Golpe no Brasil 2014
-
-- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac&feature=youtu.be)
-
-## Internacional
-
-### História dos EUA
-
-- [adBlog -A economia americana está viciada em guerra- Por:Julio Ribeiro](http://www.adonline.com.br/blog/julio-ribeiro-1/667-a-economia-americana-esta-viciada-em-guerra.html)
-
-- [Como os Estados Unidos viraram a maior potência mundial?](http://mundoestranho.abril.com.br/historia/como-os-estados-unidos-viraram-a-maior-potencia-mundial/)
-
-- [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
-
-- [10 operações de Falsa Bandeira que moldaram o nosso Mundo](https://pt.paradigmatrix.com/pt/2015/06/28/10-operacoes-de-falsa-bandeira-que-moldaram-o-nosso-mundo/)
-
-### Golpes dos Estados Unidos
-
-- [Denuncian plan de EE.UU. para asesinar a Evo Morales](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
-
-### 11 de setembro
-
-- [Imagens de satélite: Putin vai provar de uma vez por todas que o 11 de setembro foi um trabalho interno contra seus proprios cidadãos](http://www.semprequestione.com/2016/07/imagens-de-satelite-putin-vai-provar-de.html?m=0#.WEMfOfkrJPa)
-
-- [A Farsa do 11 de setembro - YouTube](https://www.youtube.com/watch?v=ZUGR0jbbi64&index=1&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&t=7s)
-
-- [A farsa do 11 de setembro - Rede Globo defende a farsa - YouTube](https://www.youtube.com/watch?v=t85UIz1pnmc&index=2&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [11 de Setembro de 2001 - A Grande Farsa - Dossiê Completo - LEGENDADO - YouTube](https://www.youtube.com/watch?v=suGO7GEwZW0&index=3&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [Ultima prova de que 11 de setembro foi trabalho interno! - YouTube](https://www.youtube.com/watch?v=j9gvE_1kaiM&t=19s)
-
-- [Ultima prova de que 11 de setembro foi trabalho interno! - YouTube](https://www.youtube.com/watch?v=j9gvE_1kaiM&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=5)
-
-- [Aaron Russo entrevista com Alex Jones - YouTube](https://www.youtube.com/watch?v=8WNO3FMUuwA&index=6&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [Fahrenheit 9-11 Legendado - YouTube](https://www.youtube.com/watch?v=rxiNYUFIiJ4&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=7)
-
-- [Harodim 2012](https://www.youtube.com/watch?v=Ve7pGM2N9zU&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=8)
-
-- [ENHANCED VERSION: News Reports WTC7 Fell Before It Happens! - YouTube](https://www.youtube.com/watch?v=ltP2t9nq9fI&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=9)
-
-- [Conspirações: 11 de Setembro - A Terceira Torre (Dublado) Documentário Discovery Channel - YouTube](https://www.youtube.com/watch?v=9FXT3PnENj0&index=10&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [Engenheiros desmascaram 11 de Setembro - Tom Sullivan - Especialista em Explosivos - YouTube](https://www.youtube.com/watch?v=-gv5AlvZ3b4&index=11&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [O que a GLOBO NÃO TEVE CORAGEM DE MOSTRAR sobre 11 de Setembro!!! - YouTube](https://www.youtube.com/watch?v=W_8WJSl3f-8&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=12)
-
-- [Architects &amp; Engineers - Solucionando o Mistério do World Trade Center 7 - YouTube](https://www.youtube.com/watch?v=CQwcgWvyFEg&index=13&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [Engenheiros desmascaram 11 de Setembro - Jeff Farrer - Físico - 1/3 - YouTube](https://www.youtube.com/watch?v=4s9T4L0eXmE&index=14&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
-
-- [Instituto Científico Europeu conclui após 15 anos de investigações que a queda das torres tratou-se de uma demolição controlada - Sempre Questione](http://www.semprequestione.com/2017/02/instituto-cientifico-europeu-conclui.html?m=1)
-
-- [A Farsa do 11 de Setembro - COMPLETO - Jornal da Matrix - YouTube](https://www.youtube.com/watch?v=h5YiaDU4fgs)
-
-- [triblh](http://www.istoedinheiro.com.br/us-7-trilhoes-para-salvar-o-planeta/)
-
-- [9/11 Facts: the World Trade Center and the 9/11 Attacks | 911Truth.Org](http://911truth.org/)
-
-- [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format | SAP Blogs](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
+## Internacional / Geopolítica
 
 ### Cuba
 
@@ -822,7 +727,13 @@ Categorias:
 
 - [El mundo entero celebra esta noticia:Médicos cubanos logran cura para el vitíligo - La Biblioteca Médica](http://www.biblioteca-medica.com.ar/2015/07/el-mundo-entero-celebra-esta.html)
 
-- [Cubano destruiu uma repórter da Veja](https://www.facebook.com/NossaEpoca/videos/1122615557749531/)
+- [O DIA QUE UM CUBANO DESTRUIU UMA REPÓRTER DA VEJA Programa Roda Viva, repórter faz afirmações sobre Cuba e o escritor Leonardo Padura dá respostas contundentes.](https://www.facebook.com/NossaEpoca/videos/1122615557749531/)
+
+#### Fidel Castro
+
+- [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
+
+- [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
 
 #### Yoani Sánchez (Dissidente, blogueira cubana)
 
@@ -853,9 +764,7 @@ Categorias:
 
 - [Meu Brasil é com S - Linha do Tempo](https://www.facebook.com/meubrasil.e.com.s.maiusculo/photos/a.229598903877826.1073741828.228386997332350/353657024805346/?type=3&theater)
 
-### Geopolítica
-
-#### BRICS
+### BRICS
 
 - [Motivo do terceiro turno](https://www.facebook.com/Falandoverdadesbr2/videos/726382494143740/)
 
@@ -888,12 +797,6 @@ Categorias:
 - [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc&t=54s)
 
 - [José Serra, traidor PL 4567/16 entrega pré-sal soberania do Brasil as sete irmãs do petróleo - YouTube](https://www.youtube.com/watch?v=GhiB0s5FKMg&t=0s)
-
-### Hitler
-
-- [Hitler contra o socialismo, o comunismo e o marxismo - YouTube](https://www.youtube.com/watch?v=6XCLbw8M7vM)
-
-- [HITLER na perseguição contra comunistas, socialistas e marxistas](https://www.facebook.com/watch/?v=1366335906720170)
 
 ### FARC
 
@@ -971,6 +874,62 @@ Categorias:
 
 ### EUA
 
+#### História dos EUA
+
+- [adBlog -A economia americana está viciada em guerra- Por:Julio Ribeiro](http://www.adonline.com.br/blog/julio-ribeiro-1/667-a-economia-americana-esta-viciada-em-guerra.html)
+
+- [Como os Estados Unidos viraram a maior potência mundial?](http://mundoestranho.abril.com.br/historia/como-os-estados-unidos-viraram-a-maior-potencia-mundial/)
+
+- [O DIA QUE OS SOLDADOS NORTE-AMERICANOS HUMILHARAM CRIANÇAS NO IRAQUE](https://www.facebook.com/NossaEpoca/videos/1210995578911528/)
+
+- [10 operações de Falsa Bandeira que moldaram o nosso Mundo](https://pt.paradigmatrix.com/pt/2015/06/28/10-operacoes-de-falsa-bandeira-que-moldaram-o-nosso-mundo/)
+
+#### 11 de setembro
+
+- [Imagens de satélite: Putin vai provar de uma vez por todas que o 11 de setembro foi um trabalho interno contra seus proprios cidadãos](http://www.semprequestione.com/2016/07/imagens-de-satelite-putin-vai-provar-de.html?m=0#.WEMfOfkrJPa)
+
+- [A Farsa do 11 de setembro - YouTube](https://www.youtube.com/watch?v=ZUGR0jbbi64&index=1&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&t=7s)
+
+- [A farsa do 11 de setembro - Rede Globo defende a farsa - YouTube](https://www.youtube.com/watch?v=t85UIz1pnmc&index=2&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [11 de Setembro de 2001 - A Grande Farsa - Dossiê Completo - LEGENDADO - YouTube](https://www.youtube.com/watch?v=suGO7GEwZW0&index=3&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [Ultima prova de que 11 de setembro foi trabalho interno! - YouTube](https://www.youtube.com/watch?v=j9gvE_1kaiM&t=19s)
+
+- [Ultima prova de que 11 de setembro foi trabalho interno! - YouTube](https://www.youtube.com/watch?v=j9gvE_1kaiM&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=5)
+
+- [Aaron Russo entrevista com Alex Jones - YouTube](https://www.youtube.com/watch?v=8WNO3FMUuwA&index=6&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [Fahrenheit 9-11 Legendado - YouTube](https://www.youtube.com/watch?v=rxiNYUFIiJ4&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=7)
+
+- [Harodim 2012](https://www.youtube.com/watch?v=Ve7pGM2N9zU&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=8)
+
+- [ENHANCED VERSION: News Reports WTC7 Fell Before It Happens! - YouTube](https://www.youtube.com/watch?v=ltP2t9nq9fI&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=9)
+
+- [Conspirações: 11 de Setembro - A Terceira Torre (Dublado) Documentário Discovery Channel - YouTube](https://www.youtube.com/watch?v=9FXT3PnENj0&index=10&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [Engenheiros desmascaram 11 de Setembro - Tom Sullivan - Especialista em Explosivos - YouTube](https://www.youtube.com/watch?v=-gv5AlvZ3b4&index=11&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [O que a GLOBO NÃO TEVE CORAGEM DE MOSTRAR sobre 11 de Setembro!!! - YouTube](https://www.youtube.com/watch?v=W_8WJSl3f-8&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw&index=12)
+
+- [Architects &amp; Engineers - Solucionando o Mistério do World Trade Center 7 - YouTube](https://www.youtube.com/watch?v=CQwcgWvyFEg&index=13&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [Engenheiros desmascaram 11 de Setembro - Jeff Farrer - Físico - 1/3 - YouTube](https://www.youtube.com/watch?v=4s9T4L0eXmE&index=14&list=PLw7bwcrlLw6Ilc4no2jdR137Bz0YFQfqw)
+
+- [Instituto Científico Europeu conclui após 15 anos de investigações que a queda das torres tratou-se de uma demolição controlada - Sempre Questione](http://www.semprequestione.com/2017/02/instituto-cientifico-europeu-conclui.html?m=1)
+
+- [A Farsa do 11 de Setembro - COMPLETO - Jornal da Matrix - YouTube](https://www.youtube.com/watch?v=h5YiaDU4fgs)
+
+- [triblh](http://www.istoedinheiro.com.br/us-7-trilhoes-para-salvar-o-planeta/)
+
+- [9/11 Facts: the World Trade Center and the 9/11 Attacks | 911Truth.Org](http://911truth.org/)
+
+- [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format | SAP Blogs](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
+
+#### Golpes dos Estados Unidos
+
+- [Denuncian plan de EE.UU. para asesinar a Evo Morales](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
+
 #### Donald Trump
 
 - [O DISCURSO QUE PODE MATAR TRUMP - YouTube](https://www.youtube.com/watch?v=PL_WyxM6Ruk&t=87s)
@@ -1038,6 +997,32 @@ Outras mortes relacionadas:
 - [O que se sabe — e o que falta saber — sobre o caso de Adriano da Nóbrega, miliciano do Rio morto na Bahia](https://www.bbc.com/portuguese/brasil-51438768)
 
 ##### Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020
+
+### Ernesto Che Guevara
+
+- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
+
+- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
+
+- [Guatemala: o golpe que radicalizou Che Guevara](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
+
+- [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
+
+- [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
+
+- [Che Guevara e a falsificação da história pela direita](https://www.facebook.com/uniaosocialista/videos/903468893096123/)
+
+- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
+
+### Papa Francisco
+
+- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
+
+- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
+
+### Pepe Mujica (ex-presidente do Uruguai)
+
+- [Mujica classifica Globo como "tubarão" estrangeiro](http://www.revistaforum.com.br/blog/2014/12/mujica-classifica-globo-como-tubarao-estrangeiro/)
 
 ## Mídia
 
@@ -1218,12 +1203,13 @@ Outras mortes relacionadas:
 
 - [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
 
-## Nazismo
+## Nazismo (Adolf Hitler)
 
 - [1933: Repressão ao Partido Comunista da Alemanha | Calendário Histórico | DW.COM | 08.03.2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
-- [HITLER na perseguição contra comunistas, socialistas e marxistas - YouTube](https://www.youtube.com/watch?v=fcdvrlCfk3U&list=PLw7bwcrlLw6Ke9SQzMVdrIkuTb8mDHB0L&index=3&t=15s)
+- [Algumas pessoas mal informadas ou mal intencionadas afirmam que o nazismo era / é de esquerda. Esse vídeo é mais uma evidência que desmente essa falácia e que confirma o que os fatos históricos já demonstraram: o nazismo e outras vertentes do fascismo, eram / são de extrema-direita.](https://www.youtube.com/watch?v=6XCLbw8M7vM)
 
+- [HITLER na perseguição contra comunistas, socialistas e marxistas](https://www.facebook.com/watch/?v=1366335906720170)
 
 ## Escravidão e Racismo
 
@@ -1395,6 +1381,30 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 #### Crise da Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
+
+#### Copa do Mundo 2014
+
+- [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
+
+- [Copa deu lucro aos governos e deixou legado para a sociedade](http://pontoecontraponto.com.br/2014/07/14/copa-deu-lucro-aos-governos-e-deixou-legado-para-a-sociedade/)
+
+- [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
+
+#### Gastos na campanha 2014
+
+- [O custo da eleição de 2014](http://www.pragmatismopolitico.com.br/2014/11/o-custo-da-eleicao-de-2014.html)
+
+- [Câmara aprova projeto que limita gastos de campanhas eleitorais](http://agenciabrasil.ebc.com.br/politica/noticia/2015-07/camara-aprova-projeto-que-altera-legislacao-eleitoral)
+
+#### Aumentos na conta de luz
+
+- [Saiba quais são as empresas que não querem tarifa de energia mais barata](http://www.pragmatismopolitico.com.br/2012/12/quais-sao-empresas-tarifa-energia-barata.html)
+
+- [O PSDB e a recusa de SP e MG ao pacote energético](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
+
+#### Golpe no Brasil 2014
+
+- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac&feature=youtu.be)
 
 #### Crise de 2014 ("Apesar da crise...")
 
@@ -2045,11 +2055,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
 
-## Pérolas dos Coxinhas
-
-- ["Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
-
-## Outras Personalidades
+## Outras Personalidades (Brasil)
 
 ### Alberto Youssef (doleiro preso no Banestado e na Lava Jato)
 
@@ -2347,31 +2353,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
 
-### Ernesto Che Guevara
-
-- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
-
-- [Opera Mundi - 50 verdades sobre Ernesto "Che" Guevara](http://operamundi.uol.com.br/conteudo/opiniao/33342/50+verdades+sobre+ernesto+che+guevara.shtml)
-
-- [Guatemala: o golpe que radicalizou Che Guevara](http://www.revistaforum.com.br/2014/05/31/guatemala-o-golpe-que-radicalizou-che-guevara/)
-
-- [O Comandante Ernesto (Che) Guevara, durante sua permanência no Comando da Fortaleza de San Carlos de La Cabaña (Havana) foi encarregado do julgamento de agentes da Ditadura de Fulgêncio Batista.](https://www.facebook.com/veloriodadireita/photos/a.1722768737947435.1073741828.1722761111281531/2023039304587042/?type=3&theater)
-
-- [Ele [o Che] defendia Marx e defendia Lênin. Nunca o ouvi falar de Trotsky. Ele era leninista." Fidel Castro](https://www.facebook.com/EsquerdaRevolucionaria/videos/1192028600872422/)
-
-- [Che Guevara e a falsificação da história pela direita](https://www.facebook.com/uniaosocialista/videos/903468893096123/)
-
-- [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
 
 ### Fernando Collor de Mello
 
 - [TV da família Collor também é investigada na Lava Jato](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
 
-### Fidel Castro (Cuba)
-
-- [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
-
-- [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
 
 ### Gabriel Monteiro (PM youtuber do MBL)
 
@@ -2459,11 +2445,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
 
-### Papa Francisco
-
-- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
-
-- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
 
 ### Paulo Henrique Amorim (PHA, jornalista)
 
@@ -2473,9 +2454,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
 
-### Pepe Mujica (ex-presidente do Uruguai)
-
-- [Mujica classifica Globo como "tubarão" estrangeiro](http://www.revistaforum.com.br/blog/2014/12/mujica-classifica-globo-como-tubarao-estrangeiro/)
 
 ### Protógenes Queiroz (delegado da PF)
 
@@ -2552,15 +2530,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [GugaNoblat no Twitter: "Saia justa na CNN. Ex-consulesa da França no Brasil, Alexandra Loras, critica protagonismo de William Waack na cobertura dos protestos antirracistas. Valeu pelo vídeo meu parça @gentedemal https://t.co/1GjcShtTdD" / Twitter](https://twitter.com/GugaNoblat/status/1267934947706372104) (Racismo)
 
-## Polícia Militar
-
-- [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
-
-- [ONU defende fim da Polícia Militar no Brasil. - YouTube](https://www.youtube.com/watch?v=pdUlZyzMCIE)
-
-- [Protestos e desmilitarização da Polícia - Debate Jornal da Cultura - YouTube](https://www.youtube.com/watch?v=qkT_3xe4r5I)
-
-- [Desmilitarização da PM - Completo (Melhor e Mais Justo 28/11/2013) - YouTube](https://www.youtube.com/watch?v=cGmYTRlUBL8)
 
 ## Políticas Públicas
 
@@ -2652,12 +2621,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Você é a favor ou contra a maioridade penal e POR QUÊ? - 05/04/2015](https://www.facebook.com/PlantaoBrasil.com.br/photos/a.175942225924435.1073741828.175886565930001/388147404703915/?type=3&hc_location=ufi)
 
-### Aumentos na conta de luz
-
-- [Saiba quais são as empresas que não querem tarifa de energia mais barata — Pragmatismo Político](http://www.pragmatismopolitico.com.br/2012/12/quais-sao-empresas-tarifa-energia-barata.html)
-
-- [O PSDB e a recusa de SP e MG ao pacote energético](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
-
 ### Auditria Cidadã da Dívida
 
 - [CPI da Previdência: Rombo Falso e Fim da Aposentadoria - YouTube](https://www.youtube.com/watch?v=q9PawB4QYFQ)
@@ -2673,6 +2636,38 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [CENA POLÍTICA - SUPERÁVIT PRIMÁRIO de PCdoB na Câmara](https://soundcloud.com/pcdob-na-camara/cena-politica-superavit-primario)
 
 - [A armadilha do superávit primário](http://cartamaior.com.br/?%2FEditoria%2FEconomia%2FA-armadilha-do-superavit-primario%2F7%2F34854)
+
+### Paternidade do Plano Real
+
+- [Como o PSDB quase quebrou o País por 3 vezes mesmo vendendo tudo ??? - YouTube](https://www.youtube.com/watch?v=o5Iqm8lJcLQ&index=1&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [Histórias do Poder - Itamar Franco / Plano Real - YouTube](https://www.youtube.com/watch?v=ix40KizEahc&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=2)
+
+- [Ciro Gomes - bastidores do Plano Real - YouTube](https://www.youtube.com/watch?v=uM0hiMchpdE&index=3&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [Enéas denunciava o que sabemos hj: FHC vendeu a Vale por 0,5% do preço - YouTube](https://www.youtube.com/watch?v=IRUQqMS8e5M&index=4&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [O escandalo da parabolica - Parte 1/2 - YouTube](https://www.youtube.com/watch?v=NEBy8-T8-5k&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=5)
+
+- [O escandalo da parabolica - Parte 2/2 - YouTube](https://www.youtube.com/watch?v=QCNKXRm3Bq4&index=6&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [A Direita Pelo BraZil - A estranha opção dos eleitores anti-pt - YouTube](https://www.youtube.com/watch?v=qq6vQrOz6Qo&index=7&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [Entenda como o FHC quase acabou com o Brasil. Por Ciro Gomes - YouTube](https://www.youtube.com/watch?v=uhcytZUEEeE&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC&index=8)
+
+- [ITAMAR FRANCO revela a farsa de FHC sobre o plano Real - YouTube](https://www.youtube.com/watch?v=uZjIoaWfU1I&index=9&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
+
+- [Quem é o “pai” do Plano Real? | Avesso e Direito](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
+
+### Polícia Militar / Desmilitarização das polícias
+
+- [ONU defende fim da Polícia Militar no Brasil. - YouTube](https://www.youtube.com/watch?v=pdUlZyzMCIE)
+
+- [Protestos e desmilitarização da Polícia - Debate Jornal da Cultura - YouTube](https://www.youtube.com/watch?v=qkT_3xe4r5I)
+
+- [Desmilitarização da PM - Completo (Melhor e Mais Justo 28/11/2013) - YouTube](https://www.youtube.com/watch?v=cGmYTRlUBL8)
+
+- [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
 
 ## STF
 
