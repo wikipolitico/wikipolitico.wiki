@@ -7,6 +7,7 @@ Mídias e fontes de notícias do campo progressista.
   - [Jornalistas e Cientistas Políticos](#jornalistas-e-cientistas-políticos)
   - [Personalidades](#personalidades)
   - [Grupos, Movimentos e Ativistas](#grupos-movimentos-e-ativistas)
+    - [Petroleiros](#petroleiros)
   - [Páginas](#páginas)
   - [Órgãos e Instituições](#órgãos-e-instituições)
   - [Mídias Internacionais (em inglês)](#mídias-internacionais-em-inglês)
@@ -120,7 +121,6 @@ Mídias e fontes de notícias do campo progressista.
 - [CTB - Central dos Trabalhadores e Trabalhadoras do Brasil](https://www.facebook.com/portalctb/)
 - [CUT Brasil](https://www.facebook.com/cutbrasil)
 - [Demodê - Grupo de Pesquisa sobre Democracia e Desigualdades](https://www.facebook.com/Demode.Ipol.UnB)
-- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
 - [FIBRA-Frente Internacional de Brasileiros contra o Golpe](https://www.facebook.com/fibrafrenteinternacional/)
 - [Frente Brasil Popular](https://www.facebook.com/FrenteBrasilPopular)
 - [Geledés Instituto da Mulher Negra](https://www.facebook.com/geledes)
@@ -133,6 +133,14 @@ Mídias e fontes de notícias do campo progressista.
 - [UNE - União Nacional dos Estudantes](https://www.facebook.com/uneoficial/)
 - [Wikileaks](https://www.facebook.com/wikileaks/)
 - [World for 9/11 Truth](https://www.facebook.com/world911truth/)
+
+#### Petroleiros
+
+- [Em Defesa da Petrobras](https://www.facebook.com/emdefesadapetrobras/)
+- [Federação Única dos Petroleiros](https://www.facebook.com/fupetroleiros/)
+- [FNP Petroleiros](https://www.facebook.com/petroleiros/)
+- [Sindicato dos Petroleiros de São José dos Campos e Região](https://www.facebook.com/sindipetrosjc/)
+- [Sindipetro Caxias](https://www.facebook.com/SindipetroCaxias/)
 
 ### Páginas
 

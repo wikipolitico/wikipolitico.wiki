@@ -5,6 +5,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 Categorias:
 
 - [Petrobrás](#petrobrás)
+  - [Guerras por petróleo](#guerras-por-petróleo)
   - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
     - [Abreu e Lima](#abreu-e-lima)
   - [Graça Foster](#graça-foster)
@@ -102,6 +103,7 @@ Categorias:
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [PT apresentando provas e cobrando punição ao PSDB](#pt-apresentando-provas-e-cobrando-punição-ao-psdb)
     - [Crise da Previdência](#crise-da-previdência)
+    - [Protestos de junho de 2013](#protestos-de-junho-de-2013)
     - [Copa do Mundo 2014](#copa-do-mundo-2014)
     - [Gastos na campanha 2014](#gastos-na-campanha-2014)
     - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
@@ -214,7 +216,6 @@ Categorias:
   - [Financiamento empresarial](#financiamento-empresarial)
   - [Saneamento Básico](#saneamento-básico)
     - [Privatização da Água](#privatização-da-água)
-  - [PEC 37](#pec-37)
   - [Porte de armas / Desarmamento](#porte-de-armas--desarmamento)
   - [Reforma política](#reforma-política)
   - [Redução da maioridade penal](#redução-da-maioridade-penal)
@@ -222,6 +223,7 @@ Categorias:
   - [Superávit primário](#superávit-primário)
   - [Paternidade do Plano Real](#paternidade-do-plano-real)
   - [Polícia Militar / Desmilitarização das polícias](#polícia-militar--desmilitarização-das-polícias)
+  - [Aquecimento Global e Desmatamento](#aquecimento-global-e-desmatamento)
 - [STF](#stf)
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
@@ -241,17 +243,37 @@ Categorias:
 
 - [BEM MAIOR - O filme - documentário sobre a Petrobrás - YouTube](https://www.youtube.com/watch?v=B2vaiRDnAe0)
 
-- [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
+- [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia](http://www.tijolaco.net/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
 
 - [“Nenhum país se desenvolveu exportando petróleo por multinacionais.”](http://www.aepet.org.br/noticias/pagina/13634/Felipe-Coutinho-Nenhum-pas-se-desenvolveu-exportando-petrleo-por-multinacionais)
 
-- [Uma aula de pré-sal: privatizar é atrasado, ineficiente e lesivo ao Brasil](http://www.tijolaco.com.br/blog/uma-aula-de-pre-sal-privatizar-e-atrasado-ineficiente-e-lesivo-ao-brasil/)
+- [Uma aula de pré-sal: privatizar é atrasado, ineficiente e lesivo ao Brasil](http://www.tijolaco.net/blog/uma-aula-de-pre-sal-privatizar-e-atrasado-ineficiente-e-lesivo-ao-brasil/)
 
 - [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
 
 - [Nelson Felippe - PRÉ-SAL À VENDA ! .... Com a palavra: O...](https://www.facebook.com/dino.felipe.5/videos/813914842077475/)
 
 - [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
+
+- [O motivo do terceiro turno](https://www.youtube.com/watch?v=tkYATwjAwJk)
+
+- [Tudo igual a 1964; só faltam os EUA. Ou não faltam?](http://www.blogdacidadania.com.br/2015/03/tudo-igual-a-1964-so-faltam-os-eua-ou-nao-faltam/)
+
+- [Irmãos Koch, magnatas do petróleo e financiadores da extrema-direita nos EUA, inspiram os "meninos do golpe" no Brasil](https://www.viomundo.com.br/denuncias/irmaos-koch-magnatas-do-petroleo-e-financiadores-da-extrema-direita-nos-eua-ajudam-a-bancar-os-meninos-do-golpe-no-brasil.html)
+
+- [Analista alemã confirma: EUA manipulam "protestos" em todo mundo](http://www.ocafezinho.com/2014/03/02/analista-alema-confirma-eua-manipulam-protestos-em-todo-mundo/)
+
+- [Jornal Russo diz que EUA estão por trás dos protestos pró-impeachment](https://www.youtube.com/watch?v=qDTKlOvRXiE)
+
+- [Petrobrás é a maior vítima de fake news da História do Brasil](https://aepet.org.br/w3/index.php/conteudo-geral/item/2122-petrobras-e-a-maior-vitima-de-fake-news-da-historia-do-brasil)
+
+- [Globo tira do ar vídeo sobre compra de Pasadena - O VÍDEO QUE A GLOBO ESCONDEU.ESPECIALISTA EM PETRÓLEO TAPA A BOCA DE LEILANE NEUBARTH - 21/03/2015](http://jornalggn.com.br/noticia/globo-tira-do-ar-video-sobre-compra-de-pasadena)
+
+### Guerras por petróleo
+
+- [Documentário: A Derrubada do Governo brasileiro - Parte 1/2](https://www.youtube.com/watch?v=TbC35zDRo_k)
+
+- [PRÉ-SAL À VENDA - O Brasil repete a História dos países do Oriente Médio e cada vez mais se aproximam os trágicos desfechos. Guerra civil, grupos de resistência, miséria e morte, tudo isso pode ser esperado, não porque se prevê o futuro, mas porque foram os mesmos acontecimentos observados em todos os países por onde se encontrou petróleo.](https://www.facebook.com/DilmaResistente/videos/909730552483324/)
 
 ### Corrupção na Petrobrás
 
@@ -302,7 +324,7 @@ Categorias:
 
 - [Pobres comem até rato](https://www.facebook.com/elvis.rocha.925/videos/vb.100001405815847/973310969392421/?type=2&theater)
 
-- [Credit Suisse: 8% têm 85% da riqueza; 71% de miseráveis, só 3%](http://www.tijolaco.com.br/blog/credit-suisse-8-tem-85-da-riqueza-71-de-miseraveis-so-3/)
+- [Credit Suisse: 8% têm 85% da riqueza; 71% de miseráveis, só 3%](http://www.tijolaco.net/blog/credit-suisse-8-tem-85-da-riqueza-71-de-miseraveis-so-3/)
 
 - [A Crise do Capitalismo - Dublado em português - YouTube](https://www.youtube.com/watch?v=d5CzZqauTVs)
 
@@ -320,7 +342,7 @@ Categorias:
 
 - [O negócio sujo das prisões privadas nos EUA](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
-- [Welcome to Jail Inc: how private companies make money off US prisons | US news | The Guardian](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
+- [Welcome to Jail Inc: how private companies make money off US prisons](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
 
 ## Comunismo
 
@@ -543,7 +565,7 @@ Categorias:
 
 - [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
 
-- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
+- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.net/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
@@ -690,7 +712,7 @@ Categorias:
 
 - [Documento secreto revela papel da Globo na ditadura](http://www.pragmatismopolitico.com.br/2014/04/documento-secreto-revela-papel-da-globo-na-ditadura.html)
 
-- [EBC | Em áudio de 1988, Raul Seixas relata tortura sofrida durante a ditadura militar](http://www.ebc.com.br/cidadania/2014/08/em-audio-de-1998-raul-seixas-relata-tortura-sofrida-durante-a-ditadura-militar)
+- [Em áudio de 1988, Raul Seixas relata tortura sofrida durante a ditadura militar](http://www.ebc.com.br/cidadania/2014/08/em-audio-de-1998-raul-seixas-relata-tortura-sofrida-durante-a-ditadura-militar)
 
 - [Lavagem cerebral e subversão dos EUA no Brasil - YouTube](https://www.youtube.com/watch?v=iyYBVh0FBOQ)
 
@@ -1187,7 +1209,7 @@ Outras mortes relacionadas:
 
 ### Movimento "Vem Pra Rua"
 
-- [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012?](http://www.tijolaco.com.br/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
+- [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012?](http://www.tijolaco.net/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
 
 - [Lemann, os bilionários brasileiros, a Globo e os atos golpistas de domingo | Luíz Müller Blog](https://luizmuller.com/2015/03/14/lemann-os-bilionarios-brasileiros-a-globo-e-os-atos-golpistas-de-domingo/)
 
@@ -1348,7 +1370,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Cubanos são minoria entre os que desistem do Mais Médicos, afirma ministro - Câmara Notícias - Portal da Câmara dos Deputados](http://www2.camara.leg.br/camaranoticias/noticias/SAUDE/469690-CUBANOS-SAO-MINORIA-ENTRE-OS-QUE-DESISTEM-DO-MAIS-MEDICOS,-AFIRMA-MINISTRO.html)
 
-- [Venezuela e Cuba em 1º lugar no Revalida](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
+- [Venezuela e Cuba em 1º lugar no Revalida](http://www.tijolaco.net/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
 
 - [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
 
@@ -1381,6 +1403,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 #### Crise da Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
+
+#### Protestos de junho de 2013
+
+- [Entenda o que é a PEC 37 - 18/06/2013](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
 
 #### Copa do Mundo 2014
 
@@ -1748,9 +1774,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Celso Daniel (ex-prefeito de Santo André)
 
-- [Caso Celso Daniel: como se fabrica uma conspiração](http://jornalggn.com.br/blog/luisnassif/caso-celso-daniel-como-se-fabrica-uma-conspiracao)
+- [Caso Celso Daniel: como se fabrica uma conspiração - 16/11/2010](https://jornalggn.com.br/politica/caso-celso-daniel-como-se-fabrica-uma-conspiracao/)
 
+- [Celso Daniel: STF corrige “erro histórico”, diz PML - Em novo artigo, Paulo Moreira Leite, diretor do 247 em Brasília, afirma que o Supremo Tribunal Federal "lembra que é preciso respeitar o direito de defesa" com a decisão que anulou ontem as denúncias contra Sérgio Gomes da Silva, o Sombra, apontado como mandante do sequestro e assassinato do prefeito de Santo André; "Com a decisão, o país livrou-se de uma fábula política-policial que durou doze anos, quando a morte injusta e violenta de Celso Daniel serviu como um fantasma para criminalizar o Partido dos Trabalhadores — sem apoio num fiapo de prova", ressalta o jornalista; relator do caso, ministro Marco Aurélio Mello votou a favor do habeas corpus apresentado pela defesa - 17/12/2014](https://www.brasil247.com/brasil/celso-daniel-stf-corrige-erro-historico-diz-pml)
 
+- [Em menos de 24h, descobrimos que foi a senadora tucana Mara Gabrilli, filha de dono de linhas de ônibus no ABC, quem encomendou o crime na Veja, desta semana. - 26/10/2019](https://www.facebook.com/maluaires/posts/10218872403577032)
+
+- [Exclusivo: Como e por que Veja construiu a farsa que aponta Lula como mandante da morte de Celso Daniel. Por Joaquim de Carvalho - 26/10/2019](https://www.diariodocentrodomundo.com.br/exclusivo-como-e-por-que-veja-construiu-a-farsa-que-aponta-lula-como-mandante-da-morte-de-celso-daniel-por-joaquim-de-carvalho/?fbclid=IwAR09bD3Pvq61jaTToOSeIO5V8cU5RmtkokqjLH8-bUWGRsA9JKZNd2vwJQU)
+
+- [BOMBA! O QUE A VEJA NÃO MOSTROU SOBRE LULA! DELEGADO DO CASO CELSO DANIEL REVELA PRESSÃO! - 26/10/2019](https://youtu.be/hhxc3x4vv7c)
 
 #### Fernando Haddad (ex-ministro)
 
@@ -1825,6 +1857,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Fernando Haddad entrevista Marcelo Freixo - YouTube](https://www.youtube.com/watch?v=Rcpvnyx2t0Q)
 
 ### PSDB
+
+- [A polícia política do PSDB, este é o ensaio de ditadura que temos - 13/11/2014](http://www.tijolaco.net/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
 
 - [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss | PIRATAS](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
 
@@ -2435,7 +2469,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Marina Silva
 
-- [Imprensa francesa desmascara Marina: ela é a direita](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
+- [Imprensa francesa desmascara Marina: ela é a direita](http://www.tijolaco.net/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
 
 ### Nilson Monteiro (jornalista preso pelo PSDB)
 
@@ -2551,6 +2585,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Por que a tributação na América Latina é tão injusta?](https://www.youtube.com/watch?v=zcDPraZLkgo)
 
+- [Principais Impostos federais, estaduais e municipais](http://www.educacao.cc/financeira/principais-impostos-federais-estaduais-e-municipais/
+)
+
 ### Financiamento empresarial
 
 - [A lista dos deputados que aprovaram a doação empresarial de campanha](http://www.cartacapital.com.br/blogs/parlatorio/a-lista-de-deputados-que-aprovou-a-doacao-empresarial-de-campanha-351.html)
@@ -2571,11 +2608,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Coca-Cola é acusada de poluição ambiental na Índia](https://www.terra.com.br/noticias/ciencia/coca-cola-e-acusada-de-poluicao-ambiental-na-india,e50832bf2de1b310VgnCLD200000bbcceb0aRCRD.html)
 - [Escolher entre lavar roupa e cozinhar: chilenos contam os efeitos da água privatizada - 21/03/2018](https://noticias.uol.com.br/internacional/ultimas-noticias/2018/03/21/miseria-pura-ex-agricultores-chilenos-sofrem-em-regiao-de-agua-privatizada.htm)
 
-### PEC 37
-
-- [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
-
-- [A polícia política do PSDB, este é o ensaio de ditadura que temos](http://www.tijolaco.com.br/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
 
 ### Porte de armas / Desarmamento
 
@@ -2629,7 +2661,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O DESCOMPROMISSO DA OPOSIÇÃO](https://www.facebook.com/sigajandira2/photos/a.213345118700158.60527.208153919219278/880307458670584/?type=3&theater)
 
-- [EBC | Entenda o PL 36/14, que muda a meta do superávit primário](http://www.ebc.com.br/noticias/politica/2014/11/entenda-o-que-e-o-pl-3614-que-muda-a-meta-do-superavit-primario)
+- [Entenda o PL 36/14, que muda a meta do superávit primário](http://www.ebc.com.br/noticias/politica/2014/11/entenda-o-que-e-o-pl-3614-que-muda-a-meta-do-superavit-primario)
 
 - [Superávit primário brasileiro é um dos cinco maiores do mundo](http://www.cartacapital.com.br/economia/superavit-primario-brasileiro-e-um-dos-cinco-maiores-do-mundo-4324.html)
 
@@ -2657,7 +2689,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [ITAMAR FRANCO revela a farsa de FHC sobre o plano Real - YouTube](https://www.youtube.com/watch?v=uZjIoaWfU1I&index=9&list=PLw7bwcrlLw6L4ZbT0ozFiwXDk-Vtpb5AC)
 
-- [Quem é o “pai” do Plano Real? | Avesso e Direito](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
+- [Quem é o “pai” do Plano Real?](https://avessoedireito.wordpress.com/2014/07/05/quem-e-o-pai-do-plano-real/)
 
 ### Polícia Militar / Desmilitarização das polícias
 
@@ -2668,6 +2700,18 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Desmilitarização da PM - Completo (Melhor e Mais Justo 28/11/2013) - YouTube](https://www.youtube.com/watch?v=cGmYTRlUBL8)
 
 - [Policiais Espanhóis se recusam a oprimir os manifestantes! - YouTube](https://www.youtube.com/watch?v=MiP6dj_lAQE&list=LLn99wjCjp69Dbu16ZCjDCsQ&index=384)
+
+### Aquecimento Global e Desmatamento
+
+- [Preso o maior desmatador da Amazônia de todos os tempos - 24/02/2015](http://amazonia.org.br/2015/02/preso-o-maior-desmatador-da-amazonia-de-todos-os-tempos/)
+
+- [Brazil Leads World in Reducing Carbon Emissions by Slashing Deforestation - 05/06/2014](http://news.nationalgeographic.com/news/2014/06/140605-brazil-deforestation-carbon-emissions-environment/)
+
+- [Brazil announces massive reforestation and renewable energy plan with US - President Dilma Rousseff pledged to restore 12m hectares of deforested land and increase renewable energy use by 2030 as part of climate partnership with US - 30/06/2015](http://www.theguardian.com/world/2015/jun/30/brazil-us-reforestation-forests-renewable-energy)
+
+- [Satélite feito por Brasil e China é lançado com sucesso - Com lançamento na China, Satélite CBERS-4 entrou em órbita neste domingo - 07/12/2014](http://zh.clicrbs.com.br/rs/noticias/planeta-ciencia/noticia/2014/12/satelite-feito-por-brasil-e-china-e-lancado-com-sucesso-4658389.html)
+
+- [Satélite sino-brasileiro Cbers-4 é lançado e envia sinais para a Terra - 07/12/2014](http://agenciabrasil.ebc.com.br/pesquisa-e-inovacao/noticia/2014-12/satelite-sino-brasileiro-cbers-4-e-lancado-e-envia-sinais-para-0)
 
 ## STF
 
