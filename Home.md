@@ -29,6 +29,7 @@ Categorias:
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
   - [Lava Jato](#lava-jato)
+    - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Prejuízos para o país](#prejuízos-para-o-país)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Furnas](#furnas)
@@ -239,8 +240,6 @@ Categorias:
 
 - [Motivo dos EUA serem contra Pasadena](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/473792866115333/?type=3&theater)
 
-- [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
-
 - [BEM MAIOR - O filme - documentário sobre a Petrobrás - YouTube](https://www.youtube.com/watch?v=B2vaiRDnAe0)
 
 - [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia](http://www.tijolaco.net/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
@@ -298,6 +297,8 @@ Categorias:
 ### Paulo Roberto Costa (PRC, ex-diretor)
 
 - [Congressistas travaram pauta para coagir Lula a indicar Paulo Roberto para Petrobras - A pauta do Congresso Nacional foi travada durante 90 dias por políticos que tinham interesse na indicação de Paulo Roberto Costa para a diretoria de Abastecimento da Petrobras, pelo ex-presidente Luiz Inácio Lula da Silva. A afirmação de que Lula teria cedido aos políticos da base aliada foi dada pelo doleiro Alberto Yousseff em depoimento à Justiça Federal, afirma O Globo neste quinta-feira (9). - 09/10/2014](http://jornalggn.com.br/noticia/congressistas-travaram-pauta-para-coagir-lula-a-indicar-paulo-roberto-para-petrobras)
+
+- [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
 
 - [Doleiro diz que Lula foi pressionado a indicar Paulo Roberto Costa](https://agenciabrasil.ebc.com.br/politica/noticia/2014-10/doleiro-diz-que-lula-foi-pressionado-indicar-paulo-roberto-costa)
 
@@ -579,6 +580,26 @@ Categorias:
 
 - [Mário Fanton denuncia delegados da PF que investigam a lava-jato](https://www.facebook.com/permalink.php?story_fbid=472262176268402&id=223843157776973)
 
+- [PT pede que investigações da Lava Jato se estendam ao governo FHC](http://www.viomundo.com.br/politica/lava-jato.html)
+
+#### Tribunal de Contas da União (TCU)
+
+- [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
+
+- [Delator relata pagamento de propina a filho do presidente do TCU](http://www.revistaforum.com.br/blog/2015/06/delator-relata-pagamento-de-propina-a-filho-do-presidente-do-tcu/)
+
+- [Careca citou Cunha, Anastasia, Argolo e filho de ministro do TCU - Conhecido como Careca, o policial federal Jayme Alves de Oliveira Filho, acusado de ser transportador de dinheiro de propinas do doleiro Alberto Youssef, entregou pelo menos R$ 16,7 milhões em 'dinheiro vivo' entre 2011 e 2012; ele disse em depoimento à PF que entregou, em 2010, R$ 1 milhão ao então candidato a governador de Minas Gerais Antônio Anastasia (PSDB) e cita ainda os deputados Eduardo Cunha (PMDB) e Luiz Argôlo (SD), e Tiago Cedraz, filho do presidente do TCU, Aroldo Cedraz, como beneficiários do dinheiro que distribuía - 08/01/2015](http://www.brasil247.com/pt/247/brasil/166000/Careca-citou-Cunha-Anastasia-Argolo-e-filho-de-ministro-do-TCU.htm)
+
+- [Sonegação bilionária: Ministro do TCU, Augusto Nardes, foi pego na Operação Zelotes - 08/09/2015](http://limpinhoecheiroso.com/2015/09/13/sonegacao-bilionaria-ministro-do-tcu-augusto-nardes-foi-pego-na-operacao-zelotes/)
+
+- [Imóveis de filho de presidente do TCU somam R$ 13 milhões - 16/07/2015](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/16/imoveis-de-filho-de-presidente-do-tcu-somam-r-13-milhoes.htm?cmpid=tw-uolnot)
+
+- [Entenda porque todos os corruptos querem a saída da Dilma? - 27/06/2015](https://fichacorrida.wordpress.com/2015/06/27/entenda-por-que-todos-os-corruptos-querem-a-sada-da-dilma/)
+
+- [Nardes diz que foi ameaçado de morte durante análise de contas - O ministro do TCU (Tribunal de Contas da União) Augusto Nardes disse nesta quarta-feira (7) que foi ameaçado de morte nos meses em que ele atuou como relator das contas de 2014 do governo da presidente Dilma Rousseff (PT) - 07/10/2015](http://noticias.bol.uol.com.br/ultimas-noticias/brasil/2015/10/07/nardes-diz-que-foi-ameacado-de-morte-durante-analise-de-contas.htm)
+
+- [Filho de presidente do TCU tem R$ 13 milhões em imóveis com apenas 33 anos - Aos 33 anos, filho de presidente do TCU tem R$ 13 milhões em imóveis. Tiago Cedraz, advogado, é acusado de receber propinas milionárias de investigados na Operação Lava Jato - 17/07/2015](https://www.pragmatismopolitico.com.br/2015/07/filho-de-presidente-do-tcu-tem-r-13-milhoes-em-imoveis-com-apenas-33-anos.html)
+
 #### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
@@ -596,6 +617,8 @@ Categorias:
 - [Bomba! Os documentos secretos da Operação Zelotes!](http://www.ocafezinho.com/2015/10/26/bomba-os-documentos-secretos-da-operacao-zelotes/)
 
 - [E os 15 milhões da RBS na Zelotes?](https://www.conversaafiada.com.br/pig/e-os-15-milhoes-da-rbs-na-zelotes)
+
+- [RBS, afiliada da Globo, pagou R$ 11,7 milhões para conselheiro do CARF - A Operação Zelotes apura o envolvimento de funcionários públicos e empresas no esquema de fraude fiscal que pode ter causado um prejuízo de R$ 19,6 bilhões - 23/10/2015](https://www.cartamaior.com.br/?/Editoria/Politica/RBS-afiliada-da-Globo-pagou-R$-11-7-milhoes-para-conselheiro-do-CARF/4/34817)
 
 - [Operação Zelotes flagra o primo do Aécio Neves - 12/04/2015](http://aecionevesnao.blogspot.com/2015/04/operacao-zelotes-flagra-o-primo-do.html)
 
@@ -1211,11 +1234,15 @@ Outras mortes relacionadas:
 
 - [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012?](http://www.tijolaco.net/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
 
-- [Lemann, os bilionários brasileiros, a Globo e os atos golpistas de domingo | Luíz Müller Blog](https://luizmuller.com/2015/03/14/lemann-os-bilionarios-brasileiros-a-globo-e-os-atos-golpistas-de-domingo/)
+- [Lemann, os bilionários brasileiros, a Globo e os atos golpistas de domingo](https://luizmuller.com/2015/03/14/lemann-os-bilionarios-brasileiros-a-globo-e-os-atos-golpistas-de-domingo/)
 
-- [Os laços do Governo Alckmin com as manifestações pelo impeachment | Luíz Müller Blog](https://luizmuller.com/2015/03/16/os-lacos-do-governo-alckmin-com-as-manifestacoes-pelo-impeachment/)
+- [Os laços do Governo Alckmin com as manifestações pelo impeachment](https://luizmuller.com/2015/03/16/os-lacos-do-governo-alckmin-com-as-manifestacoes-pelo-impeachment/)
 
 - [A conexão entre o vemprarua e a Stratfor, a "CIA do B"](http://www.brasil247.com/pt/247/midiatech/175016/A-conex%C3%A3o-entre-o-vemprarua-e-a-Stratfor-a-CIA-do-B.htm)
+
+- [Bilionários bancam golpismo de Aécio - 06/12/2014](https://luizmuller.com/2014/12/06/bilionarios-bancam-golpismo-de-aecio/)
+
+- [Blog do Orro: Wikileaks revela ligação entre movimento Vem Pra Rua, FHC e agência da CIA - Há poucos dias, o líder do Movimento Vem Pra Rua, Rogério Chequer, foi desmascarado por jornalistas, blogs e outros sites independentes do Brasil, que descobriram sua ligação com uma agência ligada a CIA acusada de envolvimento em tentativas de golpes de estado em vários países. - 06/04/2015](http://blogdoorro.blogspot.com/2015/04/wikileaks-revela-ligacao-entre.html)
 
 ### MBL
 
@@ -1792,7 +1819,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### José Dirceu (ex-ministro)
 
-- [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim? | Luíz Müller Blog](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
+- [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim?](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro?](http://www.tijolaco.net/blog/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro/)
 
@@ -1842,7 +1869,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [A verdade sobre Vaccari | Defender Vaccari é defender o legado do Partido dos Trabalhadores e a democracia](https://verdadesobrevaccari.wordpress.com/)
 
-- [Bancoop: Vaccari é inocentado pela justiça | Luíz Müller Blog](https://luizmuller.com/2016/11/21/bancoop-vaccari-e-inocentado-pela-justica/)
+- [Bancoop: Vaccari é inocentado pela justiça](https://luizmuller.com/2016/11/21/bancoop-vaccari-e-inocentado-pela-justica/)
 
 - [PORQUE MORO NÃO MANDOU PRENDER A IRMÃ DE AÉCIO? ELA TEM FORO PRIVILEGIADO? - O petista João Vaccari Neto teve prisão preventiva decretada desnecessariamente, apenas porque os investigadores suspeitam dele, a partir de delações premiadas. As delações ainda são duvidosas porque estão mais no terreno da ilação, longe de serem comprovadas. - 25/04/2015](https://jornalggn.com.br/noticia/porque-moro-nao-mandou-prender-a-irma-de-aecio-ela-tem-foro-privilegiado/)
 
@@ -1915,7 +1942,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Petrobras: sob a lei dos Estados Unidos?](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
 
-- [Petroleiros: “O mercado não destruirá a Petrobras” | Luíz Müller Blog](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
+- [Petroleiros: “O mercado não destruirá a Petrobras”](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
 
 - [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
 
@@ -1991,7 +2018,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ligação do PSDB de Serra com o PCC: Alckmin com Ney Santos um líderes do PCC! - YouTube](https://www.youtube.com/watch?v=J2jt803I4wg)
 
-- [Onde o PSDB se elege, o PCC governa | Ficha Corrida](https://fichacorrida.wordpress.com/2015/07/28/onde-o-psdb-se-elege-o-pcc-governa/)
+- [Onde o PSDB se elege, o PCC governa](https://fichacorrida.wordpress.com/2015/07/28/onde-o-psdb-se-elege-o-pcc-governa/)
 
 - [Delegado afirma que governo de SP fez acordo com PCC em 2006](http://www.revistaforum.com.br/2015/07/27/delegado-afirma-que-governo-de-sp-fez-acordo-com-pcc-em-2006/)
 
@@ -2031,7 +2058,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Anulação da Satiagraha e condenação de Protógenes Queiroz transitam em julgado](http://jornalggn.com.br/noticia/anulacao-da-satiagraha-e-condenacao-de-protogenes-queiroz-transitam-em-julgado)
 
-- [PSDB vai impedir votação de projeto de repatriação de recursos, diz Aécio - Agência Estado - UOL Notícias](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/14/psdb-vai-impedir-votacao-de-projeto-de-repatriacao-de-recursos-diz-aecio.htm)
+- [PSDB vai impedir votação de projeto de repatriação de recursos, diz Aécio](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/14/psdb-vai-impedir-votacao-de-projeto-de-repatriacao-de-recursos-diz-aecio.htm)
 
 - [Assista ao vídeo produzido pela equipe do "Nos Tempos de FHC / PSDB" - YouTube](https://www.youtube.com/watch?v=MgiUvJ8HREY)
 
@@ -2093,7 +2120,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Alberto Youssef (doleiro preso no Banestado e na Lava Jato)
 
-- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras | Luíz Müller Blog](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
+- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
 
 - [Doleiro Alberto Youssef pode ganhar até R$ 20 milhões com delação premiada](http://www.brasilpost.com.br/2015/01/24/alberto-youssef-recompens_n_6538678.html)
 
@@ -2585,8 +2612,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Por que a tributação na América Latina é tão injusta?](https://www.youtube.com/watch?v=zcDPraZLkgo)
 
-- [Principais Impostos federais, estaduais e municipais](http://www.educacao.cc/financeira/principais-impostos-federais-estaduais-e-municipais/
-)
+- [Principais Impostos federais, estaduais e municipais](http://www.educacao.cc/financeira/principais-impostos-federais-estaduais-e-municipais/)
 
 ### Financiamento empresarial
 
@@ -2819,13 +2845,13 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 ## Violência nas ruas
 
-- [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio - O Dia](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
+- [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
 
 - [Haitiano é assassinado em Navegantes (SC) - Notícias - Cotidiano](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
 
 - [Militante do PT é assassinado enquanto fazia campanha](http://www.revistaforum.com.br/2014/09/21/militante-pt-e-assassinado-enquanto-fazia-campanha/)
 
-- [Na pancadaria pró e contra impeachment, um brigão usou anel de soco inglês? - Notícias - UOL Notícias](http://blogdomariomagalhaes.blogosfera.uol.com.br/2015/02/26/na-pancadaria-pro-e-contra-impeachment-um-brigao-usou-anel-de-soco-ingles/)
+- [Na pancadaria pró e contra impeachment, um brigão usou anel de soco inglês?](http://blogdomariomagalhaes.blogosfera.uol.com.br/2015/02/26/na-pancadaria-pro-e-contra-impeachment-um-brigao-usou-anel-de-soco-ingles/)
 
 - [Diário do Centro do Mundo Por que ninguém deu foto em que petista aparece apanhando nos confrontos de ontem?](http://www.diariodocentrodomundo.com.br/por-que-ninguem-deu-foto-em-que-petista-aparece-apanhando-nos-confrontos-de-ontem/)
 
