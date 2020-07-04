@@ -257,6 +257,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Leonel Radde](https://www.youtube.com/channel/UCEttBYmNrvFl9m9f7Uz4XJg)
 - [Levante Popular da Juventude](https://www.youtube.com/channel/UCmo_qwwtofscJjjND_Pm-UA)
 - [Marx Comenta Canal](https://www.youtube.com/channel/UC1W_tzhnzojWwo68qXtC8dg)
+- [Memorial da Democracia](https://www.youtube.com/channel/UCz7vMV_yffv-1GnqwpWc3FA)
 - [Meteoro Brasil](https://www.youtube.com/channel/UCk5BcU1rOy6hepflk7_q_Pw)
 - [Movimento Sem Terra](https://www.youtube.com/user/videosmst)
 - [Natália Bonavides](https://www.youtube.com/channel/UC4SZ1UNy6t9Mz99In-Rt1tw)

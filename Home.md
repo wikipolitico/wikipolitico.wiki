@@ -10,6 +10,9 @@ Categorias:
     - [Abreu e Lima](#abreu-e-lima)
   - [Graça Foster](#graça-foster)
   - [Venina Velosa](#venina-velosa)
+  - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
+  - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
+  - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
 - [Paternidade do Plano Real](#paternidade-do-plano-real)
 - [Capitalismo](#capitalismo)
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
@@ -32,6 +35,7 @@ Categorias:
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Furnas](#furnas)
   - [FHC](#fhc)
+- [BNDES](#bndes)
 - [Crises](#crises)
   - [Previdência](#previdência)
   - [Crise de 2014](#crise-de-2014)
@@ -129,11 +133,11 @@ Categorias:
     - [Antônio Palocci (ex-ministro)](#antônio-palocci-ex-ministro)
     - [Rodrigo Neves (prefeito de Niterói)](#rodrigo-neves-prefeito-de-niterói)
     - [Celso Daniel (ex-prefeito de Santo André)](#celso-daniel-ex-prefeito-de-santo-andré)
-    - [Fernando Haddad](#fernando-haddad)
-    - [José Dirceu](#josé-dirceu)
-    - [José Genoíno](#josé-genoíno)
-    - [Delúbio Soares](#delúbio-soares)
-    - [João Vaccari Neto](#joão-vaccari-neto)
+    - [Fernando Haddad (ex-ministro)](#fernando-haddad-ex-ministro)
+    - [José Dirceu (ex-ministro)](#josé-dirceu-ex-ministro)
+    - [José Genoíno (ex-deputado)](#josé-genoíno-ex-deputado)
+    - [Delúbio Soares (ex-tesoureiro)](#delúbio-soares-ex-tesoureiro)
+    - [João Vaccari Neto (ex-tesoureiro)](#joão-vaccari-neto-ex-tesoureiro)
   - [PSOL](#psol)
     - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
@@ -227,6 +231,8 @@ Categorias:
 - [STF](#stf)
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
+    - [Corrupção](#corrupção-3)
+    - [Habeas Corpus / Solturas](#habeas-corpus--solturas)
   - [Teori Zavascki](#teori-zavascki)
   - [Luis Roberto Barroso](#luis-roberto-barroso)
 - [Violência nas ruas](#violência-nas-ruas)
@@ -278,7 +284,17 @@ Categorias:
 
 - [BEM MAIOR - O filme - documentário sobre a Petrobrás - YouTube](https://www.youtube.com/watch?v=B2vaiRDnAe0)
 
-- [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
+- [Michelle:"Eu sou Petrobras, você é Globo". Uma gentil bofetada na mentira e na hipocrisia](http://www.tijolaco.com.br/blog/michelle-eu-sou-petrobras-voce-e-globo-uma-gentil-bofetada-na-mentira-e-nahipocrisia/)
+
+- [“Nenhum país se desenvolveu exportando petróleo por multinacionais.”](http://www.aepet.org.br/noticias/pagina/13634/Felipe-Coutinho-Nenhum-pas-se-desenvolveu-exportando-petrleo-por-multinacionais)
+
+- [Uma aula de pré-sal: privatizar é atrasado, ineficiente e lesivo ao Brasil](http://www.tijolaco.com.br/blog/uma-aula-de-pre-sal-privatizar-e-atrasado-ineficiente-e-lesivo-ao-brasil/)
+
+- [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
+
+- [Nelson Felippe - PRÉ-SAL À VENDA ! .... Com a palavra: O...](https://www.facebook.com/dino.felipe.5/videos/813914842077475/)
+
+- [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
 
 ### Corrupção na Petrobrás
 
@@ -298,15 +314,25 @@ Categorias:
 
 - [“A heroína do Fantástico e a Venina do Linkedin”](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
 
-- [“Nenhum país se desenvolveu exportando petróleo por multinacionais.”](http://www.aepet.org.br/noticias/pagina/13634/Felipe-Coutinho-Nenhum-pas-se-desenvolveu-exportando-petrleo-por-multinacionais)
+### Paulo Roberto Costa (PRC, ex-diretor)
 
-- [Uma aula de pré-sal: privatizar é atrasado, ineficiente e lesivo ao Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/uma-aula-de-pre-sal-privatizar-e-atrasado-ineficiente-e-lesivo-ao-brasil/)
+- [Congressistas travaram pauta para coagir Lula a indicar Paulo Roberto para Petrobras - A pauta do Congresso Nacional foi travada durante 90 dias por políticos que tinham interesse na indicação de Paulo Roberto Costa para a diretoria de Abastecimento da Petrobras, pelo ex-presidente Luiz Inácio Lula da Silva. A afirmação de que Lula teria cedido aos políticos da base aliada foi dada pelo doleiro Alberto Yousseff em depoimento à Justiça Federal, afirma O Globo neste quinta-feira (9). - 09/10/2014](http://jornalggn.com.br/noticia/congressistas-travaram-pauta-para-coagir-lula-a-indicar-paulo-roberto-para-petrobras)
 
-- [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
+- [Doleiro diz que Lula foi pressionado a indicar Paulo Roberto Costa](https://agenciabrasil.ebc.com.br/politica/noticia/2014-10/doleiro-diz-que-lula-foi-pressionado-indicar-paulo-roberto-costa)
 
-- [Nelson Felippe - PRÉ-SAL À VENDA ! .... Com a palavra: O...](https://www.facebook.com/dino.felipe.5/videos/813914842077475/)
+### Pedro Barusco (ex-gerente)
 
-- [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
+- [DELATOR BARUSCO DESMENTE: NUNCA DISSE QUE PT RECEBEU R$ 200 MILHÕES. - Pedro Barusco detalhou que o esquema de corrupção envolvia ele próprio, o ex-diretor Renato Duque e o tesoureiro do PT, João Vaccari Neto. “Gostaria de esclarecer essa questão de que acusei o PT de ter recebido R$ 200 milhões. O que eu disse é que estimava que o PT pode ter recebido isso. Se eu recebi, por que ele não poderia ter recebido? Cabia a mim uma quantia e cabia ao PT a outra quantia. Não disse se recebeu ou não recebeu. Se foi doação oficial eu não sei. Tinha uma quantia de reserva para o PT receber. Eu tenho conhecimento do que eu recebi”. - 13/03/2015](http://programaradiodebate.blogspot.com/2015/03/delator-barusco-desmente-nunca-disse.html)
+
+- [Barusco se nega a responder perguntas sobre propinas da época FHC - O engenheiro Pedro Barusco, ex-gerente de Tecnologia da Petrobras, se recusou a responder a perguntas feitas pela CPI da Petrobras, principalmente por deputados do PT, a respeito de propina que ele admitiu ter recebido da empresa holandesa SBM entre 1997 e 2003. - 10/03/2015](http://www.vermelho.org.br/noticia/260352-1#.VP9-pyMa_00.facebook)
+
+- [As informações delatadas e as divulgadas de Pedro Barusco - A nona fase da Operação Lava Jato, que teve como enfoque as possíveis relações do PT com o esquema de corrupção, motivou novas informações seletivas pela imprensa - 06/02/2015](https://jornalggn.com.br/justica/as-informacoes-delatadas-e-as-divulgadas-de-pedro-barusco/)
+
+### Nestor Cerveró (ex-diretor)
+
+- [Moro condenou Cerveró sem provas - 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
+
+- [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
 
 ## Paternidade do Plano Real
 
@@ -338,7 +364,7 @@ Categorias:
 
 - [Pobres comem até rato](https://www.facebook.com/elvis.rocha.925/videos/vb.100001405815847/973310969392421/?type=2&theater)
 
-- [Credit Suisse: 8% têm 85% da riqueza; 71% de miseráveis, só 3% - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/credit-suisse-8-tem-85-da-riqueza-71-de-miseraveis-so-3/)
+- [Credit Suisse: 8% têm 85% da riqueza; 71% de miseráveis, só 3%](http://www.tijolaco.com.br/blog/credit-suisse-8-tem-85-da-riqueza-71-de-miseraveis-so-3/)
 
 - [A Crise do Capitalismo - Dublado em português - YouTube](https://www.youtube.com/watch?v=d5CzZqauTVs)
 
@@ -579,7 +605,7 @@ Categorias:
 
 ### Lava Jato
 
-- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
+- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.com.br/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
@@ -628,6 +654,15 @@ Categorias:
 ### FHC
 
 - [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
+
+
+## BNDES
+
+- [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=0m_6f4mHylc)
+
+- [Patrícia Campos Mello: Brasil marcou um golaço ao financiar o Porto de Mariel, em Cuba](https://www.viomundo.com.br/politica/patricia-campos-mello-brasil-marcou-um-golaco-ao-financiar-o-porto-mariel-em-cuba.html)
+
+- [Marco Villa (falastrão) é Humilhado na Jovem Pan por presidente do BNDES, e fica todo sem graça - 14/07/2017](https://www.youtube.com/watch?v=8MrZxnFlIGw)
 
 ## Crises
 
@@ -1215,7 +1250,7 @@ Outras mortes relacionadas:
 
 ### Movimento "Vem Pra Rua"
 
-- [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012? - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
+- [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012?](http://www.tijolaco.com.br/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
 
 - [Lemann, os bilionários brasileiros, a Globo e os atos golpistas de domingo | Luíz Müller Blog](https://luizmuller.com/2015/03/14/lemann-os-bilionarios-brasileiros-a-globo-e-os-atos-golpistas-de-domingo/)
 
@@ -1334,6 +1369,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Desemprego em dezembro cai para 4,3%, o menor índice da história - Economia - Estadão](http://economia.estadao.com.br/noticias/geral,desemprego-em-dezembro-cai-para-4-3-o-menor-indice-da-historia,1626434)
 
+- [Taxa de Desemprego era a menor da história Antes do Golpe Parlamentar 2016 - YouTube](https://www.youtube.com/watch?v=-XnbozUMngw)
+
 - [Brasil tem a sexta maior reserva do mundo, com US$ 370,8 bilhões | Netcina](http://www.netcina.com.br/2015/09/brasil-tem-a-sexta-maior-reserva-do-mundo-com-us-3708-bilhoes.html)
 
 - [Blog EstadãoDados – Apenas 32 cidades têm IDH municipal muito baixo; em 2000 eram 2328](http://blog.estadaodados.com/apenas-32-cidades-tem-idh-municipal-muito-baixo-em-2000-eram-2328/)
@@ -1359,7 +1396,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Cubanos são minoria entre os que desistem do Mais Médicos, afirma ministro - Câmara Notícias - Portal da Câmara dos Deputados](http://www2.camara.leg.br/camaranoticias/noticias/SAUDE/469690-CUBANOS-SAO-MINORIA-ENTRE-OS-QUE-DESISTEM-DO-MAIS-MEDICOS,-AFIRMA-MINISTRO.html)
 
-- [Venezuela e Cuba em 1º lugar no Revalida - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
+- [Venezuela e Cuba em 1º lugar no Revalida](http://www.tijolaco.com.br/blog/venezuela-e-cuba-em-1o-lugar-no-revalida/)
 
 - [Por que o CFM tem medo dos médicos cubanos?](http://www.pragmatismopolitico.com.br/2013/05/medicos-cubanos-e-o-conselho-de-medicina.html)
 
@@ -1696,13 +1733,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 
 
-#### Fernando Haddad
+#### Fernando Haddad (ex-ministro)
 
 - [Diário do Centro do Mundo A surra de Haddad em Villa e Sheherazade](http://www.diariodocentrodomundo.com.br/a-surra-de-haddad-em-villa-e-sheherazade/)
 
 - [Confira a versão completa da entrevista com prefeito Haddad no Jornal da Manhã - Jornal da Manhã](http://jovempan.uol.com.br/programas/jornal-da-manha/confira-versao-completa-da-entrevista-com-prefeito-haddad-no-jornal-da-manha.html)
 
-#### José Dirceu
+#### José Dirceu (ex-ministro)
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim? | Luíz Müller Blog](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
 
@@ -1720,22 +1757,23 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PROMOTOR DO MP-SP PEDE PARA MATAREM PETISTAS](http://www.plantaobrasil.net/news.asp?nID=93201)
 
-- [De Assis Chicao - NA GUERRA E NA POLÍTICA A PRIMEIRA VÍTIMA É A...](https://www.facebook.com/photo.php?fbid=10201435886216059&set=a.1943974976033.54626.1742273187&type=3)
+- [De Assis Chicao - NA GUERRA E NA POLÍTICA A PRIMEIRA VÍTIMA É A VERDADE. - 09/01/2016](https://www.facebook.com/photo.php?fbid=10201435886216059&set=a.1943974976033.54626.1742273187&type=3)
 
-#### José Genoíno
+- [Defesa de José Dirceu entregue ao STF desmonta acusações - 27/07/2012](https://limpinhoecheiroso.com/2012/07/27/defesa-de-jose-dirceu-entregue-ao-stf-desmonta-acusacoes/)
+
+- [Antes de José Dirceu a Globo ficava com 80% das verbas publicitárias do governo: as doze razões pelas quais a oligarquia midiática brasileira odeia José Dirceu Por que… - 13/10/2015](https://blogdeteresamedeiros.blogspot.com/2015/10/antes-de-jose-dirceu-globo-ficava-com.html)
+
+#### José Genoíno (ex-deputado)
 
 - [[PROGRAMA #27 DCM NA TVT] Miruna: "Meu pai foi preso porque era preciso criminalizar a esquerda" - YouTube](https://www.youtube.com/watch?v=2OwJD-LIvzI)
 
-#### Delúbio Soares
+#### Delúbio Soares (ex-tesoureiro)
 
 - [Depoimento de Delúbio Soares a Sérgio Moro na lava jato - Completo - YouTube](https://www.youtube.com/watch?v=oYbMxsgoGP4)
 
-- [O erro de Delúbio - YouTube](https://www.youtube.com/watch?v=d0aUK2864LQ)
+- [O erro de Delúbio - José Dirceu no Roda Viva fala sobre o erro cometido por Delúbio Soares e o caixa dois - 11/06/2012](https://www.youtube.com/watch?v=d0aUK2864LQ)
 
-
-- [Taxa de Desemprego era a menor da história Antes do Golpe Parlamentar 2016 - YouTube](https://www.youtube.com/watch?v=N8WbAun-s9U&feature=youtube_gdata_player)
-
-#### João Vaccari Neto
+#### João Vaccari Neto (ex-tesoureiro)
 
 - [&#39;Relatos de delatores que isentam Vaccari de crime foram desconsiderados&#39;, diz D&#39;Urso](http://www.redebrasilatual.com.br/politica/2015/09/relatos-de-delatores-que-isentam-vaccari-de-crime-foram-desconsiderados-diz-durso-6001.html)
 
@@ -1755,7 +1793,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bancoop: Vaccari é inocentado pela justiça | Luíz Müller Blog](https://luizmuller.com/2016/11/21/bancoop-vaccari-e-inocentado-pela-justica/)
 
-- [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=Y4pQQIn0Dus)
+- [PORQUE MORO NÃO MANDOU PRENDER A IRMÃ DE AÉCIO? ELA TEM FORO PRIVILEGIADO? - O petista João Vaccari Neto teve prisão preventiva decretada desnecessariamente, apenas porque os investigadores suspeitam dele, a partir de delações premiadas. As delações ainda são duvidosas porque estão mais no terreno da ilação, longe de serem comprovadas. - 25/04/2015](https://jornalggn.com.br/noticia/porque-moro-nao-mandou-prender-a-irma-de-aecio-ela-tem-foro-privilegiado/)
+
+- [VACCARI NÃO TEM PATRIMÔNIO, NADA FOI PROVADO](https://www.plantaobrasil.net/news.asp?nID=90086)
 
 ### PSOL
 
@@ -1924,7 +1964,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Corrupção e Proteção da justiça
 
-- [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
+- [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado...](http://www.tijolaco.com.br/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
 
 - [G1 - Nem FBI consegue decifrar arquivos de Daniel Dantas, diz jornal - notícias em Política](http://g1.globo.com/politica/noticia/2010/06/nem-fbi-consegue-decifrar-arquivos-de-daniel-dantas-diz-jornal.html)
 
@@ -2392,7 +2432,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Marina Silva
 
-- [Imprensa francesa desmascara Marina: ela é a direita - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
+- [Imprensa francesa desmascara Marina: ela é a direita](http://www.tijolaco.com.br/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
 
 ### Nilson Monteiro (jornalista preso pelo PSDB)
 
@@ -2549,7 +2589,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
 
-- [A polícia política do PSDB, este é o ensaio de ditadura que temos - TIJOLAÇO | “A política, sem polêmica, é a arma das elites.”](http://www.tijolaco.com.br/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
+- [A polícia política do PSDB, este é o ensaio de ditadura que temos](http://www.tijolaco.com.br/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
 
 ### Porte de armas / Desarmamento
 
@@ -2668,6 +2708,44 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Diário do Centro do Mundo O PSTF -- Partido do Supremo Tribunal Federal](http://www.diariodocentrodomundo.com.br/o-pstf-partido-do-supremo-tribunal-federal/)
 
 - [Desembargador dando aula de ética e moral para juízes e Ministros do STF - YouTube](https://www.youtube.com/watch?v=n8meZKrlE-U&feature=push-u-sub&attr_tag=_IpEmGHdE1U-6)
+
+#### Corrupção
+
+- http://m.jb.com.br/informe-jb/noticias/2012/07/27/revista-mostra-registros-de-pagamento-a-gilmar-mendes-pelo-mensalao-do-psdb/
+
+- [PF intercepta ligação de Gilmar Mendes para investigado no STF - Conversa foi gravada no dia em que o governador Silval Barbosa foi preso em flagrante; Ministro da Justiça também foi flagrado - 06/02/2015](http://epoca.globo.com/tempo/noticia/2015/02/pf-intercepta-ligacao-de-bgilmar-mendes-para-investigadob-no-stf.html)
+
+- [Juiz? Não, réu - 01/08/2012](http://www.cartacapital.com.br/politica/juiz-nao-reu-2)
+
+- http://portalmetropole.com/2015/09/instituto-de-gilmar-mendes-recebe-milhoes-de-goias.html
+
+- [Valerioduto: documentos inéditos revelam que FHC e Gilmar Mendes receberam de esquema - Documentos revelam participação de FHC, Gilmar Mendes e da editora Abril, responsável pela revista Veja, no ‘valerioduto tucano’. O ex-presidente recebeu, junto com o filho, R$ 573 mil do esquema - 27/07/2012](http://www.pragmatismopolitico.com.br/2012/07/valerioduto-fhc-gilmar-mendes-receberam-propina.html)
+
+- [Documentos revelam participação de FHC, Gilmar Mendes e Veja no Valerioduto tucano - 27/07/2012](http://limpinhoecheiroso.com/2012/07/27/documentos-revelam-participacao-de-fhc-gilmar-mendes-e-veja-no-valerioduto-tucano/)
+
+http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionario-do-tj-ba/
+
+- [Farra das passagens chega a Gilmar Mendes - 16/04/2009](http://m.congressoemfoco.uol.com.br/noticias/farra-das-passagens-chega-a-gilmar-mendes/)
+
+- [Botando Pilha vai pra cima de Gilmar Mendes: "LAVE BEM A TUA BOCA ANTES DE FALAR DA MILITÂNCIA DO PT e Saia às ruas para explicar os TEUS atos de Corrupção !" - 18/09/2015](https://www.facebook.com/botandoapilha/videos/907790032626001/)
+
+- [Novas escutas da PF apontam amizade entre Gilmar Mendes, Demóstenes e Cachoeira - Informação da Polícia Federal reforça suspeitas de ligações entre o ministro do STF, autor da polêmica envolvendo Lula e o caso do mensalão, o senador Demóstenes e o bicheiro Carlos Cachoeira - 29/05/2012](http://www.pragmatismopolitico.com.br/2012/05/novas-escutas-da-pf-apontam-amizade-entre-gilmar-mendes-demostenes-e-cachoeira.html)
+
+- [Balcão de negócios](https://www.facebook.com/PedalaDireita/videos/784436435001093/)
+
+#### Habeas Corpus / Solturas
+
+- [Decisão de Gilmar Mendes é responsável por tragédia dos índios - O então presidente do STF, Gilmar Mendes, deferiu liminar, em dezembro de 2009, suspendendo decreto presidencial que declarava a área de posse dos indígenas, que tentam retomar parte de seu território e vivem sob ameaça de fazendeiros da região. - 26/10/2012](http://www.vermelho.org.br/noticia/197445-1)
+
+- [Gilmar Mendes dá liminar para soltar maior ficha suja do País](http://politica.estadao.com.br/blogs/fausto-macedo/gilmar-mendes-da-liminar-para-soltar-maior-ficha-suja-do-pais/)
+
+- [Magistrado pró elite/PSDB,.representante do velho Brasil, oligarca ! - 30/11/2014](https://www.facebook.com/1437086523228120/photos/a.1442629509340488.1073741895.1437086523228120/1503180489952056/?type=3)
+
+- [Gilmar Mendes suspende investigação do Trensalão tucano](http://www.plantaobrasil.com.br/news.asp?nID=84253)
+
+- [Gilmar Mendes arquivou investigação contra Eduardo Cunha em 2014 - 22/10/2015](http://cutrs.org.br/jornal-ggn-gilmar-mendes-arquivou-investigacao-contra-eduardo-cunha-em-2014/)
+
+- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.youtube.com/watch?v=xMPouMPIF38&index=73&list=PLksOePvy5FnRcX3MV1HzE7nd-pM28Rwkt)
 
 ### Teori Zavascki
 
