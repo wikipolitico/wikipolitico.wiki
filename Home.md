@@ -81,8 +81,6 @@ Categorias:
   - [Regulamentação da Mídia](#regulamentação-da-mídia)
   - [Rádios comunitárias](#rádios-comunitárias)
   - [Coronéis da mídia](#coronéis-da-mídia)
-  - [Marco Civil](#marco-civil)
-    - [Lei do esquecimento](#lei-do-esquecimento)
   - [Folha Política](#folha-política)
   - [Implicante (blog)](#implicante-blog)
   - [Revoltados Online](#revoltados-online)
@@ -160,6 +158,7 @@ Categorias:
 - [Pérolas dos Coxinhas](#pérolas-dos-coxinhas)
 - [Outras Personalidades](#outras-personalidades)
   - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
+  - [Anthony Garotinho](#anthony-garotinho)
   - [Bolsonaro](#bolsonaro)
     - [Corrupção](#corrupção-2)
     - [Bolsonaro na Lista de Furnas](#bolsonaro-na-lista-de-furnas)
@@ -236,8 +235,6 @@ Categorias:
 ## Outros / Não classificados
 
 - [Motivo dos EUA serem contra Pasadena](https://www.facebook.com/223843157776973/photos/a.224209877740301.1073741827.223843157776973/473792866115333/?type=3&theater)
-
-- [Esquecem que não existe esquecimento depois da Internet, E nem mentira que dura mais que 24 horas](https://www.facebook.com/permalink.php?story_fbid=471975752963711&id=223843157776973)
 
 - [Pior Congresso de todos os tempos](https://www.facebook.com/permalink.php?story_fbid=472974656197154&id=223843157776973)
 
@@ -541,6 +538,10 @@ Categorias:
 - [A TV Globo não vai mostrar, mas Câmara vai investigar contas secretas de brasileiros no HSBC da Suíça](http://www.esmaelmorais.com.br/2015/03/a-tv-globo-nao-vai-mostrar-mas-camara-vai-investigar-contas-secretas-de-brasileiros-no-hsbc-da-suica/)
 
 - [Aécio Neves lidera doações de proprietários de contas secretas da Suíça](http://jornalggn.com.br/noticia/aecio-neves-lidera-doacoes-de-propietarios-de-contas-secretas-da-suica)
+
+- [GLOBO: EMPRESA DE FACHADA NAS ILHAS VIRGENS CONSTA NA LISTA DO HSBC - 19/2/2015](https://www.plantaobrasil.net/news.asp?nID=86861)
+
+- [Como funcionava a empresa de fachada da Globo nas Ilhas Virgens - Na sexta reportagem da série sobre a compra dos direitos da Copa de 2002, o jornalista Joaquim de Carvalho, do Diário do Centro do Mundo, conta como funcionava empresa de fachada aberta pela Globo em paraíso fiscal - 31/01/2015](https://www.redebrasilatual.com.br/politica/2015/01/como-funcionava-a-empresa-de-fachada-da-globo-nas-ilhas-virgens-9780/)
 
 - [Lily Marinho (Globo)](https://fichacorrida.wordpress.com/category/lily-marinho/)
 
@@ -1133,16 +1134,13 @@ Outras mortes relacionadas:
 
 ### Coronéis da mídia
 
-- [Políticos donos de canais de rádio e TV](https://www.facebook.com/IvanValentePSOL/videos/899981640046719/)
+- [VÍDEO: “Fora Coronéis da Mídia”. Chega de políticos donos de canais de rádio e TV! Um dos problemas mais graves da democracia brasileira é o controle de emissoras por políticos. O que é pouco difundido, por questões óbvias, é que a prática do chamado “coronelismo eletrônico” é disseminada em todo o país e adotada pela grande maioria dos partidos. Pra denunciar este problema, a Semana Nacional pela Democratização da Comunicação de 2014 foi marcada pela Campanha Fora Coronéis da Mídia. Durante o processo eleitoral, ativistas realizaram protestos em diversos estados brasileiros. Confira como foram essas ações no vídeo “Fora Coronéis da Mídia”! Realização: Intervozes Apoio: Friedrich Ebert Stiftung Para saber mais: www.foracoroneisdamidia.com e facebook.com/foracoroneisdamidia Youtube: https://www.youtube.com/watch?v=hrjor3p1Iq0 - 22/12/2014](https://www.facebook.com/IvanValentePSOL/videos/899981640046719/)
 
-- [Aécio Neves](https://www.facebook.com/foracoroneisdamidia/photos/a.304684019717728.1073741827.304555946397202/312693485583448/?type=3&theater)
+- [Aécio Neves - O Artigo 54 da Constituição Federal proíbe que deputados e senadores controlem emissoras de rádio e TV. Não bastasse ser fora da lei, o coronel da mídia mineira agora quer ir para o Planalto. - 16/10/2014](https://www.facebook.com/foracoroneisdamidia/photos/a.304684019717728.1073741827.304555946397202/312693485583448/?type=3&theater)
 
-### Marco Civil
-
-#### Lei do esquecimento
+- [Pelo menos 10 investigados da Lava Jato detém emissoras de radiodifusão - 08/03/2015](https://jornalggn.com.br/justica/pelo-menos-10-investigados-da-lava-jato-detem-emissoras-de-radiodifusao/)
 
 - [PLs em tramitação no Congresso ameaçam conteúdo do Marco Civil da Internet](http://www.redebrasilatual.com.br/politica/2015/09/pls-em-tramitacao-no-congresso-ameacam-conteudo-do-marco-civil-da-internet-6306.html)
-
 
 - [Democracia frágil](https://www.facebook.com/IvanValentePSOL/photos/a.316625541715668.82338.194174003960823/886352584742958/?type=3&theater)
 
@@ -1152,7 +1150,7 @@ Outras mortes relacionadas:
 
 - [Adolescentes mostram como é fácil manipular a notícia - YouTube](https://www.youtube.com/watch?v=B-ICfvvC1kU&index=24&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Eu Quero Falar](https://www.facebook.com/euquerofalarnoface/videos/vb.496311943869344/505242352976303/?type=2&theater)
+- [Devemos acreditar em tudo que lemos nos jornais? Será que devemos tomar como verdade o que é falado e escrito na mídia? SERÁ? Assista o vídeo e tire suas próprias conclusões! - 21/08/2015](https://www.facebook.com/euquerofalarnoface/videos/vb.496311943869344/505242352976303/?type=2&theater)
 
 - [65 brasileiros estão entre os bilionários da Forbes](http://www.pragmatismopolitico.com.br/2014/03/65-brasileiros-estao-entre-os-bilionarios-da-forbes.html)
 
@@ -1163,6 +1161,10 @@ Outras mortes relacionadas:
 - [Alamar, FHC concedeu 841 licenças de radio para os EUA espionarem o Brasil e 16 ainda estão ativas](https://www.facebook.com/alamarregis/posts/10203126095814435)
 
 - [OS DONOS DA MÍDIA - YouTube](https://www.youtube.com/watch?v=fAEuT5HJ4AI&t=318s)
+
+- [Esquecem que não existe esquecimento depois da Internet, E nem mentira que dura mais que 24 horas](https://www.facebook.com/permalink.php?story_fbid=471975752963711&id=223843157776973)
+
+- [Veja em 10 exemplos com é feita a manipulação da Globo - 15/03/2015](https://bemblogado.com.br/site/veja-em-10-exemplos-com-e-feita-a-manipulacao-da-globo/)
 
 ### Folha Política
 
@@ -1311,6 +1313,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Vídeo: “Dilma estabeleceu padrão internacional contra a corrupção”, afirma Hillary Clinton](https://limpinhoecheiroso.com/2014/10/24/video-dilma-estabeleceu-padrao-internacional-contra-a-corrupcao-afirma-hillary-clinton/)
 
 - [Na sabatina do procurador-geral Rodrigo Janot na CCJ, Lindbergh destacou que foi o presidente Lula quem fez a mudança institucional de indicar o mais votado pelo Ministério Público, ao contrário de FHC, que nomeou ao cargo o seu predileto, ignorando que ele era o sétimo colocado na lista. O senador também lembrou que a Polícia Federal promoveu apenas seis operações em cada ano de governo do PSDB, enquanto na gestão petista a média anual é de 220: “O fato é que não tinha investigação”. Ele defendeu ainda que a condução dos processos ocorra sem interferência política e de forma ampliada, “para que não se passe a ideia para o país de que tucano não é nem investigado”. #ASCOM](https://www.facebook.com/lindbergh.farias/videos/1050691098275518/)
+
+- [‘Legado de Dilma é o combate à corrupção e o fortalecimento das instituições’, diz Financial Times - 09/08/2015](http://colunadleitor.blogspot.com/2015/08/legado-de-dilma-e-o-combate-corrupcao-e.html)
+
+- [Imprensa internacional destaca combate à corrupção como legado de Dilma - 07/08/2015](https://pt.org.br/imprensa-internacional-destaca-combate-a-corrupcao-como-legado-de-dilma/)
 
 #### Depoimentos/Elogios/Homenagens
 
@@ -1506,6 +1512,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Época - NOTÍCIAS - Lula é indicado ao Nobel da Paz](http://revistaepoca.globo.com/Revista/Epoca/0,,EDG60089-6009,00-LULA+E+INDICADO+AO+NOBEL+DA+PAZ.html)
 
+- [Prêmio Nobel da Paz convida Lula a participar de conselho global pelos direitos das crianças](https://institutolula.org/premio-nobel-da-paz-convida-lula-a-participar-de-conselho-global-pelos-direitos-das-criancas)
+
+- [Lula recebe apoio de mais um vencedor do Nobel da Paz; prazo](https://www.brasildefato.com.br/2019/01/31/lula-recebe-apoio-de-mais-um-vencedor-do-nobel-da-paz-prazo-se-encerra-nesta-quinta/)
+
 ##### Reaproximação entre EUA e Cuba
 
 - [Lula e Raúl Castro criticam embargo dos EUA a Cuba](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
@@ -1519,6 +1529,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Lula pede fim do embargo à Cuba em dia de encontro com Fidel](http://www.institutolula.org/lula-pede-o-fim-do-embargo-a-cuba/)
 
 ##### Mentiras sobre Lula e Lulinha
+
+- [Mitos sobre Lula | Mentira ou verdade?](https://institutolula.org/mitossobrelula/)
 
 - [Globo mente sobre Lula e protege Bolsonaro](http://www.ocafezinho.com/2014/12/13/globo-mente-sobre-lula-e-protege-bolsonaro/)
 
@@ -1783,6 +1795,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PM com curso superior não aceita cumprir ordens', diz Beto Richa - 27/04/2012](https://m.folha.uol.com.br/poder/2012/04/1082377-pm-com-curso-superior-nao-aceita-cumprir-ordens-diz-beto-richa.shtml)
 
+- [Deputados não investigam denúncias de corrupção - 25/03/2015](https://www.facebook.com/ParanaTVCuritiba/videos/810151499073989/?hc_location=ufi)
+
 #### Fernando Henrique Cardoso (FHC)
 - [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
@@ -1995,6 +2009,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 - [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmullerpt.wordpress.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
+
+### Anthony Garotinho
+
+- [Sonegação bilionária da Rede Globo ao vivo](https://www.facebook.com/PlantaoBrasil.com.br/videos/310307619154561/)
 
 ### Bolsonaro
 
@@ -2526,6 +2544,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Acionista da Coca-Cola, Jereissati pressiona para aprovar privatização da água](https://revistaforum.com.br/noticias/acionista-da-coca-cola-jereissati-pressiona-para-aprovar-privatizacao-da-agua/)
 - [Coca-Cola é acusada de poluição ambiental na Índia](https://www.terra.com.br/noticias/ciencia/coca-cola-e-acusada-de-poluicao-ambiental-na-india,e50832bf2de1b310VgnCLD200000bbcceb0aRCRD.html)
 - [Escolher entre lavar roupa e cozinhar: chilenos contam os efeitos da água privatizada - 21/03/2018](https://noticias.uol.com.br/internacional/ultimas-noticias/2018/03/21/miseria-pura-ex-agricultores-chilenos-sofrem-em-regiao-de-agua-privatizada.htm)
+
 ### PEC 37
 
 - [EBC | Entenda o que é a PEC 37](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
@@ -2573,6 +2592,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Na contramão do Brasil, EUA reduzem punição a jovens infratores - BBC Brasil](http://www.bbc.com/portuguese/noticias/2015/04/150330_eua_maioridade_penal_jf)
 
 - [Até criança sabe](https://www.facebook.com/video.php?v=916165465106508)
+
+- [Você é a favor ou contra a maioridade penal e POR QUÊ? - 05/04/2015](https://www.facebook.com/PlantaoBrasil.com.br/photos/a.175942225924435.1073741828.175886565930001/388147404703915/?type=3&hc_location=ufi)
 
 ### Aumentos na conta de luz
 
