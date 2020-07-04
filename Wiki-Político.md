@@ -201,9 +201,10 @@ Categorias:
   - [Raul Seixas](#raul-seixas)
   - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
   - [Romeu Tuma Junior](#romeu-tuma-junior)
-  - [Rosa Weber (ministra do STF)](#rosa-weber-ministra-do-stf)
   - [Sérgio Cabral](#sérgio-cabral)
   - [Sérgio Moro](#sérgio-moro)
+    - [Ligações com o PSDB](#ligações-com-o-psdb)
+    - [Derrotas / Julgamentos / Arbitrariedades](#derrotas--julgamentos--arbitrariedades)
   - [Sílvio Santos](#sílvio-santos)
   - [William Waack](#william-waack)
 - [Políticas Públicas](#políticas-públicas)
@@ -227,6 +228,7 @@ Categorias:
     - [Habeas Corpus / Solturas](#habeas-corpus--solturas)
   - [Teori Zavascki](#teori-zavascki)
   - [Luis Roberto Barroso](#luis-roberto-barroso)
+  - [Rosa Weber](#rosa-weber)
 - [Violência nas ruas](#violência-nas-ruas)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
@@ -2615,10 +2617,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Saiba quem é o Romeu Tuma Júnior](https://www.facebook.com/BastidoresDaMidia/posts/577938572279026)
 
-### Rosa Weber (ministra do STF)
-
-- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
-
 ### Sérgio Cabral
 
 - [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
@@ -2644,6 +2642,54 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
 
 - [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
+
+#### Ligações com o PSDB
+
+- [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
+
+- [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
+
+- [Cafezinho: prêmio da Globo a juízes é propina](https://www.brasil247.com/pt/247/midiatech/180698/Cafezinho-pr%C3%AAmio-da-Globo-a-ju%C3%ADzes-%C3%A9-propina.htm)
+
+- [Moro trabalhou para advogado do PSDB que desviou 500 milhões da prefeitura de Maringá](http://www.plantaobrasil.com.br/news.asp?nID=84551)
+
+- [Máfia das falências](http://www.plantaobrasil.com.br/news.asp?nID=88718)
+
+- [Informante da lavo jato é suplente de Dias, parente de Moro, e dono da Globo/PR](http://www.plantaobrasil.com.br/news.asp?nID=87176)
+
+- [Primo da mulher de Moro é preso em investigação da qual juiz abriu mão - Procurado pela reportagem, o juiz Sérgio Moro disse que desconhece parentesco com Luiz Fernando. "Se tiver parentesco, é muito distante, por parte de bisavô", disse](https://www.cartamaior.com.br/?/Editoria/Que-Justica-e-essa-/Primo-da-mulher-de-Moro-e-preso-em-investigacao-da-qual-juiz-abiu-mao/62/41868)
+
+- [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
+
+- [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://www.tijolaco.net/blog/o-dr-moro-fez-diferenca-fez-na-vida-de-250-mil-operarios-humildes-e-agora-desempregados/)
+
+#### Derrotas / Julgamentos / Arbitrariedades
+
+- [Réu preso 7 meses por Moro é absolvido em 2ª instância](http://www.ocafezinho.com/2015/09/23/reu-preso-7-meses-por-moro-e-absolvido-em-2a-instancia/)
+
+- [E o grampo na cela do Youssef? Vamos apurar, Dr Moro?](http://www.conversaafiada.com.br/brasil/e-o-grampo-na-cela-do-youssef-vamos-apurar-dr-moro)
+
+- [Advogado da Camargo Corrêa diz que as prisões preventivas são usadas como tortura para fechar acordos de delação premiada](https://jus.com.br/noticias/40064/advogado-da-camargo-correa-diz-que-as-prisoes-preventivas-sao-usadas-como-tortura-para-fechar-acordos-de-delacao-premiada)
+
+- [Delação de Palocci evidencia métodos de tortura da operação - Ex-ministro fechou acordo depois de mais de um ano preso preventivamente na carceragem da Polícia Federal em Curitiba - 27/04/2018](https://www.brasildefato.com.br/2018/04/27/delacao-de-palocci-revela-metodos-de-tortura-da-operacao-lava-jato)
+
+- [Moro tentou poupar Cunha](http://www.plantaobrasil.com.br/news.asp?nID=91384)
+
+- [Professor de Direito e Juiz, Alexandre Rosa mostra como age o Juiz Sergio Moro](https://www.youtube.com/watch?v=DJg2OGIP9Ag)
+
+- [Melhor e Mais Justo: Lava Jato](https://www.youtube.com/watch?v=Vn-DafbxPiY&feature=youtu.be)
+
+http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/
+
+- [Novo juiz da Lava Jato compara delação premiada a pau de arara dos tempos da ditadura](http://linkis.com/com.br/EjuQK)
+
+- [Números da lava-jato](https://www.facebook.com/permalink.php?story_fbid=478029862358300&id=223843157776973)
+
+- [Treinamento de Moro pelo governo norte-americano](https://wikileaks.org/plusd/cables/09BRASILIA1282_a.html)
 
 ### Sílvio Santos
 
@@ -2909,6 +2955,11 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 ### Luis Roberto Barroso
 
 -[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
+
+
+### Rosa Weber
+
+- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
 
 ## Violência nas ruas
 
