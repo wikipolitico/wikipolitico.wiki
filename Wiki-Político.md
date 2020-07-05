@@ -61,18 +61,17 @@ Categorias:
     - [Donald Trump](#donald-trump)
     - [Invasões](#invasões)
     - [Desigualdade Social](#desigualdade-social)
-  - [Teorias Conspiratórias](#teorias-conspiratórias)
-    - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
-      - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
-      - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio-em-2014---26032016)
-      - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
-      - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
-      - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
-      - [Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020](#adriano-magalhães-da-nóbrega-miliciano-ligado-a-família-bolsonaro---09022020)
-      - [Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020](#gustavo-bebianno-advogado-do-bolsonaro-fialiado-ao-psl---14032020)
   - [Ernesto Che Guevara](#ernesto-che-guevara)
-  - [Papa Francisco](#papa-francisco)
   - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
+- [Teorias Conspiratórias](#teorias-conspiratórias)
+  - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
+    - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
+    - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio-em-2014---26032016)
+    - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
+    - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
+    - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
+    - [Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020](#adriano-magalhães-da-nóbrega-miliciano-ligado-a-família-bolsonaro---09022020)
+    - [Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020](#gustavo-bebianno-advogado-do-bolsonaro-fialiado-ao-psl---14032020)
 - [Mídia](#mídia)
   - [Verba publicitária](#verba-publicitária)
   - [Rede Globo](#rede-globo)
@@ -431,6 +430,8 @@ Categorias:
 - [Tudo que nós temíamos acerca do comunismo](https://www.facebook.com/desmascarandoglobo/posts/1901222600109812)
 
 - [Pérolas dos Coxinhas - "Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
+
+- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
 
 ## Corrupção
 
@@ -801,7 +802,7 @@ Categorias:
 
 - [Jornal da Record, Caso Panair, Ditadura Militar, Golpe de 1964, Lagoinha Legal, Nova Iguacu - YouTube](https://www.youtube.com/watch?v=Y5hS3iEgZ5Q&index=19&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
 
-- [Uma operação chamada Condor (completo) - YouTube](https://www.youtube.com/watch?v=mOcLhkRSXlM&index=20&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
+- [Uma operação chamada Condor (completo) - O documentário de Roberto Mader narra as diferentes versões sobre a "Operação Condor", conexão entre as ditaduras do cone sul nos anos 70, e apresenta depoimentos emocionantes de algumas vítimas e personagens desse período marcante da história da América Latina. Vencedor dos prêmios de Melhor Documentário no Festival do Rio e Prêmio Especial do Júri em Gramado em 2007.](https://www.youtube.com/watch?v=mOcLhkRSXlM&index=20&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
 
 - [Ex Major afirma que EUA subornaram generais brasileiros p/ golpe militar - YouTube](https://www.youtube.com/watch?v=znBP6FSKgRI&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg&index=21)
 
@@ -975,7 +976,7 @@ Categorias:
 
 - [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
 
-- [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
+- [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
 
 #### Embargos Econômicos
 
@@ -1081,57 +1082,6 @@ Categorias:
 
 - [BBC Brasil: 47 milhões passam fome nos EUA - YouTube](https://www.youtube.com/watch?v=6KiPHqjfR3k)
 
-### Teorias Conspiratórias
-
-- [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo)
-
-- [Chávez Sabia Que Os Serviços Especiais Dos EUA Estavam Atrás Dele](https://www.brasildefato.com.br/node/12453/)
-
-- [LISTA DE FAMOSOS MORTOS PELOS ILLUMINATI - TEORIA DA CONSPIRAÇÃO - YouTube](https://www.youtube.com/watch?v=vkmu5I7ojZs)
-
-- [MAÇONARIA - ILLUMINATI e Outras ORDENS SECRETAS - YouTube](https://www.youtube.com/watch?v=2Eq3OZl3tx0&feature=push-u-sub&attr_tag=IrVoiPVwpRQ-6)
-
-- [HUGO CHÁVEZ FOI ASSASSINADO [assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
-
-- [CABERÁ A TEMER NOMEAR NOVO MINISTRO QUE O "JULGARÁ", O QUE AINDA DARÁ A GILMAR MENDES MAIORIA NA CORTE!](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
-
-#### Mortes suspeitas no Brasil
-
-##### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
-
-Outras mortes relacionadas:
-
-- Paulo Cesar de Barros Morato (dono do avião que caiu)
-  - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
-
-##### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016
-
-##### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
-
-- [Internet aposta em teoria da conspiração na morte de Teori Zavascki](https://canaltech.com.br/internet/internet-aposta-em-teoria-da-conspiracao-na-morte-de-teori-zavascki-87638/)
-
-Outras mortes relacionadas:
-
-- Elias Escobar (delegado da PF que investigava a morte de Teori Zavaski) e Federal Adriano Antônio Soares (outro delegado da PF) - 02/06/2017
-  - [Delegado que investigava acidente com Teori Zavaski é morto em casa noturna - YouTube](https://www.youtube.com/watch?v=AJ3CkJ9eIfA)
-  - [Aqui vai morrer tudo mundo", teria dito o delegado da Polícia Federal Adriano Antônio Soares, morto com o colega de profissão Escobar, no confronto armado com o dono do cachorro-quente"](https://ndmais.com.br/noticias/testemunha-diz-que-um-dos-delegados-federais-fez-ameaca-vai-morrer-todo-mundo/)
-  - [Justiça arquiva ação sobre morte de delegados da PF - Ghizzo Neto considerou que o caso se trata de legítima defesa, sob a alegação de que Nilton repeliu as agressões contra ele e usou de "moderação" para tanto, já que de sua arma foram efetuados "apenas" dois disparos](https://www.nsctotal.com.br/noticias/justica-arquiva-acao-sobre-morte-de-delegados-da-pf-em-florianopolis)
-
-##### Ricardo Boechat (jornalista) - 11/02/2019
-
-##### Paulo Henrique Amorim (jornalista) - 10/07/2019
-
-- [A morte de Paulo Henrique Amorim não é obra do acaso - Paulo Henrique Amorim era o jornalista mais processado deste período digital. A ampla maioria das ações era movida por criminosos que não aceitavam ouvir o que ele falava. PHA estava sendo perseguido de maneira violenta](https://www.pragmatismopolitico.com.br/2019/07/a-morte-de-paulo-henrique-amorim-nao-e-obra-do-acaso.html)
-
-- [Antes de morrer, Paulo Henrique Amorim denunciou compra de deputados](https://www.esmaelmorais.com.br/2019/07/antes-de-morrer-paulo-henrique-amorim-denunciou-compra-de-deputados-na-reforma-da-previdencia/)
-
-##### Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020
-
-- [Sniper, caçador e silencioso: o ex-Bope que comandava o Escritório do Crime](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2019/04/29/capitao-adriano-milicia-ex-bope-escritorio-do-crime-rio-de-janeiro-rj.htm)
-
-- [O que se sabe — e o que falta saber — sobre o caso de Adriano da Nóbrega, miliciano do Rio morto na Bahia](https://www.bbc.com/portuguese/brasil-51438768)
-
-##### Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020
 
 ### Ernesto Che Guevara
 
@@ -1149,15 +1099,62 @@ Outras mortes relacionadas:
 
 - [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
 
-### Papa Francisco
-
-- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
-
-- ["Há limites para a liberdade de expressão", diz papa ao falar sobre ataque à redação do "Charlie Hebdo", Francisco afirma que nenhuma religião pode ser desrespeitada. Ao mesmo tempo, aponta que fé nunca pode ser usada para justificar violência.](http://www.dw.com/pt/h%C3%A1-limites-para-a-liberdade-de-express%C3%A3o-diz-papa/a-18193521)
 
 ### Pepe Mujica (ex-presidente do Uruguai)
 
 - [Mujica classifica Globo como "tubarão" estrangeiro](http://www.revistaforum.com.br/blog/2014/12/mujica-classifica-globo-como-tubarao-estrangeiro/)
+
+## Teorias Conspiratórias
+
+- [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo)
+
+- [Chávez Sabia Que Os Serviços Especiais Dos EUA Estavam Atrás Dele](https://www.brasildefato.com.br/node/12453/)
+
+- [LISTA DE FAMOSOS MORTOS PELOS ILLUMINATI - TEORIA DA CONSPIRAÇÃO - YouTube](https://www.youtube.com/watch?v=vkmu5I7ojZs)
+
+- [MAÇONARIA - ILLUMINATI e Outras ORDENS SECRETAS - YouTube](https://www.youtube.com/watch?v=2Eq3OZl3tx0&feature=push-u-sub&attr_tag=IrVoiPVwpRQ-6)
+
+- [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
+
+### Mortes suspeitas no Brasil
+
+#### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
+
+Outras mortes relacionadas:
+
+- Paulo Cesar de Barros Morato (dono do avião que caiu)
+  - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
+
+#### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016
+
+#### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
+
+- [Internet aposta em teoria da conspiração na morte de Teori Zavascki](https://canaltech.com.br/internet/internet-aposta-em-teoria-da-conspiracao-na-morte-de-teori-zavascki-87638/)
+
+- [CABERÁ A TEMER NOMEAR NOVO MINISTRO QUE O "JULGARÁ", O QUE AINDA DARÁ A GILMAR MENDES MAIORIA NA CORTE!](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/556972081162968/?type=3&theater)
+
+Outras mortes relacionadas:
+
+- Elias Escobar (delegado da PF que investigava a morte de Teori Zavaski) e Federal Adriano Antônio Soares (outro delegado da PF) - 02/06/2017
+  - [Delegado que investigava acidente com Teori Zavaski é morto em casa noturna - YouTube](https://www.youtube.com/watch?v=AJ3CkJ9eIfA)
+  - [Aqui vai morrer tudo mundo", teria dito o delegado da Polícia Federal Adriano Antônio Soares, morto com o colega de profissão Escobar, no confronto armado com o dono do cachorro-quente"](https://ndmais.com.br/noticias/testemunha-diz-que-um-dos-delegados-federais-fez-ameaca-vai-morrer-todo-mundo/)
+  - [Justiça arquiva ação sobre morte de delegados da PF - Ghizzo Neto considerou que o caso se trata de legítima defesa, sob a alegação de que Nilton repeliu as agressões contra ele e usou de "moderação" para tanto, já que de sua arma foram efetuados "apenas" dois disparos](https://www.nsctotal.com.br/noticias/justica-arquiva-acao-sobre-morte-de-delegados-da-pf-em-florianopolis)
+
+#### Ricardo Boechat (jornalista) - 11/02/2019
+
+#### Paulo Henrique Amorim (jornalista) - 10/07/2019
+
+- [A morte de Paulo Henrique Amorim não é obra do acaso - Paulo Henrique Amorim era o jornalista mais processado deste período digital. A ampla maioria das ações era movida por criminosos que não aceitavam ouvir o que ele falava. PHA estava sendo perseguido de maneira violenta](https://www.pragmatismopolitico.com.br/2019/07/a-morte-de-paulo-henrique-amorim-nao-e-obra-do-acaso.html)
+
+- [Antes de morrer, Paulo Henrique Amorim denunciou compra de deputados](https://www.esmaelmorais.com.br/2019/07/antes-de-morrer-paulo-henrique-amorim-denunciou-compra-de-deputados-na-reforma-da-previdencia/)
+
+#### Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020
+
+- [Sniper, caçador e silencioso: o ex-Bope que comandava o Escritório do Crime](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2019/04/29/capitao-adriano-milicia-ex-bope-escritorio-do-crime-rio-de-janeiro-rj.htm)
+
+- [O que se sabe — e o que falta saber — sobre o caso de Adriano da Nóbrega, miliciano do Rio morto na Bahia](https://www.bbc.com/portuguese/brasil-51438768)
+
+#### Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020
 
 ## Mídia
 
@@ -1214,8 +1211,6 @@ Outras mortes relacionadas:
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
 ### Revista Veja
-
-- []https://www.facebook.com/elvis.rocha.925/videos/959371550786363/
 
 - [Jornalista da 'Veja' invade condomínio onde mora irmão de Lula](https://www.redebrasilatual.com.br/politica/2015/02/funcionario-da-revista-veja-invade-condominio-onde-mora-irmao-de-lula-6216/)
 
@@ -2324,6 +2319,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [65 mil em serviços postais?](http://www.camara.gov.br/cota-parlamentar/cota-sumarizado?nuDeputadoId=731&mesAnoConsulta=12-2014)
 
 - [Bolsovômito assumindo públicamente que sonega impostos](https://www.facebook.com/contragolpefascista/videos/796419143825905/)
+
+- [Bolsonaro é contra direitos trabalhistas](https://www.facebook.com/maria.vianna.1238/posts/1144837259206715)
 
 #### Corrupção
 
