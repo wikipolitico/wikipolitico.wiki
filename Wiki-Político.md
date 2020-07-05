@@ -65,6 +65,8 @@ Categorias:
   - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
 - [Teorias Conspiratórias](#teorias-conspiratórias)
   - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
+    - [Enéas Carneiro (06/05/2007)](#enéas-carneiro-06052007)
+    - [Clodovil Hernandes (17/03/2009)](#clodovil-hernandes-17032009)
     - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
     - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio-em-2014---26032016)
     - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
@@ -139,6 +141,7 @@ Categorias:
     - [Delúbio Soares (ex-tesoureiro)](#delúbio-soares-ex-tesoureiro)
     - [João Vaccari Neto (ex-tesoureiro)](#joão-vaccari-neto-ex-tesoureiro)
   - [PSOL](#psol)
+    - [Luciana Genro](#luciana-genro)
     - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
     - [Aécio Neves](#aécio-neves)
@@ -178,11 +181,9 @@ Categorias:
     - [Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018](#motivo-da-acusação-sobre-eunício-oliveira-seria-sua-disputa-eleitoral-no-ceará-em-2018)
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
-  - [Clodovil](#clodovil)
   - [Delcídio Amaral (político do PSDB e PT)](#delcídio-amaral-político-do-psdb-e-pt)
   - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
-  - [Eneas Carneiro](#eneas-carneiro)
   - [Fernando Collor de Mello](#fernando-collor-de-mello)
   - [Gabriel Monteiro (PM youtuber do MBL)](#gabriel-monteiro-pm-youtuber-do-mbl)
   - [General Hamilton Mourão (vice do Bolsonaro)](#general-hamilton-mourão-vice-do-bolsonaro)
@@ -654,6 +655,8 @@ Categorias:
 
 - [PT pede que investigações da Lava Jato se estendam ao governo FHC](http://www.viomundo.com.br/politica/lava-jato.html)
 
+- [SÉRIE "LAVA JATO LADO B - A INFLUÊNCIA DOS EUA E A INDÚSTRIA DO COMPLIANCE" - 12/02/2020](https://www.youtube.com/watch?v=dd995ei6wkA&list=PLZUPpD2EGpfqW0P33USs1QyexrIaBFjmU)
+
 #### Tribunal de Contas da União (TCU)
 
 - [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
@@ -914,8 +917,6 @@ Categorias:
 
 - [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc&list=FLn99wjCjp69Dbu16ZCjDCsQ&index=1)
 
-- [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc)
-
 - [Documentário: A Derrubada do Governo brasileiro - Parte 1/2 - YouTube](https://www.youtube.com/watch?v=TbC35zDRo_k&t=64s)
 
 - [Documentário: A Derrubada do Governo brasileiro - Parte 2/2 - YouTube](https://www.youtube.com/watch?v=z6YYR4fYMIU)
@@ -929,8 +930,6 @@ Categorias:
 - [Koch Brothers EXPOSED: 2014 (ft. Bernie Sanders) • FULL DOCUMENTARY FILM • BRAVE NEW FILMS - YouTube](https://www.youtube.com/watch?v=2N8y2SVerW8&t=0s)
 
 - [Irmãos Koch, magnatas do petróleo e financiadores da extrema-direita nos EUA, inspiram os "meninos do golpe" no Brasil](https://www.viomundo.com.br/denuncias/irmaos-koch-magnatas-do-petroleo-e-financiadores-da-extrema-direita-nos-eua-ajudam-a-bancar-os-meninos-do-golpe-no-brasil.html)
-
-- [Enéas avisou: Privatizações pré-sal, reforma previdência déficit é mentira golpe art.171 - YouTube](https://www.youtube.com/watch?v=X_r_yiNAAOc&t=54s)
 
 - [José Serra, traidor PL 4567/16 entrega pré-sal soberania do Brasil as sete irmãs do petróleo - YouTube](https://www.youtube.com/watch?v=GhiB0s5FKMg&t=0s)
 
@@ -1116,7 +1115,19 @@ Categorias:
 
 - [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&t=119s)
 
+- [Corpo de Arafat tinha nível de polônio 18 vezes maior que o normal - 06/11/2013](https://operamundi.uol.com.br/politica-e-economia/32266/corpo-de-arafat-tinha-nivel-de-polonio-18-vezes-maior-que-o-normal)
+
 ### Mortes suspeitas no Brasil
+
+#### Enéas Carneiro (06/05/2007)
+
+- [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
+
+#### Clodovil Hernandes (17/03/2009)
+
+- [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
+
+- [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
 
 #### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
 
@@ -1950,6 +1961,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Memorial da Democracia - Dissidentes são expulsos do PT](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
 
+#### Luciana Genro
+
+- [Luciana Genro no 2º turno: "Dilma não nos representa. Nenhum voto em Aécio. Dilma está distante do desejo de mudanças que tomou as ruas em 2013. Aécio Neves e o PSDB representam classe dominante e imperialismo. Se aderir ao PSDB, Marina Silva será incapaz de representar a “nova política”. Se Dilma vencer o segundo turno, o PSOL seguirá como oposição de esquerda".](https://fernandorodrigues.blogosfera.uol.com.br/2014/10/08/luciana-genro-no-2o-turno-dilma-nao-nos-representa-nenhum-voto-em-aecio/)
+
 #### Marcelo Freixo
 
 - [Fernando Haddad entrevista Marcelo Freixo - YouTube](https://www.youtube.com/watch?v=Rcpvnyx2t0Q)
@@ -2260,7 +2275,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
 
-- [Opera Mundi: Moro orientou Lava Jato a evitar apreensão de celular de Eduardo Cunha - Em mensagens, ex-juiz aparece orientando procurador Deltan Dallagnol a não solicitar a apreensão do aparelho celular do ex-deputado federal um dia antes da prisão de Cunha. - 12/06/2019](https://www.facebook.com/operamundi.br/posts/10157476006519120)
+- [Moro orientou Lava Jato a evitar apreensão de celular de Eduardo Cunha - Em mensagens, ex-juiz aparece orientando procurador Deltan Dallagnol a não solicitar a apreensão do aparelho celular do ex-deputado federal um dia antes da prisão de Cunha. - 12/06/2019](https://www.facebook.com/operamundi.br/posts/10157476006519120)
 
 ## Outras Personalidades (Brasil)
 
@@ -2544,11 +2559,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [7 candidatos a governador não seguem decisão dos partidos sobre apoio na disputa presidencial no 2º turno | Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/12/7-candidatos-a-governador-nao-seguem-decisao-dos-partidos-sobre-apoio-na-disputa-presidencial-no-2o-turno.ghtml)
 
-### Clodovil
-
-- [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
-
-- [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
 
 ### Delcídio Amaral (político do PSDB e PT)
 
@@ -2565,10 +2575,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
 
 - [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
-
-### Eneas Carneiro
-
-- [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
 
 
 ### Fernando Collor de Mello
