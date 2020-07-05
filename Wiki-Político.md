@@ -79,6 +79,7 @@ Categorias:
     - [Criança Esperança](#criança-esperança)
   - [Revista Veja](#revista-veja)
   - [Revista Isto É](#revista-isto-é)
+  - [O Antagonista](#o-antagonista)
   - [Regulamentação da Mídia](#regulamentação-da-mídia)
   - [Rádios comunitárias](#rádios-comunitárias)
   - [Coronéis da mídia](#coronéis-da-mídia)
@@ -225,6 +226,7 @@ Categorias:
   - [Paternidade do Plano Real](#paternidade-do-plano-real)
   - [Polícia Militar / Desmilitarização das polícias](#polícia-militar--desmilitarização-das-polícias)
   - [Aquecimento Global e Desmatamento](#aquecimento-global-e-desmatamento)
+  - [Reforma do Ensino](#reforma-do-ensino)
 - [STF](#stf)
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
@@ -233,7 +235,7 @@ Categorias:
   - [Teori Zavascki](#teori-zavascki)
   - [Luis Roberto Barroso](#luis-roberto-barroso)
   - [Rosa Weber](#rosa-weber)
-- [Violência nas ruas](#violência-nas-ruas)
+- [Violência / Fascismo](#violência--fascismo)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
   - [Interferência da PF](#interferência-da-pf)
@@ -522,6 +524,8 @@ Categorias:
 - [Protógenes pede que inquérito 2474 do STF tramite com transparência - YouTube](https://www.youtube.com/watch?v=ZaErPjBn3nA&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=19)
 
 - [Dirceu foi condenado sem provas, diz o Jurista Ives Gandra - YouTube](https://www.youtube.com/watch?v=fZHhunoQqDk&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=24)
+
+- [Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
 
 - [Palavra de Henrique Pizzolato na baixada santista - YouTube](https://www.youtube.com/watch?v=69BjP0NRKVw&index=26&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
@@ -1165,6 +1169,8 @@ Outras mortes relacionadas:
 
 - [Deu na ‘Forbes': Políticos brasileiros cavam a sepultura do país - Para a revista, o “drama político'' na capital do país está empurrando a economia do Brasil ao fundo do poço, e deve fazer com que o país continue a ver sua nota de crédito rebaixada por agências internacionais. E a culpa não é só do governo. - 22/09/2015](http://mariolobato.blogspot.com.br/2015/09/deu-na-forbes-politicos-brasileiros.html?m=1)
 
+- [Manchetômetro](http://www.manchetometro.com.br/)
+
 ### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
@@ -1224,6 +1230,10 @@ Outras mortes relacionadas:
 ### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
+
+### O Antagonista
+
+- [VÍDEO: Executivo da Odebrecht delata Diogo Mainardi, um dos donos do Antagonista](https://www.diariodocentrodomundo.com.br/video-executivo-da-odebrecht-delata-diogo-mainardi-um-dos-donos-antagonista/)
 
 ### Regulamentação da Mídia
 
@@ -1438,6 +1448,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
 
 - [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
+
+- [Nunca se roubou tão pouco (por Ricardo Semler) - Não sendo petista, e sim tucano, sinto-me à vontade para constatar que essa onda de prisões de executivos é um passo histórico para este país](https://www.sul21.com.br/opiniaopublica/2014/11/nunca-se-roubou-tao-pouco-por-ricardo-semler/amp/)
 
 #### Depoimentos/Elogios/Homenagens
 
@@ -2457,6 +2469,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Pesquisa Datafolha: Lula, 39%; Bolsonaro, 19%; Marina, 8%; Alckmin, 6%; Ciro, 5% | Eleição em Números Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/eleicao-em-numeros/noticia/2018/08/22/pesquisa-datafolha-lula-39-bolsonaro-19-marina-8-alckmin-6-ciro-5.ghtml)
 
+- ['Bolsonaro não é um risco para a democracia', afirma Ciro Gomes - 20/11/2018](https://www.correiobraziliense.com.br/app/noticia/politica/2018/11/20/interna_politica,720426/bolsonaro-nao-e-um-risco-para-a-democracia-afirma-ciro-gomes.shtml)
+
 #### Agressões e mentiras
 
 - [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
@@ -2931,6 +2945,10 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Satélite sino-brasileiro Cbers-4 é lançado e envia sinais para a Terra - 07/12/2014](http://agenciabrasil.ebc.com.br/pesquisa-e-inovacao/noticia/2014-12/satelite-sino-brasileiro-cbers-4-e-lancado-e-envia-sinais-para-0)
 
+### Reforma do Ensino
+
+- [Governo de Michel Temer contrata youtubers para elogiar reforma do Ensino Médio - O vídeo foi publicado no final de outubro do ano passado pelo canal Você Sabia, que conta com 7,1 milhões de assinantes no Youtube e é comandado por dois jovens, Lukas Marques e Daniel Molo. - 17/02/2017](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
+
 ## STF
 
 - [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
@@ -3040,7 +3058,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
 
-## Violência nas ruas
+## Violência / Fascismo
 
 - [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
 
@@ -3086,15 +3104,9 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Grupo de extrema-direita ataca alunos em campus da UnB](https://www.pragmatismopolitico.com.br/2016/06/grupo-de-extrema-direita-ataca-alunos-em-campus-da-unb.html)
 
-- [Governo contrata youtubers para elogiar reforma do Ensino Médio](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
+- [Não é só Marielle: conheça mais 24 casos de lideranças políticas mortas nos últimos quatro anos](https://operamundi.uol.com.br/politica-e-economia/49021/nao-e-so-marielle-conheca-mais-24-casos-de-liderancas-politicas-mortas-nos-ultimos-quatro-anos)
 
-- [Odebrecht delata Diogo Mainardi, um dos donos do Antagonista - YouTube](https://www.youtube.com/watch?v=O_yrSlFeMPA&feature=push-u-sub&attr_tag=FQ22R_dbcidZ_42A-6)
-
-- [Contribua com a Causa Operária TV - Fevereiro - Vaquinhas online | Vakinha.com.br](https://www.vakinha.com.br/vaquinha/contribua-com-a-causa-operaria-tv-fevereiro)
-
-- [Ciro Gomes fala sobre mensalão, mídia e governos yOWXVyFBKsM - YouTube](https://www.youtube.com/watch?v=Ijzcm2lbXuI)
-
-- [🔴Lula presta depoimento à PF – Dilma declara apoio à greve dos petroleiros – Seu Jornal 19.02.20 📰 - YouTube](https://www.youtube.com/watch?v=S7W5heoeCZI&feature=youtu.be&t=848)
+- [Em menos de 30 anos, 72 políticos foram mortos no Brasil](https://www.cartacapital.com.br/politica/em-menos-de-30-anos-72-politicos-foram-mortos-no-brasil/)
 
 ## Eleições 2018
 
