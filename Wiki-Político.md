@@ -16,6 +16,7 @@ Categorias:
 - [Capitalismo](#capitalismo)
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
   - [Presídios Privatizados](#presídios-privatizados)
+  - [Indústria farmacêutica](#indústria-farmacêutica)
 - [Comunismo](#comunismo)
 - [Corrupção](#corrupção)
   - [Corrupção no IBOPE](#corrupção-no-ibope)
@@ -369,6 +370,36 @@ Categorias:
 - [O negócio sujo das prisões privadas nos EUA](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
 - [Welcome to Jail Inc: how private companies make money off US prisons](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
+
+### Indústria farmacêutica
+
+- [‘Medicamentos que curam não são rentáveis e, portanto, não são desenvolvidos’, diz Nobel de Medicina](https://www.hypeness.com.br/2016/08/medicamentos-que-curam-nao-sao-rentaveis-e-portanto-nao-sao-desenvolvidos-diz-nobel-de-medicina/)
+
+- [Brasileiro descobre a cura do câncer e vai preso](https://www.facebook.com/Isaac.3D/videos/1618876518394067/)
+
+- [A diferença entre as reportagens de Domingo Espetacular e Fantástico sobre a Fosfoetanolamina](http://www.conexaojornalismo.com.br/colunas/saude/bemestar/a-diferenca-entre-as-reportagens-de-domingo-espetacular-e-fantastico-sobre-a-fosfoetanolamina-70-41069)
+
+- [Rede Globo e Dráuzio Varella se vendem ao Lobby nojento e orquestrado das indústrias químicas e farmacêuticas - Boicote realizado pela emissora quanto a potencialidade de cura da substância fosfoetanolamina sintética. (sentença de concessão liminar inserida ao final)](https://tarabori.jusbrasil.com.br/artigos/244272942/rede-globo-e-drauzio-varella-se-vendem-ao-lobby-nojento-e-orquestrado-das-industrias-quimicas-e-farmaceuticas)
+
+- [Playlist sobre a Fosfoetanolamina](https://www.youtube.com/playlist?list=PLw7bwcrlLw6LFH9t1NIJ8L699piXrVWnf)
+
+- [USP divulga comunicado sobre a substância fosfoetanolamina - 13/10/2015](http://www5.usp.br/99485/usp-divulga-comunicado-sobre-a-substancia-fosfoetanolamina)
+
+- [Professor Moises Goldbaum comenta discussões sobre a fosfoetanolamina - 15/10/2015](http://www5.usp.br/99625/professor-moises-goldbaum-comenta-comunicado-da-usp-sobre-a-fosfoetanolamina/)
+
+- [Professor Roger Chammas fala sobre a fosfoetanolamina na Rádio USP – Substância química teria eficácia contra tratamento do câncer, mas ainda não é regulamentada como medicamento. - 13/10/2015](http://www5.usp.br/99497/professor-roger-chammas-fala-sobre-a-fosfoetanolamina-na-radio-usp/)
+
+- [Reportagem da Record com a fosfo](https://www.facebook.com/marcanzzoni/videos/10204921323976315/)
+
+- [Vídeo que promete cura do câncer se espalha nas redes sociais; medicamento não foi testado em humanos - Por ainda não ser reconhecido pela Anvisa, pacientes têm acesso ao produto por meio de liminares emitidas pela Justiça - 17/10/2015](https://www.uai.com.br/app/noticia/saude/2015/10/17/noticias-saude,186906/video-que-promete-cura-do-cancer-se-espalha-nas-redes-sociais-medicam.shtml)
+
+- [A Globo disse que não foi feito teste para provar a toxicidade da substância... - Veja a imagem do teste feito pelo CEATOX BOTUCATU - UNESP - Campos Botucatu - Onde foram feitos os testes de toxicidades em ratos e o mesmo relata "Na necrópsia nada de importante foi constatado".](https://www.facebook.com/photo.php?fbid=10207918857075387&set=p.10207918857075387&type=3&theater)
+
+- [Mulher da reportagem da Record](https://www.facebook.com/dennis.cincinatus.9/videos/10153253088852426/)
+
+- [Outros vídeos](https://www.youtube.com/user/bernardob2010/videos)
+
+- [Pacientes curados lançam slogan: Juntos somos mais fortes](https://www.facebook.com/na.estevam/videos/920044094757201/)
 
 ## Comunismo
 
