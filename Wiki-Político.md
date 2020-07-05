@@ -34,6 +34,7 @@ Categorias:
     - [Prejuízos para o país](#prejuízos-para-o-país)
     - [Crimes da PF](#crimes-da-pf)
   - [Zelotes / Sonegação](#zelotes--sonegação)
+  - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
 - [BNDES](#bndes)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
@@ -401,6 +402,16 @@ Categorias:
 
 - [Pacientes curados lançam slogan: Juntos somos mais fortes](https://www.facebook.com/na.estevam/videos/920044094757201/)
 
+- [Fosfoetanolamina. Exposição do Dr.Gilberto Orivaldo Chierice - Audiência pública na Câmara dos Deputados no dia 12/11/2015. Exposição do Dr. Gilberto Orivaldo Chierice. Professor de química aposentado da USP.](https://www.youtube.com/watch?v=wqCvREU55w4)
+
+- [Depoimento de Gilberto Chierice à Lava Jato - Parte 1 - YouTube](https://www.youtube.com/watch?v=B453l50ocaQ)
+
+- [CCT/CAS/CDH - Fosfoetanolamina - 05/04/2016 - As comissões de Ciência, Tecnologia, Inovação, Comunicação e Informática (CCT), de Assuntos Sociais (CAS) e de Direitos Humanos e Legislação Participativa (CDH) realizam audiência pública interativa conjunta para discutir resultados obtidos pelo grupo de trabalho instituído para apoiar as etapas necessárias ao desenvolvimento clínico da Fosfoetanolamina. Entre os convidados estão representantes da Universidade de São Paulo (USP) e do Instituto Butantan.](https://www.youtube.com/watch?v=JEMlvXKw7-s&t=1h25m20s)
+
+- [Morre Gilberto Chierice, criador da “pílula do câncer” - YouTube](https://www.youtube.com/watch?v=4oG7rYLMVwo)
+
+- [São Carlos: ‘Só vai ser reconhecido daqui um tempo’, diz amigo de professor que criou ‘pílula do câncer’](https://www.z1portal.com.br/sao-carlos-so-vai-ser-reconhecido-daqui-um-tempo-diz-amigo-de-professor-que-criou-pilula-do-cancer/)
+
 ## Comunismo
 
 - [Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/?hc_ref=NEWSFEED)
@@ -695,6 +706,14 @@ Categorias:
 - [Operação Zelotes flagra o primo do Aécio Neves - 12/04/2015](http://aecionevesnao.blogspot.com/2015/04/operacao-zelotes-flagra-o-primo-do.html)
 
 - [A farsa midiática contra o filho de Lula](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
+
+### Panamá Papers (Offshores)
+
+- [Receita não divulga resultado de investigação do Panama Papers no Brasil](https://www.poder360.com.br/panama-papers/receita-nao-divulga-resultado-de-investigacao-com-dados-do-panama-papers/)
+
+- [Leia tudo sobre os Panama Papers no Brasil](https://fernandorodrigues.blogosfera.uol.com.br/2016/04/03/leia-tudo-sobre-os-panama-papers-no-brasil/)
+
+- [O caso Panamá Papers foi explicado por esse site gringo para que até uma criança entenda; confira | Hypeness – Inovação e criatividade para todos.](https://www.hypeness.com.br/2016/04/o-caso-panama-papers-foi-explicado-por-esse-site-gringo-para-que-ate-uma-crianca-entenda-confira/)
 
 ### Furnas
 
@@ -1792,6 +1811,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Popularidade de Dilma bate novo recorde e atinge 79%, diz Ibope](http://ultimosegundo.ig.com.br/politica/2013-03-19/popularidade-de-dilma-bate-novo-recorde-e-sobe-para-79-diz-ibope.html)
 
+- [Dilma é aprovada por 79% e supera Lula e FHC, diz CNI/Ibope - 19/03/2013](https://noticias.uol.com.br/politica/ultimas-noticias/2013/03/19/dilma-cni-ibope.htm)
+
 - [Sobre as "mentiras" na ditadura](https://www.facebook.com/BastidoresDaMidia/videos/825982830807931/)
 
 ##### Pedaladas fiscais
@@ -2171,6 +2192,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Deputada Carla Zambelli antecipou operações da PF contra governadores](https://www.metropoles.com/brasil/politica-brasil/deputada-carla-zambelli-antecipou-operacoes-da-pf-contra-governadores)
 
 - [OUÇA: ZAMBELLI OFERECE CARGO PARA ASSESSORA DE JOICE, EM TROCA DE DELAÇÃO](https://www.folhaf1.com.br/2020/06/ouca-zambelli-oferece-cargo-para.html)
+
+- [Carla Zambelli, Bia Kicis e outros deputados bolsonaristas são alvos da PF sobre fake news - Os parlamentares são investigados por ameaças, ofensas e fake news disseminadas contra integrantes do STF e seus familiares](https://www.cartacapital.com.br/politica/carla-zambelli-bia-kicis-e-outros-deputados-bolsonaristas-sao-alvos-da-pf-sobre-fake-news/)
 
 ### PMDB (MDB)
 
@@ -2637,6 +2660,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
 
+- [O Google vai googlar a Globo. Paulo Henrique Amorim em 6 minutos imperdíveis. E, se quiser comprar a RBS, tem uma informação importante. https://www.youtube.com/watch?v=eMzi52BIA-M](https://www.facebook.com/oburrista/videos/1619128768350351/)
+
+- [IG demite Paulo Henrique Amorim e tira site do ar - 18/03/2008](https://www.cartamaior.com.br/?/Editoria/Politica/IG-demite-Paulo-Henrique-Amorim-e-tira-site-do-ar/4/13983)
 
 ### Protógenes Queiroz (delegado da PF)
 
