@@ -32,6 +32,7 @@ Categorias:
   - [Lava Jato](#lava-jato)
     - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Prejuízos para o país](#prejuízos-para-o-país)
+    - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
     - [Crimes da PF](#crimes-da-pf)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
@@ -182,6 +183,7 @@ Categorias:
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Delcídio Amaral (político do PSDB e PT)](#delcídio-amaral-político-do-psdb-e-pt)
+  - [Edir Macedo (Igreja Universal, TV Record)](#edir-macedo-igreja-universal-tv-record)
   - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
   - [Fernando Collor de Mello](#fernando-collor-de-mello)
@@ -368,7 +370,7 @@ Categorias:
 
 ### Presídios Privatizados
 
-- [A 13ª Emenda (13th, 2016) | Documentario Netflix - Trailer Legendado - YouTube](https://www.youtube.com/watch?v=0RPt4vEvhpI&feature=youtu.be)
+- [A 13ª Emenda (13th, 2016) | Documentario Netflix](https://www.youtube.com/watch?v=0RPt4vEvhpI)
 
 - [O negócio sujo das prisões privadas nos EUA](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
@@ -487,7 +489,7 @@ Categorias:
 
 - [Globo dá sinais de que, se farsa ruir, Barbosa é quem vai pagar a conta](http://www.redebrasilatual.com.br/blogs/helena/2013/11/globo-da-sinais-de-que-se-farsa-ruir-barbosa-e-que-vai-pagar-a-conta-4280.html)
 
-- [Protógenes pede que inquérito 2474 do STF tramite com transparência - YouTube](https://www.youtube.com/watch?v=ZaErPjBn3nA&feature=youtu.be)
+- [Protógenes pede que inquérito 2474 do STF tramite com transparência - YouTube](https://www.youtube.com/watch?v=ZaErPjBn3nA)
 
 - [Augusto Nunes entrevista LULA sobre Jose Dirceu em 2005 - YouTube](https://www.youtube.com/watch?v=d8gCYJ39itY)
 
@@ -643,8 +645,6 @@ Categorias:
 
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
-- [Tacla Durán, o homem-bomba da Lava Jato - YouTube](https://www.youtube.com/watch?v=VbpGh3AkCrE&feature=youtu.be)
-
 - [O juiz Moro, da Lava Jato, oposição e velha mídia, não gostaram do fatiamento da Lava Jato pelo STF. Pressionam contra o fatiamento mas quem fatiou a ação Banestado? Os mesmos procuradores e... Moro: goo.gl/m1qVAM  Janio de Freitas.](https://www.facebook.com/permalink.php?story_fbid=472040982957188&id=223843157776973)
 
 - ["O que diz o delegado que denunciou os [delegados da PF que investigam a Lava Jato] grampeadores do Youssef"](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
@@ -684,6 +684,17 @@ Categorias:
 - [Lava Jato torra a riqueza e os empregos: Odebrecht em recuperação judicial](https://reinaldoazevedo.blogosfera.uol.com.br/2019/06/17/a-lava-jato-torra-a-riqueza-e-os-empregos-odebrecht-em-recuperacao-judicia/)
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
+
+
+#### Rodrigo Tacla Duran (advogado da Odebrecht)
+
+- [Tacla Durán, o homem-bomba da Lava Jato - 19/09/2017](https://www.youtube.com/watch?v=VbpGh3AkCrE)
+
+- [Documentário: A Indústria da Delação Premiada - 30/01/2018](https://www.youtube.com/watch?v=HUduKGWp6xU)
+
+- [Tacla Duran fala com advogados de Lula - Em um depoimento de 41 minutos, acompanhado por um escrivão e reduzida em ata notarial, os advogados de Lula entrevistaram pela Internet o advogado Tacla Duran, que trabalhou para a Odebrecht. A conversa serviu de base para a impetração de hc para obrigar Moro a aceitar o depoimento de Tacla. - 15/12/2017](https://www.youtube.com/watch?v=4n_2AbQnMbU)
+
+- [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
 
 #### Crimes da PF
 
@@ -893,7 +904,7 @@ Categorias:
 
 ### Russia / Putin
 
-- [Putin explica como os Estados Unidos criaram o ISIS - YouTube](https://www.youtube.com/watch?v=AzQk-5g3-O8&feature=youtu.be)
+- [Putin explica como os Estados Unidos criaram o ISIS - YouTube](https://www.youtube.com/watch?v=AzQk-5g3-O8)
 
 - [Putin age contra o ISIS](https://www.facebook.com/maluaires/videos/10206937914982276/)
 
@@ -953,7 +964,7 @@ Categorias:
 
 ### Venezuela
 
-- [Deputado Ivan Valente fala sobre a Venezuela e discute com opositor - YouTube](https://www.youtube.com/watch?v=M7ENHQiJc1g&feature=youtu.be)
+- [Deputado Ivan Valente fala sobre a Venezuela e discute com opositor - YouTube](https://www.youtube.com/watch?v=M7ENHQiJc1g)
 
 - [Jimmy Carter sobre o melhor sistema eleitoral do mundo](https://www.youtube.com/watch?v=rI4z_N2L3nI)
 
@@ -1425,7 +1436,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [ConJur - Lula sanciona Lei da Ficha Limpa, mas aplicação neste ano é dúvida](http://www.conjur.com.br/2010-jun-04/lula-sanciona-lei-ficha-limpa-aplicacao-neste-ano-duvida)
 
-- [Lula, discurso histórico nos EUA parte 6: fim dos paraísos fiscais - YouTube](https://www.youtube.com/watch?v=d0cUYFKXjvs&feature=youtu.be)
+- [Lula, discurso histórico nos EUA parte 6: fim dos paraísos fiscais - YouTube](https://www.youtube.com/watch?v=d0cUYFKXjvs)
 
 - [Congresso estabelece fim do voto secreto para cassações](http://www.brasil.gov.br/governo/2013/11/congresso-estabelece-fim-do-voto-secreto-para-cassacoes)
 
@@ -1451,7 +1462,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Imprensa internacional destaca combate à corrupção como legado de Dilma - 07/08/2015](https://pt.org.br/imprensa-internacional-destaca-combate-a-corrupcao-como-legado-de-dilma/)
 
-- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&feature=youtu.be&list=UU6AVYYHC-GswIhS2xlYUb5g)
+- [Lista de Furnas: Rogério Correia apresenta a Janot tem provas para investigação contra Aécio - YouTube](https://www.youtube.com/watch?v=G6kJWAx8uJE&list=UU6AVYYHC-GswIhS2xlYUb5g)
 
 - [Bancada do PT cobra isonomia nas investigações da Lava Jato - YouTube](https://www.youtube.com/watch?v=9F5Gb4Netp4)
 
@@ -1554,7 +1565,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Golpe no Brasil 2014
 
-- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac&feature=youtu.be)
+- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac)
 
 #### Crise de 2014 ("Apesar da crise...")
 
@@ -2564,6 +2575,12 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
 
+### Edir Macedo (Igreja Universal, TV Record)
+
+- [O Segredo dos Deuses, ep. 1 - Crianças portuguesas foram levadas para o estrangeiro através de uma rede de adoções ilegais, que se servia de um lar da Igreja Universal do Reino de Deus. Muitas destas crianças foram adotadas por bispos da IURD. Há casos de meninos escolhidos por fotografias. - 11/12/2017](https://www.youtube.com/watch?v=yczNvJt9hYE&list=PLuYPQRe9XElpbDf5EQYm__QRSf6yBEzMI)
+
+- [A fortuna de pastores brasileiros chama a atenção da revista Forbes - 01/06/2019](https://www.diariodocentrodomundo.com.br/essencial/a-fortuna-de-pastores-brasileiros-chama-a-atencao-da-revista-forbes/)
+
 ### Eduardo Campos
 
 - [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
@@ -2592,7 +2609,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Capitalistas sem Capital - Publicações](https://www.facebook.com/capitalistasemcapital/photos/a.567449850037401.1073741829.566577393457980/1418732808242430/?type=3&theater)
 
-- [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg&feature=youtu.be)
+- [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg)
 
 - [General que quer dar golpe militar é...](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
 
@@ -2603,7 +2620,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Protestos contra jornal O Globo após suicídio em 1954](https://www.facebook.com/pauloamatoinha/posts/701175753317315)
 
-- [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY&feature=youtu.be)
+- [O SUICÍDIO DE GETÚLIO VARGAS - YouTube](https://www.youtube.com/watch?v=qJcod5omOcY)
 
 ### Hildegard Angel (jornalista, filha da Zuzu Angel)
 
@@ -2715,7 +2732,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Sérgio Cabral
 
-- [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo&feature=youtu.be)
+- [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo)
 
 ### Sérgio Moro
 
@@ -2777,7 +2794,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Professor de Direito e Juiz, Alexandre Rosa mostra como age o Juiz Sergio Moro](https://www.youtube.com/watch?v=DJg2OGIP9Ag)
 
-- [Melhor e Mais Justo: Lava Jato](https://www.youtube.com/watch?v=Vn-DafbxPiY&feature=youtu.be)
+- [Melhor e Mais Justo: Lava Jato](https://www.youtube.com/watch?v=Vn-DafbxPiY)
 
 http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/
 
