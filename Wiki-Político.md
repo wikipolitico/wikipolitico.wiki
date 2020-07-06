@@ -28,7 +28,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
     - [Sérgio Moro](#sérgio-moro)
     - [Sérgio Moro - Ligações com o PSDB](#sérgio-moro---ligações-com-o-psdb)
-    - [Sérgio Moro - Derrotas / Julgamentos / Arbitrariedades](#sérgio-moro---derrotas--julgamentos--arbitrariedades)
     - [Alberto Youssef (doleiro no Banestado e na Lava Jato)](#alberto-youssef-doleiro-no-banestado-e-na-lava-jato)
     - [Delcídio Amaral (ex-PSDB e ex-PT)](#delcídio-amaral-ex-psdb-e-ex-pt)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
@@ -124,22 +123,21 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [Crise da Previdência](#crise-da-previdência)
-    - [Protestos de junho de 2013](#protestos-de-junho-de-2013)
     - [Copa do Mundo 2014](#copa-do-mundo-2014)
     - [Gastos na campanha 2014](#gastos-na-campanha-2014)
     - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
-    - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
-      - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
+    - [Protestos de junho de 2013](#protestos-de-junho-de-2013)
     - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
     - [Crise de 2015](#crise-de-2015)
+    - [Golpe no Brasil 2016](#golpe-no-brasil-2016)
+      - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Apoio militar internacional](#apoio-militar-internacional)
     - [CF/88](#cf88)
     - [Luiz Inácio Lula da Silva (Lula)](#luiz-inácio-lula-da-silva-lula)
-      - [Verdades](#verdades)
       - [Secretário Geral da ONU](#secretário-geral-da-onu)
-      - [Honoris Causa](#honoris-causa)
+      - [Honoris Causa / Homenagens](#honoris-causa--homenagens)
       - [Prêmios e presentes](#prêmios-e-presentes)
-      - [Homenagens](#homenagens)
+      - [Palestras do Lula](#palestras-do-lula)
       - [Libertação de prisioneira política no Irã](#libertação-de-prisioneira-política-no-irã)
       - [Estátua na Casa Branca](#estátua-na-casa-branca)
       - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
@@ -437,7 +435,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 ### Farsa do Mensalão do PT
 
-- [MICO LEÃO DOURADO: VOCE QUE NÃO VOTA NO PT - TEM ÓDIO - POR CAUSA DO MENSALÃO...](https://micoleaodourado.blogspot.com.br/2014/10/para-voce-que-nao-vota-no-pt-por-causa.html)
+- [VOCE QUE NÃO VOTA NO PT - TEM ÓDIO - POR CAUSA DO MENSALÃO...](https://micoleaodourado.blogspot.com.br/2014/10/para-voce-que-nao-vota-no-pt-por-causa.html)
 
 - [A inocência de Henrique Pizzolato é nossa única arma contra o golpe! - YouTube](https://www.youtube.com/watch?v=9uSudavqCsg&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
@@ -585,6 +583,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [PT pede que investigações da Lava Jato se estendam ao governo FHC](http://www.viomundo.com.br/politica/lava-jato.html)
 
+- [Entenda a absurda perseguição política contra Lula - 04/09/2018](https://www.facebook.com/Lula/videos/1085440814858251/)
+
 - [SÉRIE "LAVA JATO LADO B - A INFLUÊNCIA DOS EUA E A INDÚSTRIA DO COMPLIANCE" - 12/02/2020](https://www.youtube.com/watch?v=dd995ei6wkA&list=PLZUPpD2EGpfqW0P33USs1QyexrIaBFjmU)
 
 - Wikipédia: [Pessoas envovidas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_envolvidas_na_Opera%C3%A7%C3%A3o_Lava_Jato) e [Pessoas condenadas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_condenadas_na_Opera%C3%A7%C3%A3o_Lava_Jato)
@@ -598,6 +598,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Lava Jato torra a riqueza e os empregos: Odebrecht em recuperação judicial](https://reinaldoazevedo.blogosfera.uol.com.br/2019/06/17/a-lava-jato-torra-a-riqueza-e-os-empregos-odebrecht-em-recuperacao-judicia/)
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://www.tijolaco.net/blog/o-dr-moro-fez-diferenca-fez-na-vida-de-250-mil-operarios-humildes-e-agora-desempregados/)
 
 #### Refinaria de Abreu e Lima (PSDB/PP/PSB)
 
@@ -719,39 +721,13 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
 
-- [Portal Veritas 2: Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
+- [Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
 
 - [Edson DK - A Folha de São Paulo mentiu hoje: ela afirma que apenas...](https://www.facebook.com/100007344401490/videos/1869210220000440/?pnref=story)
 
 - [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
 
-- [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
-
-#### Sérgio Moro - Ligações com o PSDB
-
-- [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
-
-- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
-
-- [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
-
-- [Cafezinho: prêmio da Globo a juízes é propina](https://www.brasil247.com/pt/247/midiatech/180698/Cafezinho-pr%C3%AAmio-da-Globo-a-ju%C3%ADzes-%C3%A9-propina.htm)
-
-- [Moro trabalhou para advogado do PSDB que desviou 500 milhões da prefeitura de Maringá](http://www.plantaobrasil.com.br/news.asp?nID=84551)
-
-- [Máfia das falências](http://www.plantaobrasil.com.br/news.asp?nID=88718)
-
-- [Informante da lavo jato é suplente de Dias, parente de Moro, e dono da Globo/PR](http://www.plantaobrasil.com.br/news.asp?nID=87176)
-
-- [Primo da mulher de Moro é preso em investigação da qual juiz abriu mão - Procurado pela reportagem, o juiz Sérgio Moro disse que desconhece parentesco com Luiz Fernando. "Se tiver parentesco, é muito distante, por parte de bisavô", disse](https://www.cartamaior.com.br/?/Editoria/Que-Justica-e-essa-/Primo-da-mulher-de-Moro-e-preso-em-investigacao-da-qual-juiz-abiu-mao/62/41868)
-
-- [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
-
-- [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
-
-- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://www.tijolaco.net/blog/o-dr-moro-fez-diferenca-fez-na-vida-de-250-mil-operarios-humildes-e-agora-desempregados/)
-
-#### Sérgio Moro - Derrotas / Julgamentos / Arbitrariedades
+- [Os nossos irmãos em CRISTO de PORTUGAL ficaram HORRORIZADOS ao saber que o juiz MORO é Maçom GRAU 33. Mas nós sabemos que Moro ajudou no GOLPE para coloca o seu irmão religioso TEMER no poder. MORO desempregou mais de 3 milhões de pessoas em plena crise mundial não respeitando os acordos de leniência que é válido em todo o mundo, ou o mundo está certo ou MORO quem esta com a razão. - 14/05/2017](https://www.facebook.com/542036082606540/videos/1094779017332241/)
 
 - [Réu preso 7 meses por Moro é absolvido em 2ª instância](http://www.ocafezinho.com/2015/09/23/reu-preso-7-meses-por-moro-e-absolvido-em-2a-instancia/)
 
@@ -774,6 +750,28 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 - [Números da lava-jato](https://www.facebook.com/permalink.php?story_fbid=478029862358300&id=223843157776973)
 
 - [Treinamento de Moro pelo governo norte-americano](https://wikileaks.org/plusd/cables/09BRASILIA1282_a.html)
+
+#### Sérgio Moro - Ligações com o PSDB
+
+- [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
+
+- [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
+
+- [Cafezinho: prêmio da Globo a juízes é propina](https://www.brasil247.com/pt/247/midiatech/180698/Cafezinho-pr%C3%AAmio-da-Globo-a-ju%C3%ADzes-%C3%A9-propina.htm)
+
+- [Moro trabalhou para advogado do PSDB que desviou 500 milhões da prefeitura de Maringá](http://www.plantaobrasil.com.br/news.asp?nID=84551)
+
+- [Máfia das falências](http://www.plantaobrasil.com.br/news.asp?nID=88718)
+
+- [Informante da lavo jato é suplente de Dias, parente de Moro, e dono da Globo/PR](http://www.plantaobrasil.com.br/news.asp?nID=87176)
+
+- [Primo da mulher de Moro é preso em investigação da qual juiz abriu mão - Procurado pela reportagem, o juiz Sérgio Moro disse que desconhece parentesco com Luiz Fernando. "Se tiver parentesco, é muito distante, por parte de bisavô", disse](https://www.cartamaior.com.br/?/Editoria/Que-Justica-e-essa-/Primo-da-mulher-de-Moro-e-preso-em-investigacao-da-qual-juiz-abiu-mao/62/41868)
+
+- [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
+
+- [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
 
 #### Alberto Youssef (doleiro no Banestado e na Lava Jato)
 
@@ -1474,29 +1472,23 @@ Outras mortes relacionadas:
 
 ### Rede Globo
 
-#### Criança Esperança
-
-- [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
-
-- [WikiLeaks divulga documento e prova que a Globo fica com 90% do dinheiro do Criança Esperança](http://www.semprequestione.com/2016/01/wikileaks-divulga-documento-e-prova-que.html#.WF6I0vkrJPY)
-
-- [TRIBUNA DA INTERNET | Justiça pode devolver TV Globo/SP a seus verdadeiros donos](http://www.tribunadainternet.com.br/justica-pode-devolver-tv-globosp-a-seus-verdadeiros-donos/)
+- [Justiça pode devolver TV Globo/SP a seus verdadeiros donos](http://www.tribunadainternet.com.br/justica-pode-devolver-tv-globosp-a-seus-verdadeiros-donos/)
 
 - [A História Secreta da Rede Globo - YouTube](https://www.youtube.com/watch?v=cX6BHoKPHZ4)
 
 - [Economist: Globo é certamente a empresa mais poderosa do Brasil](http://jornalggn.com.br/noticia/economist-globo-e-certamente-a-empresa-mais-poderosa-do-brasil)
 
-- [TRIBUNA DA INTERNET | Documento do Ministério das Comunicações possibilita confirmação da fraude de Roberto Marinho para se apossar da TV Globo de SP, o que já fora reconhecido pela Justiça em 1993](http://tribunadainternet.com.br/ministerio-das-comunicacoes-confirma-fraude-de-roberto-marinho-na-usurpacao-da-tv-globo-de-sao-paulo/)
+- [Documento do Ministério das Comunicações possibilita confirmação da fraude de Roberto Marinho para se apossar da TV Globo de SP, o que já fora reconhecido pela Justiça em 1993](http://tribunadainternet.com.br/ministerio-das-comunicacoes-confirma-fraude-de-roberto-marinho-na-usurpacao-da-tv-globo-de-sao-paulo/)
 
 - [Brizola - Eleições - 1989.mp4 - YouTube](https://www.youtube.com/watch?v=k41KDXRlka4)
 
 - [Jornalista conta como funciona a manipulação da informação na Globo](http://www.ocafezinho.com/2015/08/07/jornalista-conta-como-funciona-a-manipulacao-da-informacao-na-globo/)
 
-- [Pagina do E | THE ECONOMIST: Poder da Globo não tem paralelo no mundo](http://paginadoenock.com.br/a-dominacao-da-rede-globo-revista-inglesa-the-economist-ressalta-o-poderoso-imperio-que-a-rede-globo-possui-no-brasil-em-pleno-seculo-21-e-afirma-que-nivel-de-concentracao-da-tv-globo-e-algo-se/)
+- [THE ECONOMIST: Poder da Globo não tem paralelo no mundo](http://paginadoenock.com.br/a-dominacao-da-rede-globo-revista-inglesa-the-economist-ressalta-o-poderoso-imperio-que-a-rede-globo-possui-no-brasil-em-pleno-seculo-21-e-afirma-que-nivel-de-concentracao-da-tv-globo-e-algo-se/)
 
 - [REDE GLOBO - Na Visão da Imprensa Internacional - YouTube](https://www.youtube.com/watch?v=IEyMqOg_yrY)
 
-- [Amaury Ribeiro sobre FHC](https://www.facebook.com/alutaonline/videos/367055180140232/)
+- [Amaury Ribeiro sobre FHC - Amaury Ribeiro sobre FHC: "quem diz hoje que FHC é um cara sério, tem que ser preso" O Globo é ligado alto tucanato - A imprensa nunca me deixou publicar o que esta nesse livro - " Link com entrevista completa sobre o lançamento do Livro : http://www.tijolaco.com/privataria-tu... - ESPALHEM!!](https://www.facebook.com/alutaonline/videos/367055180140232/)
 
 - [Documentos dizem que Roberto Marinho (Rede Globo) foi principal articulador da Ditadura Militar](http://wagnerfrancesco.jusbrasil.com.br/noticias/167727889/documentos-dizem-que-roberto-marinho-rede-globo-foi-principal-articulador-da-ditadura-militar?utm_campaign=newsletter-daily_20150218_745&utm_medium=email&utm_source=newsletter)
 
@@ -1509,6 +1501,12 @@ Outras mortes relacionadas:
 - [Muito Além do Cidadão Kane (Beyond Citizen Kane) - 1993 (FullHD 1080p - Upscalled) - YouTube](https://www.youtube.com/watch?v=s-8scOe31D0)
 
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
+
+#### Criança Esperança
+
+- [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
+
+- [WikiLeaks divulga documento e prova que a Globo fica com 90% do dinheiro do Criança Esperança](http://www.semprequestione.com/2016/01/wikileaks-divulga-documento-e-prova-que.html#.WF6I0vkrJPY)
 
 ### Revista Veja
 
@@ -1639,6 +1637,8 @@ Outras mortes relacionadas:
 - [br29.com.br](http://br29.com.br/lider-do-movimento-brasil-livre-usa-varios-nomes-e-tem-27-processos-na-justica/#)
 
 - [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
+
+- [Quem financia os protestos do dia 13? - Só no ano passado, o Estudantes pela Liberdade no Brasil (fundador do Movimento Brasil Livre) recebeu cerca de R$ 300 mil de organizações como a Atlas e a Students for Liberty - 12/03/2016](https://www.redebrasilatual.com.br/politica/2016/03/quem-sao-os-financiadores-dos-protestos-do-dia-13-2945/)
 
 ## Violência / Fascismo
 
@@ -1866,10 +1866,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
 
-#### Protestos de junho de 2013
-
-- [Entenda o que é a PEC 37 - 18/06/2013](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
-
 #### Copa do Mundo 2014
 
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
@@ -1890,27 +1886,19 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O PSDB e a recusa de SP e MG ao pacote energético](http://jornalggn.com.br/blog/luisnassif/o-psdb-e-a-recusa-de-sp-e-mg-ao-pacote-energetico)
 
-#### Golpe no Brasil 2014
+#### Protestos de junho de 2013
 
-- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac)
+- [Desmascarando a manipulação da Globo - YouTube](https://www.youtube.com/watch?v=XF1Ovh8cMxM&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-##### Tribunal de Contas da União (TCU)
+- [Rede Globo | Manipulação da mídia hegemônica nos protestos de sexta-feira 26.07.2013 em SP - Mais uma vez  essa nossa mídia diária mostra a sua cara e tenta nos mais simples detalhes enganar seus leitores e telespectadores com suas publicações tendenciosas. Neste dia houve um ato que já havia sido marcado pelas rede sociais para dar apoio aos irmãos cariocas nas ruas de SP, com saída marcada no vão livre do MASP. - YouTube](https://www.youtube.com/watch?v=QO6EFNW1G8Y&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
+- [Globo entra na justiça contra a exibição deste vídeo - Muitos jovens e adolescentes em processo de formação política ainda não se dão conta dos "mandos" da família Marinho no Brasil. É de suma importância que materiais como este sejam conhecidos do público. - YouTube](https://www.youtube.com/watch?v=wxg1kbhp4Eo&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Delator relata pagamento de propina a filho do presidente do TCU](http://www.revistaforum.com.br/blog/2015/06/delator-relata-pagamento-de-propina-a-filho-do-presidente-do-tcu/)
+- [PROTESTOS CONTRA REDE GLOBO - Uma coletânea "muito resumida" de gritos de "ORDEM" à REDE GLOBO nas manifestações de Junho de 2013... Hey, GLOBO, VTNC!!!!- YouTube](https://www.youtube.com/watch?v=on_YoutrBAQ&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Careca citou Cunha, Anastasia, Argolo e filho de ministro do TCU - Conhecido como Careca, o policial federal Jayme Alves de Oliveira Filho, acusado de ser transportador de dinheiro de propinas do doleiro Alberto Youssef, entregou pelo menos R$ 16,7 milhões em 'dinheiro vivo' entre 2011 e 2012; ele disse em depoimento à PF que entregou, em 2010, R$ 1 milhão ao então candidato a governador de Minas Gerais Antônio Anastasia (PSDB) e cita ainda os deputados Eduardo Cunha (PMDB) e Luiz Argôlo (SD), e Tiago Cedraz, filho do presidente do TCU, Aroldo Cedraz, como beneficiários do dinheiro que distribuía - 08/01/2015](http://www.brasil247.com/pt/247/brasil/166000/Careca-citou-Cunha-Anastasia-Argolo-e-filho-de-ministro-do-TCU.htm)
+- [Revolução e Protestos | Mídia Ninja na manifestação manipulada pela mídia hegemônica. - Veja aqui como a reportagem do Jornal Nacional da Rede Globo manipulou esse ato. - YouTube](https://www.youtube.com/watch?v=n3954Xdr_rM&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
-- [Sonegação bilionária: Ministro do TCU, Augusto Nardes, foi pego na Operação Zelotes - 08/09/2015](http://limpinhoecheiroso.com/2015/09/13/sonegacao-bilionaria-ministro-do-tcu-augusto-nardes-foi-pego-na-operacao-zelotes/)
-
-- [Imóveis de filho de presidente do TCU somam R$ 13 milhões - 16/07/2015](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/16/imoveis-de-filho-de-presidente-do-tcu-somam-r-13-milhoes.htm?cmpid=tw-uolnot)
-
-- [Entenda porque todos os corruptos querem a saída da Dilma? - 27/06/2015](https://fichacorrida.wordpress.com/2015/06/27/entenda-por-que-todos-os-corruptos-querem-a-sada-da-dilma/)
-
-- [Nardes diz que foi ameaçado de morte durante análise de contas - O ministro do TCU (Tribunal de Contas da União) Augusto Nardes disse nesta quarta-feira (7) que foi ameaçado de morte nos meses em que ele atuou como relator das contas de 2014 do governo da presidente Dilma Rousseff (PT) - 07/10/2015](http://noticias.bol.uol.com.br/ultimas-noticias/brasil/2015/10/07/nardes-diz-que-foi-ameacado-de-morte-durante-analise-de-contas.htm)
-
-- [Filho de presidente do TCU tem R$ 13 milhões em imóveis com apenas 33 anos - Aos 33 anos, filho de presidente do TCU tem R$ 13 milhões em imóveis. Tiago Cedraz, advogado, é acusado de receber propinas milionárias de investigados na Operação Lava Jato - 17/07/2015](https://www.pragmatismopolitico.com.br/2015/07/filho-de-presidente-do-tcu-tem-r-13-milhoes-em-imoveis-com-apenas-33-anos.html)
+- [Entenda o que é a PEC 37 - 18/06/2013](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
 
 #### Crise de 2014 ("Apesar da crise...")
 
@@ -1960,6 +1948,28 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Crescimento do PIB com o PT](https://www.facebook.com/desmascarandooficial/videos/1877880935777312/)
 
+#### Golpe no Brasil 2016
+
+- [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac)
+
+##### Tribunal de Contas da União (TCU)
+
+- [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
+
+- [Delator relata pagamento de propina a filho do presidente do TCU](http://www.revistaforum.com.br/blog/2015/06/delator-relata-pagamento-de-propina-a-filho-do-presidente-do-tcu/)
+
+- [Careca citou Cunha, Anastasia, Argolo e filho de ministro do TCU - Conhecido como Careca, o policial federal Jayme Alves de Oliveira Filho, acusado de ser transportador de dinheiro de propinas do doleiro Alberto Youssef, entregou pelo menos R$ 16,7 milhões em 'dinheiro vivo' entre 2011 e 2012; ele disse em depoimento à PF que entregou, em 2010, R$ 1 milhão ao então candidato a governador de Minas Gerais Antônio Anastasia (PSDB) e cita ainda os deputados Eduardo Cunha (PMDB) e Luiz Argôlo (SD), e Tiago Cedraz, filho do presidente do TCU, Aroldo Cedraz, como beneficiários do dinheiro que distribuía - 08/01/2015](http://www.brasil247.com/pt/247/brasil/166000/Careca-citou-Cunha-Anastasia-Argolo-e-filho-de-ministro-do-TCU.htm)
+
+- [Sonegação bilionária: Ministro do TCU, Augusto Nardes, foi pego na Operação Zelotes - 08/09/2015](http://limpinhoecheiroso.com/2015/09/13/sonegacao-bilionaria-ministro-do-tcu-augusto-nardes-foi-pego-na-operacao-zelotes/)
+
+- [Imóveis de filho de presidente do TCU somam R$ 13 milhões - 16/07/2015](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/16/imoveis-de-filho-de-presidente-do-tcu-somam-r-13-milhoes.htm?cmpid=tw-uolnot)
+
+- [Entenda porque todos os corruptos querem a saída da Dilma? - 27/06/2015](https://fichacorrida.wordpress.com/2015/06/27/entenda-por-que-todos-os-corruptos-querem-a-sada-da-dilma/)
+
+- [Nardes diz que foi ameaçado de morte durante análise de contas - O ministro do TCU (Tribunal de Contas da União) Augusto Nardes disse nesta quarta-feira (7) que foi ameaçado de morte nos meses em que ele atuou como relator das contas de 2014 do governo da presidente Dilma Rousseff (PT) - 07/10/2015](http://noticias.bol.uol.com.br/ultimas-noticias/brasil/2015/10/07/nardes-diz-que-foi-ameacado-de-morte-durante-analise-de-contas.htm)
+
+- [Filho de presidente do TCU tem R$ 13 milhões em imóveis com apenas 33 anos - Aos 33 anos, filho de presidente do TCU tem R$ 13 milhões em imóveis. Tiago Cedraz, advogado, é acusado de receber propinas milionárias de investigados na Operação Lava Jato - 17/07/2015](https://www.pragmatismopolitico.com.br/2015/07/filho-de-presidente-do-tcu-tem-r-13-milhoes-em-imoveis-com-apenas-33-anos.html)
+
 #### Apoio militar internacional
 
 - [Evo Morales ameaça invadir o Brasil para defender Lula, Dilma e PT - YouTube](https://www.youtube.com/watch?v=Ky71R7ToeJk)
@@ -1982,19 +1992,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Luiz Inácio Lula da Silva (Lula)
 
-##### Verdades
+- [O que a CIA dizia sobre Lula na década de 1980](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980/)
 
-- [Financial Times: O patrimônio de Lula | ALÔ BRASIL](https://alopresidentabr.wordpress.com/2015/11/03/financial-times-o-patrimonio-de-lula/)
+- [Financial Times: O patrimônio de Lula](https://alopresidentabr.wordpress.com/2015/11/03/financial-times-o-patrimonio-de-lula/)
 
 - [Popularidade de Lula é recorde mundial, aponta CNT/Sensus](http://www.pragmatismopolitico.com.br/2010/12/popularidade-de-lula-e-recorde-mundial.html)
 
 - [PEC "anti-Lula"](http://www.netcina.com.br/2015/09/pec-diz-ser-desleal-lula-concorrer-em-2018-por-causa-de-seu-legado.html)
 
-- [Lula foi contra novas eleições quando FHC amargava crise econômica](http://jornalggn.com.br/noticia/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-economica)
+- [Lula foi contra novas eleições quando FHC amargava crise econômica](https://jornalggn.com.br/memoria/lula-foi-contra-novas-eleicoes-quando-fhc-amargava-crise-na-economia/)
 
-- [Marcha dos 100 mil contra FHC em 25/8/1999](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
-
-- [Lobby de ex-presidentes](https://www.facebook.com/permalink.php?story_fbid=472505802910706&id=223843157776973)
+- [Marcha dos 100 mil contra FHC em 25/8/1999 - No dia seguinte, 26 de agosto de 1999, a oposição faria em Brasília a Marcha dos 100 mil, gritando “Fora, FHC!”. Brizola pregaria a renúncia do presidente e do vice e a convocação de novas eleições. MST e CUT exigiriam impeachment. “O líder do maior partido da oposição, Luiz Inácio Lula da Silva (PT), disse no Rio que o objetivo do movimento é pedir a abertura de uma CPI para apurar suposto crime de responsabilidade de FHC na privatização das teles. ‘Pode-se até chegar ao impeachment, a partir do que for apurado pela CPI'”, publicou a Folha.](http://jornalggn.com.br/noticia/impeachment-por-antonio-prata)
 
 ##### Secretário Geral da ONU
 
@@ -2002,11 +2010,19 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula tem chances reais de ser secretário-geral da ONU](http://culturapolitica.info/?p=98)
 
-##### Honoris Causa
+##### Honoris Causa / Homenagens
 
 - [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
 - [CQC - Felipe Andreoli vai a Europa e entrevista Lula - 28/04/2014](https://www.youtube.com/watch?v=95FhIZAYu0Y)
+
+- [Video de brasileiros e estrangeiros em defesa do legado de Lula](https://www.facebook.com/erica.caminha/posts/10211638059212025)
+
+- [DAVOS PREMIA LULA COMO ESTADISTA GLOBAL - YouTube](https://www.youtube.com/watch?v=-_98FJGARRY&feature=push-u-sub&attr_tag=iRD-YkFAVIY-6)
+
+- [Por que você não soube hoje do 36º título de doutor honoris causa do Lula? - "Um dos maiores esportes da mídia, como diz o sociólogo Marcelo Zero em seu artigo, é praticar o antipetismo" - 22/05/2020](https://www.brasildefato.com.br/2020/05/22/artigo-por-que-voce-nao-soube-hoje-do-36-titulo-de-doutor-honoris-causa-do-lula)
+
+- [Lula recebe 36º título de Doutor Honoris Causa - 22/05/2020](https://institutolula.org/lula-recebe-titulo-de-doutor-honoris-causa-da-universidade-de-rosario)
 
 - Wikipédia: [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
 
@@ -2020,15 +2036,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - ["Eu fui o presidente que mais ganhou presentes", diz Lula sobre acervo](https://guiame.com.br/gospel/noticias/eu-fui-o-presidente-que-mais-ganhou-presentes-diz-lula-sobre-acervo.html)
 
-##### Homenagens
+##### Palestras do Lula
 
-- [Video de brasileiros e estrangeiros em defesa do legado de Lula](https://www.facebook.com/erica.caminha/posts/10211638059212025)
+- [Playlist com 22 vídeos de palestras](https://www.youtube.com/watch?v=tUVCUDQy5B8&list=PLzC4rq-1oifwMl4oQRF8NGIvTEIhxTyyx)
 
-- [DAVOS PREMIA LULA COMO ESTADISTA GLOBAL - YouTube](https://www.youtube.com/watch?v=-_98FJGARRY&feature=push-u-sub&attr_tag=iRD-YkFAVIY-6)
+- [Confira a lista de palestras de Lula ao redor do mundo - Em resposta aos injustificados ataques promovidos por setores da imprensa e do judiciário contra a atividade de palestrante remunerado exercida pelo ex-presidente Luiz Inácio Lula da Silva entre 2011 e 2015, sua equipe organizou um relatório que apresenta todas as palestras pagas, em ordem cronológica, para conhecimento do povo brasileiro.](https://institutolula.org/confira-todas-as-palestras-realizadas-por-lula-ao-redor-do-mundo)
 
-- [Entenda a absurda perseguição política contra Lula](https://www.facebook.com/Lula/videos/1085440814858251/)
-
-- [O que a CIA dizia sobre Lula na década de 1980](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980?ref=yfp)
+- [Lobby de ex-presidentes](https://www.facebook.com/permalink.php?story_fbid=472505802910706&id=223843157776973)
 
 ##### Libertação de prisioneira política no Irã
 
@@ -2216,7 +2230,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [10 motivos pra Globo odiar JD](https://www.facebook.com/permalink.php?story_fbid=471996619628291&id=223843157776973)
 
-- [MICO LEÃO DOURADO: A PROVA CONCRETA QUE JOSÉ DIRCEU FOI CONDENADO SEM PROVAS - in dubio pro réu?](https://micoleaodourado.blogspot.com.br/2014/12/a-prova-concreta-que-jose-dirceu-foi.html)
+- [A PROVA CONCRETA QUE JOSÉ DIRCEU FOI CONDENADO SEM PROVAS - in dubio pro réu?](https://micoleaodourado.blogspot.com.br/2014/12/a-prova-concreta-que-jose-dirceu-foi.html)
 
 - [Moro descobriu que José Dirceu tem 104 mil na conta. Até agora, nenhuma conta no exterior foi descoberta](https://twitter.com/Helenasth/status/656117584744595456/photo/1)
 
