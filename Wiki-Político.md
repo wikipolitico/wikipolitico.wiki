@@ -34,6 +34,8 @@ Categorias:
     - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
     - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
     - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
+    - [Renato de Souza Duque (ex-diretor)](#renato-de-souza-duque-ex-diretor)
+    - [Jorge Luiz Zelada (ex-diretor)](#jorge-luiz-zelada-ex-diretor)
     - [Eduardo Musa (ex-gerente)](#eduardo-musa-ex-gerente)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
@@ -586,6 +588,8 @@ Categorias:
 
 - [SÉRIE "LAVA JATO LADO B - A INFLUÊNCIA DOS EUA E A INDÚSTRIA DO COMPLIANCE" - 12/02/2020](https://www.youtube.com/watch?v=dd995ei6wkA&list=PLZUPpD2EGpfqW0P33USs1QyexrIaBFjmU)
 
+- Wikipédia: [Pessoas envovidas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_envolvidas_na_Opera%C3%A7%C3%A3o_Lava_Jato) e [Pessoas condenadas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_condenadas_na_Opera%C3%A7%C3%A3o_Lava_Jato)
+
 #### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
@@ -745,6 +749,20 @@ Categorias:
 - [Moro condenou Cerveró sem provas - 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
 
 - [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
+
+#### Renato de Souza Duque (ex-diretor)
+
+- [Ministro do STF revoga prisão preventiva de Renato Duque - O ministro Teori Zavaski, do Supremo Tribunal Federal (STF), atendeu na noite desta terça-feira pedido da defesa de Renato Duque para revogar a prisão preventiva do ex-diretor de Serviços da Petrobras, investigado na Operação Lava Jato. - 02/12/2014](http://www.atarde.uol.com.br/politica/noticias/1643585-ministro-do-stf-revoga-prisao-preventiva-de-renato-duque)
+
+- [Moro oferece propina a Renato Duque: conte uma mentira sobre Lula que eu te solto - Vale tudo contra Lula: por que Moro violou a lei ao negociar a delação de Renato Duque - 27/06/2017](https://www.ocafezinho.com/2017/06/27/moro-oferece-propina-renato-duque-conte-uma-mentira-sobre-lula-que-eu-te-solto/)
+
+- [MPF quer barrar progressão de regime de ex-diretor da Petrobras - Procuradores se posicionaram contra decisão do juiz federal Sergio Moro, argumentando que é inviável reconhecer que Renato Duque colaborou com a Lava-Jato - 12/07/2017](https://gauchazh.clicrbs.com.br/politica/noticia/2017/07/mpf-quer-barrar-progressao-de-regime-de-ex-diretor-da-petrobras-9839529.html)
+
+#### Jorge Luiz Zelada (ex-diretor)
+
+- [Juiz abre ação por desvios na Petrobras desde o governo FHC](https://www.reporterdiario.com.br/noticia/2122896/juiz-abre-acao-por-desvios-na-petrobras-desde-o-governo-fhc/)
+
+- [Ex-ministro de Minas e Energia de FHC se recusa a comparecer à CPI da Petrobras - 29/05/2014](https://ptnacamara.org.br/portal/2014/05/29/ex-ministro-de-minas-e-energia-de-fhc-se-recusa-a-comparecer-a-cpi-da-petrobras/)
 
 #### Eduardo Musa (ex-gerente)
 
@@ -1572,7 +1590,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Parabéns Lula pelas água da transposição que levou água para o nordeste desse país . Lembrando que Lula foi o primeiro a pisar nas águas. Todos querem ser pai desse filho! Parabéns PT](https://www.facebook.com/abraao.viana.56/posts/1573790019459660)
 
-- [Transposição do rio São Francisco – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
+- Wikipédia: [Transposição do rio São Francisco](https://pt.wikipedia.org/wiki/Transposi%C3%A7%C3%A3o_do_rio_S%C3%A3o_Francisco)
 
 - [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
 
@@ -1720,9 +1738,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [FHC tem 13 títulos Doutor Honoris. Lula tem 55 e lidera lista de homenagens a presidentes](http://osamigosdopresidentelula.blogspot.com.br/2013/06/fhc-tem-13-honrarias-lula-tem-55-e.html)
 
-- [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
-
 - [CQC - Felipe Andreoli vai a Europa e entrevista Lula - 28/04/2014](https://www.youtube.com/watch?v=95FhIZAYu0Y)
+
+- Wikipédia: [Prêmios e honrarias recebidos por Luiz Inácio Lula da Silva](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_e_honrarias_recebidos_por_Luiz_In%C3%A1cio_Lula_da_Silva)
 
 ##### Prêmios e presentes
 
