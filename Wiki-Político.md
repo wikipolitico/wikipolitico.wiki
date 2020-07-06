@@ -25,13 +25,13 @@ Categorias:
   - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
     - [Documentos](#documentos)
     - [Tribunal](#tribunal)
-  - [Farsa Triplex](#farsa-triplex)
   - [Caso Banestado](#caso-banestado)
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
   - [Lava Jato](#lava-jato)
     - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Prejuízos para o país](#prejuízos-para-o-país)
+    - [Farsa Triplex](#farsa-triplex)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
     - [Crimes da PF](#crimes-da-pf)
   - [Zelotes / Sonegação](#zelotes--sonegação)
@@ -418,9 +418,9 @@ Categorias:
 
 ## Comunismo
 
-- [Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/?hc_ref=NEWSFEED)
+- [Manuela comenta a reação da internet sobre a morte de Fidel - Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/)
 
-- [Frei Betto: todo cristão verdadeiro é comunista](http://www.brasil247.com/pt/247/midiatech/260610/Frei-Betto-todo-crist%C3%A3o-verdadeiro-%C3%A9-comunista.htm)
+- [Frei Betto: todo cristão verdadeiro é comunista - “Todo cristão é discípulo de um prisioneiro político: Jesus de Nazaré”; preso duas vezes pela ditadura, o frade dominicano de 70 anos fala de sua experiência durante a ditadura, que “todo verdadeiro cristão é um comunista sem o saber” e que “todo verdadeiro comunista é um cristão sem o crer”; o religioso se afirma socialista em decorrência de sua fé cristã e conta que na sua segunda prisão na ditadura escapou da tortura graças à intervenção do general Campos Christo, que era irmão de seu pai - 16/10/2016](https://www.brasil247.com/midia/frei-betto-todo-cristao-verdadeiro-e-comunista)
 
 - [Você é comunista?](https://www.facebook.com/VerdadeSemManipulacao/videos/512367918888026/)
 
@@ -434,7 +434,11 @@ Categorias:
 
 - [Pérolas dos Coxinhas - "Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
 
-- [Se eu sou socialista, Jesus também era](https://www.facebook.com/VerdadeSemManipulacao/posts/423762407748578)
+- [Diálogos do Sul: Você é comunista, socialista, capitalista ou liberal? Entenda a diferença entre as ideologias - 03/07/2020](https://dialogosdosul.operamundi.uol.com.br/cultura/62067/voce-e-comunista-socialista-capitalista-ou-liberal-entenda-a-diferenca-entre-as-ideologias)
+
+- [Papa nos Estados Unidos: “Se eu sou socialista, Jesus também era” - 24/11/2015](https://www.facebook.com/petistasdecoracao/photos/papa-nos-estados-unidos-se-eu-sou-socialista-jesus-tamb%C3%A9m-erapapa-francisco-n%C3%A3o-/1678091442428106/)
+
+- [Papa Francisco contra o capitalismo - Não sei se vocês sabem, mas muito antes da Revolução Russa já existia, no século 19, um socialismo cristão, inclusive nos Estados Unidos, embora rejeitado pela igreja católica –em 1931, o papa Pio XI chegou a publicar que “ninguém pode ao mesmo tempo ser bom católico e um socialista verdadeiro”. A admoestação papal não foi […] - 27/11/213](https://www.socialistamorena.com.br/papa-francisco-contra-o-capitalismo/)
 
 ## Corrupção
 
@@ -557,35 +561,6 @@ Categorias:
 
 - [Rosa Weber segue o voto de Barbosa e condena Dirceu - YouTube](https://www.youtube.com/watch?v=bYPkbtlBky4&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
-### Farsa Triplex
-
-- [TV 247 ENTREVISTA: EUCLIDES MANCE - Autor do livro " Falácias de Moro" - YouTube](https://www.youtube.com/watch?v=dLp3YrwAb4E)
-
-- [O famoso triplex do Guarujá visto por dentro - YouTube](https://www.youtube.com/watch?v=djN0shGUo-4&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=4)
-
-- [R7 apaga reportagem que mostrava um triplex luxuoso](https://www.brasil247.com/geral/r7-apaga-reportagem-que-mostrava-um-triplex-luxuoso)
-
-- [AS PROVAS DO TRIPLEX ERAM FALSAS? - YouTube](https://www.youtube.com/watch?v=O1DlmnXDKQo&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=5&t=0s)
-
-- [ACAB0U!!! ADVOGADOS Conseguiram A PROVA FINAL da lnocencia de LULA - YouTube](https://www.youtube.com/watch?v=tBmZ7xJZceo)
-
-- [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
-
-- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
-
-- [Liminar da ONU suspende Ficha Limpa](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
-
-- [Sentença contra Lula será estudada como exemplo de má justiça](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
-
-- [Paulo Pimenta denuncia esquema montado para julgar Lula](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
-
-- [Processo ‘é muito constrangedor para o Brasil’, diz Geoffrey Robertson, advogado de Lula na ONU](http://www.justificando.com/2018/01/30/processo-e-muito-constrangedor-para-o-brasil-diz-advogado-de-lula-na-onu/)
-
-- [Baltasar Garzón: “O Direito está sendo usado para fins de perseguição política no Brasil e no mundo”](https://brasil.elpais.com/brasil/2019/10/14/internacional/1571072613_615438.html)
-
-- [Chomsky: Lula é o preso político mais importante do mundo](https://www.cartamaior.com.br/?/Editoria/Antifascismo/Chomsky-Lula-e-o-preso-politico-mais-importante-do-mundo/47/43949)
-
-- [Luigi Ferrajoli, jurista de reputação mundial, condena abusos da Lava Jato - YouTube](https://www.youtube.com/watch?v=vbVM1f14kVU)
 
 ### Caso Banestado
 
@@ -685,6 +660,35 @@ Categorias:
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
 
+#### Farsa Triplex
+
+- [TV 247 ENTREVISTA: EUCLIDES MANCE - Autor do livro " Falácias de Moro" - YouTube](https://www.youtube.com/watch?v=dLp3YrwAb4E)
+
+- [O famoso triplex do Guarujá visto por dentro - YouTube](https://www.youtube.com/watch?v=djN0shGUo-4&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=4)
+
+- [R7 apaga reportagem que mostrava um triplex luxuoso](https://www.brasil247.com/geral/r7-apaga-reportagem-que-mostrava-um-triplex-luxuoso)
+
+- [AS PROVAS DO TRIPLEX ERAM FALSAS? - YouTube](https://www.youtube.com/watch?v=O1DlmnXDKQo&list=PLw7bwcrlLw6J2CjITMHX2Im1HfF97w8LF&index=5&t=0s)
+
+- [ACAB0U!!! ADVOGADOS Conseguiram A PROVA FINAL da lnocencia de LULA - YouTube](https://www.youtube.com/watch?v=tBmZ7xJZceo)
+
+- [Roberto Jefferson DEFENDE LULA contra MORO - YouTube](https://www.youtube.com/watch?v=YCmswpeFVOU)
+
+- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
+
+- [Liminar da ONU suspende Ficha Limpa](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
+
+- [Sentença contra Lula será estudada como exemplo de má justiça](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
+
+- [Paulo Pimenta denuncia esquema montado para julgar Lula - Em documento, deputado detalha relação entre promotores e juízes ligados a Lava-Jato, inclusive na segunda e terceira instância; entenda - “Conexão Curitiba” - 26/09/2017](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
+
+- [Processo ‘é muito constrangedor para o Brasil’, diz Geoffrey Robertson, advogado de Lula na ONU](http://www.justificando.com/2018/01/30/processo-e-muito-constrangedor-para-o-brasil-diz-advogado-de-lula-na-onu/)
+
+- [Baltasar Garzón: “O Direito está sendo usado para fins de perseguição política no Brasil e no mundo”](https://brasil.elpais.com/brasil/2019/10/14/internacional/1571072613_615438.html)
+
+- [Chomsky: Lula é o preso político mais importante do mundo](https://www.cartamaior.com.br/?/Editoria/Antifascismo/Chomsky-Lula-e-o-preso-politico-mais-importante-do-mundo/47/43949)
+
+- [Luigi Ferrajoli, jurista de reputação mundial, condena abusos da Lava Jato - YouTube](https://www.youtube.com/watch?v=vbVM1f14kVU)
 
 #### Rodrigo Tacla Duran (advogado da Odebrecht)
 
