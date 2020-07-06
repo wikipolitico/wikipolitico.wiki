@@ -22,13 +22,18 @@ Categorias:
   - [Odebrecht](#odebrecht)
   - [Lava Jato / Petrobrás](#lava-jato--petrobrás)
     - [Prejuízos para o país](#prejuízos-para-o-país)
+    - [Refinaria de Abreu e Lima (PSDB/PP/PSB)](#refinaria-de-abreu-e-lima-psdbpppsb)
     - [Lula - Farsa Triplex de Guarujá](#lula---farsa-triplex-de-guarujá)
     - [Lula - Farsa Sítio de Atibaia](#lula---farsa-sítio-de-atibaia)
     - [Lula - Prisão na Lava Jato](#lula---prisão-na-lava-jato)
     - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
     - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
+    - [Sérgio Moro](#sérgio-moro)
+    - [Sérgio Moro - Ligações com o PSDB](#sérgio-moro---ligações-com-o-psdb)
+    - [Sérgio Moro - Derrotas / Julgamentos / Arbitrariedades](#sérgio-moro---derrotas--julgamentos--arbitrariedades)
+    - [Alberto Youssef (doleiro no Banestado e na Lava Jato)](#alberto-youssef-doleiro-no-banestado-e-na-lava-jato)
+    - [Delcídio Amaral (ex-PSDB e ex-PT)](#delcídio-amaral-ex-psdb-e-ex-pt)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
-    - [Abreu e Lima (refinaria em Pernambuco, PSDB/PP/PSB)](#abreu-e-lima-refinaria-em-pernambuco-psdbpppsb)
     - [Graça Foster (ex-presidente)](#graça-foster-ex-presidente)
     - [Venina Velosa (ex-gerente)](#venina-velosa-ex-gerente)
     - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
@@ -40,6 +45,7 @@ Categorias:
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
+    - [José Janene (PP, Lista de Furnas)](#josé-janene-pp-lista-de-furnas)
 - [BNDES](#bndes)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-1)
@@ -167,7 +173,6 @@ Categorias:
     - [Michel Temer](#michel-temer)
     - [Eduardo Cunha](#eduardo-cunha)
 - [Outras Personalidades (Brasil)](#outras-personalidades-brasil)
-  - [Alberto Youssef (doleiro preso no Banestado e na Lava Jato)](#alberto-youssef-doleiro-preso-no-banestado-e-na-lava-jato)
   - [Anthony Garotinho](#anthony-garotinho)
   - [Bolsonaro](#bolsonaro)
     - [Corrupção](#corrupção-2)
@@ -183,7 +188,6 @@ Categorias:
     - [Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018](#motivo-da-acusação-sobre-eunício-oliveira-seria-sua-disputa-eleitoral-no-ceará-em-2018)
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
-  - [Delcídio Amaral (político do PSDB e PT)](#delcídio-amaral-político-do-psdb-e-pt)
   - [Edir Macedo (Igreja Universal, TV Record)](#edir-macedo-igreja-universal-tv-record)
   - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
@@ -194,7 +198,6 @@ Categorias:
   - [Hildegard Angel (jornalista, filha da Zuzu Angel)](#hildegard-angel-jornalista-filha-da-zuzu-angel)
   - [Hugo Chávez (Venezuela)](#hugo-chávez-venezuela)
   - [João Goulart (Jango)](#joão-goulart-jango)
-  - [José Janene (PP, Lista de Furnas)](#josé-janene-pp-lista-de-furnas)
   - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
   - [Leonel Brizola (PDT)](#leonel-brizola-pdt)
   - [Lucas Gomes Arcanjo (policial que denunciava Aécio)](#lucas-gomes-arcanjo-policial-que-denunciava-aécio)
@@ -210,9 +213,6 @@ Categorias:
   - [Rodrigo Janot (PGR)](#rodrigo-janot-pgr)
   - [Romeu Tuma Junior](#romeu-tuma-junior)
   - [Sérgio Cabral](#sérgio-cabral)
-  - [Sérgio Moro](#sérgio-moro)
-    - [Ligações com o PSDB](#ligações-com-o-psdb)
-    - [Derrotas / Julgamentos / Arbitrariedades](#derrotas--julgamentos--arbitrariedades)
   - [Sílvio Santos](#sílvio-santos)
   - [William Waack](#william-waack)
 - [Políticas Públicas](#políticas-públicas)
@@ -600,6 +600,14 @@ Categorias:
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
 
+#### Refinaria de Abreu e Lima (PSDB/PP/PSB)
+
+- [PAULO ROBERTO AFIRMA QUE PAGOU PROPINA AO EX-PRESIDENTE DO PSDB PARA ESVAZIAR CPI DA PETROBRÁS EM 2009 - Novas informações reveladas pelo ex-diretor da Petrobrás Paulo Roberto Costa estão vindo à tona, e agora incluem também o PSDB, que até então não havia sido citado entre os acusados de receber propina do esquema. Em um dos depoimentos ao Ministério Público, Costa afirmou que o ex-presidente do PSDB Sérgio Guerra, falecido em março deste ano, recebeu dinheiro para esvaziar a CPI da Petrobrás de 2009. - 17/10/2014](https://petronoticias.com.br/paulo-roberto-afirma-que-pagou-propina-ao-ex-presidente-do-psdb-para-esvaziar-cpi-da-petrobras-em-2009/)
+
+- [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
+
+- [Quando descobriu que o maior desvio da Lava Jato, os 16 Bilhões da Refinaria Abreu e Lima em pernambuco, envolvia somente o PSDB, PP e PSB, o juiz Moro atribuiu a culpa a defuntos e realizou um julgamento dia 22 de abril de 2015 em absoluto segredo, implicando apenas uns gatos pingados, sem citar nenhum político, dando o caso por encerrado. A imprensa ocultou. Segue a sentença: http://jornalggn.com.br/sites/default/files/documentos/sentenca-lava-jato.pdf](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
+
 #### Lula - Farsa Triplex de Guarujá
 
 - [TV 247 ENTREVISTA: EUCLIDES MANCE - Autor do livro " Falácias de Moro" - YouTube](https://www.youtube.com/watch?v=dLp3YrwAb4E)
@@ -698,6 +706,96 @@ Categorias:
 
 - [Quanto vale a honra de José Carlos Cosenza? | http://brasil247.com/+cj6qz Citado na Operação Lava Jato por erro da Polícia Federal, o atual diretor de abastecimento da Petrobras, José Carlos Cosenza foi massacrado; ganhou as manchetes principais do Estado de S. Paulo e de O Globo e, nesta quarta-feira, foi "demitido" pela Folha de S. Paulo; agora, um delegado assume que o nome dele foi incluído na operação por erro; é o mesmo delegado que, nas redes sociais, havia chamado o ex-presidente Lula de "anta"; qual é a reparação justa para José Carlos Cosenza? - 19/11/2014](https://www.facebook.com/Brasil247/photos/a.249276275125387.79639.167637636622585/865495340170141/?type=3)
 
+#### Sérgio Moro
+
+- [Esposa do juiz Sérgio Moro, através da ‘Máfia das falências’ dá prejuízo de bilhões ao Paraná](http://emanuelcancella.blogspot.com.br/2016/06/esposa-do-juiz-sergio-moro-atraves-da.html)
+
+- [Sérgio Moro mentiu ao afirmar que acolheu coercitiva de Lula a pedido do MPF?](http://www.pragmatismopolitico.com.br/2016/03/sergio-moro-mentiu-ao-afirmar-que-acolheu-coercitiva-de-lula-a-pedido-do-mpf.html)
+
+- [Cascione, advogado, explica a dobradinha criminosa entre Moro e Globo](https://www.facebook.com/OCafezinho/videos/1068129819876817/)
+
+- [Moro tem mira certa: Petrobras e programa nuclear!](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
+
+- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
+
+- [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
+
+- [Portal Veritas 2: Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
+
+- [Edson DK - A Folha de São Paulo mentiu hoje: ela afirma que apenas...](https://www.facebook.com/100007344401490/videos/1869210220000440/?pnref=story)
+
+- [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
+
+- [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
+
+#### Sérgio Moro - Ligações com o PSDB
+
+- [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
+
+- [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
+
+- [Cafezinho: prêmio da Globo a juízes é propina](https://www.brasil247.com/pt/247/midiatech/180698/Cafezinho-pr%C3%AAmio-da-Globo-a-ju%C3%ADzes-%C3%A9-propina.htm)
+
+- [Moro trabalhou para advogado do PSDB que desviou 500 milhões da prefeitura de Maringá](http://www.plantaobrasil.com.br/news.asp?nID=84551)
+
+- [Máfia das falências](http://www.plantaobrasil.com.br/news.asp?nID=88718)
+
+- [Informante da lavo jato é suplente de Dias, parente de Moro, e dono da Globo/PR](http://www.plantaobrasil.com.br/news.asp?nID=87176)
+
+- [Primo da mulher de Moro é preso em investigação da qual juiz abriu mão - Procurado pela reportagem, o juiz Sérgio Moro disse que desconhece parentesco com Luiz Fernando. "Se tiver parentesco, é muito distante, por parte de bisavô", disse](https://www.cartamaior.com.br/?/Editoria/Que-Justica-e-essa-/Primo-da-mulher-de-Moro-e-preso-em-investigacao-da-qual-juiz-abiu-mao/62/41868)
+
+- [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
+
+- [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
+
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://www.tijolaco.net/blog/o-dr-moro-fez-diferenca-fez-na-vida-de-250-mil-operarios-humildes-e-agora-desempregados/)
+
+#### Sérgio Moro - Derrotas / Julgamentos / Arbitrariedades
+
+- [Réu preso 7 meses por Moro é absolvido em 2ª instância](http://www.ocafezinho.com/2015/09/23/reu-preso-7-meses-por-moro-e-absolvido-em-2a-instancia/)
+
+- [E o grampo na cela do Youssef? Vamos apurar, Dr Moro?](http://www.conversaafiada.com.br/brasil/e-o-grampo-na-cela-do-youssef-vamos-apurar-dr-moro)
+
+- [Advogado da Camargo Corrêa diz que as prisões preventivas são usadas como tortura para fechar acordos de delação premiada](https://jus.com.br/noticias/40064/advogado-da-camargo-correa-diz-que-as-prisoes-preventivas-sao-usadas-como-tortura-para-fechar-acordos-de-delacao-premiada)
+
+- [Delação de Palocci evidencia métodos de tortura da operação - Ex-ministro fechou acordo depois de mais de um ano preso preventivamente na carceragem da Polícia Federal em Curitiba - 27/04/2018](https://www.brasildefato.com.br/2018/04/27/delacao-de-palocci-revela-metodos-de-tortura-da-operacao-lava-jato)
+
+- [Moro tentou poupar Cunha](http://www.plantaobrasil.com.br/news.asp?nID=91384)
+
+- [Professor de Direito e Juiz, Alexandre Rosa mostra como age o Juiz Sergio Moro](https://www.youtube.com/watch?v=DJg2OGIP9Ag)
+
+- [Melhor e Mais Justo: Lava Jato](https://www.youtube.com/watch?v=Vn-DafbxPiY)
+
+http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/
+
+- [Novo juiz da Lava Jato compara delação premiada a pau de arara dos tempos da ditadura](http://linkis.com/com.br/EjuQK)
+
+- [Números da lava-jato](https://www.facebook.com/permalink.php?story_fbid=478029862358300&id=223843157776973)
+
+- [Treinamento de Moro pelo governo norte-americano](https://wikileaks.org/plusd/cables/09BRASILIA1282_a.html)
+
+#### Alberto Youssef (doleiro no Banestado e na Lava Jato)
+
+- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
+
+- [Doleiro Alberto Youssef pode ganhar até R$ 20 milhões com delação premiada](http://www.brasilpost.com.br/2015/01/24/alberto-youssef-recompens_n_6538678.html)
+
+- [Youssef Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
+
+- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
+
+- [Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
+
+- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
+
+- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmullerpt.wordpress.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
+
+#### Delcídio Amaral (ex-PSDB e ex-PT)
+
+- [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
+
 #### Rodrigo Tacla Duran (advogado da Odebrecht)
 
 - [Tacla Durán, o homem-bomba da Lava Jato - 19/09/2017](https://www.youtube.com/watch?v=VbpGh3AkCrE)
@@ -708,13 +806,6 @@ Categorias:
 
 - [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
 
-#### Abreu e Lima (refinaria em Pernambuco, PSDB/PP/PSB)
-
-- [PAULO ROBERTO AFIRMA QUE PAGOU PROPINA AO EX-PRESIDENTE DO PSDB PARA ESVAZIAR CPI DA PETROBRÁS EM 2009 - Novas informações reveladas pelo ex-diretor da Petrobrás Paulo Roberto Costa estão vindo à tona, e agora incluem também o PSDB, que até então não havia sido citado entre os acusados de receber propina do esquema. Em um dos depoimentos ao Ministério Público, Costa afirmou que o ex-presidente do PSDB Sérgio Guerra, falecido em março deste ano, recebeu dinheiro para esvaziar a CPI da Petrobrás de 2009. - 17/10/2014](https://petronoticias.com.br/paulo-roberto-afirma-que-pagou-propina-ao-ex-presidente-do-psdb-para-esvaziar-cpi-da-petrobras-em-2009/)
-
-- [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
-
-- [Quando descobriu que o maior desvio da Lava Jato, os 16 Bilhões da Refinaria Abreu e Lima em pernambuco, envolvia somente o PSDB, PP e PSB, o juiz Moro atribuiu a culpa a defuntos e realizou um julgamento dia 22 de abril de 2015 em absoluto segredo, implicando apenas uns gatos pingados, sem citar nenhum político, dando o caso por encerrado. A imprensa ocultou. Segue a sentença: http://jornalggn.com.br/sites/default/files/documentos/sentenca-lava-jato.pdf](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
 
 #### Graça Foster (ex-presidente)
 
@@ -809,6 +900,12 @@ Categorias:
 - [CAIXA DOIS TUCANO DE FURNAS Relação completa de todos os polítcos que fizeram campanha usando caixa dois de FURNAS. TUCANODUTO? *Quem ...](http://caixadoistucanodefurnas.blogspot.com.br/?m=1)
 
 - [Rogério Correia: Janot só não abre inquérito contra o senador Aécio Neves “se não quiser ou se tiver o rabo preso”](http://www.viomundo.com.br/denuncias/rogerio-correia-rodrigo-janot-so-nao-abre-inquerito-contra-aecio-neves-se-nao-quiser-ou-se-tiver-o-rabo-preso.html)
+
+#### José Janene (PP, Lista de Furnas)
+
+- [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
+
+- [Por que Youssef assinou o atestado de óbito de José Janene? - Morte do ex-parlamentar é cercada de fatos suspeitos que serão investigados após a viúva dizer que não tem certeza se Janene está morto](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
 ## BNDES
 
@@ -2320,22 +2417,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ## Outras Personalidades (Brasil)
 
-### Alberto Youssef (doleiro preso no Banestado e na Lava Jato)
-
-- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmuller.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
-
-- [Doleiro Alberto Youssef pode ganhar até R$ 20 milhões com delação premiada](http://www.brasilpost.com.br/2015/01/24/alberto-youssef-recompens_n_6538678.html)
-
-- [Youssef Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
-
-- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
-
-- [Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
-
-- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
-
-- [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmullerpt.wordpress.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
-
 ### Anthony Garotinho
 
 - [Sonegação bilionária da Rede Globo ao vivo](https://www.facebook.com/PlantaoBrasil.com.br/videos/310307619154561/)
@@ -2584,9 +2665,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [7 candidatos a governador não seguem decisão dos partidos sobre apoio na disputa presidencial no 2º turno | Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/12/7-candidatos-a-governador-nao-seguem-decisao-dos-partidos-sobre-apoio-na-disputa-presidencial-no-2o-turno.ghtml)
 
-### Delcídio Amaral (político do PSDB e PT)
-
-- [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
 
 ### Edir Macedo (Igreja Universal, TV Record)
 
@@ -2648,11 +2726,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
 
-### José Janene (PP, Lista de Furnas)
-
-- [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
-
-- [Por que Youssef assinou o atestado de óbito de José Janene? - Morte do ex-parlamentar é cercada de fatos suspeitos que serão investigados após a viúva dizer que não tem certeza se Janene está morto](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
 ### Juscelino Kubitschek (JK)
 
@@ -2744,75 +2817,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Cabral e Pezão apoiaram Aécio em 2014 - A Globo não conta isso - YouTube](https://www.youtube.com/watch?v=tGm6bQsJDXo)
 
-### Sérgio Moro
-
-- [Esposa do juiz Sérgio Moro, através da ‘Máfia das falências’ dá prejuízo de bilhões ao Paraná](http://emanuelcancella.blogspot.com.br/2016/06/esposa-do-juiz-sergio-moro-atraves-da.html)
-
-- [Sérgio Moro mentiu ao afirmar que acolheu coercitiva de Lula a pedido do MPF?](http://www.pragmatismopolitico.com.br/2016/03/sergio-moro-mentiu-ao-afirmar-que-acolheu-coercitiva-de-lula-a-pedido-do-mpf.html)
-
-- [Cascione, advogado, explica a dobradinha criminosa entre Moro e Globo](https://www.facebook.com/OCafezinho/videos/1068129819876817/)
-
-- [Moro tem mira certa: Petrobras e programa nuclear!](http://www.conversaafiada.com.br/brasil/2015/07/28/moro-tem-mira-certa-petrobras-e-programa-nuclear)
-
-- [Moro faz discurso neoliberal para milionários: elogia especuladores e ignora redução da pobreza](http://osamigosdopresidentelula.blogspot.com.br/2016/03/moro-faz-discurso-neoliberal-para.html)
-
-- [Sérgio Moro é desmascarado na Lava Jato Faz Grosserias e discute com Advogado de Lula - BARRACO ! - YouTube](https://www.youtube.com/watch?v=_awcRT-mXww&t=9s)
-
-- [Portal Veritas 2: Moro é investigado no STF e no CNJ desde 2005](http://portalveritas2.blogspot.com.br/2016/07/moro-e-investigado-no-stf-e-no-cnj.html?m=1)
-
-- [Edson DK - A Folha de São Paulo mentiu hoje: ela afirma que apenas...](https://www.facebook.com/100007344401490/videos/1869210220000440/?pnref=story)
-
-- [Confrontado pelo deputado Paulo Pimenta (PT), Sérgio Moro se recusa a responder: “Não vou comentar” - YouTube](https://www.youtube.com/watch?v=hjp8Eb6lyQs)
-
-- [Os nossos irmãos em CRISTO de PORTUGAL ficaram... - Movimento de Revolução Social Petista - MRSP](https://www.facebook.com/542036082606540/videos/1094779017332241/)
-
-#### Ligações com o PSDB
-
-- [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
-
-- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
-
-- [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
-
-- [Cafezinho: prêmio da Globo a juízes é propina](https://www.brasil247.com/pt/247/midiatech/180698/Cafezinho-pr%C3%AAmio-da-Globo-a-ju%C3%ADzes-%C3%A9-propina.htm)
-
-- [Moro trabalhou para advogado do PSDB que desviou 500 milhões da prefeitura de Maringá](http://www.plantaobrasil.com.br/news.asp?nID=84551)
-
-- [Máfia das falências](http://www.plantaobrasil.com.br/news.asp?nID=88718)
-
-- [Informante da lavo jato é suplente de Dias, parente de Moro, e dono da Globo/PR](http://www.plantaobrasil.com.br/news.asp?nID=87176)
-
-- [Primo da mulher de Moro é preso em investigação da qual juiz abriu mão - Procurado pela reportagem, o juiz Sérgio Moro disse que desconhece parentesco com Luiz Fernando. "Se tiver parentesco, é muito distante, por parte de bisavô", disse](https://www.cartamaior.com.br/?/Editoria/Que-Justica-e-essa-/Primo-da-mulher-de-Moro-e-preso-em-investigacao-da-qual-juiz-abiu-mao/62/41868)
-
-- [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
-
-- [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
-
-- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://www.tijolaco.net/blog/o-dr-moro-fez-diferenca-fez-na-vida-de-250-mil-operarios-humildes-e-agora-desempregados/)
-
-#### Derrotas / Julgamentos / Arbitrariedades
-
-- [Réu preso 7 meses por Moro é absolvido em 2ª instância](http://www.ocafezinho.com/2015/09/23/reu-preso-7-meses-por-moro-e-absolvido-em-2a-instancia/)
-
-- [E o grampo na cela do Youssef? Vamos apurar, Dr Moro?](http://www.conversaafiada.com.br/brasil/e-o-grampo-na-cela-do-youssef-vamos-apurar-dr-moro)
-
-- [Advogado da Camargo Corrêa diz que as prisões preventivas são usadas como tortura para fechar acordos de delação premiada](https://jus.com.br/noticias/40064/advogado-da-camargo-correa-diz-que-as-prisoes-preventivas-sao-usadas-como-tortura-para-fechar-acordos-de-delacao-premiada)
-
-- [Delação de Palocci evidencia métodos de tortura da operação - Ex-ministro fechou acordo depois de mais de um ano preso preventivamente na carceragem da Polícia Federal em Curitiba - 27/04/2018](https://www.brasildefato.com.br/2018/04/27/delacao-de-palocci-revela-metodos-de-tortura-da-operacao-lava-jato)
-
-- [Moro tentou poupar Cunha](http://www.plantaobrasil.com.br/news.asp?nID=91384)
-
-- [Professor de Direito e Juiz, Alexandre Rosa mostra como age o Juiz Sergio Moro](https://www.youtube.com/watch?v=DJg2OGIP9Ag)
-
-- [Melhor e Mais Justo: Lava Jato](https://www.youtube.com/watch?v=Vn-DafbxPiY)
-
-http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/
-
-- [Novo juiz da Lava Jato compara delação premiada a pau de arara dos tempos da ditadura](http://linkis.com/com.br/EjuQK)
-
-- [Números da lava-jato](https://www.facebook.com/permalink.php?story_fbid=478029862358300&id=223843157776973)
-
-- [Treinamento de Moro pelo governo norte-americano](https://wikileaks.org/plusd/cables/09BRASILIA1282_a.html)
 
 ### Sílvio Santos
 
