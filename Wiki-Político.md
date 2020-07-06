@@ -5,14 +5,6 @@ Categorias:
 - [Petrobrás](#petrobrás)
   - [Guerras por petróleo](#guerras-por-petróleo)
   - [Crise mundial de petróleo](#crise-mundial-de-petróleo)
-  - [Corrupção na Petrobrás](#corrupção-na-petrobrás)
-    - [Abreu e Lima](#abreu-e-lima)
-  - [Graça Foster](#graça-foster)
-  - [Venina Velosa](#venina-velosa)
-  - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
-  - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
-  - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
-  - [Eduardo Musa (ex-gerente)](#eduardo-musa-ex-gerente)
 - [Capitalismo](#capitalismo)
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
   - [Presídios Privatizados](#presídios-privatizados)
@@ -28,12 +20,21 @@ Categorias:
   - [Banestado](#banestado)
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
-  - [Lava Jato](#lava-jato)
-    - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
+  - [Lava Jato / Petrobrás](#lava-jato--petrobrás)
     - [Prejuízos para o país](#prejuízos-para-o-país)
-    - [Farsa Triplex](#farsa-triplex)
+    - [Lula - Farsa Triplex de Guarujá](#lula---farsa-triplex-de-guarujá)
+    - [Lula - Farsa Sítio de Atibaia](#lula---farsa-sítio-de-atibaia)
+    - [Lula - Prisão na Lava Jato](#lula---prisão-na-lava-jato)
+    - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
+    - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
-    - [Crimes da PF](#crimes-da-pf)
+    - [Abreu e Lima (refinaria em Pernambuco)](#abreu-e-lima-refinaria-em-pernambuco)
+    - [Graça Foster](#graça-foster)
+    - [Venina Velosa](#venina-velosa)
+    - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
+    - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
+    - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
+    - [Eduardo Musa (ex-gerente)](#eduardo-musa-ex-gerente)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
@@ -112,6 +113,7 @@ Categorias:
     - [Gastos na campanha 2014](#gastos-na-campanha-2014)
     - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
     - [Golpe no Brasil 2014](#golpe-no-brasil-2014)
+      - [Tribunal de Contas da União (TCU)](#tribunal-de-contas-da-união-tcu)
     - [Crise de 2014 ("Apesar da crise...")](#crise-de-2014-apesar-da-crise)
     - [Crise de 2015](#crise-de-2015)
     - [Apoio militar internacional](#apoio-militar-internacional)
@@ -127,9 +129,7 @@ Categorias:
       - [Candidato à prêmio Nobel da Paz](#candidato-à-prêmio-nobel-da-paz)
       - [Reaproximação entre EUA e Cuba](#reaproximação-entre-eua-e-cuba)
       - [Mentiras sobre Lula e Lulinha](#mentiras-sobre-lula-e-lulinha)
-      - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
       - [Outras entrevistas e discursos](#outras-entrevistas-e-discursos)
-      - [Prisão na Lava Jato](#prisão-na-lava-jato)
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
@@ -174,8 +174,7 @@ Categorias:
     - [Apologia a crimes](#apologia-a-crimes)
     - [Mentiras](#mentiras)
     - [Crime Ambiental](#crime-ambiental)
-    - [Faculdade](#faculdade)
-    - [Facada (Fakeada, eleições 2018)](#facada-fakeada-eleições-2018)
+    - [Faculdades / Universidades](#faculdades--universidades)
   - [Carlos Marighella](#carlos-marighella)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
@@ -240,8 +239,10 @@ Categorias:
 - [Violência / Fascismo](#violência--fascismo)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
+  - [Steve Bannon](#steve-bannon)
   - [Interferência da PF](#interferência-da-pf)
   - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
+  - [Facada (Fakeada)](#facada-fakeada)
 - [CPMI das Fake News (2020)](#cpmi-das-fake-news-2020)
 - [Outros / Não classificados](#outros--não-classificados)
 
@@ -257,13 +258,11 @@ Categorias:
 
 - [Uma aula de pré-sal: privatizar é atrasado, ineficiente e lesivo ao Brasil](http://www.tijolaco.net/blog/uma-aula-de-pre-sal-privatizar-e-atrasado-ineficiente-e-lesivo-ao-brasil/)
 
-- [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
-
 - [Nelson Felippe - PRÉ-SAL À VENDA ! .... Com a palavra: O...](https://www.facebook.com/dino.felipe.5/videos/813914842077475/)
 
 - [Nos bastidores, o lobby pelo pré-sal](https://wikileaks.org/Nos-bastidores-o-lobby-pelo-pre.html)
 
-- [O motivo do terceiro turno](https://www.youtube.com/watch?v=tkYATwjAwJk)
+- [O motivo do terceiro turno - GOVERNO SOB ATAQUE: EUA JÁ AGEM PARA DERRUBAR DILMA ROUSSEFF! - 12/03/2015](https://www.youtube.com/watch?v=tkYATwjAwJk)
 
 - [Tudo igual a 1964; só faltam os EUA. Ou não faltam?](http://www.blogdacidadania.com.br/2015/03/tudo-igual-a-1964-so-faltam-os-eua-ou-nao-faltam/)
 
@@ -276,6 +275,8 @@ Categorias:
 - [Petrobrás é a maior vítima de fake news da História do Brasil](https://aepet.org.br/w3/index.php/conteudo-geral/item/2122-petrobras-e-a-maior-vitima-de-fake-news-da-historia-do-brasil)
 
 - [Globo tira do ar vídeo sobre compra de Pasadena - O VÍDEO QUE A GLOBO ESCONDEU.ESPECIALISTA EM PETRÓLEO TAPA A BOCA DE LEILANE NEUBARTH - 21/03/2015](http://jornalggn.com.br/noticia/globo-tira-do-ar-video-sobre-compra-de-pasadena)
+
+- [A rearticulação da IV Frota da Marinha estadunidense, o PL 131/15 de José Serra e a ameaça de golpe no Brasil - Hildo Montysuma - A crise política do Brasil tem um componente de articulação internacional. Assim como em 1964 o golpe de estado foi arquitetado nos EUA por meio da operação Brother San, atualmente, a crise política que vivem as democracias populares da América Latina tem por trás as garras do imperialismo yank - 10/03/2016](https://www.brasil247.com/blog/a-rearticulacao-da-iv-frota-da-marinha-estadunidense-o-pl-131-15-de-jose-serra-e-a-ameaca-de-golpe-no-brasil)
 
 ### Guerras por petróleo
 
@@ -298,52 +299,6 @@ Categorias:
 - [A estratégia dos EUA para a guerra contra a Rússia na Ucrânia - Os neoconservadores americanos querem repetir o processo que levou à exaustão a antiga União Soviética. E nós, que temos a ver com tudo isso? - 26/12/2014](https://www.cartamaior.com.br/?/Editoria/Politica/A-estrategia-dos-EUA-para-a-guerra-contra-a-Russia-na-Ucrania/4/32522)
 
 - [A falácia de que as ações da Petrobras viraram pó - Por que a Dilma não compra em NY ações da PET pelo preço que o FHC vendeu, ou seja, a preço de Vale ? - 16/12/2014](http://www.conversaafiada.com.br/economia/2014/12/16/a-falacia-de-que-as-acoes-da-petrobras-viraram-po/)
-
-### Corrupção na Petrobrás
-
-#### Abreu e Lima
-
-- [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
-
-- [Quando descobriu que o maior desvio da Lava... - Míriam M. Morais](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
-
-### Graça Foster
-
-- [Um depoimento sobre Graça Foster que a imprensa não vai publicar - 14/11/2014](http://www.diariodocentrodomundo.com.br/um-depoimento-sobre-graca-foster-que-a-imprensa-nao-vai-publicar/)
-
-### Venina Velosa
-
-- [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
-
-- [“A heroína do Fantástico e a Venina do Linkedin”](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
-
-### Paulo Roberto Costa (PRC, ex-diretor)
-
-- [Congressistas travaram pauta para coagir Lula a indicar Paulo Roberto para Petrobras - A pauta do Congresso Nacional foi travada durante 90 dias por políticos que tinham interesse na indicação de Paulo Roberto Costa para a diretoria de Abastecimento da Petrobras, pelo ex-presidente Luiz Inácio Lula da Silva. A afirmação de que Lula teria cedido aos políticos da base aliada foi dada pelo doleiro Alberto Yousseff em depoimento à Justiça Federal, afirma O Globo neste quinta-feira (9). - 09/10/2014](http://jornalggn.com.br/noticia/congressistas-travaram-pauta-para-coagir-lula-a-indicar-paulo-roberto-para-petrobras)
-
-- [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
-
-- [Doleiro diz que Lula foi pressionado a indicar Paulo Roberto Costa](https://agenciabrasil.ebc.com.br/politica/noticia/2014-10/doleiro-diz-que-lula-foi-pressionado-indicar-paulo-roberto-costa)
-
-### Pedro Barusco (ex-gerente)
-
-- [DELATOR BARUSCO DESMENTE: NUNCA DISSE QUE PT RECEBEU R$ 200 MILHÕES. - Pedro Barusco detalhou que o esquema de corrupção envolvia ele próprio, o ex-diretor Renato Duque e o tesoureiro do PT, João Vaccari Neto. “Gostaria de esclarecer essa questão de que acusei o PT de ter recebido R$ 200 milhões. O que eu disse é que estimava que o PT pode ter recebido isso. Se eu recebi, por que ele não poderia ter recebido? Cabia a mim uma quantia e cabia ao PT a outra quantia. Não disse se recebeu ou não recebeu. Se foi doação oficial eu não sei. Tinha uma quantia de reserva para o PT receber. Eu tenho conhecimento do que eu recebi”. - 13/03/2015](http://programaradiodebate.blogspot.com/2015/03/delator-barusco-desmente-nunca-disse.html)
-
-- [Barusco se nega a responder perguntas sobre propinas da época FHC - O engenheiro Pedro Barusco, ex-gerente de Tecnologia da Petrobras, se recusou a responder a perguntas feitas pela CPI da Petrobras, principalmente por deputados do PT, a respeito de propina que ele admitiu ter recebido da empresa holandesa SBM entre 1997 e 2003. - 10/03/2015](http://www.vermelho.org.br/noticia/260352-1#.VP9-pyMa_00.facebook)
-
-- [As informações delatadas e as divulgadas de Pedro Barusco - A nona fase da Operação Lava Jato, que teve como enfoque as possíveis relações do PT com o esquema de corrupção, motivou novas informações seletivas pela imprensa - 06/02/2015](https://jornalggn.com.br/justica/as-informacoes-delatadas-e-as-divulgadas-de-pedro-barusco/)
-
-### Nestor Cerveró (ex-diretor)
-
-- [Moro condenou Cerveró sem provas - 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
-
-- [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
-
-### Eduardo Musa (ex-gerente)
-
-- [Propinas na Petrobras remontam à década de 1970, diz ex-gerente - Eduardo Musa relata ter ouvido que o homônimo Eduardo Cunha dava a “palavra final” na diretoria Internacional da petrolífera, comandada pelo PMDB. Leia a íntegra do depoimento - 24/10/2015](https://congressoemfoco.uol.com.br/especial/noticias/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente/)
-
-- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
 ## Capitalismo
 
@@ -433,7 +388,7 @@ Categorias:
 
 - [Pérolas dos Coxinhas - "Comunismo? Tá lá nos livro"](https://www.facebook.com/CartaCapital/videos/1018067151548032/)
 
-- [Diálogos do Sul: Você é comunista, socialista, capitalista ou liberal? Entenda a diferença entre as ideologias - 03/07/2020](https://dialogosdosul.operamundi.uol.com.br/cultura/62067/voce-e-comunista-socialista-capitalista-ou-liberal-entenda-a-diferenca-entre-as-ideologias)
+- [Você é comunista, socialista, capitalista ou liberal? Entenda a diferença entre as ideologias - 03/07/2020](https://dialogosdosul.operamundi.uol.com.br/cultura/62067/voce-e-comunista-socialista-capitalista-ou-liberal-entenda-a-diferenca-entre-as-ideologias)
 
 - [Papa nos Estados Unidos: “Se eu sou socialista, Jesus também era” - 24/11/2015](https://www.facebook.com/petistasdecoracao/photos/papa-nos-estados-unidos-se-eu-sou-socialista-jesus-tamb%C3%A9m-erapapa-francisco-n%C3%A3o-/1678091442428106/)
 
@@ -609,9 +564,11 @@ Categorias:
 
 - [Por que a Odebrecht é pedra no sapato dos EUA?](https://www.facebook.com/permalink.php?story_fbid=656849454476339&id=223843157776973)
 
-### Lava Jato
+### Lava Jato / Petrobrás
 
 - [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
+
+- [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
 
 - [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.net/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
 
@@ -629,24 +586,6 @@ Categorias:
 
 - [SÉRIE "LAVA JATO LADO B - A INFLUÊNCIA DOS EUA E A INDÚSTRIA DO COMPLIANCE" - 12/02/2020](https://www.youtube.com/watch?v=dd995ei6wkA&list=PLZUPpD2EGpfqW0P33USs1QyexrIaBFjmU)
 
-#### Tribunal de Contas da União (TCU)
-
-- [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
-
-- [Delator relata pagamento de propina a filho do presidente do TCU](http://www.revistaforum.com.br/blog/2015/06/delator-relata-pagamento-de-propina-a-filho-do-presidente-do-tcu/)
-
-- [Careca citou Cunha, Anastasia, Argolo e filho de ministro do TCU - Conhecido como Careca, o policial federal Jayme Alves de Oliveira Filho, acusado de ser transportador de dinheiro de propinas do doleiro Alberto Youssef, entregou pelo menos R$ 16,7 milhões em 'dinheiro vivo' entre 2011 e 2012; ele disse em depoimento à PF que entregou, em 2010, R$ 1 milhão ao então candidato a governador de Minas Gerais Antônio Anastasia (PSDB) e cita ainda os deputados Eduardo Cunha (PMDB) e Luiz Argôlo (SD), e Tiago Cedraz, filho do presidente do TCU, Aroldo Cedraz, como beneficiários do dinheiro que distribuía - 08/01/2015](http://www.brasil247.com/pt/247/brasil/166000/Careca-citou-Cunha-Anastasia-Argolo-e-filho-de-ministro-do-TCU.htm)
-
-- [Sonegação bilionária: Ministro do TCU, Augusto Nardes, foi pego na Operação Zelotes - 08/09/2015](http://limpinhoecheiroso.com/2015/09/13/sonegacao-bilionaria-ministro-do-tcu-augusto-nardes-foi-pego-na-operacao-zelotes/)
-
-- [Imóveis de filho de presidente do TCU somam R$ 13 milhões - 16/07/2015](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/16/imoveis-de-filho-de-presidente-do-tcu-somam-r-13-milhoes.htm?cmpid=tw-uolnot)
-
-- [Entenda porque todos os corruptos querem a saída da Dilma? - 27/06/2015](https://fichacorrida.wordpress.com/2015/06/27/entenda-por-que-todos-os-corruptos-querem-a-sada-da-dilma/)
-
-- [Nardes diz que foi ameaçado de morte durante análise de contas - O ministro do TCU (Tribunal de Contas da União) Augusto Nardes disse nesta quarta-feira (7) que foi ameaçado de morte nos meses em que ele atuou como relator das contas de 2014 do governo da presidente Dilma Rousseff (PT) - 07/10/2015](http://noticias.bol.uol.com.br/ultimas-noticias/brasil/2015/10/07/nardes-diz-que-foi-ameacado-de-morte-durante-analise-de-contas.htm)
-
-- [Filho de presidente do TCU tem R$ 13 milhões em imóveis com apenas 33 anos - Aos 33 anos, filho de presidente do TCU tem R$ 13 milhões em imóveis. Tiago Cedraz, advogado, é acusado de receber propinas milionárias de investigados na Operação Lava Jato - 17/07/2015](https://www.pragmatismopolitico.com.br/2015/07/filho-de-presidente-do-tcu-tem-r-13-milhoes-em-imoveis-com-apenas-33-anos.html)
-
 #### Prejuízos para o país
 
 - [Lava Jato destrói empresas Nacionais e gera Desemprego - YouTube](https://www.youtube.com/watch?v=-vSiw2UZeqU)
@@ -657,7 +596,7 @@ Categorias:
 
 - [Lava Jato afeta 51 mil empresas e 500 mil empregos](https://exame.com/negocios/lava-jato-afeta-51-mil-empresas-e-500-mil-empregos/)
 
-#### Farsa Triplex
+#### Lula - Farsa Triplex de Guarujá
 
 - [TV 247 ENTREVISTA: EUCLIDES MANCE - Autor do livro " Falácias de Moro" - YouTube](https://www.youtube.com/watch?v=dLp3YrwAb4E)
 
@@ -687,17 +626,59 @@ Categorias:
 
 - [Luigi Ferrajoli, jurista de reputação mundial, condena abusos da Lava Jato - YouTube](https://www.youtube.com/watch?v=vbVM1f14kVU)
 
-#### Rodrigo Tacla Duran (advogado da Odebrecht)
+#### Lula - Farsa Sítio de Atibaia
 
-- [Tacla Durán, o homem-bomba da Lava Jato - 19/09/2017](https://www.youtube.com/watch?v=VbpGh3AkCrE)
+- [DONO DO SÍTIO ATIBAIA CONTA A VERDADE SOBRE A REFORMA - VERDADEIRO DONO DO SÍTIO DE ATIBAIA CONTA EM DEPOIMENTO QUE REFORMA FOI FEITA COM DINHEIRO DE SEU PAI - 27/11/2019](https://www.youtube.com/watch?v=DIhl2TWq0d4)
 
-- [Documentário: A Indústria da Delação Premiada - 30/01/2018](https://www.youtube.com/watch?v=HUduKGWp6xU)
+- [MPF reconhece que dono do sítio de Atibaia é Fernando Bittar e autoriza venda do imóvel - Parecer foi entregue ao juiz Luiz Antonio Bonat, da 13ª Vara Federal de Curitiba. Nele, a força-tarefa da Lava Jato solicita avaliação judicial da propriedade, o que reforça que o imóvel não é de Lula - 27/05/2019](https://revistaforum.com.br/politica/mpf-reconhece-que-dono-do-sitio-de-atibaia-e-fernando-bittar-e-autoriza-venda-do-imovel/)
 
-- [Tacla Duran fala com advogados de Lula - Em um depoimento de 41 minutos, acompanhado por um escrivão e reduzida em ata notarial, os advogados de Lula entrevistaram pela Internet o advogado Tacla Duran, que trabalhou para a Odebrecht. A conversa serviu de base para a impetração de hc para obrigar Moro a aceitar o depoimento de Tacla. - 15/12/2017](https://www.youtube.com/watch?v=4n_2AbQnMbU)
+#### Lula - Prisão na Lava Jato
 
-- [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
+- [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
 
-#### Crimes da PF
+- [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
+
+- [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
+
+- [1 ano de prisão política: líderes mundiais visitam Lula em Curitiba](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
+
+- [Uma vigília como nunca antes se viu na história deste país](https://www.redebrasilatual.com.br/politica/2019/04/uma-vigilia-como-nunca-antes-se-viu-na-historia-desse-pais/)
+
+- [LULA - LULA LIVRE COMITÊ INTERNACIONAL](https://comitelulalivre.org/lula/)
+
+- [Lula completa 500 dias preso negando-se a solicitar semiaberto](https://www.poder360.com.br/lava-jato/lula-completa-500-dias-preso-negando-se-a-solicitar-semiaberto/)
+
+- [Lula recebe carta solidária do Papa Francisco: 'A verdade vencerá a mentira'](https://www.redebrasilatual.com.br/politica/2019/05/lula-recebe-carta-solidaria-do-papa-francisco-a-verdade-vencera-a-mentira/)
+
+- [Pepe Mujica se manifesta contra prisão de Lula - YouTube](https://www.youtube.com/watch?v=1Q_EwaWMY3k)
+
+#### Delatores e testemunhas inocentam Lula
+
+- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
+
+- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 1 - YouTube](https://www.youtube.com/watch?v=Q6tCP-EbriQ)
+
+- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 2 - YouTube](https://www.youtube.com/watch?v=Gb7GIUTba48)
+
+- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 3 - YouTube](https://www.youtube.com/watch?v=lhImxlaHhgE)
+
+- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 4 - YouTube](https://www.youtube.com/watch?v=NDyf1MSMa0k)
+
+- [Lula é inocentado por todas as testemunhas de acusação selecionadas pelo MPF - YouTube](https://www.youtube.com/watch?v=athkgEGJTYY)
+
+- [Diretores da Petrobrás inocentando Lula](https://www.youtube.com/watch?v=dC1ziPrRI8w&feature=push-u-sub&attr_tag=E5a2zSA0QGI-6)
+
+- [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
+
+- [Youssef e Paulo Roberto Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
+
+- [PAULO ROBERTO INOCENTA LULA - YouTube](https://www.youtube.com/watch?v=mZ9ubwlq7uo)
+
+- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
+
+- [O GRAMPO QUE A GLOBO NÃO MOSTROU](https://www.facebook.com/cmcarlosmedeiros/videos/10153989362107769/)
+
+#### Crimes da PF na Lava Jato
 
 - ["O que diz o delegado que denunciou os [delegados da PF que investigam a Lava Jato] grampeadores do Youssef" - 28/09/2015](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
 
@@ -712,6 +693,62 @@ Categorias:
 - [Delegado da Polícia Federal fez manipulação grotesca para incriminar Lula - A instrumentalização de investigações policiais para fins partidários ou privados é incompatível com a democracia. - 13/09/2015](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FDelegado-da-Policia-Federal-fez-manipulacao-grotesca-para-incriminar-Lula%2F4%2F34474)
 
 - [Quanto vale a honra de José Carlos Cosenza? | http://brasil247.com/+cj6qz Citado na Operação Lava Jato por erro da Polícia Federal, o atual diretor de abastecimento da Petrobras, José Carlos Cosenza foi massacrado; ganhou as manchetes principais do Estado de S. Paulo e de O Globo e, nesta quarta-feira, foi "demitido" pela Folha de S. Paulo; agora, um delegado assume que o nome dele foi incluído na operação por erro; é o mesmo delegado que, nas redes sociais, havia chamado o ex-presidente Lula de "anta"; qual é a reparação justa para José Carlos Cosenza? - 19/11/2014](https://www.facebook.com/Brasil247/photos/a.249276275125387.79639.167637636622585/865495340170141/?type=3)
+
+#### Rodrigo Tacla Duran (advogado da Odebrecht)
+
+- [Tacla Durán, o homem-bomba da Lava Jato - 19/09/2017](https://www.youtube.com/watch?v=VbpGh3AkCrE)
+
+- [Documentário: A Indústria da Delação Premiada - 30/01/2018](https://www.youtube.com/watch?v=HUduKGWp6xU)
+
+- [Tacla Duran fala com advogados de Lula - Em um depoimento de 41 minutos, acompanhado por um escrivão e reduzida em ata notarial, os advogados de Lula entrevistaram pela Internet o advogado Tacla Duran, que trabalhou para a Odebrecht. A conversa serviu de base para a impetração de hc para obrigar Moro a aceitar o depoimento de Tacla. - 15/12/2017](https://www.youtube.com/watch?v=4n_2AbQnMbU)
+
+- [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
+
+#### Abreu e Lima (refinaria em Pernambuco)
+
+- [PAULO ROBERTO AFIRMA QUE PAGOU PROPINA AO EX-PRESIDENTE DO PSDB PARA ESVAZIAR CPI DA PETROBRÁS EM 2009 - Novas informações reveladas pelo ex-diretor da Petrobrás Paulo Roberto Costa estão vindo à tona, e agora incluem também o PSDB, que até então não havia sido citado entre os acusados de receber propina do esquema. Em um dos depoimentos ao Ministério Público, Costa afirmou que o ex-presidente do PSDB Sérgio Guerra, falecido em março deste ano, recebeu dinheiro para esvaziar a CPI da Petrobrás de 2009. - 17/10/2014](https://petronoticias.com.br/paulo-roberto-afirma-que-pagou-propina-ao-ex-presidente-do-psdb-para-esvaziar-cpi-da-petrobras-em-2009/)
+
+- [PSDB citado nas propinas da Petrobrás, pelo o fim de CPI](https://www.facebook.com/VerdadeSemManipulacao/videos/343418219116331/)
+
+- [Quando descobriu que o maior desvio da Lava Jato, os 16 Bilhões da Refinaria Abreu e Lima em pernambuco, envolvia somente o PSDB, PP e PSB, o juiz Moro atribuiu a culpa a defuntos e realizou um julgamento dia 22 de abril de 2015 em absoluto segredo, implicando apenas uns gatos pingados, sem citar nenhum político, dando o caso por encerrado. A imprensa ocultou. Segue a sentença: http://jornalggn.com.br/sites/default/files/documentos/sentenca-lava-jato.pdf](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
+
+#### Graça Foster
+
+- [Um depoimento sobre Graça Foster que a imprensa não vai publicar - 14/11/2014](http://www.diariodocentrodomundo.com.br/um-depoimento-sobre-graca-foster-que-a-imprensa-nao-vai-publicar/)
+
+#### Venina Velosa
+
+- [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
+
+- [“A heroína do Fantástico e a Venina do Linkedin”](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
+
+#### Paulo Roberto Costa (PRC, ex-diretor)
+
+- [Congressistas travaram pauta para coagir Lula a indicar Paulo Roberto para Petrobras - A pauta do Congresso Nacional foi travada durante 90 dias por políticos que tinham interesse na indicação de Paulo Roberto Costa para a diretoria de Abastecimento da Petrobras, pelo ex-presidente Luiz Inácio Lula da Silva. A afirmação de que Lula teria cedido aos políticos da base aliada foi dada pelo doleiro Alberto Yousseff em depoimento à Justiça Federal, afirma O Globo neste quinta-feira (9). - 09/10/2014](http://jornalggn.com.br/noticia/congressistas-travaram-pauta-para-coagir-lula-a-indicar-paulo-roberto-para-petrobras)
+
+- [Políticos trancaram pauta do Congresso para obrigar Lula a nomear Costa, diz doleiro](https://politica.estadao.com.br/blogs/fausto-macedo/doleiro-diz-que-politicos-trancaram-90-dias-pauta-do-congresso-para-obrigar-lula-a-nomear-paulo/)
+
+- [Doleiro diz que Lula foi pressionado a indicar Paulo Roberto Costa](https://agenciabrasil.ebc.com.br/politica/noticia/2014-10/doleiro-diz-que-lula-foi-pressionado-indicar-paulo-roberto-costa)
+
+#### Pedro Barusco (ex-gerente)
+
+- [DELATOR BARUSCO DESMENTE: NUNCA DISSE QUE PT RECEBEU R$ 200 MILHÕES. - Pedro Barusco detalhou que o esquema de corrupção envolvia ele próprio, o ex-diretor Renato Duque e o tesoureiro do PT, João Vaccari Neto. “Gostaria de esclarecer essa questão de que acusei o PT de ter recebido R$ 200 milhões. O que eu disse é que estimava que o PT pode ter recebido isso. Se eu recebi, por que ele não poderia ter recebido? Cabia a mim uma quantia e cabia ao PT a outra quantia. Não disse se recebeu ou não recebeu. Se foi doação oficial eu não sei. Tinha uma quantia de reserva para o PT receber. Eu tenho conhecimento do que eu recebi”. - 13/03/2015](http://programaradiodebate.blogspot.com/2015/03/delator-barusco-desmente-nunca-disse.html)
+
+- [Barusco se nega a responder perguntas sobre propinas da época FHC - O engenheiro Pedro Barusco, ex-gerente de Tecnologia da Petrobras, se recusou a responder a perguntas feitas pela CPI da Petrobras, principalmente por deputados do PT, a respeito de propina que ele admitiu ter recebido da empresa holandesa SBM entre 1997 e 2003. - 10/03/2015](http://www.vermelho.org.br/noticia/260352-1#.VP9-pyMa_00.facebook)
+
+- [As informações delatadas e as divulgadas de Pedro Barusco - A nona fase da Operação Lava Jato, que teve como enfoque as possíveis relações do PT com o esquema de corrupção, motivou novas informações seletivas pela imprensa - 06/02/2015](https://jornalggn.com.br/justica/as-informacoes-delatadas-e-as-divulgadas-de-pedro-barusco/)
+
+#### Nestor Cerveró (ex-diretor)
+
+- [Moro condenou Cerveró sem provas - 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
+
+- [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
+
+#### Eduardo Musa (ex-gerente)
+
+- [Propinas na Petrobras remontam à década de 1970, diz ex-gerente - Eduardo Musa relata ter ouvido que o homônimo Eduardo Cunha dava a “palavra final” na diretoria Internacional da petrolífera, comandada pelo PMDB. Leia a íntegra do depoimento - 24/10/2015](https://congressoemfoco.uol.com.br/especial/noticias/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente/)
+
+- [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
 ### Zelotes / Sonegação
 
@@ -1191,6 +1228,8 @@ Outras mortes relacionadas:
 
 - [Manchetômetro](http://www.manchetometro.com.br/)
 
+- [COMO MANIPULAR UMA NAÇÃO - Chicken Little - O Céu Está Caindo - Chicken Little é um curta-metragem criado por Walt Disney durante a Segunda Guerra Mundial (1943) baseado na fábula The Sky is Falling (O céu está desabando)](https://www.facebook.com/matrixlandia/videos/1557559947887839)
+
 ### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
@@ -1567,6 +1606,24 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [GOLPE PARLAMENTAR BRASIL 2016 (Documentário) - YouTube](https://www.youtube.com/watch?v=cY29sInxUac)
 
+##### Tribunal de Contas da União (TCU)
+
+- [Como é o TCU que vai julgar as contas de Dilma Rousseff - 02/10/2015](http://tijolaco.net/blog/como-e-o-tcu-que-vai-julgar-as-contas-de-dilma-rousseff/)
+
+- [Delator relata pagamento de propina a filho do presidente do TCU](http://www.revistaforum.com.br/blog/2015/06/delator-relata-pagamento-de-propina-a-filho-do-presidente-do-tcu/)
+
+- [Careca citou Cunha, Anastasia, Argolo e filho de ministro do TCU - Conhecido como Careca, o policial federal Jayme Alves de Oliveira Filho, acusado de ser transportador de dinheiro de propinas do doleiro Alberto Youssef, entregou pelo menos R$ 16,7 milhões em 'dinheiro vivo' entre 2011 e 2012; ele disse em depoimento à PF que entregou, em 2010, R$ 1 milhão ao então candidato a governador de Minas Gerais Antônio Anastasia (PSDB) e cita ainda os deputados Eduardo Cunha (PMDB) e Luiz Argôlo (SD), e Tiago Cedraz, filho do presidente do TCU, Aroldo Cedraz, como beneficiários do dinheiro que distribuía - 08/01/2015](http://www.brasil247.com/pt/247/brasil/166000/Careca-citou-Cunha-Anastasia-Argolo-e-filho-de-ministro-do-TCU.htm)
+
+- [Sonegação bilionária: Ministro do TCU, Augusto Nardes, foi pego na Operação Zelotes - 08/09/2015](http://limpinhoecheiroso.com/2015/09/13/sonegacao-bilionaria-ministro-do-tcu-augusto-nardes-foi-pego-na-operacao-zelotes/)
+
+- [Imóveis de filho de presidente do TCU somam R$ 13 milhões - 16/07/2015](http://noticias.uol.com.br/ultimas-noticias/agencia-estado/2015/07/16/imoveis-de-filho-de-presidente-do-tcu-somam-r-13-milhoes.htm?cmpid=tw-uolnot)
+
+- [Entenda porque todos os corruptos querem a saída da Dilma? - 27/06/2015](https://fichacorrida.wordpress.com/2015/06/27/entenda-por-que-todos-os-corruptos-querem-a-sada-da-dilma/)
+
+- [Nardes diz que foi ameaçado de morte durante análise de contas - O ministro do TCU (Tribunal de Contas da União) Augusto Nardes disse nesta quarta-feira (7) que foi ameaçado de morte nos meses em que ele atuou como relator das contas de 2014 do governo da presidente Dilma Rousseff (PT) - 07/10/2015](http://noticias.bol.uol.com.br/ultimas-noticias/brasil/2015/10/07/nardes-diz-que-foi-ameacado-de-morte-durante-analise-de-contas.htm)
+
+- [Filho de presidente do TCU tem R$ 13 milhões em imóveis com apenas 33 anos - Aos 33 anos, filho de presidente do TCU tem R$ 13 milhões em imóveis. Tiago Cedraz, advogado, é acusado de receber propinas milionárias de investigados na Operação Lava Jato - 17/07/2015](https://www.pragmatismopolitico.com.br/2015/07/filho-de-presidente-do-tcu-tem-r-13-milhoes-em-imoveis-com-apenas-33-anos.html)
+
 #### Crise de 2014 ("Apesar da crise...")
 
 - [Aécio avisa que vai quebrar o país](https://www.facebook.com/VerdadeSemManipulacao/photos/a.240573936067427.1073741828.240568739401280/588347657956718/?type=3&theater)
@@ -1751,7 +1808,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O Globo mente de novo para atacar Lula; veja troca de e-mails entre assessor de imprensa do Instituto Lula e repórter do jornal](http://www.viomundo.com.br/denuncias/o-globo-omite-informacoes-e-mente-novamente-para-atacar-lula-veja-a-troca-de-e-mails-entre-assessor-de-imprensa-do-instituto-lula-e-reporter-do-jornal.html)
 
-- [A ação de Lulinha contra os que o atacam na rede](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html)
+- [A ação de Lulinha contra os que o atacam na rede - Exemplo de postagem sobre Lulinha, comum na rede; o “casarão” é, na verdade, a sede da ESALQ, a Escola Superior de Agricultura Luiz de Queiroz, da Universidade de São Paulo, em Piracicaba.](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html)
 
 - [A farsa midiática contra o filho de Lula](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
 
@@ -1767,61 +1824,15 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Globo passa 16 dias falando de Lula quase que o dia todo e se intala com LULA.](https://www.facebook.com/walter.rabelo.505/videos/1050180841715124/)
 
-- [O GRAMPO QUE A GLOBO NÃO MOSTROU](https://www.facebook.com/cmcarlosmedeiros/videos/10153989362107769/)
-
 - [Promotores que pediram prisão de Lula, abandonam caso e são acusados até de forjar provas](http://falandoverdades.com.br/2016/12/23/promotores-que-pediram-prisao-de-lula-abandonam-caso-e-sao-acusados-ate-de-forjar-provas/)
 
 - [Faqueiro de ouro roubado por Lula foi achado em cofre?](https://www.e-farsas.com/faqueiro-de-ouro-roubado-por-lula-foi-encontrado-em-cofre.html)
-
-##### Delatores e testemunhas inocentam Lula
-
-- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
-
-- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 1 - YouTube](https://www.youtube.com/watch?v=Q6tCP-EbriQ)
-
-- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 2 - YouTube](https://www.youtube.com/watch?v=Gb7GIUTba48)
-
-- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 3 - YouTube](https://www.youtube.com/watch?v=lhImxlaHhgE)
-
-- [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - PARTE 4 - YouTube](https://www.youtube.com/watch?v=NDyf1MSMa0k)
-
-- [Lula é inocentado por todas as testemunhas de acusação selecionadas pelo MPF - YouTube](https://www.youtube.com/watch?v=athkgEGJTYY)
-
-- [Diretores da Petrobrás inocentando Lula](https://www.youtube.com/watch?v=dC1ziPrRI8w&feature=push-u-sub&attr_tag=E5a2zSA0QGI-6)
-
-- [O Brasil dos nossos sonhos - Luiz Inácio Lula da Silva - YouTube](https://www.youtube.com/watch?v=oVkXFM7wOKk&feature=push-u-sub&attr_tag=IsU-M9BhdcM-6)
-
-- [Youssef e Paulo Roberto Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
-
-- [PAULO ROBERTO INOCENTA LULA - YouTube](https://www.youtube.com/watch?v=mZ9ubwlq7uo)
-
-- [Cerveró inocenta Lula - YouTube](https://www.youtube.com/watch?v=0m9aHq_KDdg&t=0m38s)
 
 ##### Outras entrevistas e discursos
 
 - [Entrevista com Silvo Santos no SBT](https://www.facebook.com/dokajuru/videos/1707121172858052/)
 
 - [Discurso de Lula no velório de Chico Mendes](https://www.facebook.com/Lula/videos/1170686346333697/?hc_ref=NEWSFEED)
-
-##### Prisão na Lava Jato
-
-- [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
-
-- [Oito meses de uma prisão política: relembre quem já visitou Lula na prisão](https://lula.com.br/oito-meses-de-uma-prisao-politica-relembre-quem-ja-visitou-lula-na-prisao/)
-
-- [Entre catadores, sem terra, um prêmio Nobel e ex-presidentes: quem visitou Lula na prisão](https://jornalistaslivres.org/entre-catadores-sem-terra-um-premio-nobel-e-ex-presidentes-quem-visitou-lula-na-prisao/)
-
-- [1 ano de prisão política: líderes mundiais visitam Lula em Curitiba](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
-
-- [Uma vigília como nunca antes se viu na história deste país](https://www.redebrasilatual.com.br/politica/2019/04/uma-vigilia-como-nunca-antes-se-viu-na-historia-desse-pais/)
-
-- [LULA - LULA LIVRE COMITÊ INTERNACIONAL](https://comitelulalivre.org/lula/)
-
-- [Lula completa 500 dias preso negando-se a solicitar semiaberto](https://www.poder360.com.br/lava-jato/lula-completa-500-dias-preso-negando-se-a-solicitar-semiaberto/)
-
-- [Lula recebe carta solidária do Papa Francisco: 'A verdade vencerá a mentira'](https://www.redebrasilatual.com.br/politica/2019/05/lula-recebe-carta-solidaria-do-papa-francisco-a-verdade-vencera-a-mentira/)
-
-- [Pepe Mujica se manifesta contra prisão de Lula - YouTube](https://www.youtube.com/watch?v=1Q_EwaWMY3k)
 
 #### Dilma Rousseff
 
@@ -2427,27 +2438,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro grava vídeo com desculpa esfarrapada para justificar ida do filho para Papuda](http://www.revistaforum.com.br/2017/02/10/bolsonaro-grava-video-com-desculpa-esfarrapada-para-justificar-ida-do-filho-para-papuda/)
 
-#### Faculdade
+#### Faculdades / Universidades
 
 - [Jair Bolsonaro ao sair de Palestra Na UFF - YouTube](https://www.youtube.com/watch?v=-Z8TxLnhz6M)
 
 - [Por que nenhuma faculdade chama Bolsonaro? Bolsofilho responde e passa vergonha - YouTube](https://www.youtube.com/watch?v=Iw8YByvOW38&feature=push-u-sub&attr_tag=DLuL5yomNjc-6)
-
-#### Facada (Fakeada, eleições 2018)
-
-- [A facada no mito - Documentário / *Assista o novo vídeo: "Inconsistências" - YouTube](https://www.youtube.com/watch?v=8hv1D6EgWfc)
-
-- [A facada no mito - Inconsistências - A cicatriz - YouTube](https://www.youtube.com/watch?v=vUKfhNhfeZk)
-
-- [A facada no mito - Inconsistências - YouTube](https://www.youtube.com/watch?v=5UbTqt5XR-c)
-
-- [A facada no mito - Um novo vídeo... - YouTube](https://www.youtube.com/watch?v=Mcel27CKdmg)
-
-- [pastor mostra que bolsonaro,ja tinha problema gastrointestinal,antes da suposta facada](https://www.youtube.com/watch?v=uhayXGKMahI)
-
-- [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado | Exame](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
-
-- [Carlos atrapalhou segurança, diz Bebianno sobre dia da facada em Bolsonaro - 02/03/2020](https://noticias.uol.com.br/politica/ultimas-noticias/2020/03/02/carlos-atrapalhou-seguranca-diz-bebianno-sobre-dia-da-facada-em-bolsonaro.htm)
 
 ### Carlos Marighella
 
@@ -3137,6 +3132,14 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
 
+### Steve Bannon
+
+- [Bolsonaro e o apoio de Steve Bannon, o sabotador de democracias - Bannon tem histórico de utilizar fake news para promover a extrema-direita, com discursos ligados à supremacia branca, homofobia e misoginia. Campanha de Bolsonaro se conecta com tudo isso - 17/10/2018](https://www.redebrasilatual.com.br/eleicoes-2018/2018/10/bolsonaro-e-o-apoio-de-steve-bannon-o-sabotador-de-democracias-1/)
+
+- [CPMI vai revelar fábrica de fake news de Bolsonaro e Steve Bannon, diz Zarattini - Em entrevista, parlamentar explica que as mentiras não são criadas só para prejudicar pessoas políticas, mas também artistas e outras personalidades - 20/09/2019](https://dialogosdosul.operamundi.uol.com.br/brasil/60634/cpmi-vai-revelar-fabrica-de-fake-news-de-bolsonaro-e-steve-bannon-diz-zarattini)
+
+- [Agenda de Eduardo Bolsonaro como embaixador nos EUA vai ser dedicada ao bolsonarismo - 21/07/2019](https://theintercept.com/2019/07/21/eduardo-bolsonaro-embaixador-eua-bannon-extrema-direita/)
+
 ### Interferência da PF
 
 - [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
@@ -3146,6 +3149,22 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
 
 - [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
+### Facada (Fakeada)
+
+- [A facada no mito - Documentário / *Assista o novo vídeo: "Inconsistências" - YouTube](https://www.youtube.com/watch?v=8hv1D6EgWfc)
+
+- [A facada no mito - Inconsistências - A cicatriz - YouTube](https://www.youtube.com/watch?v=vUKfhNhfeZk)
+
+- [A facada no mito - Inconsistências - YouTube](https://www.youtube.com/watch?v=5UbTqt5XR-c)
+
+- [A facada no mito - Um novo vídeo... - YouTube](https://www.youtube.com/watch?v=Mcel27CKdmg)
+
+- [pastor mostra que bolsonaro,ja tinha problema gastrointestinal,antes da suposta facada](https://www.youtube.com/watch?v=uhayXGKMahI)
+
+- [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado | Exame](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
+
+- [Carlos atrapalhou segurança, diz Bebianno sobre dia da facada em Bolsonaro - 02/03/2020](https://noticias.uol.com.br/politica/ultimas-noticias/2020/03/02/carlos-atrapalhou-seguranca-diz-bebianno-sobre-dia-da-facada-em-bolsonaro.htm)
 
 ## CPMI das Fake News (2020)
 
