@@ -42,10 +42,11 @@ Categorias:
     - [Renato de Souza Duque (ex-diretor)](#renato-de-souza-duque-ex-diretor)
     - [Jorge Luiz Zelada (ex-diretor)](#jorge-luiz-zelada-ex-diretor)
     - [Eduardo Musa (ex-gerente)](#eduardo-musa-ex-gerente)
+    - [Reitor Cancellier Olivo](#reitor-cancellier-olivo)
   - [Zelotes / Sonegação](#zelotes--sonegação)
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
-    - [José Janene (PP, Lista de Furnas)](#josé-janene-pp-lista-de-furnas)
+    - [José Janene (PP)](#josé-janene-pp)
 - [BNDES](#bndes)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-1)
@@ -861,6 +862,20 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Ex-gerente diz que propinas na Petrobrás remontam a 1978](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/)
 
+#### Reitor Cancellier Olivo
+
+- [Delegada Érika Marena, amiga de Moro na Lava Jato, é exonerada do Ministério da Justiça - Erika Marena se notabilizou por conduzir a operação que resultou no suicídio do reitor da UFSC, Luiz Carlos Cancellier de Olivo, que se jogou do sétimo andar de um shopping center de Florianópolis após ser preso por ela sem provas](https://revistaforum.com.br/politica/delegada-erika-marena-amiga-de-moro-na-lava-jato-e-exonerada-do-ministerio-da-justica/)
+
+- [Sem provas PF encerra inquérito que levou Reitor Cancellier ao suicídio](https://www.abrasco.org.br/site/noticias/sem-provas-pf-encerra-inquerito-que-levou-reitor-cancellier-ao-suicidio/37766/)
+
+- [MPF denuncia filho de reitor que se suicidou sem provar o que ele fez de ilegal](https://www.conjur.com.br/2019-jul-12/mpf-denuncia-filho-reitor-suicidou-apontar-ele-fez)
+
+- [Qual é a responsabilidade dos repórteres no suicídio do reitor da UFSC?](http://www.observatoriodaimprensa.com.br/etica-jornalistica/qual-e-responsabilidade-dos-reporteres-no-suicidio-do-reitor-da-ufsc/)
+
+- [O suicídio do reitor para quem prisão foi ultraje e sentença de morte - Acadêmico de Santa Catarina faz de morte ato de protesto contra quem o investigava Episódio alimenta debate sobre supostos excessos da PF e da aplicação da detenções](https://brasil.elpais.com/brasil/2017/10/04/politica/1507084756_989166.html)
+
+- [Suicídio de reitor da UFSC completa um ano sem responsabilizações - Comunidade acadêmica criticou métodos de atuação de investigadores e passou a sofrer processos](https://www.brasildefato.com.br/2018/10/02/suicidio-de-reitor-da-ufsc-completa-um-ano-sem-responsabilizacoes/)
+
 ### Zelotes / Sonegação
 
 - [Primeiro-ministro sueco desmente procurador da Zelotes na Lava Jato e reforça a defesa de Lula - YouTube](https://www.youtube.com/watch?v=6K7dt0mAs_I)
@@ -901,7 +916,7 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Rogério Correia: Janot só não abre inquérito contra o senador Aécio Neves “se não quiser ou se tiver o rabo preso”](http://www.viomundo.com.br/denuncias/rogerio-correia-rodrigo-janot-so-nao-abre-inquerito-contra-aecio-neves-se-nao-quiser-ou-se-tiver-o-rabo-preso.html)
 
-#### José Janene (PP, Lista de Furnas)
+#### José Janene (PP)
 
 - [Morto ou vivo?](https://www.facebook.com/photo.php?fbid=10204938677131336&set=a.4902337480940.1073741826.1373042949&type=3&theater)
 
