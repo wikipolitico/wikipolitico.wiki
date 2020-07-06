@@ -25,7 +25,7 @@ Categorias:
   - [Farsa do Mensalão do PT](#farsa-do-mensalão-do-pt)
     - [Documentos](#documentos)
     - [Tribunal](#tribunal)
-  - [Caso Banestado](#caso-banestado)
+  - [Banestado](#banestado)
   - [HSBC Suíço (Suiçalão, SwissLeaks)](#hsbc-suíço-suiçalão-swissleaks)
   - [Odebrecht](#odebrecht)
   - [Lava Jato](#lava-jato)
@@ -339,7 +339,6 @@ Categorias:
 
 - [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
 
-
 ### Eduardo Musa (ex-gerente)
 
 - [Propinas na Petrobras remontam à década de 1970, diz ex-gerente - Eduardo Musa relata ter ouvido que o homônimo Eduardo Cunha dava a “palavra final” na diretoria Internacional da petrolífera, comandada pelo PMDB. Leia a íntegra do depoimento - 24/10/2015](https://congressoemfoco.uol.com.br/especial/noticias/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente/)
@@ -468,7 +467,6 @@ Categorias:
 
 - [Manifestantes atacam sede da FIFA em Zurique](https://www.youtube.com/watch?v=aO9WR-OVsI8)
 
-
 ### Privataria Tucana (PSDB)
 
 - [VAMOS FALAR DE CORRUPÇÃO MAIS UM POUCO. NÃO É PRA FALAR DE CORRUPÇÃO??? A PRIVATARIA TUCANA - VEJA O VÍDEO RESUMO DO QUE FOI A SACANAGEM, A FALTA DE PATRIOTISMO, A ROUBALHEIRA, O SUCATEAMENTO DO BRASIL POR ESSES LADRÕES QUE JOAQUIM BARBOSA PROTEGEU, A GLOBO, A VEJA E A FOLHA PROTEGEM ATÉ HOJE. TODA ESSA SUJEIRA FOI ESCONDIDA EMBAIXO DO TAPETE!!!! POR ISSO MUITOS FALAM QUE NÃO TINHA CORRUPÇÃO.LAVAGEM DE DINHEIRO, EVASÃO DE DIVISAS....VEJA O VÍDEO!](https://www.facebook.com/video.php?v=1508259626082336)
@@ -561,8 +559,7 @@ Categorias:
 
 - [Rosa Weber segue o voto de Barbosa e condena Dirceu - YouTube](https://www.youtube.com/watch?v=bYPkbtlBky4&index=25&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 
-
-### Caso Banestado
+### Banestado
 
 - [Caso Banestado: "Cronologia da impunidade"](https://www.facebook.com/photo.php?fbid=10204645627249219&set=a.1010927682074.2001061.1491454946&type=3&theater)
 
@@ -854,7 +851,6 @@ Categorias:
 
 - [Como a ditadura militar agia nas favelas do Rio de Janeiro](http://www.pragmatismopolitico.com.br/2016/02/como-a-ditadura-militar-agia-nas-favelas-do-rio-de-janeiro.html)
 
-
 ## Internacional / Geopolítica
 
 ### Cuba
@@ -871,9 +867,9 @@ Categorias:
 
 - [Primeiros dissidentes candidatos perdem eleições em Cuba](http://noticias.terra.com.br/mundo/america-latina/primeiros-dissidentes-candidatos-perdem-eleicoes-em-cuba,49a19431fb6dc410VgnCLD200000b2bf46d0RCRD.html)
 
-- [G1 - Cubanos votam nas primeiras eleições com candidatos da oposição - notícias em Mundo](http://g1.globo.com/mundo/noticia/2015/04/cubanos-votam-nas-primeiras-eleicoes-com-candidatos-da-oposicao.html)
+- [Cubanos votam nas primeiras eleições com candidatos da oposição - notícias em Mundo](http://g1.globo.com/mundo/noticia/2015/04/cubanos-votam-nas-primeiras-eleicoes-com-candidatos-da-oposicao.html)
 
-- [G1 - Fidel Castro vota durante eleições locais em Cuba - notícias em Mundo](http://g1.globo.com/mundo/noticia/2015/04/fidel-castro-vota-durante-eleicoes-locais-em-cuba.html)
+- [Fidel Castro vota durante eleições locais em Cuba - notícias em Mundo](http://g1.globo.com/mundo/noticia/2015/04/fidel-castro-vota-durante-eleicoes-locais-em-cuba.html)
 
 - [Primeiros candidatos opositores desde 1959 perdem eleições em Cuba | VEJA.com](http://veja.abril.com.br/mundo/primeiros-candidatos-opositores-desde-1959-perdem-eleicoes-em-cuba/)
 
@@ -894,7 +890,6 @@ Categorias:
 - [Veja o Xeque-mate que a Yoani Sánchez tomou na TV Cultura O que faz um cubano quando tem cancer nos EUA? E como é uma repressão que não reprime?](https://www.facebook.com/CentroDoSocialismo/videos/646918445428674/)
 
 - [A turnê mundial de Yoani Sánchez](http://operamundi.uol.com.br/conteudo/opiniao/27232/a+turne+mundial+de+yoani+sanchez.shtml)
-
 
 - [Jorge Pontual: A Medicina Cubana é Exemplo para o Mundo! [GloboNews em Pauta] - YouTube](https://www.youtube.com/watch?v=8Qjgouol2aA)
 
@@ -1096,7 +1091,6 @@ Categorias:
 
 - [BBC Brasil: 47 milhões passam fome nos EUA - YouTube](https://www.youtube.com/watch?v=6KiPHqjfR3k)
 
-
 ### Ernesto Che Guevara
 
 - [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
@@ -1113,10 +1107,13 @@ Categorias:
 
 - [Che genocida? Pare de ser tolo !](https://www.facebook.com/esquerdaarretada/videos/1736972073208011/)
 
-
 ### Pepe Mujica (ex-presidente do Uruguai)
 
 - [Mujica classifica Globo como "tubarão" estrangeiro](http://www.revistaforum.com.br/blog/2014/12/mujica-classifica-globo-como-tubarao-estrangeiro/)
+
+- [De 12 anos de tortura à presidência: a conturbada trajetória de José Mujica](https://aventurasnahistoria.uol.com.br/noticias/reportagem/de-12-anos-de-tortura-presidencia-conturbada-trajetoria-de-jose-mujica.phtml)
+
+- [13 motivos para sentirmos falta do presidente do Uruguai, José 'Pepe' Mujica, que legalizou a maconha](https://www.huffpostbrasil.com/2015/03/01/13-motivos-para-sentirmos-falta-do-presidente-do-uruguai-jose_n_6770748.html)
 
 ## Teorias Conspiratórias
 
@@ -1510,7 +1507,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Gastos Copa e Bolsa Família](https://www.facebook.com/monopolio.informacao/photos/a.220940641432782.1073741828.220775284782651/241483666045146/?type=3&theater)
 
-
 #### Mais Médicos
 
 - [Mais Médicos: Para 82% Dos Pacientes, Consultas Estão Resolvendo Melhor Os Problemas De Saúde](https://www.brasildefato.com.br/node/31933/)
@@ -1627,7 +1623,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [China convida Brasil a exercícios militares conjuntos em 2011](http://codinomeinformante.blogspot.com.br/2010/09/china-convida-brasil-exercicios.html)
 
-
 #### CF/88
 
 - [PT assinou ou não a Constituição de 1988? - YouTube](https://www.youtube.com/watch?v=iWa-IuIFBY4)
@@ -1660,7 +1655,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Os coxinhas vão pirar: Obama pede Lula como Secretário Geral da ONU | Contexto Livre](http://www.contextolivre.com.br/2015/03/os-coxinhas-vao-pirar-obama-pede-lula.html)
 
-- [Lula tem chances reais de ser secretário-geral da ONU | CULTURAPOLITICA.INFO](http://culturapolitica.info/?p=98)
+- [Lula tem chances reais de ser secretário-geral da ONU](http://culturapolitica.info/?p=98)
 
 ##### Honoris Causa
 
@@ -2206,7 +2201,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Provas contra Daniel Dantas não valem, decide STF. Estavam no andar errado... - O juiz Sérgio Moro, diz o UOL, começou investigando um “posto de combustível Lava Jato. Depois “evoluiu” e apura fraudes bilionárias. - 16/12/2014](http://www.tijolaco.net/blog/provas-contra-daniel-dantas-nao-valem-decide-stf-estavam-no-andar-errado/)
 
-- [G1 - Nem FBI consegue decifrar arquivos de Daniel Dantas, diz jornal - notícias em Política](http://g1.globo.com/politica/noticia/2010/06/nem-fbi-consegue-decifrar-arquivos-de-daniel-dantas-diz-jornal.html)
+- [Nem FBI consegue decifrar arquivos de Daniel Dantas, diz jornal - notícias em Política](http://g1.globo.com/politica/noticia/2010/06/nem-fbi-consegue-decifrar-arquivos-de-daniel-dantas-diz-jornal.html)
 
 - [QUEREM SABER POR QUE O DANIEL DANTAS É TÃO BLINDADO PELO PSDB, A PONTO DE PERSEGUIREM O DELEGADO PROTÓGENES?](https://br.answers.yahoo.com/question/index?qid=20100423074422AAV06n2)
 
@@ -2574,7 +2569,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [7 candidatos a governador não seguem decisão dos partidos sobre apoio na disputa presidencial no 2º turno | Eleições 2018](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/12/7-candidatos-a-governador-nao-seguem-decisao-dos-partidos-sobre-apoio-na-disputa-presidencial-no-2o-turno.ghtml)
 
-
 ### Delcídio Amaral (político do PSDB e PT)
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
@@ -2597,11 +2591,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Por que a Globo prendeu o Eike? - YouTube](https://www.youtube.com/watch?v=0xwDxvaUWB0&feature=push-u-sub&attr_tag=rGADm6nZEjI-6)
 
-
 ### Fernando Collor de Mello
 
-- [TV da família Collor também é investigada na Lava Jato](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
+- [TV da família Collor também é investigada na Lava Jato - Sede da TV Gazeta de Alagoas, afiliada da Globo, é alvo de mandados de busca e apreensão - 14/07/2015](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
 
+- [Faroeste Senado: o dia que o pai de Collor matou um - Então empossado senador, Arnon de Melo não pensou duas vezes ao disparar contra um inimigo político em plena sessão - 18/10/2019](https://www.brasildefato.com.br/2019/10/18/faroeste-senado-o-dia-que-o-pai-de-collor-matou-um-parlamentar)
 
 ### Gabriel Monteiro (PM youtuber do MBL)
 
@@ -2616,7 +2610,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [A fala do general Mourão - YouTube](https://www.youtube.com/watch?v=2opfOue8cKg)
 
 - [General que quer dar golpe militar é...](https://www.facebook.com/causaoperariatv/videos/1670089073035354/)
-
 
 ### Getúlio Vargas
 
@@ -2666,7 +2659,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
 
-
 ### Marco Aurélio Carone (jornalista preso pelo PSDB)
 
 - [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo)
@@ -2688,7 +2680,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Olavo de Carvalho
 
 - [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
-
 
 ### Paulo Henrique Amorim (PHA, jornalista)
 
@@ -2821,7 +2812,6 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [GugaNoblat no Twitter: "Saia justa na CNN. Ex-consulesa da França no Brasil, Alexandra Loras, critica protagonismo de William Waack na cobertura dos protestos antirracistas. Valeu pelo vídeo meu parça @gentedemal https://t.co/1GjcShtTdD" / Twitter](https://twitter.com/GugaNoblat/status/1267934947706372104) (Racismo)
 
-
 ## Políticas Públicas
 
 ### Terceirização / PL 4330
@@ -2851,6 +2841,7 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 ### Saneamento Básico
 
 #### Privatização da Água
+
 - [Rastreador de Reestatização](http://www.remunicipalisation.org/)
 - [Senado aprova PL da Privatização das Águas; PT foi único partido contrário](https://revistaforum.com.br/politica/urgente-senado-aprova-pl-da-privatizacao-das-aguas-pt-foi-unico-partido-contrario/)
 - [Privatização do saneamento já se mostrou inadequada em muitos países, diz relator da ONU – ONU Brasil](https://nacoesunidas.org/privatizacao-do-saneamento-ja-se-mostrou-inadequada-em-muitos-paises-diz-relator-da-onu/amp/)
@@ -2863,7 +2854,6 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 - [Acionista da Coca-Cola, Jereissati pressiona para aprovar privatização da água](https://revistaforum.com.br/noticias/acionista-da-coca-cola-jereissati-pressiona-para-aprovar-privatizacao-da-agua/)
 - [Coca-Cola é acusada de poluição ambiental na Índia](https://www.terra.com.br/noticias/ciencia/coca-cola-e-acusada-de-poluicao-ambiental-na-india,e50832bf2de1b310VgnCLD200000bbcceb0aRCRD.html)
 - [Escolher entre lavar roupa e cozinhar: chilenos contam os efeitos da água privatizada - 21/03/2018](https://noticias.uol.com.br/internacional/ultimas-noticias/2018/03/21/miseria-pura-ex-agricultores-chilenos-sofrem-em-regiao-de-agua-privatizada.htm)
-
 
 ### Porte de armas / Desarmamento
 
@@ -3077,7 +3067,6 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 -[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
 
-
 ### Rosa Weber
 
 - [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
@@ -3096,7 +3085,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Polícia infringiu a lei ao permitir provocadores em ato em defesa da Petrobrás](http://www.blogdacidadania.com.br/2015/02/policia-infringiu-a-lei-ao-permitir-provocadores-em-ato-em-defesa-da-petrobras/)
 
-- [G1 - PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
+- [PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
 
 - [Vereadora do PT é agredida em Salvador e ironizada por delegada](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
 
