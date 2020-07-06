@@ -1,7 +1,5 @@
 O **Wiki Político** tem por objetivo reunir material para nos munir de argumentos em debates para que, de forma sucinta e objetiva, possamos desconstruir a narrativa que predomina na grande mídia corporativa brasileira ou em sites que disseminam Fake News. Enfatizando que debates somente serão construtivos quando baseados em verdades factuais ao invés de "verdades subjetivas".
 
-Categorias:
-
 - [Petrobrás](#petrobrás)
   - [Guerras por petróleo](#guerras-por-petróleo)
   - [Crise mundial de petróleo](#crise-mundial-de-petróleo)
@@ -47,9 +45,17 @@ Categorias:
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
     - [José Janene (PP)](#josé-janene-pp)
-- [BNDES](#bndes)
+- [BNDES (Banco Nacional de Desenvolvimento Econômico e Social)](#bndes-banco-nacional-de-desenvolvimento-econômico-e-social)
+- [STF](#stf)
+  - [Joaquim Barbosa](#joaquim-barbosa)
+  - [Gilmar Mendes](#gilmar-mendes)
+    - [Corrupção](#corrupção-1)
+    - [Habeas Corpus / Solturas](#habeas-corpus--solturas)
+  - [Teori Zavascki](#teori-zavascki)
+  - [Luis Roberto Barroso](#luis-roberto-barroso)
+  - [Rosa Weber](#rosa-weber)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
-  - [Corrupção](#corrupção-1)
+  - [Corrupção](#corrupção-2)
   - [Operação Jacarta](#operação-jacarta)
   - [Caso Rio Centro](#caso-rio-centro)
 - [Internacional / Geopolítica](#internacional--geopolítica)
@@ -102,6 +108,7 @@ Categorias:
 - [Movimentos Populares](#movimentos-populares)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
+- [Violência / Fascismo](#violência--fascismo)
 - [Nazismo (Adolf Hitler)](#nazismo-adolf-hitler)
 - [Escravidão e Racismo](#escravidão-e-racismo)
 - [Homofobia](#homofobia)
@@ -154,14 +161,14 @@ Categorias:
     - [Luciana Genro](#luciana-genro)
     - [Marcelo Freixo](#marcelo-freixo)
   - [PSDB](#psdb)
+    - [Petrobrás](#petrobrás-1)
+    - [Fernando Henrique Cardoso (FHC)](#fernando-henrique-cardoso-fhc)
     - [Aécio Neves](#aécio-neves)
       - [Aécio Neves - Escândalos](#aécio-neves---escândalos)
       - [Aécio Neves - Censura](#aécio-neves---censura)
     - [Aloysio Nunes](#aloysio-nunes)
     - [Beto Richa](#beto-richa)
-    - [Fernando Henrique Cardoso (FHC)](#fernando-henrique-cardoso-fhc)
     - [Tarso Jereissati](#tarso-jereissati)
-      - [Petrobrás](#petrobrás-1)
     - [José Serra](#josé-serra)
     - [Censura](#censura)
     - [PCC e PSDB](#pcc-e-psdb)
@@ -176,7 +183,7 @@ Categorias:
 - [Outras Personalidades (Brasil)](#outras-personalidades-brasil)
   - [Anthony Garotinho](#anthony-garotinho)
   - [Bolsonaro](#bolsonaro)
-    - [Corrupção](#corrupção-2)
+    - [Corrupção](#corrupção-3)
     - [Bolsonaro na Lista de Furnas](#bolsonaro-na-lista-de-furnas)
     - [Bomba no quartel](#bomba-no-quartel)
     - [Apologia a crimes](#apologia-a-crimes)
@@ -186,7 +193,7 @@ Categorias:
   - [Carlos Marighella](#carlos-marighella)
   - [Ciro Gomes](#ciro-gomes)
     - [Agressões e mentiras](#agressões-e-mentiras)
-    - [Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018](#motivo-da-acusação-sobre-eunício-oliveira-seria-sua-disputa-eleitoral-no-ceará-em-2018)
+    - [Disputa eleitoral contra Eunício Oliveira no Ceará em 2018](#disputa-eleitoral-contra-eunício-oliveira-no-ceará-em-2018)
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Edir Macedo (Igreja Universal, TV Record)](#edir-macedo-igreja-universal-tv-record)
@@ -231,15 +238,6 @@ Categorias:
   - [Polícia Militar / Desmilitarização das polícias](#polícia-militar--desmilitarização-das-polícias)
   - [Aquecimento Global e Desmatamento](#aquecimento-global-e-desmatamento)
   - [Reforma do Ensino](#reforma-do-ensino)
-- [STF](#stf)
-  - [Joaquim Barbosa](#joaquim-barbosa)
-  - [Gilmar Mendes](#gilmar-mendes)
-    - [Corrupção](#corrupção-3)
-    - [Habeas Corpus / Solturas](#habeas-corpus--solturas)
-  - [Teori Zavascki](#teori-zavascki)
-  - [Luis Roberto Barroso](#luis-roberto-barroso)
-  - [Rosa Weber](#rosa-weber)
-- [Violência / Fascismo](#violência--fascismo)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
   - [Steve Bannon](#steve-bannon)
@@ -922,13 +920,121 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Por que Youssef assinou o atestado de óbito de José Janene? - Morte do ex-parlamentar é cercada de fatos suspeitos que serão investigados após a viúva dizer que não tem certeza se Janene está morto](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
-## BNDES
+## BNDES (Banco Nacional de Desenvolvimento Econômico e Social)
 
 - [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=0m_6f4mHylc)
 
 - [Patrícia Campos Mello: Brasil marcou um golaço ao financiar o Porto de Mariel, em Cuba](https://www.viomundo.com.br/politica/patricia-campos-mello-brasil-marcou-um-golaco-ao-financiar-o-porto-mariel-em-cuba.html)
 
 - [Marco Villa (falastrão) é Humilhado na Jovem Pan por presidente do BNDES, e fica todo sem graça - 14/07/2017](https://www.youtube.com/watch?v=8MrZxnFlIGw)
+
+## STF
+
+- [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
+
+### Joaquim Barbosa
+
+- [Joaquim Barbosa escondeu laudo que envolvia seu filho - 08/07/2013](https://www.ocafezinho.com/2013/07/08/barbosa-escondeu-inquerito-que-envolvia-seu-filho/)
+
+- [O Cafezinho: Barbosa escondeu laudo por filho - 10/07/2013](https://www.brasil247.com/brasil/o-cafezinho-barbosa-escondeu-laudo-por-filho)
+
+- [Joaquim Barbosa cria empresa em Miami para não pagar imposto de renda de imóvel - 21/07/2013](http://osamigosdopresidentelula.blogspot.com.br/2013/07/joaquim-barbosa-cria-empresa-em-miami.html)
+
+- [Barbosa: filho na Globo e viagens pagas pelo STF - 05/07/2013](http://www.brasil247.com/pt/247/brasil/107582/Barbosa-filho-na-Globo-e-viagens-pagas-pelo-STF.htm)
+
+- [Barbosa compra apê de R$ 1 mi em Miami e foge do Leão - 20/07/2013](http://www.brasil247.com/pt/247/poder/109166/Barbosa-compra-ap%C3%AA-de-R$-1-mi-em-Miami-e-foge-do-Le%C3%A3o.htm)
+
+- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
+
+- [o direito, o avesso e alguma poesia: POR QUE MENTIU EXCELÊNCIA? - 26/01/2014](http://odireito-oavesso.blogspot.com.br/2014/01/por-que-mentiu-excelencia.html)
+
+- [O Cafezinho apresenta provas contra Barbosa - 23/07/2013](http://www.brasil247.com/pt/247/brasil/109315/O-Cafezinho-apresenta-provas-contra-Barbosa.htm)
+
+- [Reforma no banheiro de Joaquim Barbosa custará R$ 90 mil aos cofres públicos - 22/04/2013](http://www.pragmatismopolitico.com.br/2013/04/reforma-no-banheiro-de-joaquim-barbosa-custara-r-90-mil-aos-cofres-publicos.html)
+
+- [Unânime, OAB pede ao CNJ que investigue Barbosa - 25/11/2013](http://www.brasil247.com/pt/247/brasil/121901/Un%C3%A2nime-OAB-pede-ao-CNJ-que-investigue-Barbosa.htm)
+
+- [Conheça o modesto apartamento que Joaquim Barbosa comprou por 1 milhão de reais em Miami - 17/12/2013](https://www.plantaobrasil.net/news.asp?nID=74343)
+
+- [Como Lula escolheu Barbosa - 21/12/2012](http://www.conversaafiada.com.br/tv-afiada/2012/12/21/como-lula-escolheu-barbosa)
+
+- [Barbosa protegendo Cunha (PGR e STF deixam na gaveta por 8 anos) - 06/10/2015](https://www.redebrasilatual.com.br/blogs/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631/)
+
+- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
+
+### Gilmar Mendes
+
+- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.facebook.com/DebatesPolitico/videos/249316882112858/)
+
+- [Gilmar Mendes ganha contrato de R$ 280 mil sem licitação de prefeito de Paulínia](http://www.ocafezinho.com/2016/04/30/gilmar-mendes-ganha-contrato-de-r-280-mil-sem-licitacao-de-prefeito-de-paulinia/#sthash.WORZkPXR.dpbs)
+
+- [Carta Capital traz uma assustadora história da família de Gilmar Mendes; terra do ministro não tem Justiça](http://cartacampinas.com.br/2014/02/carta-capital-traz-uma-assustadora-historia-da-familia-de-gilmar-mendes-terra-do-ministro-nao-tem-justica/)
+
+- [Gilmar Mendes almoçando com o José Serra](https://www.facebook.com/VerdadeSemManipulacao/posts/468520376606114:0)
+
+- [Gilmar Mendes o homem maIs querido pelo PSDB](https://www.facebook.com/alutaonline/videos/573939136118501/)
+
+- [Gilmar Mendes recebeu propina do mensalão tucano – Rubem Gama](https://rubemgama.wordpress.com/2016/08/11/gilmar-mendes-recebeu-propina-do-mensalao-tucano/)
+
+- [Diário do Centro do Mundo O PSTF -- Partido do Supremo Tribunal Federal](http://www.diariodocentrodomundo.com.br/o-pstf-partido-do-supremo-tribunal-federal/)
+
+- [Desembargador dando aula de ética e moral para juízes e Ministros do STF - YouTube](https://www.youtube.com/watch?v=n8meZKrlE-U&feature=push-u-sub&attr_tag=_IpEmGHdE1U-6)
+
+#### Corrupção
+
+- http://m.jb.com.br/informe-jb/noticias/2012/07/27/revista-mostra-registros-de-pagamento-a-gilmar-mendes-pelo-mensalao-do-psdb/
+
+- [PF intercepta ligação de Gilmar Mendes para investigado no STF - Conversa foi gravada no dia em que o governador Silval Barbosa foi preso em flagrante; Ministro da Justiça também foi flagrado - 06/02/2015](http://epoca.globo.com/tempo/noticia/2015/02/pf-intercepta-ligacao-de-bgilmar-mendes-para-investigadob-no-stf.html)
+
+- [Juiz? Não, réu - 01/08/2012](http://www.cartacapital.com.br/politica/juiz-nao-reu-2)
+
+- http://portalmetropole.com/2015/09/instituto-de-gilmar-mendes-recebe-milhoes-de-goias.html
+
+- [Valerioduto: documentos inéditos revelam que FHC e Gilmar Mendes receberam de esquema - Documentos revelam participação de FHC, Gilmar Mendes e da editora Abril, responsável pela revista Veja, no ‘valerioduto tucano’. O ex-presidente recebeu, junto com o filho, R$ 573 mil do esquema - 27/07/2012](http://www.pragmatismopolitico.com.br/2012/07/valerioduto-fhc-gilmar-mendes-receberam-propina.html)
+
+- [Documentos revelam participação de FHC, Gilmar Mendes e Veja no Valerioduto tucano - 27/07/2012](http://limpinhoecheiroso.com/2012/07/27/documentos-revelam-participacao-de-fhc-gilmar-mendes-e-veja-no-valerioduto-tucano/)
+
+http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionario-do-tj-ba/
+
+- [Farra das passagens chega a Gilmar Mendes - 16/04/2009](http://m.congressoemfoco.uol.com.br/noticias/farra-das-passagens-chega-a-gilmar-mendes/)
+
+- [Botando Pilha vai pra cima de Gilmar Mendes: "LAVE BEM A TUA BOCA ANTES DE FALAR DA MILITÂNCIA DO PT e Saia às ruas para explicar os TEUS atos de Corrupção !" - 18/09/2015](https://www.facebook.com/botandoapilha/videos/907790032626001/)
+
+- [Novas escutas da PF apontam amizade entre Gilmar Mendes, Demóstenes e Cachoeira - Informação da Polícia Federal reforça suspeitas de ligações entre o ministro do STF, autor da polêmica envolvendo Lula e o caso do mensalão, o senador Demóstenes e o bicheiro Carlos Cachoeira - 29/05/2012](http://www.pragmatismopolitico.com.br/2012/05/novas-escutas-da-pf-apontam-amizade-entre-gilmar-mendes-demostenes-e-cachoeira.html)
+
+- [Balcão de negócios](https://www.facebook.com/PedalaDireita/videos/784436435001093/)
+
+#### Habeas Corpus / Solturas
+
+- [Decisão de Gilmar Mendes é responsável por tragédia dos índios - O então presidente do STF, Gilmar Mendes, deferiu liminar, em dezembro de 2009, suspendendo decreto presidencial que declarava a área de posse dos indígenas, que tentam retomar parte de seu território e vivem sob ameaça de fazendeiros da região. - 26/10/2012](http://www.vermelho.org.br/noticia/197445-1)
+
+- [Gilmar Mendes dá liminar para soltar maior ficha suja do País](http://politica.estadao.com.br/blogs/fausto-macedo/gilmar-mendes-da-liminar-para-soltar-maior-ficha-suja-do-pais/)
+
+- [Magistrado pró elite/PSDB,.representante do velho Brasil, oligarca ! - 30/11/2014](https://www.facebook.com/1437086523228120/photos/a.1442629509340488.1073741895.1437086523228120/1503180489952056/?type=3)
+
+- [Gilmar Mendes suspende investigação do Trensalão tucano](http://www.plantaobrasil.com.br/news.asp?nID=84253)
+
+- [Gilmar Mendes arquivou investigação contra Eduardo Cunha em 2014 - 22/10/2015](http://cutrs.org.br/jornal-ggn-gilmar-mendes-arquivou-investigacao-contra-eduardo-cunha-em-2014/)
+
+- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.youtube.com/watch?v=xMPouMPIF38&index=73&list=PLksOePvy5FnRcX3MV1HzE7nd-pM28Rwkt)
+
+### Teori Zavascki
+
+- [Protesto do grupo de direita MBL na frente da casa do Teori Zavascki em 22/03/2016 - YouTube](https://www.youtube.com/watch?v=uTxhY4DouXA&feature=push-u-sub&attr_tag=LYpsjbd7mrQ-6)
+
+- [TEORI ZAVASCKI QUEM DERRUBOU O AVIÃO MAÇONARIA,PMDB,CIA OU PSDB ? - YouTube](https://www.youtube.com/watch?v=38QQ1AZ-wZc&feature=push-u-sub&attr_tag=41blP5qEPhs-6)
+
+- [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo&feature=push-u-sub&attr_tag=7IDVOsiP1g0-6)
+
+- [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
+
+### Luis Roberto Barroso
+
+-[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
+
+### Rosa Weber
+
+- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
 
 ## Ditadura Militar de 64
 
@@ -1534,6 +1640,56 @@ Outras mortes relacionadas:
 
 - [Líder do MBL responde a mais de 60 processos e sofre cobrança de R$ 4,9 mi](https://noticias.uol.com.br/politica/ultimas-noticias/2016/05/08/mbl-sofre-acao-de-despejo-e-um-de-seus-lideres-tem-divida-de-r-44-milhoes.htm)
 
+## Violência / Fascismo
+
+- [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
+
+- [Haitiano é assassinado em Navegantes (SC) - Notícias - Cotidiano](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
+
+- [Militante do PT é assassinado enquanto fazia campanha](http://www.revistaforum.com.br/2014/09/21/militante-pt-e-assassinado-enquanto-fazia-campanha/)
+
+- [Na pancadaria pró e contra impeachment, um brigão usou anel de soco inglês?](http://blogdomariomagalhaes.blogosfera.uol.com.br/2015/02/26/na-pancadaria-pro-e-contra-impeachment-um-brigao-usou-anel-de-soco-ingles/)
+
+- [Diário do Centro do Mundo Por que ninguém deu foto em que petista aparece apanhando nos confrontos de ontem?](http://www.diariodocentrodomundo.com.br/por-que-ninguem-deu-foto-em-que-petista-aparece-apanhando-nos-confrontos-de-ontem/)
+
+- [Polícia infringiu a lei ao permitir provocadores em ato em defesa da Petrobrás](http://www.blogdacidadania.com.br/2015/02/policia-infringiu-a-lei-ao-permitir-provocadores-em-ato-em-defesa-da-petrobras/)
+
+- [PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
+
+- [Vereadora do PT é agredida em Salvador e ironizada por delegada](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
+
+- [Esses coxinhas estão assistindo muito Chaves...](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/691504824294255/)
+
+- [Haitiano é assassinado em Navegantes (SC)](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
+
+- [Haitianos baleados e fascistas soltos!](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FHaitianos-baleados-e-fascistas-soltos-%2F4%2F34199)
+
+- [Militante do PT é assassinado em praça pública](https://www.brasil247.com/pt/247/parana247/154172/Militante-do-PT-%C3%A9-assassinado-em-pra%C3%A7a-p%C3%BAblica.htm)
+
+- [Militante do PT é assassinado enquanto fazia campanha](https://revistaforum.com.br/noticias/militante-pt-e-assassinado-enquanto-fazia-campanha/)
+
+- [Blog do Tarso: Ódio ao PT provoca morte de militante](http://www.viomundo.com.br/denuncias/blog-tarso-discurso-de-odio-ao-pt-mata-militante-partido-em-curitiba.html)
+
+- [Diário do Centro do Mundo Um grupo de criminosos, chefiado por um advogado, pede a morte de Lula no Facebook](http://www.diariodocentrodomundo.com.br/um-grupo-de-criminosos-chefiado-por-um-advogado-pede-a-morte-de-lula-no-facebook/)
+
+- [Câmeras do Instituto Lula registraram ataque a bomba](http://www.blogdacidadania.com.br/2015/07/cameras-do-instituto-lula-podem-ter-registrado-ataque-a-bomba/)
+
+- [Professor foi ver ato pró-impeachment, acabou xingado e espancado por fascistas: "Um me aplicou choque, como os torturadores do DOI-CODI. A PM nada fez"](http://www.viomundo.com.br/denuncias/professor-petista-foi-ver-ato-pro-impeachment-acabou-xingado-e-espancado-por-fascistas-um-me-aplicou-choque-eletrico-como-os-torturadores-do-doi-codi-a-pm-assistiu-a-tudo-e-nada-f.html)
+
+- [Eleitor do Aécio tenta queimar bandeira de Petista - YouTube](https://www.youtube.com/watch?v=o-5SEg7-4d0)
+
+- [Violência nos protestos: Protestos anti-PT registram agressões a quem veste camiseta vermelha](http://brasil.elpais.com/brasil/2015/08/17/politica/1439769515_800304.html)
+
+- [Pimentel: Agressores de Stedile sairam das catacumbas da ditadura](http://www.viomundo.com.br/denuncias/pimentel-agressores-de-stedile-sairam-das-catacumbas-da-ditadura-paulo-angelim-liderou.html)
+
+- [Covardia: jornalista do Portal Vermelho é agredida](http://www.ocafezinho.com/2017/01/11/covardia-jornalista-do-portal-vermelho-e-agredida/)
+
+- [Grupo de extrema-direita ataca alunos em campus da UnB](https://www.pragmatismopolitico.com.br/2016/06/grupo-de-extrema-direita-ataca-alunos-em-campus-da-unb.html)
+
+- [Não é só Marielle: conheça mais 24 casos de lideranças políticas mortas nos últimos quatro anos](https://operamundi.uol.com.br/politica-e-economia/49021/nao-e-so-marielle-conheca-mais-24-casos-de-liderancas-politicas-mortas-nos-ultimos-quatro-anos)
+
+- [Em menos de 30 anos, 72 políticos foram mortos no Brasil](https://www.cartacapital.com.br/politica/em-menos-de-30-anos-72-politicos-foram-mortos-no-brasil/)
+
 ## Nazismo (Adolf Hitler)
 
 - [1933: Repressão ao Partido Comunista da Alemanha - 08/03/2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
@@ -2126,9 +2282,69 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [A polícia política do PSDB, este é o ensaio de ditadura que temos - 13/11/2014](http://www.tijolaco.net/blog/a-policia-politica-do-psdb-essa-e-o-ensaio-de-ditadura-que-temos/)
 
-- [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss | PIRATAS](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
+- [Roseana Sarney e ex-presidente do PSDB também possuem conta em mesmo banco que Eduardo Cunha, segundo Wikileakss](http://partidopirata.org/roseane-sarney-e-ex-presidente-do-psdb-tambem-possuem-conta-em-mesmo-banco-que-eduardo-cunha-segundo-wikileakss/)
 
 - [PSDB contrata 9 mil “militantes” virtuais para elogiar Aécio e detonar Dilma](https://limpinhoecheiroso.com/2014/04/07/psdb-contrata-9-mil-militantes-virtuais-para-elogiar-aecio-e-detonar-dilma/)
+
+#### Petrobrás
+
+- [Henri Philippe Reichstul, Presidente da Petrobrax também foi presidente na Globo](http://observatoriodaimprensa.com.br/news/showNews/asp060320024.htm)
+
+- [JN diz que lei de FHC para Petrobrás é boa, contanto que PT não use](http://www.blogdacidadania.com.br/2014/11/jn-diz-que-lei-de-fhc-para-petrobras-e-boa-contanto-que-pt-nao-use/?utm_source=twitterfeed&utm_medium=facebook)
+
+- [Petrobras: sob a lei dos Estados Unidos?](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
+
+- [Petroleiros: “O mercado não destruirá a Petrobras”](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
+
+- [Bomba: FHC vendeu a Petrobras para seu próprio genro em 2002 - 11/20/2014](https://folhadiferenciada.blogspot.com/2014/11/bomba-fhc-vendeu-petrobras-para-seu.html)
+
+- [Os estragos que FHC fez na Petrobrás - 17/08/2015](https://dialogosdosul.operamundi.uol.com.br/memoria/51646/os-estragos-que-fhc-fez-na-petrobras)
+
+- [A PETROBRAS DE FHC: EM 15 MESES:95 ACIDENTES,3 EXPLOSÕES,10 MORTES E PREJUÍZO DE US$ 1,5 BILHÃO - Nos últimos quinze meses, a empresa viu-se envolvida em 95 acidentes, nos quais morreram dezoito pessoas. Como se não bastasse, desde o ano passado seus dutos foram responsáveis por quatro vazamentos gigantes, que despejaram 5,5 milhões de litros de óleo por lagoas, rios e baías.](https://www.plantaobrasil.net/news.asp?nID=90683)
+
+- [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
+
+- [FHC e os mais de 60 roubos históricos, exorbitantes, de bilhões....abafados....](http://newsgroups.derkeiler.com/Archive/Soc/soc.culture.brazil/2007-08/msg00560.html)
+
+- [Diário do Centro do Mundo Laudo da PF engavetado no governo FHC ligava Youssef à caixa de campanha de Serra e do próprio FHC](http://www.diariodocentrodomundo.com.br/essencial/laudo-da-pf-engavetado-no-governo-fhc-ligava-youssef-a-caixa-de-campanha-de-serra-e-do-proprio-fhc/)
+
+- [Wikileaks revela gravíssima sabotagem dos EUA contra Brasil com aval de FHC](http://www.pragmatismopolitico.com.br/2011/02/wikileaks-revela-sabotagem-contra.html)
+
+- [Coronel previu que base de Alcântara sofreria sabotagem dos EUA - YouTube](https://www.youtube.com/watch?v=eRQfxcv9fIs)
+
+- [Bob Fernandes / Espionagem da CIA, FBI, DEA, NSA...e o silêncio no Brasil - YouTube](https://www.youtube.com/watch?v=aPV0kebN8o4)
+
+- [8 anos de PSDB](https://www.facebook.com/esquerdasvalente/videos/1634486303440895/)
+
+- [Suicídio de 36 funcionários do BB e 22 do BNB](https://www.facebook.com/photo.php?fbid=10203042094948781&set=a.4161005898928.2141896.1097484305&type=3&theater)
+
+- [FHC e Daniel Dantas. Unidos na corrupção](http://osamigosdopresidentelula.blogspot.com.br/2008/11/fhc-e-daniel-dantas-unidos-na-corrupo.html)
+
+- [Entrevista do FHC para o Hardtalk da BBC - YouTube](https://www.youtube.com/watch?v=WqSARRYecf0)
+
+- [Ex-Presidente FHC não combateu a corrupção no seu governo. - YouTube](https://www.youtube.com/watch?v=YLkC4ocuMPI)
+
+- [FHC “combateu corrupção” tentando pôr “engavetador” no STF](http://www.blogdacidadania.com.br/2014/10/fhc-combateu-corrupcao-tentando-por-engavetador-no-stf/)
+
+- [Compra da reeleição: FHC desafiou, então aqui está o vídeo](https://limpinhoecheiroso.com/2015/05/08/compra-da-reeleicao-fhc-desafiou-entao-aqui-esta-o-video/)
+
+- [FHC deu vexame internacional e levou sermão de Bill Clinton - YouTube](https://www.youtube.com/watch?v=JhCQfsH-R9Q)
+
+- [Hardtalk BBC FHC - YouTube](https://www.youtube.com/watch?v=cNhs2d_ScW4&t=44s)
+
+- [Hardtalk BBC FHC - YouTube](https://www.youtube.com/watch?v=cNhs2d_ScW4)
+
+- [ENTREVISTA À AL JAZEERA MOSTRA “MICO” DE FHC - YouTube](https://www.youtube.com/watch?v=tLnEzAUsiTk)
+
+- [Esquerda Valente: Filho de FHC delatado em esquema de corrupção na Lava Jato, e o Moro que faz?](http://aesquerdavalente.blogspot.com.br/2017/01/filho-de-fhc-delatado-em-esquema-de.html)
+
+#### Fernando Henrique Cardoso (FHC)
+
+- [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
+
+- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
+
+- [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 #### Aécio Neves
 
@@ -2206,13 +2422,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Deputados não investigam denúncias de corrupção - 25/03/2015](https://www.facebook.com/ParanaTVCuritiba/videos/810151499073989/?hc_location=ufi)
 
-#### Fernando Henrique Cardoso (FHC)
-
-- [Cervero pega filho do FHC na roubalheira - YouTube](https://www.youtube.com/watch?v=7XZaa9oSwgA)
-
-- [Instituto Humanitas Unisinos - IHU - Em livro, FHC elogia Odebrecht e diz que não se governa sem PMDB](http://www.ihu.unisinos.br/noticias/548114-em-livro-fhc-elogia-odebrecht-e-diz-que-nao-se-governa-sem-pmdb)
-
-- [Democracia &amp; Política: “NEGÓCIOS” DO FILHO DE FHC SÃO ABAFADOS PELA &#39;GRANDE&#39; IMPRENSA](http://democraciapolitica.blogspot.com.br/2011/08/negocios-do-filho-de-fhc-sao-abafados.html)
 
 #### Tarso Jereissati
 
@@ -2220,59 +2429,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Tarso Jereissati adquiriu duas unidades da Coca-Cola em Alagoas](https://www.cadaminuto.com.br/noticia/205637/2013/02/05/tarso-jereissati-adquiriu-duas-unidades-da-cocacola-em-alagoas)
 
-- [Quem é o empresário milionário que fez a reforma](https://www.brasildefato.com.br/2017/06/08/quem-e-o-empresario-milionario-que-fez-a-reforma-trabalhista-passar-irretocada)
-
-##### Petrobrás
-
-- [Henri Philippe Reichstul, Presidente da Petrobrax também foi presidente na Globo](http://observatoriodaimprensa.com.br/news/showNews/asp060320024.htm)
-
-- [JN diz que lei de FHC para Petrobrás é boa, contanto que PT não use](http://www.blogdacidadania.com.br/2014/11/jn-diz-que-lei-de-fhc-para-petrobras-e-boa-contanto-que-pt-nao-use/?utm_source=twitterfeed&utm_medium=facebook)
-
-- [Petrobras: sob a lei dos Estados Unidos?](http://www.brasil247.com/pt/247/artigos/164368/Petrobras-sob-a-lei-dos-Estados-Unidos.htm)
-
-- [Petroleiros: “O mercado não destruirá a Petrobras”](https://luizmuller.com/2014/12/21/petroleiros-o-mercado-nao-destruira-a-petrobras/)
-
-- [Bomba: FHC vendeu a Petrobras para seu próprio genro em 2002 - 11/20/2014](https://folhadiferenciada.blogspot.com/2014/11/bomba-fhc-vendeu-petrobras-para-seu.html)
-
-- [Os estragos que FHC fez na Petrobrás - 17/08/2015](https://dialogosdosul.operamundi.uol.com.br/memoria/51646/os-estragos-que-fhc-fez-na-petrobras)
-
-- [A PETROBRAS DE FHC: EM 15 MESES:95 ACIDENTES,3 EXPLOSÕES,10 MORTES E PREJUÍZO DE US$ 1,5 BILHÃO - Nos últimos quinze meses, a empresa viu-se envolvida em 95 acidentes, nos quais morreram dezoito pessoas. Como se não bastasse, desde o ano passado seus dutos foram responsáveis por quatro vazamentos gigantes, que despejaram 5,5 milhões de litros de óleo por lagoas, rios e baías.](https://www.plantaobrasil.net/news.asp?nID=90683)
-
-- [Globo tira do ar vídeo de especialista que fala da Petrobras e Pasadena](http://www.viomundo.com.br/denuncias/globo-tira-ar-video-de-especialista-que-fala-da-petrobras-e-pasadena.html)
-
-- [FHC e os mais de 60 roubos históricos, exorbitantes, de bilhões....abafados....](http://newsgroups.derkeiler.com/Archive/Soc/soc.culture.brazil/2007-08/msg00560.html)
-
-- [Diário do Centro do Mundo Laudo da PF engavetado no governo FHC ligava Youssef à caixa de campanha de Serra e do próprio FHC](http://www.diariodocentrodomundo.com.br/essencial/laudo-da-pf-engavetado-no-governo-fhc-ligava-youssef-a-caixa-de-campanha-de-serra-e-do-proprio-fhc/)
-
-- [Wikileaks revela gravíssima sabotagem dos EUA contra Brasil com aval de FHC](http://www.pragmatismopolitico.com.br/2011/02/wikileaks-revela-sabotagem-contra.html)
-
-- [Coronel previu que base de Alcântara sofreria sabotagem dos EUA - YouTube](https://www.youtube.com/watch?v=eRQfxcv9fIs)
-
-- [Bob Fernandes / Espionagem da CIA, FBI, DEA, NSA...e o silêncio no Brasil - YouTube](https://www.youtube.com/watch?v=aPV0kebN8o4)
-
-- [8 anos de PSDB](https://www.facebook.com/esquerdasvalente/videos/1634486303440895/)
-
-- [Suicídio de 36 funcionários do BB e 22 do BNB](https://www.facebook.com/photo.php?fbid=10203042094948781&set=a.4161005898928.2141896.1097484305&type=3&theater)
-
-- [FHC e Daniel Dantas. Unidos na corrupção](http://osamigosdopresidentelula.blogspot.com.br/2008/11/fhc-e-daniel-dantas-unidos-na-corrupo.html)
-
-- [Entrevista do FHC para o Hardtalk da BBC - YouTube](https://www.youtube.com/watch?v=WqSARRYecf0)
-
-- [Ex-Presidente FHC não combateu a corrupção no seu governo. - YouTube](https://www.youtube.com/watch?v=YLkC4ocuMPI)
-
-- [FHC “combateu corrupção” tentando pôr “engavetador” no STF](http://www.blogdacidadania.com.br/2014/10/fhc-combateu-corrupcao-tentando-por-engavetador-no-stf/)
-
-- [Compra da reeleição: FHC desafiou, então aqui está o vídeo](https://limpinhoecheiroso.com/2015/05/08/compra-da-reeleicao-fhc-desafiou-entao-aqui-esta-o-video/)
-
-- [FHC deu vexame internacional e levou sermão de Bill Clinton - YouTube](https://www.youtube.com/watch?v=JhCQfsH-R9Q)
-
-- [Hardtalk BBC FHC - YouTube](https://www.youtube.com/watch?v=cNhs2d_ScW4&t=44s)
-
-- [Hardtalk BBC FHC - YouTube](https://www.youtube.com/watch?v=cNhs2d_ScW4)
-
-- [ENTREVISTA À AL JAZEERA MOSTRA “MICO” DE FHC - YouTube](https://www.youtube.com/watch?v=tLnEzAUsiTk)
-
-- [Esquerda Valente: Filho de FHC delatado em esquema de corrupção na Lava Jato, e o Moro que faz?](http://aesquerdavalente.blogspot.com.br/2017/01/filho-de-fhc-delatado-em-esquema-de.html)
+- [Quem é o empresário milionário que fez a reforma trabalhista passar irretocada? - Sob seu comando, a Comissão levou as discussões a toque de caixa - 08/06/2017](https://www.brasildefato.com.br/2017/06/08/quem-e-o-empresario-milionario-que-fez-a-reforma-trabalhista-passar-irretocada)
 
 #### José Serra
 
@@ -2476,6 +2633,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Corrupção
 
+- [Ao explicar R$ 200 mil da JBS, Bolsonaro admite que PP recebeu propina: “qual partido não recebe?” - Na “Consulta aos Doadores e Fornecedores de Campanha de Candidatos” no Tribunal Superior Eleitoral, dados dão conta de que o deputado federal Jair Bolsonaro (PSC-RJ) recebeu R$ 200 mil do grupo JBS durante sua campanha de 2014.](https://jovempan.com.br/programas/ao-explicar-r-200-mil-da-jbs-bolsonaro-admite-que-pp-recebeu-propina-qual-partido-nao-recebe.html)
+
 - [Se o irmão é corrupto, ele é o quê?](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/881614875283248/?type=3&theater)
 
 - [Em quatro anos, patrimônio de Bolsonaro aumentou 90,5%](http://www.redebrasilatual.com.br/politica/2011/03/em-quatro-anos-patrimonio-de-bolsonaro-aumentou-90-5)
@@ -2486,11 +2645,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Esquerda Valente: Confira a incrível evolução patrimonial do "mito" Bolsonaro](http://aesquerdavalente.blogspot.com.br/2016/03/confira-incrivel-evolucao-patrimonial.html)
 
-- [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - TV UOL](http://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
+- [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - Renato Bolsonaro, irmão do deputado federal Jair Bolsonaro (PSC-RJ), foi exonerado do cargo de assessor parlamentar do deputado estadual André do Prado (PR-SP) na Assembleia Legislativa de São Paulo nesta quinta (7). Apesar de receber mais de R$ 17 mil por mês do governo estadual, Bolsonaro trabalhava diariamente em uma de suas lojas no interior de SP. Procurado sobre o caso, Jair Bolsonaro disse que não sabia e respondeu: Pau nele. Reportagem exibida no SBT Brasil.](http://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
 
 - [Documentos comprovam crime eleitoral de Bolsonaro em 2010](https://contraogolpefascista.wordpress.com/2016/07/10/a-casa-caiu-documentos-comprovam-crime-eleitoral-de-bolsonaro-em-2010/)
-
-- [Sem trabalhar, irmão de Bolsonaro é exonerado de cargo na Alesp - TV UOL](https://tvuol.uol.com.br/video/sem-trabalhar-irmao-de-bolsonaro-e-exonerado-de-cargo-na-alesp-0402CC9A3366C8C15326)
 
 #### Bolsonaro na Lista de Furnas
 
@@ -2626,7 +2783,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Resposta de Glauber Braga a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
 
-#### Motivo da acusação sobre Eunício Oliveira seria sua disputa eleitoral no Ceará em 2018
+#### Disputa eleitoral contra Eunício Oliveira no Ceará em 2018
 
 - [Ciro Gomes: "Haddad e o PT estavam contra mim com Eunício no Ceará e com Renan em Alagoas" - YouTube](https://www.youtube.com/watch?v=ycNqD5X7naU&t=1m10s)
 
@@ -2996,164 +3153,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Reforma do Ensino
 
 - [Governo de Michel Temer contrata youtubers para elogiar reforma do Ensino Médio - O vídeo foi publicado no final de outubro do ano passado pelo canal Você Sabia, que conta com 7,1 milhões de assinantes no Youtube e é comandado por dois jovens, Lukas Marques e Daniel Molo. - 17/02/2017](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
-
-## STF
-
-- [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
-
-### Joaquim Barbosa
-
-- [Joaquim Barbosa escondeu laudo que envolvia seu filho - 08/07/2013](https://www.ocafezinho.com/2013/07/08/barbosa-escondeu-inquerito-que-envolvia-seu-filho/)
-
-- [O Cafezinho: Barbosa escondeu laudo por filho - 10/07/2013](https://www.brasil247.com/brasil/o-cafezinho-barbosa-escondeu-laudo-por-filho)
-
-- [Joaquim Barbosa cria empresa em Miami para não pagar imposto de renda de imóvel - 21/07/2013](http://osamigosdopresidentelula.blogspot.com.br/2013/07/joaquim-barbosa-cria-empresa-em-miami.html)
-
-- [Barbosa: filho na Globo e viagens pagas pelo STF - 05/07/2013](http://www.brasil247.com/pt/247/brasil/107582/Barbosa-filho-na-Globo-e-viagens-pagas-pelo-STF.htm)
-
-- [Barbosa compra apê de R$ 1 mi em Miami e foge do Leão - 20/07/2013](http://www.brasil247.com/pt/247/poder/109166/Barbosa-compra-ap%C3%AA-de-R$-1-mi-em-Miami-e-foge-do-Le%C3%A3o.htm)
-
-- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
-
-- [o direito, o avesso e alguma poesia: POR QUE MENTIU EXCELÊNCIA? - 26/01/2014](http://odireito-oavesso.blogspot.com.br/2014/01/por-que-mentiu-excelencia.html)
-
-- [O Cafezinho apresenta provas contra Barbosa - 23/07/2013](http://www.brasil247.com/pt/247/brasil/109315/O-Cafezinho-apresenta-provas-contra-Barbosa.htm)
-
-- [Reforma no banheiro de Joaquim Barbosa custará R$ 90 mil aos cofres públicos - 22/04/2013](http://www.pragmatismopolitico.com.br/2013/04/reforma-no-banheiro-de-joaquim-barbosa-custara-r-90-mil-aos-cofres-publicos.html)
-
-- [Unânime, OAB pede ao CNJ que investigue Barbosa - 25/11/2013](http://www.brasil247.com/pt/247/brasil/121901/Un%C3%A2nime-OAB-pede-ao-CNJ-que-investigue-Barbosa.htm)
-
-- [Conheça o modesto apartamento que Joaquim Barbosa comprou por 1 milhão de reais em Miami - 17/12/2013](https://www.plantaobrasil.net/news.asp?nID=74343)
-
-- [Como Lula escolheu Barbosa - 21/12/2012](http://www.conversaafiada.com.br/tv-afiada/2012/12/21/como-lula-escolheu-barbosa)
-
-- [Barbosa protegendo Cunha (PGR e STF deixam na gaveta por 8 anos) - 06/10/2015](https://www.redebrasilatual.com.br/blogs/2015/10/investigacao-sobre-contas-suicas-de-cunha-estavam-na-gaveta-desde-2006-4631/)
-
-- [A empresa e o apartamento de Joaquim Barbosa em Miami - 20/11/2013](http://www.diariodocentrodomundo.com.br/a-empresa-e-o-apartamento-de-joaquim-barbosa-em-miami/)
-
-### Gilmar Mendes
-
-- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.facebook.com/DebatesPolitico/videos/249316882112858/)
-
-- [Gilmar Mendes ganha contrato de R$ 280 mil sem licitação de prefeito de Paulínia](http://www.ocafezinho.com/2016/04/30/gilmar-mendes-ganha-contrato-de-r-280-mil-sem-licitacao-de-prefeito-de-paulinia/#sthash.WORZkPXR.dpbs)
-
-- [Carta Capital traz uma assustadora história da família de Gilmar Mendes; terra do ministro não tem Justiça](http://cartacampinas.com.br/2014/02/carta-capital-traz-uma-assustadora-historia-da-familia-de-gilmar-mendes-terra-do-ministro-nao-tem-justica/)
-
-- [Gilmar Mendes almoçando com o José Serra](https://www.facebook.com/VerdadeSemManipulacao/posts/468520376606114:0)
-
-- [Gilmar Mendes o homem maIs querido pelo PSDB](https://www.facebook.com/alutaonline/videos/573939136118501/)
-
-- [Gilmar Mendes recebeu propina do mensalão tucano – Rubem Gama](https://rubemgama.wordpress.com/2016/08/11/gilmar-mendes-recebeu-propina-do-mensalao-tucano/)
-
-- [Diário do Centro do Mundo O PSTF -- Partido do Supremo Tribunal Federal](http://www.diariodocentrodomundo.com.br/o-pstf-partido-do-supremo-tribunal-federal/)
-
-- [Desembargador dando aula de ética e moral para juízes e Ministros do STF - YouTube](https://www.youtube.com/watch?v=n8meZKrlE-U&feature=push-u-sub&attr_tag=_IpEmGHdE1U-6)
-
-#### Corrupção
-
-- http://m.jb.com.br/informe-jb/noticias/2012/07/27/revista-mostra-registros-de-pagamento-a-gilmar-mendes-pelo-mensalao-do-psdb/
-
-- [PF intercepta ligação de Gilmar Mendes para investigado no STF - Conversa foi gravada no dia em que o governador Silval Barbosa foi preso em flagrante; Ministro da Justiça também foi flagrado - 06/02/2015](http://epoca.globo.com/tempo/noticia/2015/02/pf-intercepta-ligacao-de-bgilmar-mendes-para-investigadob-no-stf.html)
-
-- [Juiz? Não, réu - 01/08/2012](http://www.cartacapital.com.br/politica/juiz-nao-reu-2)
-
-- http://portalmetropole.com/2015/09/instituto-de-gilmar-mendes-recebe-milhoes-de-goias.html
-
-- [Valerioduto: documentos inéditos revelam que FHC e Gilmar Mendes receberam de esquema - Documentos revelam participação de FHC, Gilmar Mendes e da editora Abril, responsável pela revista Veja, no ‘valerioduto tucano’. O ex-presidente recebeu, junto com o filho, R$ 573 mil do esquema - 27/07/2012](http://www.pragmatismopolitico.com.br/2012/07/valerioduto-fhc-gilmar-mendes-receberam-propina.html)
-
-- [Documentos revelam participação de FHC, Gilmar Mendes e Veja no Valerioduto tucano - 27/07/2012](http://limpinhoecheiroso.com/2012/07/27/documentos-revelam-participacao-de-fhc-gilmar-mendes-e-veja-no-valerioduto-tucano/)
-
-http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionario-do-tj-ba/
-
-- [Farra das passagens chega a Gilmar Mendes - 16/04/2009](http://m.congressoemfoco.uol.com.br/noticias/farra-das-passagens-chega-a-gilmar-mendes/)
-
-- [Botando Pilha vai pra cima de Gilmar Mendes: "LAVE BEM A TUA BOCA ANTES DE FALAR DA MILITÂNCIA DO PT e Saia às ruas para explicar os TEUS atos de Corrupção !" - 18/09/2015](https://www.facebook.com/botandoapilha/videos/907790032626001/)
-
-- [Novas escutas da PF apontam amizade entre Gilmar Mendes, Demóstenes e Cachoeira - Informação da Polícia Federal reforça suspeitas de ligações entre o ministro do STF, autor da polêmica envolvendo Lula e o caso do mensalão, o senador Demóstenes e o bicheiro Carlos Cachoeira - 29/05/2012](http://www.pragmatismopolitico.com.br/2012/05/novas-escutas-da-pf-apontam-amizade-entre-gilmar-mendes-demostenes-e-cachoeira.html)
-
-- [Balcão de negócios](https://www.facebook.com/PedalaDireita/videos/784436435001093/)
-
-#### Habeas Corpus / Solturas
-
-- [Decisão de Gilmar Mendes é responsável por tragédia dos índios - O então presidente do STF, Gilmar Mendes, deferiu liminar, em dezembro de 2009, suspendendo decreto presidencial que declarava a área de posse dos indígenas, que tentam retomar parte de seu território e vivem sob ameaça de fazendeiros da região. - 26/10/2012](http://www.vermelho.org.br/noticia/197445-1)
-
-- [Gilmar Mendes dá liminar para soltar maior ficha suja do País](http://politica.estadao.com.br/blogs/fausto-macedo/gilmar-mendes-da-liminar-para-soltar-maior-ficha-suja-do-pais/)
-
-- [Magistrado pró elite/PSDB,.representante do velho Brasil, oligarca ! - 30/11/2014](https://www.facebook.com/1437086523228120/photos/a.1442629509340488.1073741895.1437086523228120/1503180489952056/?type=3)
-
-- [Gilmar Mendes suspende investigação do Trensalão tucano](http://www.plantaobrasil.com.br/news.asp?nID=84253)
-
-- [Gilmar Mendes arquivou investigação contra Eduardo Cunha em 2014 - 22/10/2015](http://cutrs.org.br/jornal-ggn-gilmar-mendes-arquivou-investigacao-contra-eduardo-cunha-em-2014/)
-
-- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.youtube.com/watch?v=xMPouMPIF38&index=73&list=PLksOePvy5FnRcX3MV1HzE7nd-pM28Rwkt)
-
-### Teori Zavascki
-
-- [Protesto do grupo de direita MBL na frente da casa do Teori Zavascki em 22/03/2016 - YouTube](https://www.youtube.com/watch?v=uTxhY4DouXA&feature=push-u-sub&attr_tag=LYpsjbd7mrQ-6)
-
-- [TEORI ZAVASCKI QUEM DERRUBOU O AVIÃO MAÇONARIA,PMDB,CIA OU PSDB ? - YouTube](https://www.youtube.com/watch?v=38QQ1AZ-wZc&feature=push-u-sub&attr_tag=41blP5qEPhs-6)
-
-- [Cia John Perkins delator: CIA, Corporatocracia, PMDB,PSDB. A morte de Teori Zavascki (STF) culpados. - YouTube](https://www.youtube.com/watch?v=l-0KyBaFpLo&feature=push-u-sub&attr_tag=7IDVOsiP1g0-6)
-
-- [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
-
-### Luis Roberto Barroso
-
--[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
-
-### Rosa Weber
-
-- [Rosa Weber concede liminar Trensalão Tucano](https://twitter.com/engajarte/status/581945524913369088?s=04)
-
-## Violência / Fascismo
-
-- [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
-
-- [Haitiano é assassinado em Navegantes (SC) - Notícias - Cotidiano](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
-
-- [Militante do PT é assassinado enquanto fazia campanha](http://www.revistaforum.com.br/2014/09/21/militante-pt-e-assassinado-enquanto-fazia-campanha/)
-
-- [Na pancadaria pró e contra impeachment, um brigão usou anel de soco inglês?](http://blogdomariomagalhaes.blogosfera.uol.com.br/2015/02/26/na-pancadaria-pro-e-contra-impeachment-um-brigao-usou-anel-de-soco-ingles/)
-
-- [Diário do Centro do Mundo Por que ninguém deu foto em que petista aparece apanhando nos confrontos de ontem?](http://www.diariodocentrodomundo.com.br/por-que-ninguem-deu-foto-em-que-petista-aparece-apanhando-nos-confrontos-de-ontem/)
-
-- [Polícia infringiu a lei ao permitir provocadores em ato em defesa da Petrobrás](http://www.blogdacidadania.com.br/2015/02/policia-infringiu-a-lei-ao-permitir-provocadores-em-ato-em-defesa-da-petrobras/)
-
-- [PM prende grupo com fogos de artifício e soco-inglês em protesto - notícias em São Paulo](http://g1.globo.com/sao-paulo/noticia/2015/03/pm-prende-grupo-com-fogos-de-artificio-e-soco-ingles-em-protesto.html)
-
-- [Vereadora do PT é agredida em Salvador e ironizada por delegada](http://www.brasil247.com/pt/247/bahia247/184761/Vereadora-do-PT-%C3%A9-agredida-em-Salvador-e-ironizada-por-delegada.htm)
-
-- [Esses coxinhas estão assistindo muito Chaves...](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/691504824294255/)
-
-- [Haitiano é assassinado em Navegantes (SC)](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
-
-- [Haitianos baleados e fascistas soltos!](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FHaitianos-baleados-e-fascistas-soltos-%2F4%2F34199)
-
-- [Militante do PT é assassinado em praça pública](https://www.brasil247.com/pt/247/parana247/154172/Militante-do-PT-%C3%A9-assassinado-em-pra%C3%A7a-p%C3%BAblica.htm)
-
-- [Militante do PT é assassinado enquanto fazia campanha](https://revistaforum.com.br/noticias/militante-pt-e-assassinado-enquanto-fazia-campanha/)
-
-- [Blog do Tarso: Ódio ao PT provoca morte de militante](http://www.viomundo.com.br/denuncias/blog-tarso-discurso-de-odio-ao-pt-mata-militante-partido-em-curitiba.html)
-
-- [Diário do Centro do Mundo Um grupo de criminosos, chefiado por um advogado, pede a morte de Lula no Facebook](http://www.diariodocentrodomundo.com.br/um-grupo-de-criminosos-chefiado-por-um-advogado-pede-a-morte-de-lula-no-facebook/)
-
-- [Câmeras do Instituto Lula registraram ataque a bomba](http://www.blogdacidadania.com.br/2015/07/cameras-do-instituto-lula-podem-ter-registrado-ataque-a-bomba/)
-
-- [Professor foi ver ato pró-impeachment, acabou xingado e espancado por fascistas: "Um me aplicou choque, como os torturadores do DOI-CODI. A PM nada fez"](http://www.viomundo.com.br/denuncias/professor-petista-foi-ver-ato-pro-impeachment-acabou-xingado-e-espancado-por-fascistas-um-me-aplicou-choque-eletrico-como-os-torturadores-do-doi-codi-a-pm-assistiu-a-tudo-e-nada-f.html)
-
-- [Eleitor do Aécio tenta queimar bandeira de Petista - YouTube](https://www.youtube.com/watch?v=o-5SEg7-4d0)
-
-- [Violência nos protestos: Protestos anti-PT registram agressões a quem veste camiseta vermelha](http://brasil.elpais.com/brasil/2015/08/17/politica/1439769515_800304.html)
-
-- [Pimentel: Agressores de Stedile sairam das catacumbas da ditadura](http://www.viomundo.com.br/denuncias/pimentel-agressores-de-stedile-sairam-das-catacumbas-da-ditadura-paulo-angelim-liderou.html)
-
-- [Covardia: jornalista do Portal Vermelho é agredida](http://www.ocafezinho.com/2017/01/11/covardia-jornalista-do-portal-vermelho-e-agredida/)
-
-- [Grupo de extrema-direita ataca alunos em campus da UnB](https://www.pragmatismopolitico.com.br/2016/06/grupo-de-extrema-direita-ataca-alunos-em-campus-da-unb.html)
-
-- [Não é só Marielle: conheça mais 24 casos de lideranças políticas mortas nos últimos quatro anos](https://operamundi.uol.com.br/politica-e-economia/49021/nao-e-so-marielle-conheca-mais-24-casos-de-liderancas-politicas-mortas-nos-ultimos-quatro-anos)
-
-- [Em menos de 30 anos, 72 políticos foram mortos no Brasil](https://www.cartacapital.com.br/politica/em-menos-de-30-anos-72-politicos-foram-mortos-no-brasil/)
 
 ## Eleições 2018
 
