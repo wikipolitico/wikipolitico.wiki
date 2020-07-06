@@ -28,9 +28,9 @@ Categorias:
     - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
     - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
-    - [Abreu e Lima (refinaria em Pernambuco)](#abreu-e-lima-refinaria-em-pernambuco)
-    - [Graça Foster](#graça-foster)
-    - [Venina Velosa](#venina-velosa)
+    - [Abreu e Lima (refinaria em Pernambuco, PSDB/PP/PSB)](#abreu-e-lima-refinaria-em-pernambuco-psdbpppsb)
+    - [Graça Foster (ex-presidente)](#graça-foster-ex-presidente)
+    - [Venina Velosa (ex-gerente)](#venina-velosa-ex-gerente)
     - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
     - [Pedro Barusco (ex-gerente)](#pedro-barusco-ex-gerente)
     - [Nestor Cerveró (ex-diretor)](#nestor-cerveró-ex-diretor)
@@ -704,7 +704,7 @@ Categorias:
 
 - [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
 
-#### Abreu e Lima (refinaria em Pernambuco)
+#### Abreu e Lima (refinaria em Pernambuco, PSDB/PP/PSB)
 
 - [PAULO ROBERTO AFIRMA QUE PAGOU PROPINA AO EX-PRESIDENTE DO PSDB PARA ESVAZIAR CPI DA PETROBRÁS EM 2009 - Novas informações reveladas pelo ex-diretor da Petrobrás Paulo Roberto Costa estão vindo à tona, e agora incluem também o PSDB, que até então não havia sido citado entre os acusados de receber propina do esquema. Em um dos depoimentos ao Ministério Público, Costa afirmou que o ex-presidente do PSDB Sérgio Guerra, falecido em março deste ano, recebeu dinheiro para esvaziar a CPI da Petrobrás de 2009. - 17/10/2014](https://petronoticias.com.br/paulo-roberto-afirma-que-pagou-propina-ao-ex-presidente-do-psdb-para-esvaziar-cpi-da-petrobras-em-2009/)
 
@@ -712,15 +712,17 @@ Categorias:
 
 - [Quando descobriu que o maior desvio da Lava Jato, os 16 Bilhões da Refinaria Abreu e Lima em pernambuco, envolvia somente o PSDB, PP e PSB, o juiz Moro atribuiu a culpa a defuntos e realizou um julgamento dia 22 de abril de 2015 em absoluto segredo, implicando apenas uns gatos pingados, sem citar nenhum político, dando o caso por encerrado. A imprensa ocultou. Segue a sentença: http://jornalggn.com.br/sites/default/files/documentos/sentenca-lava-jato.pdf](https://www.facebook.com/photo.php?fbid=986377721372867&set=a.564245653586078.129300.100000019446106&type=3&theater)
 
-#### Graça Foster
+#### Graça Foster (ex-presidente)
 
 - [Um depoimento sobre Graça Foster que a imprensa não vai publicar - 14/11/2014](http://www.diariodocentrodomundo.com.br/um-depoimento-sobre-graca-foster-que-a-imprensa-nao-vai-publicar/)
 
-#### Venina Velosa
+#### Venina Velosa (ex-gerente)
 
 - [Contratos do ex-marido sem licitação](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater)
 
 - [“A heroína do Fantástico e a Venina do Linkedin”](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
+
+- [Venina Velosa é condenada a pagar R$ 40 mil por processar Petrobras](https://www.conjur.com.br/2016-set-15/venina-velosa-condenada-pagar-40-mil-processar-petrobras)
 
 #### Paulo Roberto Costa (PRC, ex-diretor)
 
@@ -1474,7 +1476,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Combate à Corrupção nos Governos Lula e Dilma](http://cartamaior.com.br/?/Opiniao/Combate-a-Corrupcao-nos-Governos-Lula-e-Dilma/30283)
 
-- [ConJur - Lula sanciona Lei da Ficha Limpa, mas aplicação neste ano é dúvida](http://www.conjur.com.br/2010-jun-04/lula-sanciona-lei-ficha-limpa-aplicacao-neste-ano-duvida)
+- [Lula sanciona Lei da Ficha Limpa, mas aplicação neste ano é dúvida](http://www.conjur.com.br/2010-jun-04/lula-sanciona-lei-ficha-limpa-aplicacao-neste-ano-duvida)
 
 - [Lula, discurso histórico nos EUA parte 6: fim dos paraísos fiscais - YouTube](https://www.youtube.com/watch?v=d0cUYFKXjvs)
 
@@ -2308,11 +2310,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Youssef Inocentando Lula, Dilma, Vaccari](https://www.facebook.com/depjorgesolla/videos/1029329900420202/)
 
-- [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
+- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](http://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 - [Depois de servir ao golpe costurado pela Lava Jato e mídia, Youssef é solto](http://aesquerdavalente.blogspot.com.br/2016/11/depois-de-servir-ao-golpe-costurado.html)
 
-- [ConJur - Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
+- [Youssef confessa lavagem, mas é absolvido por confusão do MPF](https://www.conjur.com.br/2015-ago-17/youssef-confessa-lavagem-absolvido-confusao-mpf)
 
 - [O crime compensa. Youssef vai receber comissão em cima do dinheiro que ajudou a roubar da Petrobras](https://luizmullerpt.wordpress.com/2015/01/25/o-crime-compensa-youssef-vai-receber-comissao-em-cima-do-dinheiro-que-ajudou-a-roubar-da-petrobras/)
 
@@ -2428,7 +2430,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro pede autorização para pescar em área de preservação ambiental](https://noticias.uol.com.br/politica/ultimas-noticias/2013/05/16/bolsonaro-pede-autorizacao-para-pescar-em-unidade-de-conservacao-ambiental.htm)
 
-- [ConJur - STF julga inquérito que Bolsonaro responde por crime ambiental](http://www.conjur.com.br/2015-jul-06/stf-julga-inquerito-bolsonaro-responde-crime-ambiental)
+- [STF julga inquérito que Bolsonaro responde por crime ambiental](http://www.conjur.com.br/2015-jul-06/stf-julga-inquerito-bolsonaro-responde-crime-ambiental)
 
 - [Bolsonaro quer tirar porte de arma dos fiscais de caça](https://leisemprojeto.wordpress.com/2013/06/12/bolsonaro-quer-tirar-porte-de-arma-dos-fiscais-de-caca/)
 
