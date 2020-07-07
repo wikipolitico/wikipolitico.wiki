@@ -892,7 +892,7 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Leia tudo sobre os Panama Papers no Brasil](https://fernandorodrigues.blogosfera.uol.com.br/2016/04/03/leia-tudo-sobre-os-panama-papers-no-brasil/)
 
-- [O caso Panamá Papers foi explicado por esse site gringo para que até uma criança entenda; confira | Hypeness – Inovação e criatividade para todos.](https://www.hypeness.com.br/2016/04/o-caso-panama-papers-foi-explicado-por-esse-site-gringo-para-que-ate-uma-crianca-entenda-confira/)
+- [O caso Panamá Papers foi explicado por esse site gringo para que até uma criança entenda](https://www.hypeness.com.br/2016/04/o-caso-panama-papers-foi-explicado-por-esse-site-gringo-para-que-ate-uma-crianca-entenda-confira/)
 
 ### Furnas
 
@@ -1046,6 +1046,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Sérgio Miranda "Macaco", O militar que disse não para ordem de matar 100 mil pessoas ao explodir a represa de Ribeirão das Lajes, o Gasômetro da Av.Brasil, e lançamento de líderes políticos ao mar em 1968. | Ousar lutar, ousar vencer | Militares da democracia - YouTube](https://www.youtube.com/watch?v=HpnjUgjZBMg&index=14&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg&t=18m09s)
 
+- [Entenda o que é o Partido da Imprensa Golpista (PIG) - Este vídeo foi produzido com trechos de editoriais de jornais brasileiros logo após o golpe militar de 1º de abril de 1964. Baseado na postagem de Cristiano Freitas Cezar no blog Crítica Midiática: http://analisedanoticia.blogspot.com - YouTube](https://www.youtube.com/watch?v=KxpP5F7NF5g&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
 ### Corrupção
 
 - [Ditadura Militar e corrupção: os crimes que precisam ser investigados - MariaFrô](http://www.revistaforum.com.br/mariafro/2014/11/24/ditadura-militar-e-corrupcao-os-crimes-que-precisam-ser-investigados/)
@@ -1124,6 +1126,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Como a ditadura militar agia nas favelas do Rio de Janeiro](http://www.pragmatismopolitico.com.br/2016/02/como-a-ditadura-militar-agia-nas-favelas-do-rio-de-janeiro.html)
 
+- [A verdade sobre a ditadura e os ditadores - General Figueiredo em conversa com General Geisel diz: "Queriam que eu inventasse um réu. Eu virei pra ele e disse: Até que enfim os comunistas fizeram uma bobagem, só nós é que fazemos bobagem."](https://www.youtube.com/watch?v=r_mBs5iKP9o&t=3m31s)
+
 ## Internacional / Geopolítica
 
 ### Cuba
@@ -1144,9 +1148,9 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Fidel Castro vota durante eleições locais em Cuba - notícias em Mundo](http://g1.globo.com/mundo/noticia/2015/04/fidel-castro-vota-durante-eleicoes-locais-em-cuba.html)
 
-- [Primeiros candidatos opositores desde 1959 perdem eleições em Cuba | VEJA.com](http://veja.abril.com.br/mundo/primeiros-candidatos-opositores-desde-1959-perdem-eleicoes-em-cuba/)
+- [Primeiros candidatos opositores desde 1959 perdem eleições em Cuba](http://veja.abril.com.br/mundo/primeiros-candidatos-opositores-desde-1959-perdem-eleicoes-em-cuba/)
 
-- [Americanos viajam a Cuba em busca de alternativas médicas | JORNAL O TEMPO](http://www.otempo.com.br/capa/mundo/americanos-viajam-a-cuba-em-busca-de-alternativas-m%C3%A9dicas-1.1009108)
+- [Americanos viajam a Cuba em busca de alternativas médicas](http://www.otempo.com.br/capa/mundo/americanos-viajam-a-cuba-em-busca-de-alternativas-m%C3%A9dicas-1.1009108)
 
 - [El mundo entero celebra esta noticia:Médicos cubanos logran cura para el vitíligo - La Biblioteca Médica](http://www.biblioteca-medica.com.ar/2015/07/el-mundo-entero-celebra-esta.html)
 
@@ -1342,7 +1346,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [9/11 Facts: the World Trade Center and the 9/11 Attacks | 911Truth.Org](http://911truth.org/)
 
-- [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format | SAP Blogs](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
+- [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
 
 #### Golpes dos Estados Unidos
 
@@ -1466,6 +1470,10 @@ Outras mortes relacionadas:
 
 - [COMO MANIPULAR UMA NAÇÃO - Chicken Little - O Céu Está Caindo - Chicken Little é um curta-metragem criado por Walt Disney durante a Segunda Guerra Mundial (1943) baseado na fábula The Sky is Falling (O céu está desabando)](https://www.facebook.com/matrixlandia/videos/1557559947887839)
 
+- [Pesquisa eleitoral 2014 Ibope - #PIG e suas manobras - YouTube - 20/06/2014](https://www.youtube.com/watch?v=eqqCg638cwg&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Manipulação do Poder pela Mídia - O jornalista e apresentador de TV Paulo Henrique Amorim afirmou que existe um alto ambiente de controle na mídia, e o acesso aos mecanismos de produção e participação é quase inexistente. "A comunicação é uma zona proibida, onde a cidadania não entra. A saída é encontrar meios alternativos como a internet", explicou.](https://www.youtube.com/watch?v=b9gltYMfSSM&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
 ### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
@@ -1502,6 +1510,32 @@ Outras mortes relacionadas:
 
 - [Documentário da Al Jazeera sobre o poder da Globo (2017)](https://www.facebook.com/televisaodomundo/videos/1948322795436620/)
 
+- [VEJA AGORA ANTES QUE CENSUREM!! GENERAL FALA SOBRE A GLOBO E CHEIRO DE CRIOULO - General confessa que a globo tem poder para destruir governos e fala sobre o cheiro de crioulo. Vídeo polêmico que a globo quer esquecer.](https://www.youtube.com/watch?v=r_mBs5iKP9o&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Racionamento de água em São Paulo - Crise de abastecimento no sistema Cantareira e a crise na imprensa. Um pequeno exemplo de como manter o telespectador ignorante e alienado. - YouTube](https://www.youtube.com/watch?v=_rwqnCA7A5k&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Hugo Chávez: "donos da Globo são filhotes do Império" (LEGENDADO) - YouTube](https://www.youtube.com/watch?v=JUsVSargH-Y&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Boni confessa manipulação do debate Lula x Collor - No programa Dossiê da Globo News (26/11/2011), o diretor da toda poderosa Globo, Boni confessa que manipulou o último debate entre Lula e Collor. Debate realizado com participação da Globo e com a edição no Jornal Nacional tornou-se o maior golpe contra a democracia e a livre escolha dos brasileiros nos tempos pós ditadura militar.  SORRIA VOCÊ FOI MANIPULADO. - YouTube](https://www.youtube.com/watch?v=VrpurEkmJkU&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [A Globo manipula a Verdade - Pra quem ainda leva a sério a Rede Globo e seus "telejornais isentos" aí vai um exemplo de como a verdade costuma ser manipulada pela emissora. Em 21/10/2009 esta matéria foi ao ar. A Globo simplesmente omitiu o maior país da América Latina, que também mudou sua constituição para reeleger DESASTROSAMENTE um presidente (saiba quanto custa um deputado e pesquise EMENDA 16, Compra da Reeleição de FHC, Ronivon Santiago).](https://www.youtube.com/watch?v=aZOOWGVm0jo&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Como a mídia manipula a opinião pública para manter sua ditadura - Com o fim da ditadura, abriu-se no Brasil o campo para as rádios comunitárias -- até como um contraponto àquilo que foi o dínamo da ditadura, ou seja, os grandes veículos de comunicação. Pois as rádios comunitárias -- normalmente instaladas nas comunidades mais carentes -- surgiam como a genuína voz do povo, que assim podia extravasar suas emoções, seus anseios e suas necessidades. A democracia, enfim, começava a florescer na sua forma mais genuína através dos pequenos veículos de comunicação. Assim, em vez de a opinião pública sofrer as "afetações" de cima para baixo, ela passou a te luz própria até inverter esse processo. Assim, longe do domínio das grandes corporações midiáticas, cada comunidade passou a ter voz própria para, por exemplo, exigir dos políticos uma benfeitoria para o bairro.  Sem contar, claro, com o lado cultural... Livres de tudo aquilo que era ditado pelo milionário mercado fonográfico, as rádios comunitárias tocavam o que o povo queria ouvir -- e não aquilo que o dono da mídia queria que ele ouvisse. - YouTube](https://www.youtube.com/watch?v=JVhWdPEo3Jw&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Sonegação da Globo - YouTube](https://www.youtube.com/watch?v=YEcwpIEkjlc&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Discussão entre Eliane Castanhêde e Caco Barcelos (trecho censurado) - No dia 20/09/2011 foi ao ar o programa "Em Pauta" em que o entrevistado era o excelente jornalista Caco Barcelos. Lá pelas tantas, a jornalista Eliane Castanhêde (Folha) resolveu abordar o "bom momento" (sic) do jornalismo brasileiro. Caco, surpreso, logo retruca: "Você acha?". Pois sabe bem ele que o jornalismo (?) no Brasil passa por uma das mais graves crises de credibilidade. Você vai perceber que Caco usa a expressão "jornalismo declaratório" como eufemismo ao péssimo jornalismo praticado inclusive pela Folha de São Paulo e seus colunistas amestrados. - YouTube](https://www.youtube.com/watch?v=o79VPhf_2UE&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Documentário Proibido A Verdade da Rede Globo Part 10 10 - YouTube](https://www.youtube.com/watch?v=KuBNmyjKDSQ&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Neurolinguistica e o PIG - YouTube](https://www.youtube.com/watch?v=QzyCQyI7YHk&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [O BRASIL QUE VOCÊ NÃO VÊ NA TV: lançamento do livro 'O quarto poder'', de Paulo Henrique Amorim - YouTube](https://www.youtube.com/watch?v=KpfIuScgoDk&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [A Privataria Tucana: Veja como $erra paga o Silêncio da Globo - YouTube](https://www.youtube.com/watch?v=jxnDbAKCGdo&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [Globo: 6 Escândalos - Escândalos de corrupção são sempre matérias na nossa imprensa, mas qual a seleção de casos que é feita? O que fica de fora? Conheça 6  escândalos da Globo que você não verá no JN.- YouTube](https://www.youtube.com/watch?v=JORChUsy-zY&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
 #### Criança Esperança
 
 - [Wikileaks aponta irregularidade com dinheiro do Criança Esperança](http://www.pragmatismopolitico.com.br/2013/09/wikileaks-irregularidade-dinheiro-crianca-esperanca.html)
@@ -1520,6 +1554,8 @@ Outras mortes relacionadas:
 
 - [Exclusivo: gravação mostra relação entre Carlinhos Cachoeira e diretor da revista Veja](https://recordtv.r7.com/jornal-da-record/videos/exclusivo-gravacao-mostra-relacao-entre-carlinhos-cachoeira-e-diretor-da-revista-veja-05102018)
 
+- [Domingo Espetacular mostra a influência de Carlinhos Cachoeira sobre a revista Veja - O jornalístico da Record teve acesso às gravações de telefonemas entre o bicheiro Carlinhos Cachoeira, preso acusado por 15 crimes de contravenção, o diretor da revista Veja em Brasília, Policarpo Júnior, e mostra o esquema em que o contraventor controlava o que seria publicado na principal revista da editora Abril. - YouTube](https://www.youtube.com/watch?v=HWJxCRbNkNY&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
 ### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
@@ -1537,6 +1573,8 @@ Outras mortes relacionadas:
 - [Como funciona a regulação de mídia em outros países? - BBC Brasil](http://www.bbc.com/portuguese/noticias/2014/12/141128_midia_paises_lab)
 
 - [Sem mídia democrática não há democracia](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
+
+- [Lula defende democratização da mídia - YouTube](https://www.youtube.com/watch?v=_zg8luUPUC0&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
 ### Rádios comunitárias
 
@@ -1898,7 +1936,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Revolução e Protestos | Mídia Ninja na manifestação manipulada pela mídia hegemônica. - Veja aqui como a reportagem do Jornal Nacional da Rede Globo manipulou esse ato. - YouTube](https://www.youtube.com/watch?v=n3954Xdr_rM&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
+- [Argentinos fazem piada com a mídia brasileira - Em tom de piada, o programa da televisão argentina Bajada de línea, do Canal 9, exibiu na sua última edição os comentários de Arnaldo Jabor, no Jornal da Globo, da Rede Globo, sobre os recentes protestos de rua no país. O primeiro, em 12 de junho, onde ele afirma que os manifestantes não valem "nem 20 centrais"; e o segundo, cinco dias depois, em que ele muda completamente de opinião. "O povo se deu conta de que O Globo mente", afirma o apresentador Victor Hugo Morales. - 30/06/2013](https://vermelho.org.br/2013/06/30/argentinos-fazem-piada-com-a-midia-brasileira/)
+
 - [Entenda o que é a PEC 37 - 18/06/2013](http://www.ebc.com.br/noticias/brasil/2013/06/entenda-o-que-e-a-pec-37)
+
+- [Xadrez para entender as teorias conspiratórias, por Luis Nassif](https://jornalggn.com.br/recado-do-nassif/xadrez-para-entender-as-teorias-conspiratorias-por-luis-nassif/)
 
 #### Crise de 2014 ("Apesar da crise...")
 
@@ -2006,7 +2048,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Secretário Geral da ONU
 
-- [Os coxinhas vão pirar: Obama pede Lula como Secretário Geral da ONU | Contexto Livre](http://www.contextolivre.com.br/2015/03/os-coxinhas-vao-pirar-obama-pede-lula.html)
+- [Os coxinhas vão pirar: Obama pede Lula como Secretário Geral da ONU](http://www.contextolivre.com.br/2015/03/os-coxinhas-vao-pirar-obama-pede-lula.html)
 
 - [Lula tem chances reais de ser secretário-geral da ONU](http://culturapolitica.info/?p=98)
 
@@ -2056,7 +2098,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ##### Estátua na Casa Branca
 
-- [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil? |](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
+- [Lula, o cara, é homenageado com estátua nos EUA. Falta uma no Brasil?](http://www.esmaelmorais.com.br/2014/05/lula-o-cara-e-homenageado-com-estatua-nos-eua-falta-uma-no-brasil/)
 
 - [Lula ganha estátua de bronze em Washington, nos EUA](http://www.pt.org.br/lula-ganha-estatua-de-bronze-em-washington-nos-eua/)
 
@@ -2148,7 +2190,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Carla Zambelli dizia que as lojas Havan pertenciam à filha da Dilma - YouTube](https://www.youtube.com/watch?v=mpGk-xbfj9U)
 
-- [Aprovação pessoal de Dilma é de 93%, diz Datafolha |](http://www.esmaelmorais.com.br/2012/04/aprovacao-pessoal-de-dilma-e-de-93-diz-datafolha/)
+- [Aprovação pessoal de Dilma é de 93%, diz Datafolha](http://www.esmaelmorais.com.br/2012/04/aprovacao-pessoal-de-dilma-e-de-93-diz-datafolha/)
 
 - [Popularidade de Dilma bate novo recorde e atinge 79%, diz Ibope](http://ultimosegundo.ig.com.br/politica/2013-03-19/popularidade-de-dilma-bate-novo-recorde-e-sobe-para-79-diz-ibope.html)
 
@@ -2262,7 +2304,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Processo contra Vaccari caminha para a absolvição, defende advogado](http://www.redebrasilatual.com.br/politica/2015/08/processo-contra-vaccari-caminha-para-a-absolvicao-defende-advogado-6063.html)
 
-- [Alegações finais da defesa comprovam que Vaccari é inocente | A verdade sobre Vaccari](https://verdadesobrevaccari.wordpress.com/2015/08/26/alegacoes-finais-da-defesa-comprovam-que-vaccari-e-inocente/)
+- [Alegações finais da defesa comprovam que Vaccari é inocente](https://verdadesobrevaccari.wordpress.com/2015/08/26/alegacoes-finais-da-defesa-comprovam-que-vaccari-e-inocente/)
 
 - [Estadão inventa renda mensal de 300 mil de mulher de Vaccari](http://www.revistaforum.com.br/blogdorovai/2015/04/18/estadao-inventa-renda-mensal-de-300-mil-de-mulher-de-vaccari/)
 
@@ -2424,9 +2466,9 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Juiz que libera primo de Richa da cadeia é ativista anti-PT](http://jornalggn.com.br/noticia/juiz-que-libera-primo-de-richa-da-cadeia-e-ativista-anti-pt#.VRLIW24YlLY.twitter)
 
-- [Família Richa tem ligações perigosas com “chefe de quadrilha” preso no Paraná, diz Jornal de Londrina |](http://www.esmaelmorais.com.br/2015/04/familia-richa-tem-ligacoes-perigosas-com-chefe-de-quadrilha-preso-no-parana-diz-jornal-de-londrina/)
+- [Família Richa tem ligações perigosas com “chefe de quadrilha” preso no Paraná, diz Jornal de Londrina](http://www.esmaelmorais.com.br/2015/04/familia-richa-tem-ligacoes-perigosas-com-chefe-de-quadrilha-preso-no-parana-diz-jornal-de-londrina/)
 
-- [“Mãe de Richa tem aposentadoria vitalícia até no Senado Federal”, denuncia Requião |](http://www.esmaelmorais.com.br/2014/09/mae-de-richa-tem-aposentadoria-vitalicia-ate-no-senado-federal-denuncia-requiao/)
+- [“Mãe de Richa tem aposentadoria vitalícia até no Senado Federal”, denuncia Requião](http://www.esmaelmorais.com.br/2014/09/mae-de-richa-tem-aposentadoria-vitalicia-ate-no-senado-federal-denuncia-requiao/)
 
 - [Em editorial vergonhoso, Estadão justificou violência da PM](http://www.brasil247.com/pt/247/midiatech/179552/Em-editorial-vergonhoso-Estad%C3%A3o-justificou-viol%C3%AAncia-da-PM.htm)
 
@@ -2489,7 +2531,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - ["Estado" fez acordo com PCC para cessar ataques de 2006](https://www.facebook.com/406126442870408/photos/a.406254796190906.1073741835.406126442870408/517515108398207/?type=3&theater)
 
-- [Equipe da Rede Globo é detida em Cáceres transportando "pó branco" | Blog do Antero](http://blogdoantero.com.br/cidade/equipe-da-rede-globo-e-detida-em-caceres-transportando-po-branco/31323)
+- [Equipe da Rede Globo é detida em Cáceres transportando "pó branco"](http://blogdoantero.com.br/cidade/equipe-da-rede-globo-e-detida-em-caceres-transportando-po-branco/31323)
 
 - [Advogado do PCC vira secretário de segurança do estado de São Paulo - WWW.RADIOVOX.ORG](http://radiovox.org/2015/01/15/advogado-pcc-vira-secretario-de-seguranca-estado-de-sao-paulo/)
 
@@ -3096,7 +3138,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Todos os países que reduziram a maioridade penal não d...](http://nelcisgomes.jusbrasil.com.br/noticias/116624331/todos-os-paises-que-reduziram-a-maioridade-penal-nao-diminuiram-a-violencia)
 
-- [MAIORIDADE PENAL | minha opinião - YouTube](https://www.youtube.com/watch?v=zfALe21ZQO4)
+- [MAIORIDADE PENAL | opinião - YouTube](https://www.youtube.com/watch?v=zfALe21ZQO4)
 
 - [Na contramão do Brasil, EUA reduzem punição a jovens infratores - BBC Brasil](http://www.bbc.com/portuguese/noticias/2015/04/150330_eua_maioridade_penal_jf)
 
@@ -3214,7 +3256,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [pastor mostra que bolsonaro,ja tinha problema gastrointestinal,antes da suposta facada](https://www.youtube.com/watch?v=uhayXGKMahI)
 
-- [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado | Exame](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
+- [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
 
 - [Carlos atrapalhou segurança, diz Bebianno sobre dia da facada em Bolsonaro - 02/03/2020](https://noticias.uol.com.br/politica/ultimas-noticias/2020/03/02/carlos-atrapalhou-seguranca-diz-bebianno-sobre-dia-da-facada-em-bolsonaro.htm)
 
