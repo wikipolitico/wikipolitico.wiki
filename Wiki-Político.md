@@ -30,6 +30,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Sérgio Moro - Ligações com o PSDB](#sérgio-moro---ligações-com-o-psdb)
     - [Alberto Youssef (doleiro no Banestado e na Lava Jato)](#alberto-youssef-doleiro-no-banestado-e-na-lava-jato)
     - [Delcídio Amaral (ex-PSDB e ex-PT)](#delcídio-amaral-ex-psdb-e-ex-pt)
+    - [Antônio Palocci (ex-ministro)](#antônio-palocci-ex-ministro)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
     - [Graça Foster (ex-presidente)](#graça-foster-ex-presidente)
     - [Venina Velosa (ex-gerente)](#venina-velosa-ex-gerente)
@@ -147,7 +148,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Dilma Rousseff](#dilma-rousseff)
       - [Pedaladas fiscais](#pedaladas-fiscais)
       - [Estocar vento](#estocar-vento)
-    - [Antônio Palocci (ex-ministro)](#antônio-palocci-ex-ministro)
     - [Rodrigo Neves (prefeito de Niterói)](#rodrigo-neves-prefeito-de-niterói)
     - [Celso Daniel (ex-prefeito de Santo André)](#celso-daniel-ex-prefeito-de-santo-andré)
     - [Fernando Haddad (ex-ministro)](#fernando-haddad-ex-ministro)
@@ -208,10 +208,14 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Leonel Brizola (PDT)](#leonel-brizola-pdt)
   - [Lucas Gomes Arcanjo (policial que denunciava Aécio)](#lucas-gomes-arcanjo-policial-que-denunciava-aécio)
   - [Marco Aurélio Carone (jornalista preso pelo PSDB)](#marco-aurélio-carone-jornalista-preso-pelo-psdb)
-  - [Marco Feliciano](#marco-feliciano)
-  - [Marina Silva](#marina-silva)
+  - [Marco Feliciano (pastor, PSC)](#marco-feliciano-pastor-psc)
+  - [Marina Silva (ex-ministra do PT)](#marina-silva-ex-ministra-do-pt)
   - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
   - [Olavo de Carvalho](#olavo-de-carvalho)
+  - [Patrícia Lélis (jornalista, ex-PSC)](#patrícia-lélis-jornalista-ex-psc)
+    - [Estupro Marco Feliciano (2016)](#estupro-marco-feliciano-2016)
+    - [Ameaças Flávio Bolsonaro (2018)](#ameaças-flávio-bolsonaro-2018)
+    - [Prisão nos EUA (2020)](#prisão-nos-eua-2020)
   - [Paulo Henrique Amorim (PHA, jornalista)](#paulo-henrique-amorim-pha-jornalista)
   - [Protógenes Queiroz (delegado da PF)](#protógenes-queiroz-delegado-da-pf)
   - [Rachel Sheherazade](#rachel-sheherazade)
@@ -792,6 +796,20 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 #### Delcídio Amaral (ex-PSDB e ex-PT)
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
+
+#### Antônio Palocci (ex-ministro)
+
+- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
+
+- [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
+
+- [Após acusar Lula, sem provas, Palocci vai para casa com R$ 45 milhões](https://pt.org.br/apos-acusar-lula-sem-provas-palocci-vai-para-casa-com-r-45-milhoes/)
+
+- [Palocci esquece a Globo e acusa Lula sem provas - YouTube](https://www.youtube.com/watch?v=n2BQGJ3V-68)
+
+- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
+- [Antonio Palocci já tem ‘Italiano’ no nome em página da Wikipédia em inglês](https://www.poder360.com.br/lava-jato/antonio-palocci-ja-tem-italiano-no-nome-em-pagina-da-wikipedia-em-ingles/)
 
 #### Rodrigo Tacla Duran (advogado da Odebrecht)
 
@@ -2182,7 +2200,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Banco de dados foi montado por recomendação do TCU, diz ministra](http://memoria.ebc.com.br/agenciabrasil/noticia/2008-03-29/banco-de-dados-foi-montado-por-recomendacao-do-tcu-diz-ministra)
 
-- [Dilma desqualifica matéria da Folha e suspeita de invasão - Vermelho](https://vermelho.org.br/2008/04/04/dilma-desqualifica-materia-da-folha-e-suspeita-de-invasao/)
+- [Dilma desqualifica matéria da Folha e suspeita de invasão](https://vermelho.org.br/2008/04/04/dilma-desqualifica-materia-da-folha-e-suspeita-de-invasao/)
 
 - [Hillary: Dilma Rousseff "criou padrão" no combate à corrupção — PT no Senado](https://ptnosenado.org.br/hillary-dilma-rousseff-criou-padrao-no-combate-a-corrupcao/)
 
@@ -2228,19 +2246,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma está certa: Ciência mostra que já é possível estocar vento](https://www.dm.jor.br/opiniao/2019/09/dilma-esta-certa-ciencia-mostra-que-ja-e-possivel-estocar-vento/)
 
-#### Antônio Palocci (ex-ministro)
-
-- [Maria Lúcia Tavares em delação¨PALOCCI É INOCENTE¨ e complica sérgio moro - YouTube](https://www.youtube.com/watch?v=86yKM35iJtE&t=10m10s)
-
-- [Ministro da Justiça antecipa ação da Lava-Jato em comício - YouTube](https://m.youtube.com/watch?v=5QDzmRBZNkI)
-
-- [Após acusar Lula, sem provas, Palocci vai para casa com R$ 45 milhões](https://pt.org.br/apos-acusar-lula-sem-provas-palocci-vai-para-casa-com-r-45-milhoes/)
-
-- [Palocci esquece a Globo e acusa Lula sem provas - YouTube](https://www.youtube.com/watch?v=n2BQGJ3V-68)
-
-- [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
-
-- [Antonio Palocci já tem ‘Italiano’ no nome em página da Wikipédia em inglês](https://www.poder360.com.br/lava-jato/antonio-palocci-ja-tem-italiano-no-nome-em-pagina-da-wikipedia-em-ingles/)
 
 #### Rodrigo Neves (prefeito de Niterói)
 
@@ -2954,6 +2959,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
 
+- [Mario Ronald Neira Barreiro, ex-agente do serviço de inteligência uruguaio, conta como foi fazer parte da conspiração que matou Jango, que, segundo ele, foi condenado pelo que falava, e não pelo que fazia. - 08/04/2014- YouTube](https://www.youtube.com/watch?v=KJuKBt_d430)
+
+- [Suspeita de envenenamento de Jango surgiu em documentário da TV Senado - YouTube - 14/11/2013](https://www.youtube.com/watch?v=qJXpcBRqla0)
+
+- [Roger Rodriguez: A conspiração Goulart, 34 anos depois - Aos 34 anos do falecimento do ex-presidente brasileiro João Goulart, surgem novos indícios de sua suspeita morte que podem derivar em uma denúncia penal no Uruguai para que se indague sobre a existência de uma conspiração da qual participaram repressores brasileiros, militares uruguaios e agentes da CIA norte-americana. Quinze testemunhas que desconfiavam de seu assassinato faleceram consecutivamente de ataque cardíaco. - 08/12/2010](https://vermelho.org.br/2010/12/08/roger-rodriguez-a-conspiracao-goulart-34-anos-depois/)
 
 ### Juscelino Kubitschek (JK)
 
@@ -2979,15 +2989,19 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo)
 
-### Marco Feliciano
+### Marco Feliciano (pastor, PSC)
 
 - [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
 
 - [QUEM É MARCO FELICIANO Dep. Fed. pelo (PSC) PARTIDO "SOCIAL" CRISTÃO...??? - COM A PALAVRA O Pst. CAIO FABIO](https://www.facebook.com/watch/?v=1795163054094734)
 
-### Marina Silva
+### Marina Silva (ex-ministra do PT)
 
-- [Imprensa francesa desmascara Marina: ela é a direita](http://www.tijolaco.net/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
+- [#Verificamos: Não há provas de que marido de Marina esteve envolvido com desmatamento na Amazônia - 09/11/2018](https://piaui.folha.uol.com.br/lupa/2018/11/09/verificamos-marina-desmatamento/)
+
+- [Não é verdade que marido de Marina Silva é 'um dos maiores desmatadores da Amazônia' - 31/08/2018](https://www.aosfatos.org/noticias/nao-e-verdade-que-marido-de-marina-silva-e-um-dos-maiores-desmatadores-da-amazonia/)
+
+- [Imprensa francesa desmascara Marina: ela é a direita - 27/09/2014](http://www.tijolaco.net/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
 
 ### Nilson Monteiro (jornalista preso pelo PSDB)
 
@@ -2995,7 +3009,39 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### Olavo de Carvalho
 
-- [Golpe Comunista](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
+- [Jair Bolsonaro, Olavo de Carvalho, Kim P.K., Danilo Gentili, Roger Moreira, Lobão, Tiazinha do Leblon, Rodrigo Constantino e outros. Uma antologia com os grandes pensamentos dos filósofos da nova geração da direita tupiniquim + Olavo de Carvalho! Previsões para 2015! Será que vai rolar um golpe comunista com a participação de Katia Abreu e Joaquim Levy? Confira! - 09/12/2014](https://www.facebook.com/coletivomariachi/videos/494367060703150/)
+
+### Patrícia Lélis (jornalista, ex-PSC)
+
+#### Estupro Marco Feliciano (2016)
+
+- [Patrícia Lélis: "Precisamos falar sobre Marco Feliciano" - "Quando eu tinha 22 anos e fazia parte da juventude do PSC, Feliciano me estuprou e agrediu, e fez isso usando o nome de deus", relembrou a jornalista - 10/12/2019](https://revistaforum.com.br/politica/patricia-lelis-precisamos-falar-sobre-marco-feliciano/)
+
+- [Ministro do STF autoriza investigação de Feliciano por tentativa de estupro - Edson Fachin determinou a abertura de inquérito para apurar as acusações da estudante Patrícia Lélis contra o deputado.](https://revistaforum.com.br/noticias/ministro-do-stf-decide-investigar-feliciano-por-tentativa-de-estupro/)
+
+- [Patrícia Lélis conta como conheceu o deputado Marco Feliciano RedeTV! - Patrícia Lélis conta a Luciana Gimenez como iniciou os contatos com o deputado e explica que se reunia com a militância jovem do partido de Feliciano, o PSC - 17/08/2016](https://www.redetv.uol.com.br/superpop/videos/ultimos-programas/patricia-lelis-conta-como-conheceu-o-deputado-marco-feliciano)
+
+- [Graciliano Rocha no Twitter: "O momento em que chefe de gabinete de @marcofeliciano discute pagar jovem para abafar denúncia de ataque sexual. https://t.co/aTDTntmAaV" / Twitter](https://twitter.com/gracilianors/status/763509820028616705?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E763509820028616705%7Ctwgr%5E&ref_url=https%3A%2F%2Fwww.buzzfeed.com%2Fbr%2Ftatianafarah%2Fvideo-assessor-feliciano)
+
+#### Ameaças Flávio Bolsonaro (2018)
+
+- [Jornalista divulga vídeo com ameaças de Eduardo Bolsonaro que baseou denúncia de Raquel Dodge - 15/04/2018](https://revistaforum.com.br/mulher/jornalista-divulga-video-com-ameacas-de-eduardo-bolsonaro-que-baseou-denuncia-de-raquel-dodge/)
+
+- [Jornalista divulga vídeo com ameaças de Eduardo Bolsonaro que baseou denúncia de Raquel Dodge - O deputado diz à jornalista: “Sua otária! Quem você pensa que é? Tá se achando demais. Se você falar mais alguma coisa eu acabo com sua vida”. Ela pergunta se é uma ameaça e o parlamentar responde: “Entenda como quiser. Depois reclama que apanhou. Você merece mesmo. Abusada. Tinha que ter apanhado mais pra aprender a ficar calada. Mais uma palavra e eu acabo com você”. - 16/04/2018](https://mtst.org/noticias/jornalista-divulga-video-com-ameacas-de-eduardo-bolsonaro-que-baseou-denuncia-de-raquel-dodge/)
+
+- [Supremo notifica Eduardo Bolsonaro a responder denúncia de ameaça a jornalista - Reeleito com a maior votação da história da Câmara, o deputado Eduardo Bolsonaro (PSL-SP) foi notificado na última terça-feira (30) e tem até o próximo dia 14 para se defender da acusação de que ameaçou uma jornalista. O filho do presidente eleito Jair Bolsonaro foi denunciado em abril pela procuradora-geral da República, Raquel Dodge, por ter feito ameaças a uma jornalista que trabalhava em seu antigo partido, o PSC, por meio do aplicativo de mensagens Telegram. - 02/11/2018](https://congressoemfoco.uol.com.br/justica/supremo-notifica-eduardo-bolsonaro-a-responder-denuncia-de-ameaca-a-jornalista/)
+
+- [Patrícia Lélis explica como namorou um Bolsonaro e sobreviveu para contar sua história. Por Nathalí Macedo - 14/04/2018](https://www.diariodocentrodomundo.com.br/patricia-lelis-explica-como-namorou-um-bolsonaro-e-sobreviveu-para-contar-sua-historia-por-nathali-macedo/)
+
+#### Prisão nos EUA (2020)
+
+- [Patrícia Lélis desmente que tenha sido presa nos EUA - Páginas de extrema-direita divulgaram a mentira nas redes sociais - 10/02/2020](https://www.causaoperaria.org.br/patricia-lelis-desmente-que-tenha-sido-presa-nos-eua/)
+
+- [Patrícia Lélis 🇧🇷 no Twitter: "Gente, como assim os amiguinhos do Bolsonaro estão dizendo que estou presa? Eu estou no trabalho. Supostamente tem duas suposta datas da prisão, a de dezembro eu estava em NY com minha família e até post na internet tem. Gente, inventa outra!" / Twitter - 10/02/2020](https://twitter.com/lelispatricia/status/1226950021146456065?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1226951309737238530%7Ctwgr%5E)
+
+- [Patrícia Lélis 🇧🇷 no Twitter: "Ja fiquei sabendo que os amigos do pau pequeno, vulgo Eduardo Bolsonaro estão envolvido. Vocês não querem me dar paz, beleza. Meu sobrenome pode ser guerra!" / Twitter - 10/02/2020](https://twitter.com/lelispatricia/status/1226951309737238530?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1226951309737238530%7Ctwgr%5E)
+
+- [Patrícia Lélis 🇧🇷 no Twitter: "Cadeia no USA é coisa de outro mundo mesmo, ein?! Supostamente fui presa em dezembro e veja bem, fui levada a uma viagem a NY, ou se estou presa agora, tenho até internet. Pq choras sistema penitenciário brasileiro?! 😂" / Twitter - 10/02/2020](https://twitter.com/lelispatricia/status/1226982866950684672)
 
 ### Paulo Henrique Amorim (PHA, jornalista)
 
