@@ -7,7 +7,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Livre mercado / Neoliberalismo / Estado mínimo](#livre-mercado--neoliberalismo--estado-mínimo)
   - [Presídios Privatizados](#presídios-privatizados)
   - [Indústria farmacêutica](#indústria-farmacêutica)
-- [Comunismo](#comunismo)
+- [Comunismo e Socialismo](#comunismo-e-socialismo)
 - [Corrupção](#corrupção)
   - [Corrupção no IBOPE](#corrupção-no-ibope)
   - [Corrupção na FIFA](#corrupção-na-fifa)
@@ -83,6 +83,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
 - [Teorias Conspiratórias](#teorias-conspiratórias)
   - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
+    - [Paulo César Farias (23/06/1996)](#paulo-césar-farias-23061996)
     - [Enéas Carneiro (06/05/2007)](#enéas-carneiro-06052007)
     - [Clodovil Hernandes (17/03/2009)](#clodovil-hernandes-17032009)
     - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
@@ -110,10 +111,11 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Movimentos Populares](#movimentos-populares)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
-- [Violência / Fascismo](#violência--fascismo)
-- [Nazismo (Adolf Hitler)](#nazismo-adolf-hitler)
-- [Escravidão e Racismo](#escravidão-e-racismo)
-- [Homofobia](#homofobia)
+- [Violência / Fascismo / Preconceito](#violência--fascismo--preconceito)
+  - [Violência nas ruas](#violência-nas-ruas)
+  - [Alemanha Nazista (Adolf Hitler)](#alemanha-nazista-adolf-hitler)
+  - [Escravidão e Racismo](#escravidão-e-racismo)
+  - [Homofobia](#homofobia)
 - [Partidos Políticos](#partidos-políticos)
   - [PT](#pt)
     - [Comparativo PT x PSDB](#comparativo-pt-x-psdb)
@@ -332,6 +334,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [História do Brasil Colonial I - Pgm 5 - A expansão comercial europeia e o continente america - YouTube](https://www.youtube.com/watch?v=ib7mp_sbXp8)
 
+- [Crônica de América: Empresas Públicas X Privatização - YouTube](https://www.youtube.com/playlist?list=PLWOdS62CKLoIiZzV-ZHG6Qm4rfrWkGwFA)
+
 ### Presídios Privatizados
 
 - [A 13ª Emenda (13th, 2016) | Documentario Netflix](https://www.youtube.com/watch?v=0RPt4vEvhpI)
@@ -339,6 +343,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [O negócio sujo das prisões privadas nos EUA](http://brasil.elpais.com/brasil/2014/01/23/internacional/1390438939_340631.html?id_externo_rsoc=TW_BR_CM)
 
 - [Welcome to Jail Inc: how private companies make money off US prisons](https://www.theguardian.com/us-news/2016/jun/16/us-prisons-jail-private-healthcare-companies-profit)
+
+- [Privatização de Presídios — Revista Em Discussão!](https://www12.senado.leg.br/emdiscussao/edicoes/privatizacao-de-presidios)
 
 ### Indústria farmacêutica
 
@@ -380,7 +386,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [São Carlos: ‘Só vai ser reconhecido daqui um tempo’, diz amigo de professor que criou ‘pílula do câncer’](https://www.z1portal.com.br/sao-carlos-so-vai-ser-reconhecido-daqui-um-tempo-diz-amigo-de-professor-que-criou-pilula-do-cancer/)
 
-## Comunismo
+## Comunismo e Socialismo
 
 - [Manuela comenta a reação da internet sobre a morte de Fidel - Sobre os mitos do comunismo](https://www.facebook.com/manueladavila/videos/1819561424758976/)
 
@@ -405,6 +411,10 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Papa Francisco contra o capitalismo - Não sei se vocês sabem, mas muito antes da Revolução Russa já existia, no século 19, um socialismo cristão, inclusive nos Estados Unidos, embora rejeitado pela igreja católica –em 1931, o papa Pio XI chegou a publicar que “ninguém pode ao mesmo tempo ser bom católico e um socialista verdadeiro”. A admoestação papal não foi […] - 27/11/213](https://www.socialistamorena.com.br/papa-francisco-contra-o-capitalismo/)
 
 - [Stalin matou Lenin? Por Leon Trotski - Onze dias antes de ser assassinado no México, Leon Trotski publicou um artigo bombástico em que acusava Josef Stalin de ter envenenado seu antecessor - 08/04/2015](https://www.socialistamorena.com.br/stalin-matou-lenin-por-leon-trotski/)
+
+- [Por que socialismo? Por Albert Einstein - Em maio de 1949, o físico alemão radicado nos EUA Albert Einstein resolveu escrever um artigo defendendo o socialismo. Quanta atualidade no que ele diz!](https://www.socialistamorena.com.br/por-que-socialismo-por-albert-einstein/)
+
+- [Aula de sociologia numa Escola sem Partido - Esse vídeo foi produzido por ocasião da eleição de vereador no Rio de Janeiro. Contra a lei da mordaça. Por uma escola sem censura. Por uma educação libertária. "Por uma educação que nos ensine a pensar e não a obedecer" Vamos dizer um rotundo NÃO! à lei da mordaça. Aproveite e visite nosso canal no Youtube: Marx Comenta: https://www.youtube.com/watch?v=1CsnGgJ7F4o](https://www.facebook.com/watch/?ref=saved&v=303788390006496)
 
 ## Corrupção
 
@@ -576,6 +586,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [Por que a Odebrecht é pedra no sapato dos EUA?](https://www.facebook.com/permalink.php?story_fbid=656849454476339&id=223843157776973)
 
+- [Odebrecht só disse que perdeu chave do sistema de propina após Lula pedir acesso](https://jornalggn.com.br/justica/odebrecht-so-disse-que-perdeu-chave-do-sistema-de-propina-apos-lula-pedir-acesso/)
+
 ### Lava Jato / Petrobrás
 
 - [Lava Jato: tudo começou em junho de 2013](http://jornalggn.com.br/noticia/lava-jato-tudo-comecou-em-junho-de-2013)
@@ -599,6 +611,12 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Entenda a absurda perseguição política contra Lula - 04/09/2018](https://www.facebook.com/Lula/videos/1085440814858251/)
 
 - [SÉRIE "LAVA JATO LADO B - A INFLUÊNCIA DOS EUA E A INDÚSTRIA DO COMPLIANCE" - 12/02/2020](https://www.youtube.com/watch?v=dd995ei6wkA&list=PLZUPpD2EGpfqW0P33USs1QyexrIaBFjmU)
+
+- [Aparece o primeiro fato concreto de ligação da Lava Jato com os EUA](https://cartacampinas.com.br/2016/11/x-aparece-o-primeiro-fato-concreto-de-possivel-ligacao-da-lava-jato-com-os-eua/)
+
+- [Auditoria internacional inocenta Lula de corrupção na Petrobras](https://ptnosenado.org.br/auditoria-internacional-inocenta-lula-de-corrupcao-na-petrobras/)
+
+- ["Mudei de opinião a respeito da Lava Jato. Agora, pra mim, eles estão realmente praticando um abuso de direito, não é democrático isto. É a judicialização da política de maneira muito forte", opinou o economista Bresser-Pereira, um dos fundadores do PSDB, no #EspaçoPúblico desta semana. A entrevista completa você vê aqui: http://bit.ly/22s2qKu](https://www.facebook.com/watch/?ref=saved&v=10154247518192985)
 
 - Wikipédia: [Pessoas envovidas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_envolvidas_na_Opera%C3%A7%C3%A3o_Lava_Jato) e [Pessoas condenadas na Lava Jato](https://pt.wikipedia.org/wiki/Lista_de_pessoas_condenadas_na_Opera%C3%A7%C3%A3o_Lava_Jato)
 
@@ -680,9 +698,15 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 #### Lula - Absurdos da justiça
 
+- [Você sabe o que é lawfare?](https://www.facebook.com/watch/?v=1995442770471216)
+
 - [Juíza Carolina Lebbos proíbe médico de Lula de visitá-lo na prisão - A juíza Carolina Lebbos proibiu o ex-presidente Luiz Inácio Lula da Silva, preso na sede da Polícia Federal na capital paranaense desde 7 de abril, de receber seu médico para a realização de exames de rotina](https://www.pragmatismopolitico.com.br/2018/04/carolina-lebbos-proibe-medico-de-lula-visita.html)
 
 - [Juíza proíbe entrada de médico de Lula na cadeia](https://www.sul21.com.br/ultimas-noticias/politica/2018/04/juiza-proibe-entrada-de-medico-de-lula-na-cadeia/)
+
+- [Para o STF, Sarney merece foro privilegiado; Lula, não](https://brasil.elpais.com/brasil/2017/02/27/politica/1488234768_809552.html)
+
+- [Gilmar Mendes confessa que lei para Lula é diferente](https://www.facebook.com/watch/?ref=saved&v=249316882112858)
 
 #### Delatores e testemunhas inocentam Lula
 
@@ -710,6 +734,10 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [O GRAMPO QUE A GLOBO NÃO MOSTROU](https://www.facebook.com/cmcarlosmedeiros/videos/10153989362107769/)
 
+- ["EU GOSTO DO LULA" - Emílio Odebrecht nega ter estado em propriedades de Lula, sendo que apenas quando sindicalista esteve uma vez no apartamento E afirma: "Eu gosto, confio e valorizo Lula".](https://www.facebook.com/watch/?ref=saved&v=1164987873624256)
+
+- [ENGENHEIRA DA OAS DIZ QUE LULA NÃO É DONO DO TRIPLÉX - Engenheira da OAS reconhece que Lula nunca teve as chaves do Tripléx, nas 122 vezes que a engenheira esteve por lá em nenhuma das vezes viu Lula e nega que a OAS tenha dito que aquele apartamento seria para Lula.](https://www.facebook.com/watch/?ref=saved&v=1135539216561397)
+
 #### Crimes da PF na Lava Jato
 
 - ["O que diz o delegado que denunciou os [delegados da PF que investigam a Lava Jato] grampeadores do Youssef" - 28/09/2015](https://www.facebook.com/permalink.php?story_fbid=472260919601861&id=223843157776973)
@@ -725,6 +753,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Delegado da Polícia Federal fez manipulação grotesca para incriminar Lula - A instrumentalização de investigações policiais para fins partidários ou privados é incompatível com a democracia. - 13/09/2015](http://cartamaior.com.br/?%2FEditoria%2FPolitica%2FDelegado-da-Policia-Federal-fez-manipulacao-grotesca-para-incriminar-Lula%2F4%2F34474)
 
 - [Quanto vale a honra de José Carlos Cosenza? | http://brasil247.com/+cj6qz Citado na Operação Lava Jato por erro da Polícia Federal, o atual diretor de abastecimento da Petrobras, José Carlos Cosenza foi massacrado; ganhou as manchetes principais do Estado de S. Paulo e de O Globo e, nesta quarta-feira, foi "demitido" pela Folha de S. Paulo; agora, um delegado assume que o nome dele foi incluído na operação por erro; é o mesmo delegado que, nas redes sociais, havia chamado o ex-presidente Lula de "anta"; qual é a reparação justa para José Carlos Cosenza? - 19/11/2014](https://www.facebook.com/Brasil247/photos/a.249276275125387.79639.167637636622585/865495340170141/?type=3)
+
+- [Moro entrega dados sigilosos da Petrobrás a Inglaterra e adversárias comerciais da Petrobrás](https://www.plantaobrasil.net/news.asp?nID=95863)
 
 #### Sérgio Moro
 
@@ -756,6 +786,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [Delação de Palocci evidencia métodos de tortura da operação - Ex-ministro fechou acordo depois de mais de um ano preso preventivamente na carceragem da Polícia Federal em Curitiba - 27/04/2018](https://www.brasildefato.com.br/2018/04/27/delacao-de-palocci-revela-metodos-de-tortura-da-operacao-lava-jato)
 
+- [CAI MAIS UMA FARSA: PALOCCI MUDA DEPOIMENTO PARA PREJUDICAR LULA Em abril, Palocci disse que não era o italiano, e mostrou documentos para comprovar isso. Depois, em setembro, negociando uma delação, mudou a versão e disse que "acha" ser ele. Quantas versões ele vai apresentar? Via A verdade de Lula](https://www.facebook.com/watch/?v=1660302214062728)
+
 - [Moro tentou poupar Cunha](http://www.plantaobrasil.com.br/news.asp?nID=91384)
 
 - [Professor de Direito e Juiz, Alexandre Rosa mostra como age o Juiz Sergio Moro](https://www.youtube.com/watch?v=DJg2OGIP9Ag)
@@ -770,11 +802,17 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Treinamento de Moro pelo governo norte-americano](https://wikileaks.org/plusd/cables/09BRASILIA1282_a.html)
 
+- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
+
+- [Globo, Shell, Exxon, Itaú, PSDB, Estadão: os patrocinadores do evento de Sergio Moro](https://www.plantaobrasil.net/news.asp)
+
+- [Escritório de doleiro alegou sigilo profissional para negar à Receita informações sobre contrato com Rosângela Moro](https://jornalggn.com.br/justica/escritorio-de-doleiro-alegou-sigilo-profissional-para-negar-a-receita-informacoes-sobre-contrato-com-rosangela-moro/)
+
+- [MORO - O AUTORITÁRIO A arrogância e nervosismo de Moro,tentando constranger defesa de Lula,diante da negativa do zelador de que o ex-presidente era dono do triplex.](https://www.facebook.com/watch/?ref=saved&v=1370351583057794)
+
 #### Sérgio Moro - Ligações com o PSDB
 
 - [Sérgio Moro é casado com advogada do PSDB](http://www.ocafezinho.com/2014/12/05/sergio-moro-e-casado-com-advogada-do-psdb/)
-
-- [O Dr. Moro fez diferença. Fez, na vida de 250 mil operários humildes e agora desempregados](http://tijolaco.net/blog/?p=25828)
 
 - [O problema da foto de Sérgio Moro com João Dória. Por Paulo Nogueira](http://www.diariodocentrodomundo.com.br/o-problema-da-foto-de-sergio-moro-com-joao-doria-por-paulo-nogueira/)
 
@@ -813,6 +851,8 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 #### Delcídio Amaral (ex-PSDB e ex-PT)
 
 - [10 curiosidades sobre a prisão de Delcídio Amaral](http://www.pragmatismopolitico.com.br/2015/11/10-curiosidades-sobre-a-prisao-de-delcidio-amaral.html)
+
+- ["Perguntar, como se sabe, não ofende. Quem foi que atravessou o negócio das turbinas e abocanhou a propina de US$ 10 milhões que caberia ao Delcídio? - FHC!](https://www.facebook.com/vocenaolenamidia/posts/620094941512032)
 
 #### Antônio Palocci (ex-ministro)
 
@@ -872,6 +912,10 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 - [Moro condenou Cerveró sem provas - 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
 
 - [NESTOR CERVERO X JUIZ SERGIO MORO - "Essa investigação foi feita a partir de uma denúncia de revista, eu achei que PF trabalhasse com coisas mais sólidas." - 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/)
+
+- [AUDIO: Cerveró relata esquema de roubo na Petrobras. Quando está chegando ao nome de Temer, Moro interrompe.](https://www.facebook.com/watch/?ref=saved&v=354625971574417)
+
+- [VERGONHOSO, CERVERÓ CITA FHC E POLÍCIA FEDERAL IGNORA !](https://www.facebook.com/watch/?ref=saved&v=1304711522890736)
 
 #### Renato de Souza Duque (ex-diretor)
 
@@ -1061,6 +1105,10 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Relembre: intimidação de grupos de extrema direita a Teori Zavaschi e sua família - YouTube](https://www.youtube.com/watch?v=BAD6BxP6wx8&feature=push-u-sub&attr_tag=iwX0SV-MzoI-6)
 
+- [URGENTE: PF apura que avião em que ministro Teori Zavascki embarcou era seguido há 16 dias](https://clicparana.com/noticia/449/urgente-pf-apura-que-aviao-em-que-ministro-teori-zavascki-embarcou-era-seguido-ha-16-dias)
+
+- [O filho do Teori diz que pai e a familia receberam ameaças. - "Acidente? Pra mim, mataramTeori Zavascki. Nao acredito em coincidência. Agora que ele ia assinar inumeras delacoes premiadas morre em um acidente de aviao? So tenho uma certeza: temos uma organizacao criminosa no poder"](https://www.facebook.com/groups/mexeucomlulamexeucomigo/permalink/783963395087190/)
+
 ### Luis Roberto Barroso
 
 -[Ao vasculhar computador de Del Nero, PF descobre que Ministro do STF recebeu R$ 1,1 milhão da CBF - 04/11/2013](https://blogdopaulinho.com.br/2013/11/04/ao-vasculhar-computador-de-del-nero-pf-descobre-que-ministro-do-stf-recebeu-r-11-milhao-da-cbf/)
@@ -1191,11 +1239,23 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [O DIA QUE UM CUBANO DESTRUIU UMA REPÓRTER DA VEJA Programa Roda Viva, repórter faz afirmações sobre Cuba e o escritor Leonardo Padura dá respostas contundentes.](https://www.facebook.com/NossaEpoca/videos/1122615557749531/)
 
+- [FANTÁSTICO: Quando um cubano destruiu os jornalistas argentinos do PIG](https://www.facebook.com/watch/?ref=saved&v=1368744546469963)
+
+- [QUANDO UM CUBANO CALOU A BOCA DE 5 ESPANHÓIS Curta Nossa Época e Videos de Atha](https://www.facebook.com/watch/?ref=saved&v=1393678007309950)
+
 #### Fidel Castro
 
-- [FIDEL É MILIONÁRIO?](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
+- [FIDEL É MILIONÁRIO? Mais uma aula aos manipulados pela mídia](https://www.facebook.com/NossaEpoca/videos/1354436641234087/)
 
 - [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA](https://www.facebook.com/NossaEpoca/videos/1089415657736188/)
+
+- [Vídeo: Fidel Castro em 1967 "A pior ditadura é a ditadura do Poder Judiciário. Contra ela, não há a quem recorrer". Rui Barbosa #AbaixoAditaduraDeToga Minimanual do guerrilheiro urbano de Carlos Mariguella 👉 https://www.google.com.br/url?sa=t&source=web&rct=j&url=https://www.documentosrevelados.com.br/wp-content/uploads/2015/08/carlos-marighella-manual-do-guerrilheiro-urbano.pdf&ved=2ahUKEwiT8Zvtt_jYAhXBg5AKHfvhADoQFjALegQIDxAB&usg=AOvVaw2U8INjJEjRra2pwvuvWHru](https://www.facebook.com/watch/?ref=saved&v=782142081986972)
+
+- [AS PERGUNTAS DO FIDEL PARA O MUNDO](https://www.facebook.com/watch/?ref=saved&v=1351139104897174)
+
+- ["A atenção médica que uma criança recebe em Cuba, pode ser comparada a que recebem os filhos dos ricos em Nova Iorque" Cuba é um país rico ou pobre? Com a palavra Fidel!](https://www.facebook.com/watch/?ref=saved&v=1374582225886195)
+
+- [EM 43 SEGUNDOS, FIDEL EXPLICA PORQUE OS IMPERIALISTAS NÃO ENTENDEM CUBA Entenda o caso: Anos 70, o asqueroso sistema do apartheid ameaçava tomar conta de toda a África. Os líderes angolanos do movimento de libertação pedem ajuda do governo cubano. Cuba envia então milhares de soldados, médicos e professores para ajudar a derrubar o sistema racista que era imposto pela África do Sul e os imperialistas norte americanos. Agostinho Neto, líder angolano, afirmou: "é impressionante ver que os cubanos estão ajudando sem pedir petróleo, ouro ou diamantes. A única coisa que levam da angola é a consciência de cumprir um dever". A importância dos cubanos nessa luta foi fundamental, eles acabaram dando o golpe mortal no apartheid e foram eles também os que sentaram à mesa para exigir que o líder sul-africano Nelson Mandela fosse solto depois de décadas de prisão. Assista e compartilhe! (Para saber mais sobre essa fantástica história, recomendamos o documentário "Epopeia de Angola")](https://www.facebook.com/watch/?ref=saved&v=1089415657736188)
 
 #### Yoani Sánchez (Dissidente, blogueira cubana)
 
@@ -1301,6 +1361,10 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [O QUE ESTÁ ACONTECENDO NA VENEZUELA?](https://www.facebook.com/watch/?ref=saved&v=439266916534504)
 
+- [Por que Donald Trump me sanciona? Com a palavra Nicolas Maduro](https://www.facebook.com/watch/?ref=saved&v=1630568893620859)
+
+- [Quando o Chávez destruiu o W. Bush](https://www.facebook.com/watch/?ref=saved&v=1465781970099553)
+
 #### Embargos Econômicos
 
 - [Venezuela denuncia EUA por crimes de lesa-humanidade 📰 - YouTube](https://www.youtube.com/watch?v=e65WVZZKn2Q)
@@ -1332,6 +1396,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Venezuela intercepta mercenários norte-americanos que queriam capturar Maduro. É preciso defendê-la. - YouTube](https://www.youtube.com/watch?v=Hv723GtPsNw)
 
 ### EUA
+
+- [Os Estado Unidos deveriam fazer uma turnê mundial para pedir desculpas. Ps.: Faltou o Japão nessa lista.](https://www.facebook.com/watch/?ref=saved&v=1198695483550135)
 
 #### História dos EUA
 
@@ -1443,7 +1509,11 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Corpo de Arafat tinha nível de polônio 18 vezes maior que o normal - 06/11/2013](https://operamundi.uol.com.br/politica-e-economia/32266/corpo-de-arafat-tinha-nivel-de-polonio-18-vezes-maior-que-o-normal)
 
+- [AS MORTES MISTERIOSAS DE POLÍTICOS BRASILEIROS “QUEIMA DE ARQUIVO”OS ARQUIVOS ULTRASECRETOS](https://rodrigoveronezigarcia.blogspot.com/2017/01/as-mortes-misteriosas-de-politicos.html)
+
 ### Mortes suspeitas no Brasil
+
+#### Paulo César Farias (23/06/1996)
 
 #### Enéas Carneiro (06/05/2007)
 
@@ -1515,6 +1585,8 @@ Outras mortes relacionadas:
 
 - [Manipulação do Poder pela Mídia - O jornalista e apresentador de TV Paulo Henrique Amorim afirmou que existe um alto ambiente de controle na mídia, e o acesso aos mecanismos de produção e participação é quase inexistente. "A comunicação é uma zona proibida, onde a cidadania não entra. A saída é encontrar meios alternativos como a internet", explicou.](https://www.youtube.com/watch?v=b9gltYMfSSM&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
+- [Monopólio midiático e manipulação política no Brasil (Al Jazeera) - “Estamos no Rio, ao invés de Brasília, porque é aqui que se encontra o verdadeiro poder no Brasil: a sede da Rede Globo, o maior e mais poderoso conglomerado de mídia da América do Sul. Uma organização com tanta influência que barões da mídia como Rupert Murdoch e Silvio Berlusconi só poderiam sonhar”. Assim começa a edição especial do “The Listening Post”, exibido no último sábado pelo canal Al Jazeera, sobre o monopólio midiático no Brasil e suas manipulações políticas, Na antológica reportagem, são analisados o poder das organizações Globo na história política do país, a regulação da mídia no Brasil, o avanço dos canais tele-evangélicos, e finalmente como a diversidade é representada na televisão brasileira.](https://www.facebook.com/watch/?ref=saved&v=1948322795436620)
+
 ### Verba publicitária
 
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
@@ -1568,6 +1640,8 @@ Outras mortes relacionadas:
 - [Como a mídia manipula a opinião pública para manter sua ditadura - Com o fim da ditadura, abriu-se no Brasil o campo para as rádios comunitárias -- até como um contraponto àquilo que foi o dínamo da ditadura, ou seja, os grandes veículos de comunicação. Pois as rádios comunitárias -- normalmente instaladas nas comunidades mais carentes -- surgiam como a genuína voz do povo, que assim podia extravasar suas emoções, seus anseios e suas necessidades. A democracia, enfim, começava a florescer na sua forma mais genuína através dos pequenos veículos de comunicação. Assim, em vez de a opinião pública sofrer as "afetações" de cima para baixo, ela passou a te luz própria até inverter esse processo. Assim, longe do domínio das grandes corporações midiáticas, cada comunidade passou a ter voz própria para, por exemplo, exigir dos políticos uma benfeitoria para o bairro.  Sem contar, claro, com o lado cultural... Livres de tudo aquilo que era ditado pelo milionário mercado fonográfico, as rádios comunitárias tocavam o que o povo queria ouvir -- e não aquilo que o dono da mídia queria que ele ouvisse. - YouTube](https://www.youtube.com/watch?v=JVhWdPEo3Jw&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
 - [Sonegação da Globo - YouTube](https://www.youtube.com/watch?v=YEcwpIEkjlc&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+- [IMPERDÍVEL: A HISTÓRIA DA SONEGAÇÃO DE R$ 1 BILHÃO DA GLOBO Vídeo revela a sonegação bilionária da Rede Globo na compra dos direitos de transmissão da Copa do Mundo de 2002. No documentário, o passo a passo de como a Globo desviou R$ 1 bilhão e como o processo contra a emissora sumiu da Receita Federal. Assista e Compartilhe! Via Diário do Centro do Mundo Direção de jornalismo: Kiko Nogueira Apresentação e reportagem: Joaquim de Carvalho Direção e montagem: Alice Riff Direção de fotografia: Otávio Dias](https://www.facebook.com/watch/?ref=saved&v=1392083754217910)
 
 - [Discussão entre Eliane Castanhêde e Caco Barcelos (trecho censurado) - No dia 20/09/2011 foi ao ar o programa "Em Pauta" em que o entrevistado era o excelente jornalista Caco Barcelos. Lá pelas tantas, a jornalista Eliane Castanhêde (Folha) resolveu abordar o "bom momento" (sic) do jornalismo brasileiro. Caco, surpreso, logo retruca: "Você acha?". Pois sabe bem ele que o jornalismo (?) no Brasil passa por uma das mais graves crises de credibilidade. Você vai perceber que Caco usa a expressão "jornalismo declaratório" como eufemismo ao péssimo jornalismo praticado inclusive pela Folha de São Paulo e seus colunistas amestrados. - YouTube](https://www.youtube.com/watch?v=o79VPhf_2UE&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
@@ -1629,7 +1703,7 @@ Outras mortes relacionadas:
 
 ### Rádios comunitárias
 
-- [Documentário mostra que rádio comunitária não derruba avião « Amarc Brasil](http://amarcbrasil.org/documentario-mostra-que-radio-comunitaria-nao-derruba-aviao/)
+- [Documentário mostra que rádio comunitária não derruba avião](http://amarcbrasil.org/documentario-mostra-que-radio-comunitaria-nao-derruba-aviao/)
 
 - [ANATEL E BM ATACAM RADIO COMUNITÁRIA EM VIAMÃO - YouTube](https://www.youtube.com/watch?v=cWKgaOuHR68)
 
@@ -1729,8 +1803,11 @@ Outras mortes relacionadas:
 
 - [Quem financia os protestos do dia 13? - Só no ano passado, o Estudantes pela Liberdade no Brasil (fundador do Movimento Brasil Livre) recebeu cerca de R$ 300 mil de organizações como a Atlas e a Students for Liberty - 12/03/2016](https://www.redebrasilatual.com.br/politica/2016/03/quem-sao-os-financiadores-dos-protestos-do-dia-13-2945/)
 
-## Violência / Fascismo
+## Violência / Fascismo / Preconceito
 
+- [QUEM É RESPONSÁVEL PELA CULTURA DO ÓDIO?](https://www.facebook.com/watch/?ref=saved&v=1627202924253571)
+
+### Violência nas ruas
 - [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
 
 - [Haitiano é assassinado em Navegantes (SC) - Notícias - Cotidiano](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2015/10/19/haitiano-e-assassinado-em-navegantes-sc.htm)
@@ -1779,7 +1856,7 @@ Outras mortes relacionadas:
 
 - [Em menos de 30 anos, 72 políticos foram mortos no Brasil](https://www.cartacapital.com.br/politica/em-menos-de-30-anos-72-politicos-foram-mortos-no-brasil/)
 
-## Nazismo (Adolf Hitler)
+### Alemanha Nazista (Adolf Hitler)
 
 - [1933: Repressão ao Partido Comunista da Alemanha - 08/03/2016](http://www.dw.com/pt-br/1933-repress%C3%A3o-ao-partido-comunista-da-alemanha/a-303729)
 
@@ -1787,7 +1864,7 @@ Outras mortes relacionadas:
 
 - [HITLER na perseguição contra comunistas, socialistas e marxistas](https://www.facebook.com/watch/?v=1366335906720170)
 
-## Escravidão e Racismo
+### Escravidão e Racismo
 
 - [QUEM DISSE QUE ZUMBI DOS PALMARES TINHA ESCRAVOS? #meteoro.exp - YouTube](https://www.youtube.com/watch?v=FxWEpbVAJbk)
 
@@ -1805,7 +1882,7 @@ Outras mortes relacionadas:
 
 - [Documento Especial - Os Pobres Vão à Praia - Produzido entre os anos 1989 e 1996 para redes de TV aberta, O Documento Especial ia muito além do que normalmente os programas jornalísticos mostravam na TV. A proposta era mostrar a realidade nua e crua, dando prioridade para assuntos polêmicos, guetos, submundos e exibindo cenas fortes. De 1989 a 1996, foi um dos programas mais assistidos na televisão aberta brasileira e acabou por ser uma referência em qualidade de televisão. O Documento Especial ganhou prêmios em todo o mundo, incluindo o Prêmio Príncipe Rainier no Monte-Carlo TV Festival.](https://www.youtube.com/watch?v=kOzGFJZZVe8)
 
-## Homofobia
+### Homofobia
 
 - [Brasil 1980. Essas entrevistas foram feitas na decada de 80, época em que um maníaco assassinou vários homens gays em São Paulo. Havia então ainda mais ódio contra os homossexuais por se tratar do período em que a Aids estava em seu auge. A epidemia parece que legitimava o ódio expresso aos gays, e a homofobia era destilada aos quatro ventos.](https://www.facebook.com/quebrandootabu/videos/308710306395582)
 
@@ -1913,6 +1990,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [André Singer e Carlos Árabe: Balanço de uma experiência histórica - 24/01/2017](https://pt.org.br/andre-singer-e-carlos-arabe-balanco-de-uma-experiencia-historica/)
 
+- [PIB ou IDH? - Ex-Secretário de Estado da Educação e Ex-Presidente do Tribunal de Justiça de São Paulo. Atual Presidente e Imortal da Academia Paulista de Letras. Membro da Academia Brasileira de Educação. É o Reitor da UniRegistral. Palestrante e conferencista. Professor Universitário. Autor de dezenas de Livros: “Ética da Magistratura”, “A Rebelião da Toga”, “Ética Ambiental”, entre outros títulos.](https://renatonalini.wordpress.com/2017/04/07/pib-ou-idh/)
+
 #### Bolsa Família
 
 - [Cerca de 93% dos titulares do Programa Bolsa Família são mulheres](https://www.facebook.com/permalink.php?story_fbid=477914135703206&id=223843157776973)
@@ -1951,11 +2030,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro suspende bombeamento da transposição do Rio São Francisco à Paraíba](https://jornalggn.com.br/gestao-publica/bolsonaro-suspende-bombeamento-da-transposicao-do-rio-sao-francisco-a-paraiba/)
 
+- [Lula inaugura transposição do Rio São Francisco - O Cariri em Ação cobriu o MAIOR EVENTO POLÍTICO da história do Cariri Paraibano, Lula inaugurando a Transposição do Rio São Francisco no ultimo dia 19 de Março de 2017. CONFIRA!](https://www.facebook.com/watch/?ref=saved&v=981499155319441)
+
 #### Crise da Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
 
 - [Sem previdência pública, Chile tem suicídio recorde entre idosos com mais de 80 anos](https://horadopovo.com.br/sem-previdencia-publica-chile-tem-suicidio-recorde-entre-idosos-com-mais-de-80-anos/)
+
+- [Por que a Globo defende dia e noite a Reforma da Previdência: é dona da Mapfre](https://www.diariodocentrodomundo.com.br/essencial/por-que-globo-defende-dia-e-noite-reforma-da-previdencia-e-dona-da-mapfre/)
+
+- [Previdência Social Superavitária - Previdência Social : entenda porquê ela NÃO é deficitária!](https://www.facebook.com/watch/?ref=saved&v=1833699223536527)
 
 #### Copa do Mundo 2014
 
@@ -2020,6 +2105,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 #### Crise de 2015
 
 - [Como interesses estrangeiros atuam no Brasil para derrubar um governo eleito! - YouTube - 18/10/2015](https://www.youtube.com/watch?v=GrSgxsxRYjs)
+
+- [BBC mostrou que cunha barrou todos os projetos de Dilma para impedir seu governo](https://katyta.blog.br/brasil/bbc-mostrou-que-cunha-barrou-todos-os-projetos-de-dilma-para-impedir-seu-governo/)
 
 - [Ainda não entendeu a alta do dólar? O rapazinho aí fez o favor de literalmente desenhar pra que não fique nenhuma dúvida e que você não perca mais uma noite de sono com isso. Excelente!](https://www.facebook.com/osmortadelas/videos/883241571713698/)
 
@@ -2243,7 +2330,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Dilma desqualifica matéria da Folha e suspeita de invasão](https://vermelho.org.br/2008/04/04/dilma-desqualifica-materia-da-folha-e-suspeita-de-invasao/)
 
-- [Hillary: Dilma Rousseff "criou padrão" no combate à corrupção — PT no Senado](https://ptnosenado.org.br/hillary-dilma-rousseff-criou-padrao-no-combate-a-corrupcao/)
+- [Hillary: Dilma Rousseff "criou padrão" no combate à corrupção](https://ptnosenado.org.br/hillary-dilma-rousseff-criou-padrao-no-combate-a-corrupcao/)
 
 - [Bill Clinton elogia governo Dilma - YouTube](https://www.youtube.com/watch?v=yRRoRyE5h9A&t=1s)
 
@@ -2755,6 +2842,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Bolsonaro é ladrão de cofre e recebia mensalão, acusa a ex-mulher - 28/09/2018](https://www.ocafezinho.com/2018/09/28/bolsonaro-e-ladrao-de-cofre-e-recebia-mensalao-acusa-a-ex-mulher/)
 
+- [BOMBA Vizinho denuncia Bolsonaro.](https://www.facebook.com/watch/?ref=saved&v=736479976545970)
+
 #### Bolsonaro na Lista de Furnas
 
 - [Lista de Furnas: Laudo da PF autenticando o documento após sua apreensão](https://pt.scribd.com/document/117548171/Lista-de-Furnas-Laudo-da-PF-autenticando-o-documento-apos-sua-apreensao?width=980)
@@ -2828,6 +2917,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Quem foi Carlos Marighella e por que você deveria saber disso? – Medium](https://medium.com/@weslleyreis/quem-foi-carlos-marighella-e-por-que-voc%C3%AA-deveria-saber-disso-38e45d95a19d#.lxodo2riz)
 
 - [Marighella Documentário completo. - YouTube](https://www.youtube.com/watch?v=SF2Rt1-e8G8)
+
+- [MINI-MANUAL DO GUERRILHEIRO URBANO](https://www.plural.jor.br/documentosrevelados/wp-content/uploads/2015/08/carlos-marighella-manual-do-guerrilheiro-urbano.pdf)
+
+- [Quem foi Carlos Marighella e por que você deveria saber disso? | by Weslley Reis](https://medium.com/@weslleyreis/quem-foi-carlos-marighella-e-por-que-voc%C3%AA-deveria-saber-disso-38e45d95a19d)
 
 ### Ciro Gomes
 
@@ -3080,6 +3173,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Graciliano Rocha no Twitter: "O momento em que chefe de gabinete de @marcofeliciano discute pagar jovem para abafar denúncia de ataque sexual. https://t.co/aTDTntmAaV" / Twitter](https://twitter.com/gracilianors/status/763509820028616705?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E763509820028616705%7Ctwgr%5E&ref_url=https%3A%2F%2Fwww.buzzfeed.com%2Fbr%2Ftatianafarah%2Fvideo-assessor-feliciano)
 
+- [Delegado que mentiu no caso Feliciano é filiado ao PSDB e carrega histórico polêmico - O delegado Luís Hellmeister, do 3ºDP da Polícia Civil de São Paulo, ficou conhecido após ter manipulado informações no inquérito sobre o ‘caso Feliciano’, alegando que a jornalista Patrícia Lelis sofre de ‘mitomania’. Porém, seu histórico já é bem recheado de questionamentos. Filiado ao PSDB, o delegado é acusado de ter agredido uma jornalista.](http://www.esquerdadiario.com.br/Delegado-que-mentiu-no-caso-Feliciano-e-filiado-ao-PSDB-e-carrega-historico-polemico)
+
 #### Ameaças Flávio Bolsonaro (2018)
 
 - [Jornalista divulga vídeo com ameaças de Eduardo Bolsonaro que baseou denúncia de Raquel Dodge - 15/04/2018](https://revistaforum.com.br/mulher/jornalista-divulga-video-com-ameacas-de-eduardo-bolsonaro-que-baseou-denuncia-de-raquel-dodge/)
@@ -3230,6 +3325,10 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Patrícia Walessa Andrade](https://www.facebook.com/patiwalessa/posts/1406958326017458)
 
 - [Thiago Augusto - Thiago Augusto adicionou uma nova foto.](https://www.facebook.com/photo.php?fbid=1411377908970488&set=p.1411377908970488&type=3&theater)
+
+- [O Programa Pânico convidou o coronel José Vicente da Silva Filho para uma entrevista. O Carioca - Márvio Lucio puxou o assunto 'armamento da população', disse ser a favor, e perguntou a opinião do coronel. Eis a opinião dele: *programa exibido dia 8 fev 2017. Link pro vídeo completo nos comentários.](https://www.facebook.com/watch/?ref=saved&v=1542782155778166)
+
+- [JAPÃO PRATICAMENTE ZEROU AS MORTES POR ARMA DE FOGO](https://www.facebook.com/PauloTeixeira13/photos/a.396715610372500/1381396105237774/?type=3)
 
 ### Reforma política
 
@@ -3386,5 +3485,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ## Outros / Não classificados
 
 - [10 DOCUMENTÁRIOS QUE VÃO EXPLODIR SEU CÉREBRO - YouTube - 23/02/2017](https://www.youtube.com/watch?v=Fod_WQuoWOM)
+
+- [Que livro você está lendo agora? E qual recomendaria ?](https://www.facebook.com/JornalAPatria/posts/1071480606294950)
 
 - [VOCÊ ACHA QUE VIVE NUMA DEMOCRACIA? Descubra todos os detalhes e problemas do nosso sistema político. - 28/04/2016](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/)
