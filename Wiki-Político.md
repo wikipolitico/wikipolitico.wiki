@@ -23,7 +23,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Refinaria de Abreu e Lima (PSDB/PP/PSB)](#refinaria-de-abreu-e-lima-psdbpppsb)
     - [Lula - Farsa Triplex de Guarujá](#lula---farsa-triplex-de-guarujá)
     - [Lula - Farsa Sítio de Atibaia](#lula---farsa-sítio-de-atibaia)
-    - [Lula - Prisão na Lava Jato](#lula---prisão-na-lava-jato)
+    - [Lula - Visitas na prisão](#lula---visitas-na-prisão)
     - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
     - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
     - [Sérgio Moro](#sérgio-moro)
@@ -242,9 +242,10 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Reforma do Ensino](#reforma-do-ensino)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
-  - [Steve Bannon](#steve-bannon)
-  - [Interferência da PF](#interferência-da-pf)
-  - [Sérgio Moro / Lava Jato](#sérgio-moro--lava-jato)
+  - [Steve Bannon (ideólogo estrategista da extrema direita nos EUA)](#steve-bannon-ideólogo-estrategista-da-extrema-direita-nos-eua)
+  - [Interferência da PF Bolsonarista](#interferência-da-pf-bolsonarista)
+  - [Interferência do Sérgio Moro](#interferência-do-sérgio-moro)
+  - [Decisão da ONU](#decisão-da-onu)
   - [Facada (Fakeada)](#facada-fakeada)
 - [CPMI das Fake News (2020)](#cpmi-das-fake-news-2020)
 - [Outros / Não classificados](#outros--não-classificados)
@@ -629,8 +630,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
 
-- [Liminar da ONU suspende Ficha Limpa](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
-
 - [Sentença contra Lula será estudada como exemplo de má justiça](https://www.redebrasilatual.com.br/politica/2018/07/eurodeputado-sentenca-contra-lula-sera-estudada-como-exemplo-de-ma-justica/)
 
 - [Paulo Pimenta denuncia esquema montado para julgar Lula - Em documento, deputado detalha relação entre promotores e juízes ligados a Lava-Jato, inclusive na segunda e terceira instância; entenda - “Conexão Curitiba” - 26/09/2017](https://pt.org.br/paulo-pimenta-denuncia-esquema-montado-para-julgar-lula/)
@@ -649,7 +648,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [MPF reconhece que dono do sítio de Atibaia é Fernando Bittar e autoriza venda do imóvel - Parecer foi entregue ao juiz Luiz Antonio Bonat, da 13ª Vara Federal de Curitiba. Nele, a força-tarefa da Lava Jato solicita avaliação judicial da propriedade, o que reforça que o imóvel não é de Lula - 27/05/2019](https://revistaforum.com.br/politica/mpf-reconhece-que-dono-do-sitio-de-atibaia-e-fernando-bittar-e-autoriza-venda-do-imovel/)
 
-#### Lula - Prisão na Lava Jato
+#### Lula - Visitas na prisão
 
 - [Em 6 meses, Lula recebe 572 visitas na sede da Polícia Federal](https://www.em.com.br/app/noticia/politica/2018/11/18/interna_politica,1006325/em-6-meses-petista-recebe-572-visitas-na-sede-da-policia-federal.shtml)
 
@@ -660,8 +659,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [1 ano de prisão política: líderes mundiais visitam Lula em Curitiba](https://pt.org.br/1-ano-de-prisao-politica-lideres-mundiais-visitam-lula-em-curitiba/)
 
 - [Uma vigília como nunca antes se viu na história deste país](https://www.redebrasilatual.com.br/politica/2019/04/uma-vigilia-como-nunca-antes-se-viu-na-historia-desse-pais/)
-
-- [LULA - LULA LIVRE COMITÊ INTERNACIONAL](https://comitelulalivre.org/lula/)
 
 - [Lula completa 500 dias preso negando-se a solicitar semiaberto](https://www.poder360.com.br/lava-jato/lula-completa-500-dias-preso-negando-se-a-solicitar-semiaberto/)
 
@@ -2052,6 +2049,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 #### Luiz Inácio Lula da Silva (Lula)
 
+- [LULA - LULA LIVRE COMITÊ INTERNACIONAL](https://comitelulalivre.org/lula/)
+
 - [O que a CIA dizia sobre Lula na década de 1980](http://www.cartacapital.com.br/politica/o-que-a-cia-dizia-sobre-lula-na-decada-de-1980/)
 
 - [Financial Times: O patrimônio de Lula](https://alopresidentabr.wordpress.com/2015/11/03/financial-times-o-patrimonio-de-lula/)
@@ -3272,7 +3271,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
 
-### Steve Bannon
+### Steve Bannon (ideólogo estrategista da extrema direita nos EUA)
 
 - [Bolsonaro e o apoio de Steve Bannon, o sabotador de democracias - Bannon tem histórico de utilizar fake news para promover a extrema-direita, com discursos ligados à supremacia branca, homofobia e misoginia. Campanha de Bolsonaro se conecta com tudo isso - 17/10/2018](https://www.redebrasilatual.com.br/eleicoes-2018/2018/10/bolsonaro-e-o-apoio-de-steve-bannon-o-sabotador-de-democracias-1/)
 
@@ -3280,15 +3279,21 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Agenda de Eduardo Bolsonaro como embaixador nos EUA vai ser dedicada ao bolsonarismo - 21/07/2019](https://theintercept.com/2019/07/21/eduardo-bolsonaro-embaixador-eua-bannon-extrema-direita/)
 
-### Interferência da PF
+### Interferência da PF Bolsonarista
 
 - [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
 
-### Sérgio Moro / Lava Jato
+### Interferência do Sérgio Moro
 
 - [Diálogos sugerem que eleição teria influenciado divulgação delação de Palocci - YouTube](https://www.youtube.com/watch?v=Px1o5iLFYmM) (Vaza Jato)
 
 - [Moro divulga delação rejeitada pela Lava Jato por falta de provas](https://pt.org.br/moro-divulga-delacao-rejeitada-pela-lava-jato-por-falta-de-provas/)
+
+### Decisão da ONU
+
+- [LULA INOCENTE - ONU reafirma que Lula tem direito a ser candidato - YouTube](https://www.youtube.com/watch?v=_dKbEyO-xYA) (eleições 2018)
+
+- [Liminar da ONU suspende Ficha Limpa](https://jornalistaslivres.org/liminar-da-onu-suspende-ficha-limpa/) (eleições 2018)
 
 ### Facada (Fakeada)
 
