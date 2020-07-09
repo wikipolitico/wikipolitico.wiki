@@ -24,6 +24,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Lula - Farsa Triplex de Guarujá](#lula---farsa-triplex-de-guarujá)
     - [Lula - Farsa Sítio de Atibaia](#lula---farsa-sítio-de-atibaia)
     - [Lula - Visitas na prisão](#lula---visitas-na-prisão)
+    - [Lula - Absurdos da justiça](#lula---absurdos-da-justiça)
     - [Delatores e testemunhas inocentam Lula](#delatores-e-testemunhas-inocentam-lula)
     - [Crimes da PF na Lava Jato](#crimes-da-pf-na-lava-jato)
     - [Sérgio Moro](#sérgio-moro)
@@ -70,7 +71,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Venezuela](#venezuela)
     - [Embargos Econômicos](#embargos-econômicos)
     - [Tentativa de invasão da Embaixada da Venezuela no Brasil](#tentativa-de-invasão-da-embaixada-da-venezuela-no-brasil)
-    - [Operation Gedeon (Tentativa de invasão)](#operation-gedeon-tentativa-de-invasão)
+    - [Operation Gedeon (Tentativa de invasão em 2020)](#operation-gedeon-tentativa-de-invasão-em-2020)
   - [EUA](#eua)
     - [História dos EUA](#história-dos-eua)
     - [11 de setembro](#11-de-setembro)
@@ -98,7 +99,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Revista Veja](#revista-veja)
   - [Revista Isto É](#revista-isto-é)
   - [O Antagonista](#o-antagonista)
-  - [Regulamentação da Mídia](#regulamentação-da-mídia)
+  - [Democratização da Mídia](#democratização-da-mídia)
+  - [Censura](#censura)
   - [Rádios comunitárias](#rádios-comunitárias)
   - [Coronéis da mídia](#coronéis-da-mídia)
   - [Folha Política](#folha-política)
@@ -150,7 +152,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
       - [Estocar vento](#estocar-vento)
     - [Rodrigo Neves (prefeito de Niterói)](#rodrigo-neves-prefeito-de-niterói)
     - [Celso Daniel (ex-prefeito de Santo André)](#celso-daniel-ex-prefeito-de-santo-andré)
-    - [Fernando Haddad (ex-ministro)](#fernando-haddad-ex-ministro)
+    - [Fernando Haddad (ex-ministro e ex-prefeito)](#fernando-haddad-ex-ministro-e-ex-prefeito)
     - [José Dirceu (ex-ministro)](#josé-dirceu-ex-ministro)
     - [José Genoíno (ex-deputado)](#josé-genoíno-ex-deputado)
     - [Delúbio Soares (ex-tesoureiro)](#delúbio-soares-ex-tesoureiro)
@@ -168,7 +170,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Beto Richa](#beto-richa)
     - [Tarso Jereissati](#tarso-jereissati)
     - [José Serra](#josé-serra)
-    - [Censura](#censura)
+    - [Censura](#censura-1)
     - [PCC e PSDB](#pcc-e-psdb)
     - [Apoio aos manifestantes anti-Dilma](#apoio-aos-manifestantes-anti-dilma)
     - [Seca em SP - 2014](#seca-em-sp---2014)
@@ -243,7 +245,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
   - [Steve Bannon (ideólogo estrategista da extrema direita nos EUA)](#steve-bannon-ideólogo-estrategista-da-extrema-direita-nos-eua)
-  - [Interferência da PF Bolsonarista](#interferência-da-pf-bolsonarista)
+  - [Interferência da PF](#interferência-da-pf)
   - [Interferência do Sérgio Moro](#interferência-do-sérgio-moro)
   - [Decisão da ONU](#decisão-da-onu)
   - [Facada (Fakeada)](#facada-fakeada)
@@ -281,6 +283,10 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Globo tira do ar vídeo sobre compra de Pasadena - O VÍDEO QUE A GLOBO ESCONDEU.ESPECIALISTA EM PETRÓLEO TAPA A BOCA DE LEILANE NEUBARTH - 21/03/2015](http://jornalggn.com.br/noticia/globo-tira-do-ar-video-sobre-compra-de-pasadena)
 
 - [A rearticulação da IV Frota da Marinha estadunidense, o PL 131/15 de José Serra e a ameaça de golpe no Brasil - Hildo Montysuma - A crise política do Brasil tem um componente de articulação internacional. Assim como em 1964 o golpe de estado foi arquitetado nos EUA por meio da operação Brother San, atualmente, a crise política que vivem as democracias populares da América Latina tem por trás as garras do imperialismo yank - 10/03/2016](https://www.brasil247.com/blog/a-rearticulacao-da-iv-frota-da-marinha-estadunidense-o-pl-131-15-de-jose-serra-e-a-ameaca-de-golpe-no-brasil)
+
+- [As mentiras contra a Petrobras - YouTube](https://www.youtube.com/watch?v=65cug8dii44)
+
+- [IMPERDIVEL !!!! Entenda o entreguismo da Petrobras em um DEBATE onde Alexandre Castilho representante da Sindipetro SP LITERALMENTE "mastiga" dois "especialistas" representante da mídia e da alta burguesia pró Estados Unidos.](https://www.facebook.com/watch/?v=2090256634577769)
 
 ### Guerras por petróleo
 
@@ -397,6 +403,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [Papa nos Estados Unidos: “Se eu sou socialista, Jesus também era” - 24/11/2015](https://www.facebook.com/petistasdecoracao/photos/papa-nos-estados-unidos-se-eu-sou-socialista-jesus-tamb%C3%A9m-erapapa-francisco-n%C3%A3o-/1678091442428106/)
 
 - [Papa Francisco contra o capitalismo - Não sei se vocês sabem, mas muito antes da Revolução Russa já existia, no século 19, um socialismo cristão, inclusive nos Estados Unidos, embora rejeitado pela igreja católica –em 1931, o papa Pio XI chegou a publicar que “ninguém pode ao mesmo tempo ser bom católico e um socialista verdadeiro”. A admoestação papal não foi […] - 27/11/213](https://www.socialistamorena.com.br/papa-francisco-contra-o-capitalismo/)
+
+- [Stalin matou Lenin? Por Leon Trotski - Onze dias antes de ser assassinado no México, Leon Trotski publicou um artigo bombástico em que acusava Josef Stalin de ter envenenado seu antecessor - 08/04/2015](https://www.socialistamorena.com.br/stalin-matou-lenin-por-leon-trotski/)
 
 ## Corrupção
 
@@ -666,6 +674,16 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [Pepe Mujica se manifesta contra prisão de Lula - YouTube](https://www.youtube.com/watch?v=1Q_EwaWMY3k)
 
+- [Chomsky compara a prisão de Assange a de Lula e Gramsci; assista - 12/04/2019](https://www.esmaelmorais.com.br/2019/04/chomsky-compara-a-prisao-de-assange-a-de-lula-e-gramsci-assista/)
+
+- [Líder da esquerda francesa diz que Lula é vítima dos EUA](https://www.brasil247.com/mundo/lider-da-esquerda-francesa-diz-que-lula-e-vitima-dos-eua)
+
+#### Lula - Absurdos da justiça
+
+- [Juíza Carolina Lebbos proíbe médico de Lula de visitá-lo na prisão - A juíza Carolina Lebbos proibiu o ex-presidente Luiz Inácio Lula da Silva, preso na sede da Polícia Federal na capital paranaense desde 7 de abril, de receber seu médico para a realização de exames de rotina](https://www.pragmatismopolitico.com.br/2018/04/carolina-lebbos-proibe-medico-de-lula-visita.html)
+
+- [Juíza proíbe entrada de médico de Lula na cadeia](https://www.sul21.com.br/ultimas-noticias/politica/2018/04/juiza-proibe-entrada-de-medico-de-lula-na-cadeia/)
+
 #### Delatores e testemunhas inocentam Lula
 
 - [TESTEMUNHAS DE ACUSAÇÃO INOCENTAM LULA - YouTube](https://www.youtube.com/watch?v=vrKX0hxBCc0)
@@ -773,6 +791,8 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 - [Hashtag contra Moro é 1.a na lista dos trending topics do Twitter na tarde desta quinta - 16/04/2015](http://www.diariodocentrodomundo.com.br/essencial/hashtag-contra-moro-e-1-a-na-lista-dos-trending-topics-do-twitter-na-tarde-desta-quinta/)
 
 - [Moro deve ser afastado da Lava Jato após farsa contra cunhada de Vaccari - 23/04/2015](http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-apos-farsa-contra-cunhada-de-vaccari/)
+
+- [Moro nega acesso a doações de empresas para institutos de FHC, Sarney e Itamar](https://politica.estadao.com.br/blogs/fausto-macedo/moro-nega-pedido-para-acessar-doacoes-de-empresas-para-institutos-de-fhc-sarney-e-itamar/)
 
 #### Alberto Youssef (doleiro no Banestado e na Lava Jato)
 
@@ -1279,6 +1299,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
 
+- [O QUE ESTÁ ACONTECENDO NA VENEZUELA?](https://www.facebook.com/watch/?ref=saved&v=439266916534504)
+
 #### Embargos Econômicos
 
 - [Venezuela denuncia EUA por crimes de lesa-humanidade 📰 - YouTube](https://www.youtube.com/watch?v=e65WVZZKn2Q)
@@ -1291,7 +1313,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Líder da invasão à embaixada da Venezuela foi duas vezes ao Palácio do Planalto.](https://www.facebook.com/Conversa.Afiada.Oficial/posts/3339326916094146)
 
-#### Operation Gedeon (Tentativa de invasão)
+#### Operation Gedeon (Tentativa de invasão em 2020)
 
 - [A GUERRA É SÓ UM  NEGÓCIO - Foi confirmada a identidade de pelo menos dois mercenários oriundos dos Estados Unidos, capturados por pescadores no litoral da Venezuela, na tentativa de formação de núcleo armado de oposição: Luke Denman e Airon Barry, ambos veteranos das guerras contra o Iraque e Afeganistão, ex-integrantes das Forças de Operações Especiais. Segundo informações eles são "instrutores" de grupos de oposição nos países onde os EUA não são os "chefes". Ou seja, são "trabalhadores da guerra", operacionais para a formação de grupos armados. Estão por toda a parte e se movem menos por ideologia, mais por dinheiro. A guerra é um negócio.](https://www.facebook.com/elaine.tavares.520/posts/3061680617222918)
 
@@ -1433,6 +1455,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [OS ILLUMINATI MATARAM O CLODOVIL? - YouTube](https://www.youtube.com/watch?v=D2pF__Fk3ZY)
 
+- [CLODOVIL HERNANDEZ fala sobre os Deputados Federais...](https://www.facebook.com/watch/?ref=saved&v=1824620661174864)
+
 #### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
 
 Outras mortes relacionadas:
@@ -1443,6 +1467,8 @@ Outras mortes relacionadas:
 #### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016
 
 #### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
+
+- [ANTES DE MORRER , TEORI ZAVASCKI DA UM RECADO PARA SÉRGIO MORO](https://www.facebook.com/emersonbhmg/videos/1598025293650795/)
 
 - [Internet aposta em teoria da conspiração na morte de Teori Zavascki](https://canaltech.com.br/internet/internet-aposta-em-teoria-da-conspiracao-na-morte-de-teori-zavascki-87638/)
 
@@ -1494,6 +1520,10 @@ Outras mortes relacionadas:
 - [Só 5% da verba pública de publicidade vai para veículos alternativos - YouTube](https://www.youtube.com/watch?v=js0Shzrt-ps)
 
 ### Rede Globo
+
+- [Surgimento da rede Globo e o acordo com a Time-Life - O conglomerado midiático das Organizações Globo teve início através de um jornal impresso (O Globo) no Rio de Janeiro, fundado por Irineu Marinho. Anos mais tarde, após a morte prematura do pai, Roberto Marinho herdou a empresa e toda a fortuna da família. Em 1954 funda a Rádio Globo e em 1957, durante o governo de Juscelino Kubitschek, obteve a concessão pública para a fundação da TV Globo no Rio de Janeiro.](https://midiocratiza.wordpress.com/2014/12/10/surgimento-da-rede-globo-e-o-acordo-com-a-time-life/)
+
+- [Para Boni, acordo “Globo Time-Life” foi operação “totalmente ilegal”](http://www.intervozes.org.br/direitoacomunicacao/?p=24911)
 
 - [Justiça pode devolver TV Globo/SP a seus verdadeiros donos](http://www.tribunadainternet.com.br/justica-pode-devolver-tv-globosp-a-seus-verdadeiros-donos/)
 
@@ -1579,7 +1609,7 @@ Outras mortes relacionadas:
 
 - [VÍDEO: Executivo da Odebrecht delata Diogo Mainardi, um dos donos do Antagonista](https://www.diariodocentrodomundo.com.br/video-executivo-da-odebrecht-delata-diogo-mainardi-um-dos-donos-antagonista/)
 
-### Regulamentação da Mídia
+### Democratização da Mídia
 
 - [Argentina](https://www.facebook.com/silviohisashi/videos/782973255115054/)
 
@@ -1590,6 +1620,12 @@ Outras mortes relacionadas:
 - [Sem mídia democrática não há democracia](http://cartamaior.com.br/?%2FEditoria%2FMidia%2FSem-midia-democratica-nao-ha-democracia%2F12%2F34735)
 
 - [Lula defende democratização da mídia - YouTube](https://www.youtube.com/watch?v=_zg8luUPUC0&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
+
+### Censura
+
+- [PARA ENTENDER O ARTIGO 13 #meteoro.doc - Uma diretiva de direitos autorais que tramita no parlamento da União Europeia pode representar o fim da internet como a conhecemos. O já famoso artigo 13 é o mais sensível da nova legislação. - YouTube](https://www.youtube.com/watch?v=n56JeOzbffc)
+
+- Wikipédia: [Censura no Brasil](https://pt.wikipedia.org/wiki/Censura_no_Brasil)
 
 ### Rádios comunitárias
 
@@ -1775,6 +1811,8 @@ Outras mortes relacionadas:
 
 - [LGBTfobia no Brasil: fatos, números e polêmicas](https://www.politize.com.br/lgbtfobia-brasil-fatos-numeros-polemicas/)
 
+- [Primeira trans a mudar de nome no Brasil é agredida a marteladas - Primeira mulher trans no Brasil a mudar o nome do registro civil sem ter feito cirurgia de resignação sexual, Angela Lopes denunciou à polícia que foi atacada a marteladas por um desconhecido em São Carlos, no interior de São Paulo. Para ela, que ficou com 15 pontos na cabeça e outros ferimentos pelo corpo, tudo ocorreu por transfobia e teria relação com a política.](https://www.msn.com/pt-br/noticias/brasil/primeira-trans-a-mudar-de-nome-no-brasil-%C3%A9-agredida-a-marteladas/ar-BBPe5bm)
+
 - [Questão polêmica do ENEM sobre sexo biológico vs identidade de gênero](https://www.facebook.com/cafecomsociologia/photos/a.261398587294740.44347.257089894392276/708407632593831/?type=3&theater)
 
 ## Partidos Políticos
@@ -1801,9 +1839,7 @@ Outras mortes relacionadas:
 
 MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
-"Assim como as privatizações de outros bancos estaduais, a venda do BEC estava prevista desde o governo Fernando Henrique Cardoso (1995-2002), como parte do acordo de renegociação das dívidas do Ceará."
-
-- [Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
+- "Assim como as privatizações de outros bancos estaduais, a venda do BEC estava prevista desde o governo Fernando Henrique Cardoso (1995-2002), como parte do acordo de renegociação das dívidas do Ceará." - [Privatização: Bradesco compra banco do CE por R$ 700 mi - 22/12/2005](https://www1.folha.uol.com.br/fsp/dinheiro/fi2212200526.htm)
 
 - [Entenda a diferença entre concessão e privatização - YouTube](https://www.youtube.com/watch?v=pulFf_5FMwE)
 
@@ -1919,6 +1955,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
 
+- [Sem previdência pública, Chile tem suicídio recorde entre idosos com mais de 80 anos](https://horadopovo.com.br/sem-previdencia-publica-chile-tem-suicidio-recorde-entre-idosos-com-mais-de-80-anos/)
+
 #### Copa do Mundo 2014
 
 - [Copa do Mundo no Brasil injetou R$ 142 bilhões na econ...](http://pragmatismo.jusbrasil.com.br/noticias/126635361/copa-do-mundo-no-brasil-injetou-r-142-bilhoes-na-economia)
@@ -1976,6 +2014,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Dilma descreve: A ascensão de Cunha e as Pautas Bombas - YouTube](https://www.youtube.com/watch?v=VlO4J7c11-I&feature=push-u-sub&attr_tag=3QQESmvx46Y-6)
 
 - [O farsante Júlio Marcelo:Testemunha das pedaladas - YouTube](https://www.youtube.com/watch?v=hwLXJdVIxYo&feature=push-u-sub&attr_tag=KcvsoFNFpqs-6)
+
+- [O milionário Jereissati, confessa "FOI GOLPE NA DILMA" estratégia do AÉCIO NEVER - 15/09/2018](https://www.facebook.com/otaviano.menicucci/posts/1934716859976651)
 
 #### Crise de 2015
 
@@ -2133,6 +2173,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula recebe apoio de mais um vencedor do Nobel da Paz; prazo](https://www.brasildefato.com.br/2019/01/31/lula-recebe-apoio-de-mais-um-vencedor-do-nobel-da-paz-prazo-se-encerra-nesta-quinta/)
 
+- [Outro Nobel da Paz indica Lula para o prêmio - O egípcio Mohamed El-Bardei, que em 2005 recebeu o Prêmio Nobel da Paz em nome da Agência Internacional de Agência Atômica, aderiu à campanha internacional para que o ex-presidente Luiz Inácio Lula da Silva receba o Prêmio Nobel da Paz.](https://revistaforum.com.br/politica/outro-nobel-da-paz-indica-lula-para-o-premio/)
+
 ##### Reaproximação entre EUA e Cuba
 
 - [Lula e Raúl Castro criticam embargo dos EUA a Cuba](http://www.gazetadopovo.com.br/mundo/lula-e-raul-castro-criticam-embargo-dos-eua-a-cuba-bc474wizfu4xzc8mibjitilou)
@@ -2258,15 +2300,17 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Em menos de 24h, descobrimos que foi a senadora tucana Mara Gabrilli, filha de dono de linhas de ônibus no ABC, quem encomendou o crime na Veja, desta semana. - 26/10/2019](https://www.facebook.com/maluaires/posts/10218872403577032)
 
-- [Exclusivo: Como e por que Veja construiu a farsa que aponta Lula como mandante da morte de Celso Daniel. Por Joaquim de Carvalho - 26/10/2019](https://www.diariodocentrodomundo.com.br/exclusivo-como-e-por-que-veja-construiu-a-farsa-que-aponta-lula-como-mandante-da-morte-de-celso-daniel-por-joaquim-de-carvalho/?fbclid=IwAR09bD3Pvq61jaTToOSeIO5V8cU5RmtkokqjLH8-bUWGRsA9JKZNd2vwJQU)
+- [Exclusivo: Como e por que Veja construiu a farsa que aponta Lula como mandante da morte de Celso Daniel. Por Joaquim de Carvalho - 26/10/2019](https://www.diariodocentrodomundo.com.br/exclusivo-como-e-por-que-veja-construiu-a-farsa-que-aponta-lula-como-mandante-da-morte-de-celso-daniel-por-joaquim-de-carvalho/)
 
 - [BOMBA! O QUE A VEJA NÃO MOSTROU SOBRE LULA! DELEGADO DO CASO CELSO DANIEL REVELA PRESSÃO! - 26/10/2019](https://youtu.be/hhxc3x4vv7c)
 
-#### Fernando Haddad (ex-ministro)
+#### Fernando Haddad (ex-ministro e ex-prefeito)
 
 - [Diário do Centro do Mundo A surra de Haddad em Villa e Sheherazade](http://www.diariodocentrodomundo.com.br/a-surra-de-haddad-em-villa-e-sheherazade/)
 
-- [Confira a versão completa da entrevista com prefeito Haddad no Jornal da Manhã - Jornal da Manhã](http://jovempan.uol.com.br/programas/jornal-da-manha/confira-versao-completa-da-entrevista-com-prefeito-haddad-no-jornal-da-manha.html)
+- [Confira a versão completa da entrevista com prefeito Haddad no Jornal da Manhã - O prefeito de São Paulo, Fernando Haddad, participou da edição desta quinta-feira (12) do Jornal da Manhã e falou sobre os principais temas em debate atualmente. - 12/02/2015](http://jovempan.uol.com.br/programas/jornal-da-manha/confira-versao-completa-da-entrevista-com-prefeito-haddad-no-jornal-da-manha.html)
+
+- [Haddad, África e Brasil - 20/09/2018](https://www.facebook.com/lularamires/videos/2108327532519316/)
 
 #### José Dirceu (ex-ministro)
 
@@ -2709,6 +2753,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Documentos comprovam crime eleitoral de Bolsonaro em 2010](https://contraogolpefascista.wordpress.com/2016/07/10/a-casa-caiu-documentos-comprovam-crime-eleitoral-de-bolsonaro-em-2010/)
 
+- [Bolsonaro é ladrão de cofre e recebia mensalão, acusa a ex-mulher - 28/09/2018](https://www.ocafezinho.com/2018/09/28/bolsonaro-e-ladrao-de-cofre-e-recebia-mensalao-acusa-a-ex-mulher/)
+
 #### Bolsonaro na Lista de Furnas
 
 - [Lista de Furnas: Laudo da PF autenticando o documento após sua apreensão](https://pt.scribd.com/document/117548171/Lista-de-Furnas-Laudo-da-PF-autenticando-o-documento-apos-sua-apreensao?width=980)
@@ -2821,9 +2867,19 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - ['Bolsonaro não é um risco para a democracia', afirma Ciro Gomes - 20/11/2018](https://www.correiobraziliense.com.br/app/noticia/politica/2018/11/20/interna_politica,720426/bolsonaro-nao-e-um-risco-para-a-democracia-afirma-ciro-gomes.shtml)
 
+- Ciro está falando que vai taxar grandes fortunas... será que ele vai taxar o irmão, Cid Gomes? - [Mansão com 44 hectares está sendo construída em área de preservação ambiental na Serra da Muruoca, perto de Sobral. Terá heliporto, piscina olímpica e 8 suítes. O cimento está sendo transportado de helicóptero. O proprietário é Cid Gomes!](https://www.facebook.com/groups/agazetapetista/permalink/2077790835599466/)
+
+- [Ciro concorda com o golpe e não quer Lula candidato - 17/05/2018](https://www.facebook.com/watch/?ref=saved&v=1917043478339911)
+
 #### Agressões e mentiras
 
 - [Ciro discute com manifestantes e rasga cartazes em Iguatu 1 x264](https://www.youtube.com/watch?v=N4IRRHs5wG4)
+
+- [Olha como Ciro oportunista coronel do Ceará''.trata professores. Ciro é um falastrão falso e oportunista. - 10/09/2018](https://www.facebook.com/jefferson.goncalves.7568596/videos/444206709319280/)
+
+- [Ciro Gomes demonstra ser bem preparado para debater com a população. #SQN - Isso é postura de um candidato à presidente?](https://www.facebook.com/100012526692707/videos/448849032209316/)
+
+- [CIRO GOMES DESCE DO PALANQUE PRA AGREDIR FISICAMENTE QUEM ESTAVA VAIANDO. E BOLSONARO QUE É O TROGLODITA... - 28/11/2017](https://www.facebook.com/alberto.ssa/videos/10212551356911734/)
 
 - [Ciro Gomes Mentiroso e Desequilibrado - Pescotapa](https://www.youtube.com/watch?v=VLIeFkUU-lE)
 
@@ -2842,6 +2898,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Destemperado, Ciro Gomes insulta 247, DCM e os jornalistas Paulo Moreira Leite e Kiko Nogueira. Será processado por calúnia](https://www.brasil247.com/midia/destemperado-ciro-gomes-insulta-247-dcm-e-os-jornalistas-paulo-moreira-leite-e-kiko-nogueira-sera-processado-por-calunia)
 
 - [Resposta de Glauber Braga a Ciro Gomes. O projeto 4.162/19 é instrumento para privatizar a água, sim. Não se pode justificar o injustificável.](https://www.facebook.com/glauber.braga1/posts/1700372343453113)
+
+- [7 frases que provam que Ciro Gomes é um candidato golpista - 18/04/2018](https://www.causaoperaria.org.br/7-frases-que-provam-que-ciro-gomes-e-um-candidato-golpista/)
 
 #### Disputa eleitoral contra Eunício Oliveira no Ceará em 2018
 
@@ -3279,9 +3337,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Agenda de Eduardo Bolsonaro como embaixador nos EUA vai ser dedicada ao bolsonarismo - 21/07/2019](https://theintercept.com/2019/07/21/eduardo-bolsonaro-embaixador-eua-bannon-extrema-direita/)
 
-### Interferência da PF Bolsonarista
+### Interferência da PF
 
 - [PF adiou operação contra Queiroz para não interferir nas eleições, diz empresário Paulo Marinho](https://www.brasildefato.com.br/2020/05/17/pf-adiou-operacao-contra-queiroz-para-nao-interferir-nas-eleicoes-diz-empresario)
+
+- [Haddad quebrando as pernas de Merval Pereira. Ele não terá problemas com debate sobre ética. Sabe o motivo? Por quatro anos, o MP-SP tentou bloquear na Justiça quase TODOS os seus projetos. E perdeu TODOS. Era só Haddad anunciar um projeto novo que os jornais de SP, que conseguiram relevar até diminuição de mortes só pra criticar o PT, atacavam o plano. E o MP processava Haddad. E os jornais faziam escândalo com a acusação, mas não davam muita bola quando Haddad ganhava e o MP perdia. Muito menos quando o projeto fazia sucesso. Daí vinha um novo projeto de Haddad e um novo processo do MP. - 07/09/2018](https://www.facebook.com/rodmartins/videos/10156795303817806/)
 
 ### Interferência do Sérgio Moro
 
@@ -3310,6 +3370,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Julho/2019: Bolsonaro não recorre contra Adélio, e caso é encerrado](https://exame.com/brasil/bolsonaro-nao-recorre-em-processo-contra-adelio-e-caso-e-encerrado/)
 
 - [Carlos atrapalhou segurança, diz Bebianno sobre dia da facada em Bolsonaro - 02/03/2020](https://noticias.uol.com.br/politica/ultimas-noticias/2020/03/02/carlos-atrapalhou-seguranca-diz-bebianno-sobre-dia-da-facada-em-bolsonaro.htm)
+
+- [A MENTIRA DA FACADA NO BOZO ESTARIA PRESTES A FICAR AS CLARAS??? - Carlos Bolsonaro esteve em clube de tiro no mesmo período que Adélio, aquele que ESFAKEOU seu pai pai - 01/05/2019](https://www.facebook.com/francisco.d.kelly/posts/10218512871283793)
 
 ## CPMI das Fake News (2020)
 
