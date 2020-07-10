@@ -2399,6 +2399,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Haddad, África e Brasil - 20/09/2018](https://www.facebook.com/lularamires/videos/2108327532519316/)
 
+- [Fernando Haddad deixando jornalistas da Globonews sem resposta - Entrevista do dia 06/09/18, Fernando Haddad do PT respondendo jornalistas da Globo, Merval Pereira e Cris Lobo. - YouTube](https://www.youtube.com/watch?v=BjH0BXNfSO0)
+
+- [Haddad vence 'desafio de prefeitos' e SP ganha US$ 5 milhões para projeto - O prefeito recebeu o prêmio na Cidade do México. Projeto vencedor 'Ligue os pontos' ajuda agricultores da Zona Sul da capital. - 02/12/2016](https://g1.globo.com/sao-paulo/noticia/haddad-vence-desafio-de-prefeitos-e-sp-ganha-us-5-milhoes-para-projeto.ghtml)
+
+- [Você sabia? Haddad já foi eleito o melhor prefeito da América Latina - A gestão inovadora de Fernando Haddad em São Paulo teve grande reconhecimento internacional. Há dois anos, ele foi o grande vencedor do Mayors Challenge (Desafio dos Prefeitos), com um projeto que conecta os pequenos produtores de alimentos orgânicos aos mercados e restaurantes da cidade.](https://www.redemundonoticias.com/post/2018/09/30/voc%C3%AA-sabia-haddad-j%C3%A1-foi-eleito-o-melhor-prefeito-da-am%C3%A9rica-latina)
+
+- "A verdade só não virá a tona se desistirmos dela." [Roda Viva | Fernando Haddad | 06/07/2020 - YouTube](https://www.youtube.com/watch?v=XYav1njDgp0&t=1h1m20s)
+
 #### José Dirceu (ex-ministro)
 
 - [Moro e PF “prendem o preso” mas não acham o dinheiro? Como assim?](https://luizmuller.com/2015/08/23/moro-e-pf-prendem-o-preso-mas-nao-acham-o-dinheiro-como-assim/)
