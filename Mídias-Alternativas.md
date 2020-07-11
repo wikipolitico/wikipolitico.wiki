@@ -275,6 +275,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Opera Mundi](https://www.youtube.com/channel/UCOjUlJ4EpPxuhtT0zEVw25A)
 - [Os Mortadelas](https://www.youtube.com/channel/UCuvPSYzWcImMf_KI3i_WcwQ)
 - [Poder360](https://www.youtube.com/channel/UCFCiSRbCVwQ_BQaDQBYxN_A)
+- [Portal Desacato](https://www.youtube.com/user/DesacatoVideos)
 - [Rede TVT](https://www.youtube.com/user/redetvt)
 - [Revista Fórum](https://www.youtube.com/user/forumrevista)
 - [Socialista Morena](https://www.youtube.com/channel/UCHoycA3QmszMDepgdCFId7Q)

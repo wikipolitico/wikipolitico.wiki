@@ -33,6 +33,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Delcídio Amaral (ex-PSDB e ex-PT)](#delcídio-amaral-ex-psdb-e-ex-pt)
     - [Antônio Palocci (ex-ministro)](#antônio-palocci-ex-ministro)
     - [Rodrigo Tacla Duran (advogado da Odebrecht)](#rodrigo-tacla-duran-advogado-da-odebrecht)
+    - [Almirante Othon (engenheiro nuclear)](#almirante-othon-engenheiro-nuclear)
     - [Graça Foster (ex-presidente)](#graça-foster-ex-presidente)
     - [Venina Velosa (ex-gerente)](#venina-velosa-ex-gerente)
     - [Paulo Roberto Costa (PRC, ex-diretor)](#paulo-roberto-costa-prc-ex-diretor)
@@ -127,6 +128,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Mais Médicos](#mais-médicos)
     - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
+    - [Sabotagem do Trem Bala](#sabotagem-do-trem-bala)
     - [Crise da Previdência](#crise-da-previdência)
     - [Copa do Mundo 2014](#copa-do-mundo-2014)
     - [Gastos na campanha 2014](#gastos-na-campanha-2014)
@@ -182,6 +184,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [PMDB (MDB)](#pmdb-mdb)
     - [Michel Temer](#michel-temer)
     - [Eduardo Cunha](#eduardo-cunha)
+  - [PCB / PCdoB](#pcb--pcdob)
 - [Outras Personalidades (Brasil)](#outras-personalidades-brasil)
   - [Anthony Garotinho](#anthony-garotinho)
   - [Bolsonaro](#bolsonaro)
@@ -594,8 +597,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 - [A geopolítica da Lava Jato](http://outraspalavras.net/outrasmidias/destaque-outras-midias/a-geopolitica-da-lava-jato/)
 
-- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.net/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
-
 - [Defesa de Lula aponta relação da Lava Jato com os EUA](https://www.pragmatismopolitico.com.br/2016/11/defesa-lula-aponta-relacao-lava-jato-eua.html)
 
 - [O juiz Moro, da Lava Jato, oposição e velha mídia, não gostaram do fatiamento da Lava Jato pelo STF. Pressionam contra o fatiamento mas quem fatiou a ação Banestado? Os mesmos procuradores e... Moro: goo.gl/m1qVAM  Janio de Freitas.](https://www.facebook.com/permalink.php?story_fbid=472040982957188&id=223843157776973)
@@ -878,6 +879,13 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [DEPOIMENTO TACLA DURAN - Duran fala sobre os bastidores da Operação Lava Jato e dos supostos esquemas de pagamento de propina em troca de melhorias em delações premiadas negociadas em Curitiba. O advogado vive na Espanha e fala por meio de videoconferência. - 05/06/2018](https://www.youtube.com/watch?v=ppMgIF_tgqY)
 
+#### Almirante Othon (engenheiro nuclear)
+
+- [A estranha história do Almirante Othon, que dedicou a vida à soberania do Brasil](http://www.tijolaco.net/blog/a-estranha-historia-do-almirante-othon-que-dedicou-a-vida-a-soberania-do-brasil/)
+
+- [Moro burlou a lei para prender Almirante Othon - A prisão do Almirante Othon Pinheiro foi uma das ações mais chocantes, brutais, e injustas da Lava Jato. Pinheiro era idoso (mais de 80 anos), tinha endereço fixo, família, reputação ilibada, não havia necessidade nenhuma de uma prisão provisória.  Sem contar que o processo todo era absurdo, uma condenação surreal porque procuradores e juiz estranharam o fato de um engenheiro nuclear dar consultoria sobre… energia nuclear. O Almirante, além disso, foi o pioneiro do processo nacional de desenvolvimento de energia nuclear, que ele praticamente inventou.](https://www.ocafezinho.com/2019/07/05/moro-burlou-a-lei-para-prender-almirante-othon/)
+
+- [O Caso do Vice-almirante Othon - Neste episódio José Álvaro Cardoso esclarece as teias ardilosas do imperialismo do norte para desmantelar a soberania nacional brasileira na pessoa do Vice Almirante Othon Luiz Pinheiro da Silva, responsável pelas pesquisas do projeto nuclear nacional. - YouTube](https://www.youtube.com/watch?v=U4rJdRgassw)
 
 #### Graça Foster (ex-presidente)
 
@@ -2032,6 +2040,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Lula inaugura transposição do Rio São Francisco - O Cariri em Ação cobriu o MAIOR EVENTO POLÍTICO da história do Cariri Paraibano, Lula inaugurando a Transposição do Rio São Francisco no ultimo dia 19 de Março de 2017. CONFIRA!](https://www.facebook.com/watch/?ref=saved&v=981499155319441)
 
+#### Sabotagem do Trem Bala
+
+- [Serra: "Eu vou contar uma coisa pesada. Eu sabotei o trem-bala."](http://bloganaliseeopiniao.blogspot.com/2014/12/serra-eu-vou-contar-uma-coisa-pesada-eu.html)
+
+- [Serra, o sabotador, confessa o crime! - Em atividade partidária na quinta-feira (4), o eterno candidato José Serra (PSDB-SP) confessou que fez de tudo para sabotar o projeto do governo federal de construção do trem-bala entre São Paulo e Rio de Janeiro. “Para a plateia de apoiadores, Serra disse ter inserido Campinas no traçado, quando ele ainda era governador de São Paulo e Dilma Rousseff, ministra da Casa Civil, para atrasar o projeto, que considerava ‘falido’”, relata a repórter Ana Fernandes, do Estadão. O objetivo do “sabotador” seria o de demonstrar a incompetência das gestões petistas. O atual senador até incluiu o nome de Luciano Coutinho, presidente do BNDES, na tramoia para inviabilizar a obra, mas este negou qualquer envolvimento.](https://altamiroborges.blogspot.com/2014/12/serra-o-sabotador-confessa-o-crime.html)
+
+- [Serra diz que merece 'medalha' por ter atuado contra trem-bala - Senador eleito por São Paulo referiu-se ao trem-bala como "a proposta mais alucinada que um governo já fez"](https://www.otempo.com.br/politica/serra-diz-que-merece-medalha-por-ter-atuado-contra-trem-bala-1.957794)
+
 #### Crise da Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
@@ -2467,7 +2483,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 ### PSOL
 
-- [Memorial da Democracia - Dissidentes são expulsos do PT](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
+- [Dissidentes são expulsos do PT - Partido toma decisão após congressistas votarem contra a reforma previdenciária](http://memorialdademocracia.com.br/card/dissidencia-do-pt-cria-o-psol)
 
 #### Luciana Genro
 
@@ -2593,7 +2609,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Justiça do RJ apreende eletrônicos de pessoas que teriam difamado Aécio - 11/06/2014](http://www.bbc.com/portuguese/noticias/2014/06/140611_aecio_busca_e_apreensao_mp_rj_rs)
 
-- [Altamiro Borges: "Processo contra 66 tuiteiros prova que Aécio é grande censor" - 07/09/2014](http://www.viomundo.com.br/denuncias/altamiro-borges-processo-contra-66-tuiteiros.html)
+- ["Processo contra 66 tuiteiros prova que Aécio é grande censor" - 07/09/2014](http://www.viomundo.com.br/denuncias/altamiro-borges-processo-contra-66-tuiteiros.html)
 
 - [Polícia faz busca em casa de jornalista: "Nunca falei nada do Aécio" - 11/06/2014](http://www.viomundo.com.br/denuncias/policia-faz-busca-e-apreensao-em-casa-de-jornalista-carioca-que-diz-nunca-falei-nada-do-aecio-nas-redes-sociais.html)
 
@@ -2785,6 +2801,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [Sobre o regimento da Câmara na comissão de ética](https://www.facebook.com/permalink.php?story_fbid=476542262507060&id=223843157776973)
 
 - [Moro orientou Lava Jato a evitar apreensão de celular de Eduardo Cunha - Em mensagens, ex-juiz aparece orientando procurador Deltan Dallagnol a não solicitar a apreensão do aparelho celular do ex-deputado federal um dia antes da prisão de Cunha. - 12/06/2019](https://www.facebook.com/operamundi.br/posts/10157476006519120)
+
+### PCB / PCdoB
+
+- [De um racha no PCB, surge o PC do B - Partido dissidente se alinha ao maoismo e prega o "cerco às cidades pelo campo"](http://memorialdademocracia.com.br/card/pcdob-nasce-e-prega-cerco-a-cidade-pelo-campo)
+
+- [PCB e PCdoB: verdade histórica - Em verdade, pelos dados oficiais, o Partido Comunista do Brasil foi fundado em 1922, passando a usar a sigla PCB, mas somente em 1961 houve alteração para Partido Comunista Brasileiro, durante a conferência nacional daquele ano, para facilitar o registro eleitoral do partido e sua possível legalidade.](http://www.tribunadonorte.com.br/noticia/pcb-e-pcdob-verdade-historica/216084)
+
+- [O caminho e o motivo para a reorganização do PCdoB em 1962 - Passados 58 anos da Conferência extraordinária que reorganizou o PCdoB, ocorrida em 18 de fevereiro de 1962, a versão de que o Partido foi “fundado” nessa data já não reina em regime de monopólio, superada pela força dos fatos.](https://vermelho.org.br/2020/02/18/reorganizacao-do-pcdob-a-historia-da-conferencia-extraordinaria/)
 
 ## Outras Personalidades (Brasil)
 
