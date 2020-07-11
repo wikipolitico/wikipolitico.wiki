@@ -100,6 +100,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Criança Esperança](#criança-esperança)
   - [Revista Veja](#revista-veja)
   - [Revista Isto É](#revista-isto-é)
+  - [Reuters ("Podemos tirar se achar melhor")](#reuters-podemos-tirar-se-achar-melhor)
   - [O Antagonista](#o-antagonista)
   - [Democratização da Mídia](#democratização-da-mídia)
   - [Censura](#censura)
@@ -1686,6 +1687,12 @@ Outras mortes relacionadas:
 ### Revista Isto É
 
 - [IstoÉ é condenada a indenizar Pimentel por calúnia](http://www.cartacapital.com.br/blogs/midiatico/istoe-e-condenada-a-indenizar-pimentel-por-calunia-269.html)
+
+### Reuters ("Podemos tirar se achar melhor")
+
+- [Podemos tirar se achar melhor - No Brasil até a inglesa Reuters é tucana.](https://www.conversaafiada.com.br/brasil/2015/03/25/podemos-tirar-se-achar-melhor)
+
+- ["Podemos tirar, se achar melhor": Reuters tira nome de Aécio de título de matéria sobre liberação de emendas](https://www.diariodocentrodomundo.com.br/essencial/podemos-tirar-se-achar-melhor-reuters-tira-nome-de-aecio-de-titulo-de-materia-sobre-liberacao-de-emendas/)
 
 ### O Antagonista
 
