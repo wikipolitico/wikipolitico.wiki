@@ -252,6 +252,7 @@ Mídias e fontes de notícias do campo progressista.
 - [Esquerda Diário](https://www.youtube.com/channel/UC3j1GW4EVUoq1g1n0wE2VGw)
 - [Esquerda Valente](https://www.facebook.com/esqvalente)
 - [falandoverdades](https://www.youtube.com/channel/UCRfUfNEJVaY8AbAcb46qX0g)
+- [Fundação Perseu Abramo](https://www.youtube.com/user/FundacaoPerseuAbramo)
 - [Galãs Feios](https://www.youtube.com/channel/UC2bZgihqibFD_vhaYEXQZFg)
 - [Greg News (HBO Brasil)](https://www.youtube.com/user/HBOnoBrasil)
 - [Henry Bugalho](https://www.youtube.com/user/henrybugalho)
@@ -290,6 +291,7 @@ Mídias e fontes de notícias do campo progressista.
 - [TV Vermelho](https://www.youtube.com/user/tevevermelho)
 - [ViraCasacas](https://www.youtube.com/channel/UCQNBgwos85SygrgcL3pVhHQ)
 - [Vitórias da Revolução Cubana](https://www.youtube.com/channel/UCOECwiRv1zvkyoKP04KRlRQ)
+- [Voz Da Consciência](https://www.youtube.com/channel/UCGG7m_46rPFslUjB4dYrkmA)
 
 ## Twitter
 

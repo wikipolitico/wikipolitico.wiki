@@ -1149,6 +1149,16 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Entenda o que é o Partido da Imprensa Golpista (PIG) - Este vídeo foi produzido com trechos de editoriais de jornais brasileiros logo após o golpe militar de 1º de abril de 1964. Baseado na postagem de Cristiano Freitas Cezar no blog Crítica Midiática: http://analisedanoticia.blogspot.com - YouTube](https://www.youtube.com/watch?v=KxpP5F7NF5g&list=PLw7bwcrlLw6IW0fjY22myRit7-P2otC5H)
 
+- [Documentário - O Dia que Durou 21 Anos - Parte 1 - A Conspiração - YouTube](https://www.youtube.com/watch?v=FH5EncNhrrg&list=PL1a3f8VFMT2HejizJeNNgSXe2JoyhuL_y)
+
+- [Documentário: OPERAÇÃO CONDOR. - A OPERAÇÃO CONDOR (também conhecida como CARCARÁ, no BRASIL) foi uma aliança político-militar entre os vários regimes militares da AMÉRICA DO SUL — BRASIL, ARGENTINA, CHILE, BOLÍVIA, PARAGUAI e URUGUAI com a CIA dos ESTADOS UNIDOS DA AMÉRICA (EUA), levada a cabo nas décadas de 1970 e 1980 — criada com o objetivo de coordenar a repressão a opositores dessas ditaduras, eliminar líderes de esquerda instalados nos países do Cone Sul e para reagir à OLAS (Organização Latino-Americana de Solidariedade), criada por FIDEL CASTRO. Montada por iniciativa do governo chileno, a OPERAÇÃO CONDOR durou até a onda de redemocratização, na década seguinte. A operação, liderada por militares da AMÉRICA LATINA, foi batizada com o nome do condor, abutre típico dos Andes que se alimenta de carniça, como os urubus. - YouTube](https://www.youtube.com/watch?v=f6TFEsuodUg)
+
+- [Amor e Revolução - Depoimentos de um período sombrio da história do Brasil - YouTube](https://www.youtube.com/playlist?list=PL54BB31C2CF45DB7A)
+
+- [Só amor, nada de revolução: SBT corta depoimentos reais em novela](https://vermelho.org.br/2011/07/15/so-amor-nada-de-revolucao-sbt-corta-depoimentos-reais-em-novela/)
+
+- [Militares da reserva querem tirar do ar novela do SBT sobre ditadura](https://oglobo.globo.com/politica/militares-da-reserva-querem-tirar-do-ar-novela-do-sbt-sobre-ditadura-2796838)
+
 ### Corrupção
 
 - [Ditadura Militar e corrupção: os crimes que precisam ser investigados - MariaFrô](http://www.revistaforum.com.br/mariafro/2014/11/24/ditadura-militar-e-corrupcao-os-crimes-que-precisam-ser-investigados/)
@@ -1164,6 +1174,10 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Uma operação chamada Condor (completo) - O documentário de Roberto Mader narra as diferentes versões sobre a "Operação Condor", conexão entre as ditaduras do cone sul nos anos 70, e apresenta depoimentos emocionantes de algumas vítimas e personagens desse período marcante da história da América Latina. Vencedor dos prêmios de Melhor Documentário no Festival do Rio e Prêmio Especial do Júri em Gramado em 2007.](https://www.youtube.com/watch?v=mOcLhkRSXlM&index=20&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
 
 - [A regra de sangue da Operação Condor, a aliança mortífera das ditaduras do Cone Sul - A Operação Condor, aliança entre Brasil, Argentina, Chile, Uruguai, Paraguai e Bolívia, permitiu a troca de informações e livre trânsito para perseguir, torturar e matar opositores da ditadura no continente](https://brasil.elpais.com/brasil/2019/03/29/politica/1553895462_193096.html)
+
+- [Documentário - A ditadura no Brasil e a Operação Condor - Parte 1 - YouTube](https://www.youtube.com/watch?v=iO56qVsj5HY&list=PL1a3f8VFMT2HejizJeNNgSXe2JoyhuL_y)
+
+- [Operação Condor - YouTube](https://www.youtube.com/watch?v=__7-Pxgydgw)
 
 ### Operação Jacarta
 
