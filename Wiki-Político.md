@@ -58,6 +58,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Rosa Weber](#rosa-weber)
 - [Ditadura Militar de 64](#ditadura-militar-de-64)
   - [Corrupção](#corrupção-2)
+  - [Operação Condor](#operação-condor)
   - [Operação Jacarta](#operação-jacarta)
   - [Caso Rio Centro](#caso-rio-centro)
 - [Internacional / Geopolítica](#internacional--geopolítica)
@@ -101,7 +102,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Revista Veja](#revista-veja)
   - [Revista Isto É](#revista-isto-é)
   - [Reuters ("Podemos tirar se achar melhor")](#reuters-podemos-tirar-se-achar-melhor)
-  - [O Antagonista](#o-antagonista)
+  - [O Antagonista (Diogo Mainardi)](#o-antagonista-diogo-mainardi)
   - [Democratização da Mídia](#democratização-da-mídia)
   - [Censura](#censura)
   - [Rádios comunitárias](#rádios-comunitárias)
@@ -109,11 +110,11 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Folha Política](#folha-política)
   - [Implicante (blog)](#implicante-blog)
   - [Revoltados Online](#revoltados-online)
-  - [Propagação de ódio](#propagação-de-ódio)
-- [Movimentos Populares](#movimentos-populares)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
+  - [Propagação de ódio](#propagação-de-ódio)
 - [Violência / Fascismo / Preconceito](#violência--fascismo--preconceito)
+  - [Ataques ao MST](#ataques-ao-mst)
   - [Violência nas ruas](#violência-nas-ruas)
   - [Alemanha Nazista (Adolf Hitler)](#alemanha-nazista-adolf-hitler)
   - [Escravidão e Racismo](#escravidão-e-racismo)
@@ -248,6 +249,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Polícia Militar / Desmilitarização das polícias](#polícia-militar--desmilitarização-das-polícias)
   - [Aquecimento Global e Desmatamento](#aquecimento-global-e-desmatamento)
   - [Reforma do Ensino](#reforma-do-ensino)
+- [Movimentos Políticos e Ativistas](#movimentos-políticos-e-ativistas)
+  - [MST / MTST](#mst--mtst)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
   - [Steve Bannon (ideólogo estrategista da extrema direita nos EUA)](#steve-bannon-ideólogo-estrategista-da-extrema-direita-nos-eua)
@@ -339,6 +342,12 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 - [História do Brasil Colonial I - Pgm 5 - A expansão comercial europeia e o continente america - YouTube](https://www.youtube.com/watch?v=ib7mp_sbXp8)
 
 - [Crônica de América: Empresas Públicas X Privatização - YouTube](https://www.youtube.com/playlist?list=PLWOdS62CKLoIiZzV-ZHG6Qm4rfrWkGwFA)
+
+- [Q ✅ ZEITGEIST 1 The Movie | COMPLETO Legendado e Dublado HD Brasil - YouTube](https://www.youtube.com/watch?v=5R_Vm2wCQj4&list=PLti0jo2KDApGH5szpgxozYvWK-8J5n5vT)
+
+- [Q ✅ ZEITGEIST 2 Addendum | COMPLETO HD Brasil - YouTube](https://www.youtube.com/watch?v=Z71lo_OeD34&list=PLti0jo2KDApGH5szpgxozYvWK-8J5n5vT)
+
+- [Q ✅ ZEITGEIST 3 Final Moving Forward | COMPLETO HD Brasil - YouTube](https://www.youtube.com/watch?v=CtksNDRi3V4&list=PLti0jo2KDApGH5szpgxozYvWK-8J5n5vT&index=3)
 
 ### Presídios Privatizados
 
@@ -1150,6 +1159,12 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Pagamento de propinas por empreiteiras se consolidou durante ditadura](https://m.facebook.com/story.php?story_fbid=1896194440612628&id=1444471542451589)
 
+### Operação Condor
+
+- [Uma operação chamada Condor (completo) - O documentário de Roberto Mader narra as diferentes versões sobre a "Operação Condor", conexão entre as ditaduras do cone sul nos anos 70, e apresenta depoimentos emocionantes de algumas vítimas e personagens desse período marcante da história da América Latina. Vencedor dos prêmios de Melhor Documentário no Festival do Rio e Prêmio Especial do Júri em Gramado em 2007.](https://www.youtube.com/watch?v=mOcLhkRSXlM&index=20&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
+
+- [A regra de sangue da Operação Condor, a aliança mortífera das ditaduras do Cone Sul - A Operação Condor, aliança entre Brasil, Argentina, Chile, Uruguai, Paraguai e Bolívia, permitiu a troca de informações e livre trânsito para perseguir, torturar e matar opositores da ditadura no continente](https://brasil.elpais.com/brasil/2019/03/29/politica/1553895462_193096.html)
+
 ### Operação Jacarta
 
 - [Dossiê sobre Vladimir Herzog da Comissão Especial de Mortos e Desaparecidos Políticos.](http://comissaodaverdade.al.sp.gov.br/arquivos/tag/Opera%C3%A7%C3%A3o%20Jacarta)
@@ -1183,8 +1198,6 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 - [Filme: Os Advogados contra a Ditadura: Por uma questão de Justiça - YouTube](https://www.youtube.com/watch?v=fhRJxeFfbYM&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg&index=17)
 
 - [Jornal da Record, Caso Panair, Ditadura Militar, Golpe de 1964, Lagoinha Legal, Nova Iguacu - YouTube](https://www.youtube.com/watch?v=Y5hS3iEgZ5Q&index=19&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
-
-- [Uma operação chamada Condor (completo) - O documentário de Roberto Mader narra as diferentes versões sobre a "Operação Condor", conexão entre as ditaduras do cone sul nos anos 70, e apresenta depoimentos emocionantes de algumas vítimas e personagens desse período marcante da história da América Latina. Vencedor dos prêmios de Melhor Documentário no Festival do Rio e Prêmio Especial do Júri em Gramado em 2007.](https://www.youtube.com/watch?v=mOcLhkRSXlM&index=20&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg)
 
 - [Ex Major afirma que EUA subornaram generais brasileiros p/ golpe militar - YouTube](https://www.youtube.com/watch?v=znBP6FSKgRI&list=PLw7bwcrlLw6LxxyDth5vFtPnqa1BwWfxg&index=21)
 
@@ -1694,9 +1707,13 @@ Outras mortes relacionadas:
 
 - ["Podemos tirar, se achar melhor": Reuters tira nome de Aécio de título de matéria sobre liberação de emendas](https://www.diariodocentrodomundo.com.br/essencial/podemos-tirar-se-achar-melhor-reuters-tira-nome-de-aecio-de-titulo-de-materia-sobre-liberacao-de-emendas/)
 
-### O Antagonista
+### O Antagonista (Diogo Mainardi)
 
 - [VÍDEO: Executivo da Odebrecht delata Diogo Mainardi, um dos donos do Antagonista](https://www.diariodocentrodomundo.com.br/video-executivo-da-odebrecht-delata-diogo-mainardi-um-dos-donos-antagonista/)
+
+- [Comentarista diz na TV que Nordeste é "retrógrado" e "bovino"](https://www.correio24horas.com.br/noticia/nid/comentarista-diz-na-tv-que-nordeste-e-retrogrado-e-bovino/)
+
+- [Mainardi e o seu preconceito contra o Nordeste - YouTube](https://www.youtube.com/watch?v=nu1sQf25zhc)
 
 ### Democratização da Mídia
 
@@ -1786,14 +1803,6 @@ Outras mortes relacionadas:
 
 - [O ostracismo do maior revoltado online - 26/05/2017](https://piaui.folha.uol.com.br/o-ostracismo-do-maior-revoltado-online/)
 
-### Propagação de ódio
-
-- [Justificando](https://www.facebook.com/justificando/posts/1270334243058411)
-
-- [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
-
-## Movimentos Populares
-
 ### Movimento "Vem Pra Rua"
 
 - [O que fazia o líder do "Vem pra Rua" na lista da Stratfor, que o Wikileaks vazou em 2012?](http://www.tijolaco.net/blog/o-que-fazia-o-lider-do-vem-pra-rua-na-lista-da-statfor-que-o-wikileaks-vazou-em-2012/)
@@ -1818,9 +1827,21 @@ Outras mortes relacionadas:
 
 - [Quem financia os protestos do dia 13? - Só no ano passado, o Estudantes pela Liberdade no Brasil (fundador do Movimento Brasil Livre) recebeu cerca de R$ 300 mil de organizações como a Atlas e a Students for Liberty - 12/03/2016](https://www.redebrasilatual.com.br/politica/2016/03/quem-sao-os-financiadores-dos-protestos-do-dia-13-2945/)
 
+### Propagação de ódio
+
+- [Justificando](https://www.facebook.com/justificando/posts/1270334243058411)
+
+- [Quem é o responsável pela cultura do ódio?](https://www.facebook.com/quatrov/videos/1627202924253571/)
+
 ## Violência / Fascismo / Preconceito
 
 - [QUEM É RESPONSÁVEL PELA CULTURA DO ÓDIO?](https://www.facebook.com/watch/?ref=saved&v=1627202924253571)
+
+### Ataques ao MST
+
+- [Arquivos ataques - MST](https://mst.org.br/tag/ataques/)
+
+- [Acampamento no RJ sofre ataque coordenado por latifundiário; um trabalhador foi assassinado](https://revistaforum.com.br/brasil/acampamento-do-mst-no-rj-sofre-ataque-coordenado-por-latifundiario-um-trabalhador-foi-assassinado/amp/)
 
 ### Violência nas ruas
 - [Ato com Lula em defesa da Petrobras tem confusão no Centro - Rio](http://odia.ig.com.br/noticia/rio-de-janeiro/2015-02-24/ato-em-defesa-da-petrobras-comeca-com-confusao-no-centro.html)
@@ -3450,6 +3471,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Reforma do Ensino
 
 - [Governo de Michel Temer contrata youtubers para elogiar reforma do Ensino Médio - O vídeo foi publicado no final de outubro do ano passado pelo canal Você Sabia, que conta com 7,1 milhões de assinantes no Youtube e é comandado por dois jovens, Lukas Marques e Daniel Molo. - 17/02/2017](http://jornalggn.com.br/noticia/governo-contrata-youtubers-para-elogiar-reforma-do-ensino-medio)
+
+## Movimentos Políticos e Ativistas
+
+### MST / MTST
+
+- [35 coisas que você precisa saber sobre o MST - Há 35 anos o MST luta por uma sociedade mais justa e igualitária. Ao longo desse período, além da Reforma Agrária Popular e da agroecologia, um caminho na luta por educação, cultura, saúde e igualdade também foi traçado. - Articulação Nacional de Agroecologia](https://agroecologia.org.br/2019/01/25/35-coisas-que-voce-precisa-saber-sobre-o-mst/)
+
+- [MST e MTST: Você realmente conhece esses movimentos?](https://www.brasildefato.com.br/2018/10/25/mst-e-mtst-voce-realmente-conhece-essas-organizacoes)
 
 ## Eleições 2018
 
