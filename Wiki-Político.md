@@ -93,6 +93,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
     - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
     - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
+    - [Rodrigo Bossi de Pinho (delegado que investigava Aécio Neves) - 01/01/2020](#rodrigo-bossi-de-pinho-delegado-que-investigava-aécio-neves---01012020)
     - [Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020](#adriano-magalhães-da-nóbrega-miliciano-ligado-a-família-bolsonaro---09022020)
     - [Gustavo Bebianno (advogado do Bolsonaro, fialiado ao PSL) - 14/03/2020](#gustavo-bebianno-advogado-do-bolsonaro-fialiado-ao-psl---14032020)
 - [Mídia](#mídia)
@@ -219,7 +220,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Marco Aurélio Carone (jornalista preso pelo PSDB)](#marco-aurélio-carone-jornalista-preso-pelo-psdb)
   - [Marco Feliciano (pastor, PSC)](#marco-feliciano-pastor-psc)
   - [Marina Silva (ex-ministra do PT)](#marina-silva-ex-ministra-do-pt)
-  - [Nilson Monteiro (jornalista preso pelo PSDB)](#nilson-monteiro-jornalista-preso-pelo-psdb)
+  - [Nilson Monteiro (delator do mensalão do PSDB)](#nilson-monteiro-delator-do-mensalão-do-psdb)
   - [Olavo de Carvalho](#olavo-de-carvalho)
   - [Patrícia Lélis (jornalista, ex-PSC)](#patrícia-lélis-jornalista-ex-psc)
     - [Estupro Marco Feliciano (2016)](#estupro-marco-feliciano-2016)
@@ -1594,6 +1595,12 @@ Outras mortes relacionadas:
 - [A morte de Paulo Henrique Amorim não é obra do acaso - Paulo Henrique Amorim era o jornalista mais processado deste período digital. A ampla maioria das ações era movida por criminosos que não aceitavam ouvir o que ele falava. PHA estava sendo perseguido de maneira violenta](https://www.pragmatismopolitico.com.br/2019/07/a-morte-de-paulo-henrique-amorim-nao-e-obra-do-acaso.html)
 
 - [Antes de morrer, Paulo Henrique Amorim denunciou compra de deputados](https://www.esmaelmorais.com.br/2019/07/antes-de-morrer-paulo-henrique-amorim-denunciou-compra-de-deputados-na-reforma-da-previdencia/)
+
+#### Rodrigo Bossi de Pinho (delegado que investigava Aécio Neves) - 01/01/2020
+
+- [Morre Rodrigo Bossi de Pinho, delegado íntegro, que enfrentou o grupo poderoso de Aécio Neves em Minas](https://www.diariodocentrodomundo.com.br/morre-rodrigo-bossi-de-pinho-delegado-integro-que-enfrentou-o-grupo-poderoso-de-aecio-neves-em-minas-por-joaquim-de-carvalho/)
+
+- [Aécio Neves e os intocáveis de Minas Gerais - Este vídeo faz parte da série sobre o esquema de poder e corrupção  de Minas Gerais. Neste capítulo, você vai vai ver o depoimento inédito do delegado Rodrigo Bossi de Pinho, que investigou esse esquema, a partir do caso de desvio de recursos na estatal Cemig. O delegado encontrou no caminho outra estatal, Furnas, cuja lista de caixa 2 foi objeto de documentário do DCM. Nesse esquema, o delegado descobriu que, à sombra do poder político, vicejou uma organização que envolve magistrados, promotores, delegados e peritos. - YouTube](https://www.youtube.com/watch?v=SzPOGNWupDI)
 
 #### Adriano Magalhães da Nóbrega (miliciano ligado a família Bolsonaro) - 09/02/2020
 
@@ -3000,6 +3007,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
+- [Marcos Valério disse que entregou dinheiro da corrupção a Ciro Gomes - Entrevista com o lobista Nílton Monteiro - YouTube](https://www.youtube.com/watch?v=1h_z_iEhXgM)
+
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/)
 
 - [Os incômodos do passado - Ciro não gosta de perguntas sobre seu tempo no PDS, a legenda do regime de 64. Por quê?](http://revistaepoca.globo.com/Revista/Epoca/0,,EDR50057-6009,00.html)
@@ -3227,9 +3236,11 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Imprensa francesa desmascara Marina: ela é a direita - 27/09/2014](http://www.tijolaco.net/blog/imprensa-francesa-desmascara-marina-ela-e-a-direita/)
 
-### Nilson Monteiro (jornalista preso pelo PSDB)
+### Nilson Monteiro (delator do mensalão do PSDB)
 
 - [Aécio Neves recebeu propina da Petrobras e de Furnas diz delator Nilton Monteiro - YouTube](https://www.youtube.com/watch?v=vU0mfiDJ4p4&t=7m05s)
+
+- [Perseguido por Aécio e com medo de ser assassinado, delator do mensalão tucano está em presídio de segurança máxima](https://limpinhoecheiroso.com/2013/12/17/perseguido-por-aecio-e-com-medo-de-ser-assassinado-delator-do-mensalao-tucano-esta-em-presidio-de-seguranca-maxima/)
 
 ### Olavo de Carvalho
 

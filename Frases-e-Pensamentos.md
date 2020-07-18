@@ -10,4 +10,5 @@
 - "Jornalismo é publicar aquilo que alguém não quer que se publique. Todo o resto é publicidade." - **George Orwell**
 - "Se você fica neutro em situações de injustiça, você escolhe o lado do opressor." - **Desmond Tutu**
 - "É mais fácil separar a água do vinho que a hipocrisia da verdade no julgamento das acções humanas." - **Carlos Malheiro Dias**
+- "Quando a política penetra no recinto dos tribunais, a justiça se retira por alguma porta." - **François Guizot**
 - "A verdade só não virá a tona se desistirmos dela." - **Fernando Haddad**, 2020
