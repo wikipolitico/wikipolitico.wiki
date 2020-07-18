@@ -85,11 +85,11 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
 - [Teorias Conspiratórias](#teorias-conspiratórias)
   - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
-    - [Paulo César Farias (23/06/1996)](#paulo-césar-farias-23061996)
-    - [Enéas Carneiro (06/05/2007)](#enéas-carneiro-06052007)
-    - [Clodovil Hernandes (17/03/2009)](#clodovil-hernandes-17032009)
+    - [Paulo César Farias (tesoureiro da campanha de Fernando Collor de Mello) - 23/06/1996](#paulo-césar-farias-tesoureiro-da-campanha-de-fernando-collor-de-mello---23061996)
+    - [Enéas Carneiro (deputado e candidato a presidente em 1989) - 06/05/2007](#enéas-carneiro-deputado-e-candidato-a-presidente-em-1989---06052007)
+    - [Clodovil Hernandes (apresentador e deputado federal) - 17/03/2009](#clodovil-hernandes-apresentador-e-deputado-federal---17032009)
     - [Eduardo Campos (candidato a presidente em 2014) - 13/08/2014](#eduardo-campos-candidato-a-presidente-em-2014---13082014)
-    - [Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-fazia-denúncias-contra-aécio-em-2014---26032016)
+    - [Lucas Gomes Arcanjo (policial civil que denunciava Aécio Neves em 2014) - 26/03/2016](#lucas-gomes-arcanjo-policial-civil-que-denunciava-aécio-neves-em-2014---26032016)
     - [Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017](#teori-zavascki-ministro-do-stf-e-relator-da-lava-jato---19012017)
     - [Ricardo Boechat (jornalista) - 11/02/2019](#ricardo-boechat-jornalista---11022019)
     - [Paulo Henrique Amorim (jornalista) - 10/07/2019](#paulo-henrique-amorim-jornalista---10072019)
@@ -1550,13 +1550,13 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 ### Mortes suspeitas no Brasil
 
-#### Paulo César Farias (23/06/1996)
+#### Paulo César Farias (tesoureiro da campanha de Fernando Collor de Mello) - 23/06/1996
 
-#### Enéas Carneiro (06/05/2007)
+#### Enéas Carneiro (deputado e candidato a presidente em 1989) - 06/05/2007
 
 - [O polêmico vídeo que provocou a ira dos illuminatis e a morte de Enéas Carneiro - É de arrepiar!!! - YouTube](https://www.youtube.com/watch?v=2dLXbo1XXJM)
 
-#### Clodovil Hernandes (17/03/2009)
+#### Clodovil Hernandes (apresentador e deputado federal) - 17/03/2009
 
 - [EUA CIA, FED, BILDERBERG G7 MATARAM CLODOVIL, ENÉAS,ALBORGHETTI, CHAVEZ, YASSER ARAFAT - POLÔNIO 210 - YouTube](https://www.youtube.com/watch?v=hEvMp-rPFT8)
 
@@ -1571,7 +1571,7 @@ Outras mortes relacionadas:
 - Paulo Cesar de Barros Morato (dono do avião que caiu)
   - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
 
-#### Lucas Gomes Arcanjo (policial civil que fazia denúncias contra Aécio em 2014) - 26/03/2016
+#### Lucas Gomes Arcanjo (policial civil que denunciava Aécio Neves em 2014) - 26/03/2016
 
 #### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
 
@@ -3007,7 +3007,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ciro Gomes apoia Aécio em 2010 - YouTube](https://www.youtube.com/watch?v=mpqHY8d2XZY)
 
-- [Marcos Valério disse que entregou dinheiro da corrupção a Ciro Gomes - Entrevista com o lobista Nílton Monteiro - YouTube](https://www.youtube.com/watch?v=1h_z_iEhXgM)
+- [Marcos Valério disse que entregou dinheiro da corrupção a Ciro Gomes - Entrevista com o lobista Nílton Monteiro - Ciro atacou Lula mais uma vez e disse que o ex-presidente se corrompeu e quer ter um bancada de 50 deputados para meter a mão no Fundo Partidário. Ciro tem direito de fazer crítica política, mas não acusação sem prova. Ele é beneficiado pela impunidade. Fala muito e explica pouco. É hora de responder a uma acusação grave, que dorme em uma gaveta do Judiciário: em delação, Marcos Valério contou que o dinheiro da corrupção em Minas Gerais, do tempo de Aécio Neves, beneficiou Ciro Gomes. Por isso, em 2009, ele queria apoiar Aécio Neves, que classificou como um político decente, honesto. Disse que o PSDB era um partido acima da média. - YouTube - 16/07/2020](https://www.youtube.com/watch?v=1h_z_iEhXgM)
 
 - [Documentos do SNI mostram que Ciro defendeu impunidade a torturadores da ditadura](https://cn7.com.br/documentos-do-sni-mostram-que-ciro-defendeu-impunidade-a-torturadores-da-ditadura/)
 
@@ -3221,6 +3221,12 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Marco Aurélio Carone (jornalista preso pelo PSDB)
 
 - [O Nióbio, o Golpe, as contas secretas, a Rede Globo, Mariana... - YouTube](https://www.youtube.com/watch?v=NCDFlGJ1EDo)
+
+- [Marco Aurélio Carone ao STF: A confissão de Janot servirá para dar fim à escancarada obstrução à justiça praticada por Aécio?](https://www.viomundo.com.br/cartas-de-minas/marco-aurelio-carone-ao-stf-a-confissao-de-janot-servira-para-dar-fim-a-escancarada-obstrucao-a-justica-praticada-por-aecio-neves.html)
+
+- [Após eleição jornalista e delator do mensalão tucano são libertados - O jornalista Marco Aurélio Carone, proprietário do site “Novo Jornal” e a principal testemunha do mensalão tucano, Nilton Monteiro, foram libertados na última terça-feira, em Minas Gerais. Marco Aurélio foi detido em janeiro deste ano e Nilton estava preso desde maio de 2013. O deputado estadual Rogério Correia (foto), do PT mineiro, explica porque eles foram soltos somente após as eleições. Reportagem Marilu Cabañas. - 06/11/2014](https://www.redebrasilatual.com.br/radio/2014/11/apos-eleicao-jornalista-e-delator-do-mensalao-tucano-sao-libertados/)
+
+- [ENTREVISTA MARCO AURÉLIO CARONE - YouTube](https://www.youtube.com/watch?v=j1_34vV8xfk)
 
 ### Marco Feliciano (pastor, PSC)
 
