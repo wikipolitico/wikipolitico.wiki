@@ -1371,8 +1371,6 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
 
-- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
-
 - [O QUE ESTÁ ACONTECENDO NA VENEZUELA?](https://www.facebook.com/watch/?ref=saved&v=439266916534504)
 
 #### Sistema Eleitoral
