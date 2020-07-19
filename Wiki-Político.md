@@ -47,7 +47,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Panamá Papers (Offshores)](#panamá-papers-offshores)
   - [Furnas](#furnas)
     - [José Janene (PP)](#josé-janene-pp)
-- [BNDES (Banco Nacional de Desenvolvimento Econômico e Social)](#bndes-banco-nacional-de-desenvolvimento-econômico-e-social)
 - [STF](#stf)
   - [Joaquim Barbosa](#joaquim-barbosa)
   - [Gilmar Mendes](#gilmar-mendes)
@@ -85,6 +84,8 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Pepe Mujica (ex-presidente do Uruguai)](#pepe-mujica-ex-presidente-do-uruguai)
 - [Teorias Conspiratórias](#teorias-conspiratórias)
   - [Mortes suspeitas no Brasil](#mortes-suspeitas-no-brasil)
+    - [Juscelino Kubitschek (JK) - 22/08/1976](#juscelino-kubitschek-jk---22081976)
+    - [João Goulart (Jango) - 06/12/1976](#joão-goulart-jango---06121976)
     - [Paulo César Farias (tesoureiro da campanha de Fernando Collor de Mello) - 23/06/1996](#paulo-césar-farias-tesoureiro-da-campanha-de-fernando-collor-de-mello---23061996)
     - [Enéas Carneiro (deputado e candidato a presidente em 1989) - 06/05/2007](#enéas-carneiro-deputado-e-candidato-a-presidente-em-1989---06052007)
     - [Clodovil Hernandes (apresentador e deputado federal) - 17/03/2009](#clodovil-hernandes-apresentador-e-deputado-federal---17032009)
@@ -113,6 +114,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [Revoltados Online](#revoltados-online)
   - [Movimento "Vem Pra Rua"](#movimento-vem-pra-rua)
   - [MBL](#mbl)
+    - [Gabriel Monteiro (PM youtuber)](#gabriel-monteiro-pm-youtuber)
   - [Propagação de ódio](#propagação-de-ódio)
 - [Violência / Fascismo / Preconceito](#violência--fascismo--preconceito)
   - [Ataques ao MST](#ataques-ao-mst)
@@ -127,12 +129,13 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Combate à corrupção do PT](#combate-à-corrupção-do-pt)
     - [Depoimentos/Elogios/Homenagens](#depoimentoselogioshomenagens)
     - [Desempenho econômico](#desempenho-econômico)
+    - [BNDES (Banco Nacional de Desenvolvimento Econômico e Social)](#bndes-banco-nacional-de-desenvolvimento-econômico-e-social)
     - [Bolsa Família](#bolsa-família)
     - [Mais Médicos](#mais-médicos)
     - [Obras de infraestrutura](#obras-de-infraestrutura)
       - [Transposição do Rio São Francisco](#transposição-do-rio-são-francisco)
     - [Sabotagem do Trem Bala](#sabotagem-do-trem-bala)
-    - [Crise da Previdência](#crise-da-previdência)
+    - [Falsa Crise da Previdência](#falsa-crise-da-previdência)
     - [Copa do Mundo 2014](#copa-do-mundo-2014)
     - [Gastos na campanha 2014](#gastos-na-campanha-2014)
     - [Aumentos na conta de luz](#aumentos-na-conta-de-luz)
@@ -205,18 +208,13 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
     - [Ciro trata Renan como mentor do golpe, mas Lava Jato já tentou o prender](#ciro-trata-renan-como-mentor-do-golpe-mas-lava-jato-já-tentou-o-prender)
     - [Acusações contra Haddad](#acusações-contra-haddad)
   - [Edir Macedo (Igreja Universal, TV Record)](#edir-macedo-igreja-universal-tv-record)
-  - [Eduardo Campos](#eduardo-campos)
   - [Eike Batista](#eike-batista)
   - [Fernando Collor de Mello](#fernando-collor-de-mello)
-  - [Gabriel Monteiro (PM youtuber do MBL)](#gabriel-monteiro-pm-youtuber-do-mbl)
   - [General Hamilton Mourão (vice do Bolsonaro)](#general-hamilton-mourão-vice-do-bolsonaro)
   - [Getúlio Vargas](#getúlio-vargas)
   - [Hildegard Angel (jornalista, filha da Zuzu Angel)](#hildegard-angel-jornalista-filha-da-zuzu-angel)
   - [Hugo Chávez (Venezuela)](#hugo-chávez-venezuela)
-  - [João Goulart (Jango)](#joão-goulart-jango)
-  - [Juscelino Kubitschek (JK)](#juscelino-kubitschek-jk)
   - [Leonel Brizola (PDT)](#leonel-brizola-pdt)
-  - [Lucas Gomes Arcanjo (policial que denunciava Aécio)](#lucas-gomes-arcanjo-policial-que-denunciava-aécio)
   - [Marco Aurélio Carone (jornalista preso pelo PSDB)](#marco-aurélio-carone-jornalista-preso-pelo-psdb)
   - [Marco Feliciano (pastor, PSC)](#marco-feliciano-pastor-psc)
   - [Marina Silva (ex-ministra do PT)](#marina-silva-ex-ministra-do-pt)
@@ -254,7 +252,7 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [MST / MTST](#mst--mtst)
 - [Eleições 2018](#eleições-2018)
   - [Quem apoiou Bolsonaro](#quem-apoiou-bolsonaro)
-  - [Steve Bannon (ideólogo estrategista da extrema direita nos EUA)](#steve-bannon-ideólogo-estrategista-da-extrema-direita-nos-eua)
+  - [Steve Bannon (estrategista da extrema direita nos EUA)](#steve-bannon-estrategista-da-extrema-direita-nos-eua)
   - [Interferência da PF](#interferência-da-pf)
   - [Interferência do Sérgio Moro](#interferência-do-sérgio-moro)
   - [Decisão da ONU](#decisão-da-onu)
@@ -1016,14 +1014,6 @@ http://www.blogdacidadania.com.br/2015/04/moro-deve-ser-afastado-da-lava-jato-ap
 
 - [Por que Youssef assinou o atestado de óbito de José Janene? - Morte do ex-parlamentar é cercada de fatos suspeitos que serão investigados após a viúva dizer que não tem certeza se Janene está morto](http://opiniaoenoticia.com.br/brasil/por-que-youssef-assinou-o-atestado-de-obito-de-jose-janene/)
 
-## BNDES (Banco Nacional de Desenvolvimento Econômico e Social)
-
-- [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=0m_6f4mHylc)
-
-- [Patrícia Campos Mello: Brasil marcou um golaço ao financiar o Porto de Mariel, em Cuba](https://www.viomundo.com.br/politica/patricia-campos-mello-brasil-marcou-um-golaco-ao-financiar-o-porto-mariel-em-cuba.html)
-
-- [Marco Villa (falastrão) é Humilhado na Jovem Pan por presidente do BNDES, e fica todo sem graça - 14/07/2017](https://www.youtube.com/watch?v=8MrZxnFlIGw)
-
 ## STF
 
 - [Senadora Ana Amélia, não se alegre. STF apoiou o golpe de 1964](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
@@ -1550,6 +1540,22 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 ### Mortes suspeitas no Brasil
 
+#### Juscelino Kubitschek (JK) - 22/08/1976
+
+- [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
+
+- [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
+
+#### João Goulart (Jango) - 06/12/1976
+
+- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw)
+
+- [Mario Ronald Neira Barreiro, ex-agente do serviço de inteligência uruguaio, conta como foi fazer parte da conspiração que matou Jango, que, segundo ele, foi condenado pelo que falava, e não pelo que fazia. - 08/04/2014- YouTube](https://www.youtube.com/watch?v=KJuKBt_d430)
+
+- [Suspeita de envenenamento de Jango surgiu em documentário da TV Senado - YouTube - 14/11/2013](https://www.youtube.com/watch?v=qJXpcBRqla0)
+
+- [Roger Rodriguez: A conspiração Goulart, 34 anos depois - Aos 34 anos do falecimento do ex-presidente brasileiro João Goulart, surgem novos indícios de sua suspeita morte que podem derivar em uma denúncia penal no Uruguai para que se indague sobre a existência de uma conspiração da qual participaram repressores brasileiros, militares uruguaios e agentes da CIA norte-americana. Quinze testemunhas que desconfiavam de seu assassinato faleceram consecutivamente de ataque cardíaco. - 08/12/2010](https://vermelho.org.br/2010/12/08/roger-rodriguez-a-conspiracao-goulart-34-anos-depois/)
+
 #### Paulo César Farias (tesoureiro da campanha de Fernando Collor de Mello) - 23/06/1996
 
 #### Enéas Carneiro (deputado e candidato a presidente em 1989) - 06/05/2007
@@ -1566,12 +1572,20 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 #### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
 
+- [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
+
+- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
+
 Outras mortes relacionadas:
 
 - Paulo Cesar de Barros Morato (dono do avião que caiu)
   - [Uma nova morte na trama do avião de Eduardo Campos](https://brasil.elpais.com/brasil/2016/06/23/politica/1466710969_272145.html)
 
 #### Lucas Gomes Arcanjo (policial civil que denunciava Aécio Neves em 2014) - 26/03/2016
+
+- [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
+
+- [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
 
 #### Teori Zavascki (ministro do STF e relator da Lava Jato) - 19/01/2017
 
@@ -1848,6 +1862,12 @@ Outras mortes relacionadas:
 
 - [Quem financia os protestos do dia 13? - Só no ano passado, o Estudantes pela Liberdade no Brasil (fundador do Movimento Brasil Livre) recebeu cerca de R$ 300 mil de organizações como a Atlas e a Students for Liberty - 12/03/2016](https://www.redebrasilatual.com.br/politica/2016/03/quem-sao-os-financiadores-dos-protestos-do-dia-13-2945/)
 
+#### Gabriel Monteiro (PM youtuber)
+
+- [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
+
+- [YOUTUBER E POLICIAL FAKE DA FAMILÍCIA, GABRIEL MONTEIRO X LEONEL RADDE - YouTube](https://www.youtube.com/watch?v=jhEwotN8sRY)
+
 ### Propagação de ódio
 
 - [Justificando](https://www.facebook.com/justificando/posts/1270334243058411)
@@ -2049,6 +2069,14 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [PIB ou IDH? - Ex-Secretário de Estado da Educação e Ex-Presidente do Tribunal de Justiça de São Paulo. Atual Presidente e Imortal da Academia Paulista de Letras. Membro da Academia Brasileira de Educação. É o Reitor da UniRegistral. Palestrante e conferencista. Professor Universitário. Autor de dezenas de Livros: “Ética da Magistratura”, “A Rebelião da Toga”, “Ética Ambiental”, entre outros títulos.](https://renatonalini.wordpress.com/2017/04/07/pib-ou-idh/)
 
+#### BNDES (Banco Nacional de Desenvolvimento Econômico e Social)
+
+- [Porto de Mariel - Cuba: Diretor da Fiesp explica sua importância estratégica para o Brasil - YouTube](https://www.youtube.com/watch?v=0m_6f4mHylc)
+
+- [Patrícia Campos Mello: Brasil marcou um golaço ao financiar o Porto de Mariel, em Cuba](https://www.viomundo.com.br/politica/patricia-campos-mello-brasil-marcou-um-golaco-ao-financiar-o-porto-mariel-em-cuba.html)
+
+- [Marco Villa (falastrão) é Humilhado na Jovem Pan por presidente do BNDES, e fica todo sem graça - 14/07/2017](https://www.youtube.com/watch?v=8MrZxnFlIGw)
+
 #### Bolsa Família
 
 - [Cerca de 93% dos titulares do Programa Bolsa Família são mulheres](https://www.facebook.com/permalink.php?story_fbid=477914135703206&id=223843157776973)
@@ -2097,7 +2125,7 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Serra diz que merece 'medalha' por ter atuado contra trem-bala - Senador eleito por São Paulo referiu-se ao trem-bala como "a proposta mais alucinada que um governo já fez"](https://www.otempo.com.br/politica/serra-diz-que-merece-medalha-por-ter-atuado-contra-trem-bala-1.957794)
 
-#### Crise da Previdência
+#### Falsa Crise da Previdência
 
 - [Deficit do INSS é fictício e fruto de manipulação de dados, diz Anfip](http://www.vermelho.org.br/noticia/290926-2)
 
@@ -3138,12 +3166,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [A fortuna de pastores brasileiros chama a atenção da revista Forbes - 01/06/2019](https://www.diariodocentrodomundo.com.br/essencial/a-fortuna-de-pastores-brasileiros-chama-a-atencao-da-revista-forbes/)
 
-### Eduardo Campos
-
-- [Pergunta do Stanley a um jornalista investigativo russo](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973)
-
-- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
-
 ### Eike Batista
 
 - [PF só realizou a ‘operação eficiência’ depois que Eike saiu do Brasil - YouTube](https://www.youtube.com/watch?v=QQdJhUwHq9M&feature=push-u-sub&attr_tag=nkiE_a-g2b4-6)
@@ -3155,12 +3177,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 - [TV da família Collor também é investigada na Lava Jato - Sede da TV Gazeta de Alagoas, afiliada da Globo, é alvo de mandados de busca e apreensão - 14/07/2015](http://noticias.r7.com/brasil/tv-da-familia-collor-tambem-e-investigada-na-lava-jato-14072015)
 
 - [Faroeste Senado: o dia que o pai de Collor matou um - Então empossado senador, Arnon de Melo não pensou duas vezes ao disparar contra um inimigo político em plena sessão - 18/10/2019](https://www.brasildefato.com.br/2019/10/18/faroeste-senado-o-dia-que-o-pai-de-collor-matou-um-parlamentar)
-
-### Gabriel Monteiro (PM youtuber do MBL)
-
-- [O Coronel Ibis Pereira, ex-comandante geral da PM do Rio de Janeiro, constantemente difamado por um youtuber do MBL e bolsonarista, foi ao programa "Aqui na Band" para responder às calúnias contra ele. Nossa solidariedade a esse profissional e pesquisador extraordinário!](https://www.facebook.com/davidmichael.miranda/posts/3444617082220392)
-
-- [YOUTUBER E POLICIAL FAKE DA FAMILÍCIA, GABRIEL MONTEIRO X LEONEL RADDE - YouTube](https://www.youtube.com/watch?v=jhEwotN8sRY)
 
 ### General Hamilton Mourão (vice do Bolsonaro)
 
@@ -3186,24 +3202,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
 
-### João Goulart (Jango)
-
-- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=20s)
-
-- [Depoimento histórico: por que Jango não resistiu? - YouTube](https://www.youtube.com/watch?v=dj-THPJsLMw&t=107s)
-
-- [Mario Ronald Neira Barreiro, ex-agente do serviço de inteligência uruguaio, conta como foi fazer parte da conspiração que matou Jango, que, segundo ele, foi condenado pelo que falava, e não pelo que fazia. - 08/04/2014- YouTube](https://www.youtube.com/watch?v=KJuKBt_d430)
-
-- [Suspeita de envenenamento de Jango surgiu em documentário da TV Senado - YouTube - 14/11/2013](https://www.youtube.com/watch?v=qJXpcBRqla0)
-
-- [Roger Rodriguez: A conspiração Goulart, 34 anos depois - Aos 34 anos do falecimento do ex-presidente brasileiro João Goulart, surgem novos indícios de sua suspeita morte que podem derivar em uma denúncia penal no Uruguai para que se indague sobre a existência de uma conspiração da qual participaram repressores brasileiros, militares uruguaios e agentes da CIA norte-americana. Quinze testemunhas que desconfiavam de seu assassinato faleceram consecutivamente de ataque cardíaco. - 08/12/2010](https://vermelho.org.br/2010/12/08/roger-rodriguez-a-conspiracao-goulart-34-anos-depois/)
-
-### Juscelino Kubitschek (JK)
-
-- [Indício de bala no crânio do motorista de JK - Silvio H. Imafuku](https://www.facebook.com/silviohisashi/videos/1181519945260381/?permPage=1)
-
-- [História do apê de Lula é idêntica ao que viveu JK, revela Mário Magalhães - Blog do Rovai](http://www.revistaforum.com.br/blogdorovai/2016/03/15/historia-do-ape-de-lula-e-identica-ao-que-viveu-jk-revela-mario-magalhaes/)
-
 ### Leonel Brizola (PDT)
 
 - [Brizola ensina como peitar a Globo !](http://www.conversaafiada.com.br/tv-afiada/2015/08/07/brizola-ensina-como-peitar-a-globo/)
@@ -3212,11 +3210,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Brizola e as praias... uma verdade antiga](https://www.facebook.com/sigajandira2/videos/1039812929386702/)
 
-### Lucas Gomes Arcanjo (policial que denunciava Aécio)
-
-- [O judiciário tem partido. Este partido é o PSDB!!!](https://www.facebook.com/lucas.gomesarcanjo01/videos/438629419622019/)
-
-- [In Memorian: Lucas Gomes Arcanjo](http://jogosdinheirointernet.blogspot.com.br/2016/03/in-memorian-lucas-gomes-arcanjo.html)
 
 ### Marco Aurélio Carone (jornalista preso pelo PSDB)
 
@@ -3527,13 +3520,13 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Saiba quais partidos definiram apoio no segundo turno da eleição presidencial | Eleições 2018 | G1](https://g1.globo.com/politica/eleicoes/2018/noticia/2018/10/09/saiba-quais-partidos-ja-adotaram-posicao-no-segundo-turno-das-eleicoes-presidenciais.ghtml)
 
-### Steve Bannon (ideólogo estrategista da extrema direita nos EUA)
+### Steve Bannon (estrategista da extrema direita nos EUA)
 
 - [Bolsonaro e o apoio de Steve Bannon, o sabotador de democracias - Bannon tem histórico de utilizar fake news para promover a extrema-direita, com discursos ligados à supremacia branca, homofobia e misoginia. Campanha de Bolsonaro se conecta com tudo isso - 17/10/2018](https://www.redebrasilatual.com.br/eleicoes-2018/2018/10/bolsonaro-e-o-apoio-de-steve-bannon-o-sabotador-de-democracias-1/)
 
 - [CPMI vai revelar fábrica de fake news de Bolsonaro e Steve Bannon, diz Zarattini - Em entrevista, parlamentar explica que as mentiras não são criadas só para prejudicar pessoas políticas, mas também artistas e outras personalidades - 20/09/2019](https://dialogosdosul.operamundi.uol.com.br/brasil/60634/cpmi-vai-revelar-fabrica-de-fake-news-de-bolsonaro-e-steve-bannon-diz-zarattini)
 
-- [Agenda de Eduardo Bolsonaro como embaixador nos EUA vai ser dedicada ao bolsonarismo - 21/07/2019](https://theintercept.com/2019/07/21/eduardo-bolsonaro-embaixador-eua-bannon-extrema-direita/)
+- [Agenda de Eduardo Bolsonaro como embaixador nos EUA vai ser dedicada ao bolsonarismo - Enquanto o currículo e o inglês de Eduardo Bolsonaro estão sendo ridicularizados, um fato importante aparece apenas lateralmente no debate sobre sua indicação: o filho do presidente é o principal representante na América Latina de Steve Bannon, o ultranacionalista católico que se vê numa insana luta em defesa da cultura judaico-cristã no Ocidente. - 21/07/2019](https://theintercept.com/2019/07/21/eduardo-bolsonaro-embaixador-eua-bannon-extrema-direita/)
 
 ### Interferência da PF
 
