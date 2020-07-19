@@ -70,7 +70,9 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [FARC](#farc)
   - [Verdades sobre as guerras](#verdades-sobre-as-guerras)
   - [Venezuela](#venezuela)
-    - [Embargos Econômicos](#embargos-econômicos)
+    - [Sistema Eleitoral](#sistema-eleitoral)
+    - [Hugo Chávez](#hugo-chávez)
+    - [Embargos Econômicos / Sabotagem](#embargos-econômicos--sabotagem)
     - [Tentativa de invasão da Embaixada da Venezuela no Brasil](#tentativa-de-invasão-da-embaixada-da-venezuela-no-brasil)
     - [Operation Gedeon (Tentativa de invasão em 2020)](#operation-gedeon-tentativa-de-invasão-em-2020)
   - [EUA](#eua)
@@ -213,7 +215,6 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
   - [General Hamilton Mourão (vice do Bolsonaro)](#general-hamilton-mourão-vice-do-bolsonaro)
   - [Getúlio Vargas](#getúlio-vargas)
   - [Hildegard Angel (jornalista, filha da Zuzu Angel)](#hildegard-angel-jornalista-filha-da-zuzu-angel)
-  - [Hugo Chávez (Venezuela)](#hugo-chávez-venezuela)
   - [Leonel Brizola (PDT)](#leonel-brizola-pdt)
   - [Marco Aurélio Carone (jornalista preso pelo PSDB)](#marco-aurélio-carone-jornalista-preso-pelo-psdb)
   - [Marco Feliciano (pastor, PSC)](#marco-feliciano-pastor-psc)
@@ -1364,37 +1365,43 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Deputado Ivan Valente fala sobre a Venezuela e discute com opositor - YouTube](https://www.youtube.com/watch?v=M7ENHQiJc1g)
 
-- [Jimmy Carter sobre o melhor sistema eleitoral do mundo](https://www.youtube.com/watch?v=rI4z_N2L3nI)
-
-- [Opera Mundi - "Processo eleitoral na Venezuela é o melhor do mundo", diz Jimmy Carter](http://operamundi.uol.com.br/conteudo/noticias/24425/processo+eleitoral+na+venezuela+e+o+melhor+do+mundo+diz+jimmy+carter.shtml)
-
-- [Na Assembleia Geral, ONU homenageia Hugo Chávez e lembra seu compromisso com a justiça social | ONU Brasil](https://nacoesunidas.org/na-assembleia-geral-onu-homenageia-hugo-chavez-e-lembra-seu-compromisso-com-a-justica-social/)
-
 - [ONU: Em 10 anos Venezuela reduziu pobreza em 50%](http://www.diarioliberdade.org/america-latina/repressom-e-direitos-humanos/18802-onu-em-10-anos-venezuela-reduziu-pobreza-em-50.html)
 
 - [Venezuela | Data](http://datos.bancomundial.org/pais/venezuela)
 
-- [Venezuela descobre toneladas de alimentos escondidos por empresários para destabilizar governo](https://www.facebook.com/SocialistaMorena/posts/830527017007803?reply_comment_id=831153266945178&total_comments=1)
+- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
+
+- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
+
+- [O QUE ESTÁ ACONTECENDO NA VENEZUELA?](https://www.facebook.com/watch/?ref=saved&v=439266916534504)
+
+#### Sistema Eleitoral
+
+- [Jimmy Carter sobre o melhor sistema eleitoral do mundo](https://www.youtube.com/watch?v=rI4z_N2L3nI)
+
+- [Opera Mundi - "Processo eleitoral na Venezuela é o melhor do mundo", diz Jimmy Carter](http://operamundi.uol.com.br/conteudo/noticias/24425/processo+eleitoral+na+venezuela+e+o+melhor+do+mundo+diz+jimmy+carter.shtml)
+
+#### Hugo Chávez
+
+- [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
+
+- [Identifican la Nanoarma con que asesinaron a Hugo Chávez - En el artículo «Firmas por espejitos» publicado por Aporrea el 26/05/2016, se menciona brevemente el: con qué, cómo, cuándo, por qué, para qué y quiénes asesinaron al ex presidente de Venezuela Hugo Rafael Chávez Frías. Las respuestas a estas preguntas fueron obtenidas de una Investigación Documental. A continuación se ampliará el con qué y quiénes.](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
+
+- [Quando o Chávez destruiu o W. Bush](https://www.facebook.com/watch/?ref=saved&v=1465781970099553)
+
+- [Na Assembleia Geral, ONU homenageia Hugo Chávez e lembra seu compromisso com a justiça social](https://nacoesunidas.org/na-assembleia-geral-onu-homenageia-hugo-chavez-e-lembra-seu-compromisso-com-a-justica-social/)
+
+#### Embargos Econômicos / Sabotagem
+
+- [Venezuela denuncia EUA por crimes de lesa-humanidade 📰 - YouTube](https://www.youtube.com/watch?v=e65WVZZKn2Q)
+
+- [Por que Donald Trump me sanciona? Com a palavra Nicolas Maduro](https://www.facebook.com/watch/?ref=saved&v=1630568893620859)
 
 - [Portal do Movimento Popular - Aqui você tem voz Venezuela descobre toneladas de alimentos escondidos por empresários para destabilizar governo](http://www.portaldomovimentopopular.com.br/mundo/venezuela-descobre-toneladas-de-alimentos-escondidos-por-empresarios-para-destabilizar-governo/)
 
 - [Empresas escondem toneladas de alimentos da população para boicotar o governo na Venezuela](http://www.diarioliberdade.org/america-latina/laboral-economia/53683-empresas-escondem-toneladas-de-alimentos-da-popula%C3%A7%C3%A3o-para-boicotar-o-governo-na-venezuela.html)
 
-- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
-
-- [George Galloway Oxford University Venezuela Legendado - YouTube](https://www.youtube.com/watch?v=OIqicTjQG3M)
-
-- [HUGO CHÁVEZ FOI ASSASSINADO assista este vídeo antes que os illuminatis... - YouTube](https://www.youtube.com/watch?v=suqvOnXBZdk&index=3&t=118s&list=PLw7bwcrlLw6Ih9rTTo27EaZMCpgow04bx)
-
-- [O QUE ESTÁ ACONTECENDO NA VENEZUELA?](https://www.facebook.com/watch/?ref=saved&v=439266916534504)
-
-- [Por que Donald Trump me sanciona? Com a palavra Nicolas Maduro](https://www.facebook.com/watch/?ref=saved&v=1630568893620859)
-
-- [Quando o Chávez destruiu o W. Bush](https://www.facebook.com/watch/?ref=saved&v=1465781970099553)
-
-#### Embargos Econômicos
-
-- [Venezuela denuncia EUA por crimes de lesa-humanidade 📰 - YouTube](https://www.youtube.com/watch?v=e65WVZZKn2Q)
+- [Venezuela descobre toneladas de alimentos escondidos por empresários para destabilizar governo](https://www.facebook.com/SocialistaMorena/posts/830527017007803)
 
 #### Tentativa de invasão da Embaixada da Venezuela no Brasil
 
@@ -3197,10 +3204,6 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 ### Hildegard Angel (jornalista, filha da Zuzu Angel)
 
 - [#MegaCidadania: Entrevista com Hildegard Angel no MEGA TV - YouTube](https://www.youtube.com/watch?v=YdHt2F59GQg)
-
-### Hugo Chávez (Venezuela)
-
-- [Identifican la Nanoarma con que asesinaron a Hugo Chávez](https://www.facebook.com/permalink.php?story_fbid=766164176878199&id=223843157776973)
 
 ### Leonel Brizola (PDT)
 
