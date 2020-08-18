@@ -431,6 +431,16 @@ O **Wiki Político** tem por objetivo reunir material para nos munir de argument
 
 ## Corrupção
 
+- [Impunidade: Relembre 15 escândalos envolvendo tucanos que não deram em nada - A lista é grande e inclui Furnas, Caso Sivam, Caso da Pasta Rosa, Cartel dos Metrôs e Trens de SP e DF, Mensalão tucano, Máfia do Carlinhos Cachoeira, Aeroporto de Cláudio, JBS e muitos outros](https://revistaforum.com.br/politica/impunidade-relembre-15-escandalos-envolvendo-tucanos-que-nao-deram-em-nada/)
+
+- [Casos de Corrupção no Governo FHC - Nos oito anos de reinado de FHC o que não faltaram foram escândalos, sempre acobertados e mantidos impunes. Para refrescar a memória, basta lembrar alguns dos casos mais graves](http://arnaldogodoy.com.br/casos-de-corrupcao-no-governo-fhc/)
+
+- [Os 11 crimes da era FHC - FHC não tem grandeza nem moral para se colocar como arauto da ética e mensageiro do impeachment. Sua ficha corrida, ocultada pela mídia, fala por si só.](https://www.cartamaior.com.br/?/Editoria/Politica/Os-11-crimes-da-era-FHC/4/34283)
+
+- [O recheio da pasta rosa e o caso do Banco Econômico - Em agosto de 1995, funcionários do Banco Central que trabalhavam numa auditoria contábil, financeira e patrimonial, nas dependências do Banco Econômico, sob intervenção, encontraram na sala do ex-dono do banco, Ângelo Calmon de Sá, uma pasta de cor rosa com documentos com fortes indícios de serem de doações de dinheiro a campanhas eleitorais. A existência dessa pasta só se tornou pública em dezembro daquele ano.](https://www.cartamaior.com.br/?/Editoria/Politica/O-recheio-da-pasta-rosa-e-o-caso-do-Banco-Economico/4/25773)
+
+- [Escândalo da Pasta Rosa (PFL, PSDB)](https://www.facebook.com/oburrista/videos/1619577141638847/)
+
 ### Corrupção no IBOPE
 
 - [Carlos Augusto Montenegro, dono do Ibope, é acusado de corrupção](http://www.redetv.uol.com.br/jornalismo/politica/carlos-augusto-montenegro-dono-do-ibope-e-acusado-de-corrupcao)
