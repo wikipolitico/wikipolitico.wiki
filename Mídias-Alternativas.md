@@ -294,6 +294,23 @@ Mídias e fontes de notícias do campo progressista.
 - [Vitórias da Revolução Cubana](https://www.youtube.com/channel/UCOECwiRv1zvkyoKP04KRlRQ)
 - [Voz Da Consciência](https://www.youtube.com/channel/UCGG7m_46rPFslUjB4dYrkmA)
 
+## Podcasts
+
+- [AntiCast](https://podcastaddict.com/podcast/2270729)
+- [Benzina](https://podcastaddict.com/podcast/2276975)
+- [CAFÉ COM BOULOS](https://podcastaddict.com/podcast/2444638)
+- [Chutando a Escada](https://podcastaddict.com/podcast/2281840)
+- [Do Rio Que Tudo Arrasta](https://podcastaddict.com/podcast/2198750)
+- [Granma Podcast](https://podcastaddict.com/podcast/2286001)
+- [Grifa](https://podcastaddict.com/podcast/2448146)
+- [Hoje na Luta](https://podcastaddict.com/podcast/3010156)
+- [Lado B do Rio](https://podcastaddict.com/podcast/2057878)
+- [O RAP EM DEBATE](https://podcastaddict.com/podcast/3045610)
+- [PodOcupá](https://podcastaddict.com/podcast/2614179)
+- [Por Uma Questão de Classe](https://podcastaddict.com/podcast/2930750)
+- [Salvo Melhor Juízo](https://podcastaddict.com/podcast/1748789)
+- [Viracasacas](https://podcastaddict.com/podcast/2253317)
+
 ## Twitter
 
 - [Alexandre Cesar Teixeira](https://twitter.com/alexandrecct)
