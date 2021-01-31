@@ -2950,6 +2950,8 @@ MENTIRA CONTRA O PT: Vendeu os bancos BEC (Ceará) e BEM (Maranhão)
 
 - [Ao explicar R$ 200 mil da JBS, Bolsonaro admite que PP recebeu propina: “qual partido não recebe?” - Na “Consulta aos Doadores e Fornecedores de Campanha de Candidatos” no Tribunal Superior Eleitoral, dados dão conta de que o deputado federal Jair Bolsonaro (PSC-RJ) recebeu R$ 200 mil do grupo JBS durante sua campanha de 2014.](https://jovempan.com.br/programas/ao-explicar-r-200-mil-da-jbs-bolsonaro-admite-que-pp-recebeu-propina-qual-partido-nao-recebe.html)
 
+- [Villa x Bolsonaro: JBS ou partido? De onde veio o dinheiro da campanha do deputado em 2014](https://www.youtube.com/watch?v=D62y7u04-U8)
+
 - [Se o irmão é corrupto, ele é o quê?](https://www.facebook.com/PedalaDireita/photos/a.498318476946225.1073741828.449217891856284/881614875283248/?type=3&theater)
 
 - [Em quatro anos, patrimônio de Bolsonaro aumentou 90,5%](http://www.redebrasilatual.com.br/politica/2011/03/em-quatro-anos-patrimonio-de-bolsonaro-aumentou-90-5)
