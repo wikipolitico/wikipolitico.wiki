@@ -1411,6 +1411,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Venezuela descobre toneladas de alimentos escondidos por empresários para destabilizar governo](https://www.facebook.com/SocialistaMorena/posts/830527017007803)
 
+- [Em seis anos de bloqueio, Venezuela foi alvo de 150 sanções e 11 tentativas de golpe - Estudos mostram impacto econômico dos embargos contra o país desde 2014; eleições deste ano acirram tensão com os EUA - 20/10/2020](https://www.brasildefato.com.br/2020/10/08/em-seis-anos-de-bloqueio-venezuela-foi-alvo-de-150-sancoes-e-11-tentativas-de-golpe)
+
 #### Tentativa de invasão da Embaixada da Venezuela no Brasil
 
 - [Representante do Itamaraty está entre os invasores da embaixada da Venezuela e tenta legitimar agressão](https://www.brasil247.com/brasil/representante-do-itamaraty-esta-entre-os-invasores-da-embaixada-da-venezuela-e-tenta-legitimar-agressao#.XcwNmCrpatE.twitter)
