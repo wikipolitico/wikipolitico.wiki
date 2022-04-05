@@ -1493,8 +1493,6 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [9/11 Facts: the World Trade Center and the 9/11 Attacks | 911Truth.Org](http://911truth.org/)
 
-- [Signing the request message using Certificates and Encoding the message using Base64 – Bouncy Castle API Format](https://blogs.sap.com/2015/09/07/signing-the-request-message-using-certificates-and-encoding-the-message-using-base64-bouncy-castle-api-format/)
-
 #### Golpes dos Estados Unidos
 
 - [Denuncian plan de EE.UU. para asesinar a Evo Morales](http://www.telesurtv.net/news/Wikileaks-confirma-plan-de-EE.UU.-de-magnicidio-a-Evo-Morales-20151003-0031.html)
