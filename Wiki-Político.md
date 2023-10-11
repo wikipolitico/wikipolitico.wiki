@@ -1525,7 +1525,7 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Análise do Stoppa](https://www.youtube.com/watch?v=20Hw1zv5tyE)
 
--[Malcolm X, Albert Einstein, Nelson Mandela, Mahatma Gandhi](https://www.facebook.com/photo/?fbid=760246129243794&set=pb.100057752423456.-2207520000&locale=pt_BR)
+- [Malcolm X, Albert Einstein, Nelson Mandela, Mahatma Gandhi](https://www.facebook.com/photo/?fbid=760246129243794&set=pb.100057752423456.-2207520000&locale=pt_BR)
 
 - [Hamas pode vencer ISRAEL? Quem é o Hamas?](https://www.youtube.com/watch?v=1VEG1-8yahw)
 
