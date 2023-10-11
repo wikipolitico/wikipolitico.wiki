@@ -1527,6 +1527,8 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Malcolm X, Albert Einstein, Nelson Mandela, Mahatma Gandhi](https://www.facebook.com/photo/?fbid=760246129243794&set=pb.100057752423456.-2207520000&locale=pt_BR)
 
+- [Como é ser um Palestino? História Islâmica](https://www.youtube.com/watch?v=Qfif46A2lMg)
+
 - [Hamas pode vencer ISRAEL? Quem é o Hamas?](https://www.youtube.com/watch?v=1VEG1-8yahw)
 
 - [Questão Palestina (Aula completa) | Ricardo Marcílio](https://www.youtube.com/watch?v=3p_BJWlL7DQ)
