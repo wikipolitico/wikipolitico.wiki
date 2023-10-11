@@ -1521,9 +1521,11 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [A História do Estado de Israel: O Conflito de Israel e Palestina](https://www.youtube.com/watch?v=1OWauiyGINg)
 
-- [🇮🇱💣🇵🇸 ENTENDA O CONFLITO ISRAEL-PALESTINA 🤔 EUA E RÚSSIA PODE SE METER? | Análise ESQUERDISTA](https://www.youtube.com/watch?v=XAE4jmMfRes)
+- [🇮🇱💣🇵🇸 ENTENDA O CONFLITO ISRAEL-PALESTINA 🤔 EUA E RÚSSIA PODE SE METER? | Bemvindo Sequeira](https://www.youtube.com/watch?v=XAE4jmMfRes)
 
 - [Análise do Stoppa](https://www.youtube.com/watch?v=20Hw1zv5tyE)
+
+-[Malcolm X, Albert Einstein, Nelson Mandela, Mahatma Gandhi](https://www.facebook.com/photo/?fbid=760246129243794&set=pb.100057752423456.-2207520000&locale=pt_BR)
 
 - [Hamas pode vencer ISRAEL? Quem é o Hamas?](https://www.youtube.com/watch?v=1VEG1-8yahw)
 
@@ -1537,11 +1539,17 @@ http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionar
 
 - [Rui Costa Pimenta explica por que defende o fim do estado de Israel - "Quando reivindicamos o fim do Estado de Israel o que queremos é um outro tipo de organização estatal, não a extinção dos judeus", diz ele](https://www.brasil247.com/ideias/rui-costa-pimenta-explica-por-que-defende-o-fim-do-estado-de-israel)
 
-- [Há dois memses, Israel concretou nascentes de água para dizimar povo palestino de sede](https://www.facebook.com/watch?v=2042912306065011)
+- [Há dois meses, Israel concretou nascentes de água para dizimar povo palestino de sede](https://www.facebook.com/watch?v=2042912306065011)
 
 - [OTIMA ENTREVISTA DO LIDER DA OLP Apesar de ser na CNN](https://www.facebook.com/watch?v=841924297314574)
 
+- [Muita gente me perguntou por que não fiz uma análise logo no início dos atentados do Hamas. Tem uma questão emocional envolvida - é difícil falar de um tema que envolve tanto sofrimento. Mas tomei fôlego e tentei organizar as ideias sobre o conflito israelo-palestino.](https://www.instagram.com/p/CyMTfYRO2jQ)
+
+- [Saiba quem é o Hamas](https://www.instagram.com/p/CyO1GB8P_D_)
+
 - [Globalistas: O ocidente demoniza a resistência Palestina](https://www.youtube.com/watch?v=9WYBFrTq8U8)
+
+- [GRAVÍSSIMO: Israel está agora lançando bombas de fósforo branco, proibidas internacionalmente, no sul do Líbano. O Fósforo branco queima e incinera ao entrar em contato. Outro crime de guerra flagrante cometido com o apoio dos EU4.](https://www.instagram.com/p/CyO-cyTuV1n)
 
 - [É #FAKE que Lula doou R$ 25 milhões ao grupo Hamas - Doação, ocorrida em 2010, foi, na verdade, para a Autoridade Nacional Palestina, que é controlada pelo Fatah. Ajuda humanitária para reconstrução de Gaza envolveu outros países, com a promessa de US$ 5,4 bilhões.](https://g1.globo.com/fato-ou-fake/noticia/2021/05/14/e-fake-que-lula-doou-r-25-milhoes-ao-grupo-hamas.ghtml)
 
