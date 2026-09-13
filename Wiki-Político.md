@@ -1,5 +1,9 @@
 # Wiki Político
 
+> **O Wiki Político mudou para https://wikipolitico.github.io**
+>
+> O conteúdo foi reorganizado por tema, com busca e links revisados. Esta wiki fica mantida como arquivo e não recebe mais atualizações.
+
 O **Wiki Político** tem por objetivo reunir material para nos munir de argumentos em debates para que, de forma sucinta e objetiva, possamos desconstruir a narrativa que predomina na grande mídia corporativa brasileira ou em sites que disseminam Fake News. Enfatizando que debates somente serão construtivos quando baseados em verdades factuais ao invés de "verdades subjetivas".
 
 - [Wiki Político](#wiki-político)
