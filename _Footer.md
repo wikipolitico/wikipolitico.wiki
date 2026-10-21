@@ -1,1 +1,1 @@
-**O Wiki Político mudou para https://wikipolitico.github.io** · Contatos: contato.wikipolitico@gmail.com
+**O Wiki Político mudou para https://wikipolitico.com.br** · Contatos: contato.wikipolitico@gmail.com

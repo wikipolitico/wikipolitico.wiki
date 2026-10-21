@@ -1,6 +1,6 @@
 # Wiki Político
 
-> **O Wiki Político mudou para https://wikipolitico.github.io**
+> **O Wiki Político mudou para https://wikipolitico.com.br**
 >
 > O conteúdo foi reorganizado por tema, com busca e links revisados. Esta wiki fica mantida como arquivo e não recebe mais atualizações.
 
